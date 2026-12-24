@@ -2534,7 +2534,7 @@ svx	source\tbxctrls\extrusioncontrols.src	0	modaldialog	RID_SVX_MDLG_EXTRUSION_D
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_EXTRUSION_COLOR				0	et	Ruumipinna värv				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_0				0	et	~0 cm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_1				0	et	~1 cm				20200411 15:09:53
-svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_2				0	et	~2.5 cm				20200411 15:09:53
+svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_2				0	et	~2,5 cm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_3				0	et	~5 cm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_4				0	et	10 ~cm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_0_INCH				0	et	0 tolli				20200411 15:09:53
@@ -3166,7 +3166,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_COLOR_SKYBLUE				0	et	Taevasi
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_COLOR_YELLOWGREEN				0	et	Kollakas-rohekas				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_COLOR_PINK				0	et	Roosa				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_COLOR_TURQUOISE				0	et	Türkiis-sinine				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	et	3D				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	et	Ruumiline				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	et	Must 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	et	Must 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	et	Sinine				20200411 15:09:53
@@ -3331,7 +3331,7 @@ svx	source\dialog\rubydialog.src	0	fixedtext	RID_SVXDLG_RUBY	FT_PREVIEW			195	et
 svx	source\dialog\rubydialog.src	0	okbutton	RID_SVXDLG_RUBY	PB_APPLY			50	et	~Rakenda				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	pushbutton	RID_SVXDLG_RUBY	PB_CLOSE			50	et	~Sulge				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	modelessdialog	RID_SVXDLG_RUBY		HID_RUBY_DIALOG		227	et	Aasia hääldusjuhised				20200411 15:09:53
-svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	et	[All]				20200411 15:09:53
+svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	et	[Kõik]				20200411 15:09:53
 svx	source\src\app.src	0	errorbox	RID_ERRBOX_MODULENOTINSTALLED				0	et	Seda toimingut ei saa käivitada. Selle toimingu jaoks vajalikku %PRODUCTNAME-i moodulit pole paigaldatud.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_ERROR			0	et	Viga				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_WARNING			0	et	Hoiatus				20200411 15:09:53
@@ -5960,7 +5960,7 @@ sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_FRM_STD	CB_FOLLOWTEXTFLOW			0	et	T
 sw	source\ui\frmdlg\frmpage.src	0	fixedline	TP_FRM_STD	FL_POSITION			248	et	Paigutus				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedline	TP_GRF_EXT	FL_CONNECT			248	et	Linkimine				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_GRF_EXT	FT_CONNECT			80	et	~Faili nimi				20200411 15:09:53
-sw	source\ui\frmdlg\frmpage.src	0	edit	TP_GRF_EXT	ED_CONNECT			200	et	[None]				20200411 15:09:53
+sw	source\ui\frmdlg\frmpage.src	0	edit	TP_GRF_EXT	ED_CONNECT			200	et	[Puudub]				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	pushbutton	TP_GRF_EXT	PB_BROWSE			12	et	~...				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_GRF_EXT	CB_VERT			48	et	~Vertikaalselt				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_GRF_EXT	CB_HOR			70	et	Hori~sontaalselt				20200411 15:09:53
@@ -6062,7 +6062,7 @@ sw	source\ui\dialog\ascfldlg.src	0	fixedtext	DLG_ASCII_FILTER	FT_CHARSET			66	et
 sw	source\ui\dialog\ascfldlg.src	0	fixedtext	DLG_ASCII_FILTER	FT_FONT			66	et	Vaikimisi fondid				20200411 15:09:53
 sw	source\ui\dialog\ascfldlg.src	0	fixedtext	DLG_ASCII_FILTER	FT_LANGUAGE			66	et	Kee~l				20200411 15:09:53
 sw	source\ui\dialog\ascfldlg.src	0	fixedtext	DLG_ASCII_FILTER	FT_CRLF			66	et	~Lõigupiir				20200411 15:09:53
-sw	source\ui\dialog\ascfldlg.src	0	radiobutton	DLG_ASCII_FILTER	RB_CRLF			40	et	~CR & LF				20200411 15:09:53
+sw	source\ui\dialog\ascfldlg.src	0	radiobutton	DLG_ASCII_FILTER	RB_CRLF			40	et	~CR ja LF				20200411 15:09:53
 sw	source\ui\dialog\ascfldlg.src	0	radiobutton	DLG_ASCII_FILTER	RB_CR			20	et	C~R				20200411 15:09:53
 sw	source\ui\dialog\ascfldlg.src	0	radiobutton	DLG_ASCII_FILTER	RB_LF			20	et	~LF				20200411 15:09:53
 sw	source\ui\dialog\ascfldlg.src	0	string	DLG_ASCII_FILTER	STR_SYS_CHARSET			50	et	Süsteem				20200411 15:09:53
@@ -6235,7 +6235,7 @@ sw	source\ui\envelp\label.src	0	fixedtext	TP_LAB_LAB	TXT_TYPE			30	et	~Tüüp			
 sw	source\ui\envelp\label.src	0	fixedline	TP_LAB_LAB	FL_FORMAT			248	et	Vormindus				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	pushbutton	DLG_SYNC_BTN	BTN_SYNC			0	et	Sünkroniseeri silte				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	string	STR_DOC_TITLE				0	et	Sildid				20200411 15:09:53
-sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	et	[User]				20200411 15:09:53
+sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	et	[Kasutaja]				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedtext	TP_VISITING_CARDS	FT_AUTO_TEXT_GROUP			109	et	Automaattekst - sektsioon				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_VISITING_CARDS	FL_CONTENT			248	et	Sisu				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_PRIVATE_DATA	FL_DATA			248	et	Privaatandmed				20200411 15:09:53
@@ -6819,7 +6819,7 @@ sw	source\ui\index\cnttab.src	0	itemlist	TP_TOX_SELECT.RES_SRCTYPES.1	5			0	et	T
 sw	source\ui\index\cnttab.src	0	fixedline	TP_TOX_SELECT	FL_FROMOBJ			248	et	Loo nendest objektidest				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	checkbox	TP_TOX_SELECT	CB_SEQUENCE			100	et	~Arvkirjed				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedtext	TP_TOX_SELECT	FT_BRACKET			60	et	~Sulud				20200411 15:09:53
-sw	source\ui\index\cnttab.src	0	string	ST_NO_BRACKET				260	et	[none]				20200411 15:09:53
+sw	source\ui\index\cnttab.src	0	string	ST_NO_BRACKET				260	et	[puudub]				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedline	FL_AUTHORITY				248	et	Kirjete vormindamine				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	string	ST_AUTOMARK_TYPE				248	et	Tähestikulise registri valikufail (*.sdi)				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedline	FL_SORTOPTIONS				248	et	Sordi				20200411 15:09:53
@@ -6989,7 +6989,7 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	et	10. n
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	et	<puudub>				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	et	 (Lõigustiil: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	et	 (Leheküljestiil: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	et	[None]				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	et	[puudub]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	et	Praegusele leheküljele pole võimalik leheküljenumbreid rakendada. Paarisnumbrid võivad olla vasakpoolsetel lehekülgedel ja paaritud parempoolsetel.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	et	Taanded ja vahed				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_ALIGN			0	et	Joondus				20200411 15:09:53
@@ -7067,7 +7067,7 @@ sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	4			0	et	
 sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	5			0	et	Sisemine veeris				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	fixedtext	TP_REDLINE_OPT	FT_LC_COL			70	et	~Värv				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_AUTHOR			70	et	Autori järgi				20200411 15:09:53
-sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	et	[None]				20200411 15:09:53
+sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	et	[Puudub]				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedline	TP_MAILCONFIG	FL_IDENTITY			248	et	Kasutajainfo				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_DISPLAYNAME			74	et	~Sinu nimi				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_ADDRESS			74	et	~E-posti aadress				20200411 15:09:53
@@ -7329,7 +7329,7 @@ sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLCHR_HTML_DEFINSTANCE				0	et	Def
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLCHR_HTML_TELETYPE				0	et	Teletaip				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_FRAME				0	et	Paneel				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_GRAPHIC				0	et	Graafika				20200411 15:09:53
-sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_OLE				0	et	OLE				20200411 15:09:53
+sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_OLE				0	et	OLE-objekt				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_FORMEL				0	et	Valem				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_MARGINAL				0	et	Marginaalid				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLFRM_WATERSIGN				0	et	Vesimärk				20200411 15:09:53
@@ -7643,12 +7643,12 @@ sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_INDEX				0	et	Regi
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_POSTIT				0	et	Märkus				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_DRAWOBJECT				0	et	Joonistusobjekt				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_DEFINE_NUMBERFORMAT				0	et	Lisavormingud...				20200411 15:09:53
-sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	et	[System]				20200411 15:09:53
+sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	et	[Süsteem]				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_SPELL_WARN				0	et	Interaktiivne õigekirja kontroll on juba \nteises dokumendis aktiivne				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_HYPH_WARN				0	et	Interaktiivne poolitus on juba \nteises dokumendis aktiivne				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_SPELL_TITLE				0	et	Õigekirja kontroll				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_HYPH_TITLE				0	et	Poolitus				20200411 15:09:53
-sw	source\ui\utlui\utlui.src	0	string	STR_HYPERCTRL_SEL				0	et	SEL				20200411 15:09:53
+sw	source\ui\utlui\utlui.src	0	string	STR_HYPERCTRL_SEL				0	et	RED				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_HYPERCTRL_HYP				0	et	HÜP				20200411 15:09:53
 sw	source\ui\utlui\attrdesc.src	0	string	STR_DROP_OVER				0	et	Süvisinitsiaalid üle				20200411 15:09:53
 sw	source\ui\utlui\attrdesc.src	0	string	STR_DROP_LINES				0	et	rea				20200411 15:09:53
@@ -10152,8 +10152,8 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_MSSG_SOLVE_6			0	et	)?				
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_GESAMTERGEBNIS			0	et	Üldkokkuvõte				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_ERGEBNIS			0	et	Tulem				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_UNDO_SPELLING			0	et	Õigekirja kontroll				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_UND			0	et	AND				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_ODER			0	et	OR				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_UND			0	et	JA				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_ODER			0	et	VÕI				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_DEF			0	et	Leht				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_MOVE_TO_END			0	et	- liiguta viimasele kohale -				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_BOX_YNI			0	et	Selles versioonis toetamata.				20200411 15:09:53
@@ -10220,11 +10220,11 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HEADER			0	et	Päis				202
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_FOOTER			0	et	Jalus				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TEXTATTRS			0	et	Teksti atribuudid				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_DELIMITER			0	et	\				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_PAGE			0	et	PAGE				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_PAGES			0	et	PAGES				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_PAGE			0	et	LEHT				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_PAGES			0	et	LEHTI				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_DATE			0	et	DATE				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_TIME			0	et	TIME				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_FILE			0	et	FILE				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_FILE			0	et	FAIL				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_HFCMD_TABLE			0	et	SHEET				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PROTECTIONERR			0	et	Kaitstud lahtreid ei saa muuta.				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_READONLYERR			0	et	Dokument on avatud ainult lugemiseks.				20200411 15:09:53
@@ -11079,7 +11079,7 @@ sc	source\ui\src\optdlg.src	0	fixedtext	RID_SCPAGE_CALC	FT_STEPS			58	et	~Sammud
 sc	source\ui\src\optdlg.src	0	fixedtext	RID_SCPAGE_CALC	FT_EPS			58	et	~Vähim muutus				20200411 15:09:53
 sc	source\ui\src\optdlg.src	0	fixedline	RID_SCPAGE_CALC	GB_ZREFS			121	et	Iteratiivsed viited				20200411 15:09:53
 sc	source\ui\src\optdlg.src	0	radiobutton	RID_SCPAGE_CALC	BTN_DATESTD			112	et	30.12.1899 (vaikimisi)		Väärtus 0 vastab kuupäevale 30.12.1899		20200411 15:09:53
-sc	source\ui\src\optdlg.src	0	radiobutton	RID_SCPAGE_CALC	BTN_DATESC10			112	et	01/01/1900 (Star~Calc 1.0)		Väärtus 0 vastab kuupäevale 01.01.1900		20200411 15:09:53
+sc	source\ui\src\optdlg.src	0	radiobutton	RID_SCPAGE_CALC	BTN_DATESC10			112	et	01.01.1900 (StarCalc 1.0)		Väärtus 0 vastab kuupäevale 01.01.1900		20200411 15:09:53
 sc	source\ui\src\optdlg.src	0	radiobutton	RID_SCPAGE_CALC	BTN_DATE1904			112	et	01.01.1904		0 vastab kuupäevale 01.01.1904		20200411 15:09:53
 sc	source\ui\src\optdlg.src	0	fixedline	RID_SCPAGE_CALC	GB_DATE			121	et	Kuupäev				20200411 15:09:53
 sc	source\ui\src\optdlg.src	0	checkbox	RID_SCPAGE_CALC	BTN_CASE			130	et	Tõstutu~ndlik				20200411 15:09:53
@@ -14972,7 +14972,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToSentenceCase	Label			0	et	~Lause tavapärane ülesehitus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToTitleCase	Label			0	et	~Iga sõna suure algustähega				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToToggleCase	Label			0	et	~vAHETA sUURTÄHT				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToUpper	Label			0	et	~UPPERCASE				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToUpper	Label			0	et	Suurtähed				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CharacterBackgroundPattern	Label			0	et	Too värvid esile				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CharFontName	Label			0	et	Fondi nimi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CheckBox	Label			0	et	Märkeruut				20200411 15:09:53
@@ -17511,12 +17511,12 @@ desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_1
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_2				0	et	Loe läbi kogu ülaltoodud litsentsileping. Litsentsilepinguga nõustumiseks sisesta konsoolile "jah" ja vajuta Enter-klahvi. Lepinguga mittenõustumise korral sisesta "ei" ning paigaldamine katkestatakse.				20200411 15:09:53
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_3				0	et	[Sisesta "jah" või "ei"]:				20200411 15:09:53
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_4				0	et	Sisestus ei olnud korrektne. Palun sisesta "jah" või "ei":				20200411 15:09:53
-desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_YES				0	et	YES				20200411 15:09:53
+desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_YES				0	et	JAH				20200411 15:09:53
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_Y				0	et	J				20200411 15:09:53
-desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_NO				0	et	NO				20200411 15:09:53
+desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_NO				0	et	EI				20200411 15:09:53
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ACCEPT_LIC_N				0	et	E				20200411 15:09:53
 desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_CONCURRENTINSTANCE				0	et	unopkg käivitamine pole võimalik. Lukustusfail näitab, et rakendus juba töötab. Kui see on vale, kustuta lukustusfail asukohas:				20200411 15:09:53
-desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ERROR				0	et	ERROR: 				20200411 15:09:53
+desktop	source\deployment\unopkg\unopkg.src	0	string	RID_STR_UNOPKG_ERROR				0	et	VIGA: 				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_dialog.src	0	string	RID_STR_ADD_PACKAGES				0	et	Laiendus(t)e lisamine				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_dialog.src	0	string	RID_CTX_ITEM_REMOVE				0	et	~Eemalda				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_dialog.src	0	string	RID_CTX_ITEM_ENABLE				0	et	~Luba				20200411 15:09:53
@@ -17570,7 +17570,7 @@ desktop	source\deployment\gui\dp_gui_dialog2.src	0	modaldialog	RID_DLG_UPDATE_RE
 desktop	source\deployment\gui\dp_gui_dialog2.src	0	querybox	RID_QUERYBOX_INSTALL_FOR_ALL				300	et	Kontrolli enne laienduse paigaldamist kõikide kasutajate jaoks mitme kasutaja keskkonnas, et teised kasutajad ei töötaks sama %PRODUCTNAME-iga.\n\nKelle jaoks soovid laiendust paigaldada?\n				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	fixedtext	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_DOWNLOADING			0	et	Laienduste allalaadimine...				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	fixedtext	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_RESULTS			0	et	Tulemus				20200411 15:09:53
-desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	okbutton	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_OK			0	et	OK				20200411 15:09:53
+desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	okbutton	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_OK			0	et	Sobib				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	cancelbutton	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_ABORT			0	et	Katkesta uuendamine				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	string	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_INSTALLING			0	et	Laienduste paigaldamine...				20200411 15:09:53
 desktop	source\deployment\gui\dp_gui_updateinstalldialog.src	0	string	RID_DLG_UPDATEINSTALL	RID_DLG_UPDATE_INSTALL_FINISHED			0	et	Paigaldamine on lõpetatud				20200411 15:09:53
@@ -21150,7 +21150,7 @@ svtools	source\misc\imagemgr.src	0	string	STR_DESCRIPTION_EXTENSION				0	et	%PRO
 svtools	source\misc\undo.src	0	string	STR_UNDO				0	et	Tühista: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REDO				0	et	Tee ~uuesti: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REPEAT				0	et	~Korda: 				20200411 15:09:53
-svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	et	[None]				20200411 15:09:53
+svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	et	[puudub]				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_DONTKNOW			0	et	Tundmatu				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_SYSTEM			0	et	Vaikimisi				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_AFRIKAANS			0	et	Afrikaani (Lõuna-Aafrika)				20200411 15:09:53
@@ -22040,7 +22040,7 @@ filter	source\t602\t602filter.src	0	string	T602FILTER_STR_CYRILLIC_MODE				0	et	
 filter	source\t602\t602filter.src	0	string	T602FILTER_STR_REFORMAT_TEXT				0	et	Teksti uuesti vormindamine				20200411 15:09:53
 filter	source\t602\t602filter.src	0	string	T602FILTER_STR_DOT_COMMANDS				0	et	Punktiga käskude kuvamine				20200411 15:09:53
 filter	source\t602\t602filter.src	0	string	T602FILTER_STR_CANCEL_BUTTON				0	et	Loobu				20200411 15:09:53
-filter	source\t602\t602filter.src	0	string	T602FILTER_STR_OK_BUTTON				0	et	OK				20200411 15:09:53
+filter	source\t602\t602filter.src	0	string	T602FILTER_STR_OK_BUTTON				0	et	Sobib				20200411 15:09:53
 filter	source\flash\impswfdialog.src	0	fixedtext	DLG_OPTIONS	FI_DESCR			81	et	1: min. kvaliteet\n100: maks. kvaliteet				20200411 15:09:53
 filter	source\flash\impswfdialog.src	0	modaldialog	DLG_OPTIONS				200	et	Macromedia Flashi (SWF) sätted				20200411 15:09:53
 filter	source\config\fragments\internalgraphicfilters\wmf_Import.xcu	0	value	wmf_Import	UIName			0	et	WMF - Windows'i metafail				20200411 15:09:53
@@ -24028,7 +24028,7 @@ helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	bm_id3150616				0	et	
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	hd_id3150616				0	et	\<link href=\"text/sbasic/shared/03080301.xhp\" name=\"Randomize lause [Käitusaeg]\"\>Randomize lause [Käitusaeg]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145090				0	et	Algväärtustab juhuslike arvude generaatori.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	hd_id3147573				0	et	Süntaks:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145315				0	et	Randomize [Number]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145315				0	et	Randomize [arv]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	hd_id3152456				0	et	Parameetrid:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3149670				0	et	\<emph\>Number:\</emph\> suvaline täisarvväärtus, mis algväärtustab juhuslike arvude generaatori.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	hd_id3149655				0	et	Näide:				20200411 15:09:53
@@ -24179,7 +24179,7 @@ helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	hd_id3155419				0	et	
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3149514				0	et	Sub ExampleStr				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3150771				0	et	Dim iVar As Single				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3153626				0	et	Dim sVar As String				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3145069				0	et	iVar = 123.123				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3145069				0	et	iVar = 123,123				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3153897				0	et	sVar = LTrim(Str(iVar))				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3154924				0	et	Msgbox sVar & chr(13) & Str(iVar)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3152811				0	et	end sub				20200411 15:09:53
@@ -26505,8 +26505,8 @@ helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3154348				0	et
 helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3149670				0	et	Using the Val function, you can convert a string that represents numbers into numeric expressions. This is the inverse of the \<emph\>Str\</emph\> function. If only part of the string contains numbers, only the first appropriate characters of the string are converted. If the string does not contain any numbers, the \<emph\>Val\</emph\> function returns the value 0.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	hd_id3154365				0	et	Näide:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3151177				0	et	Sub ExampleVal				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3159150				0	et	msgbox Val("123.123")				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3154126				0	et	msgbox Val("A123.123")				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3159150				0	et	msgbox Val("123,123")				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3154126				0	et	msgbox Val("A123,123")				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120104.xhp	0	help	par_id3147229				0	et	end Sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080401.xhp	0	help	tit				0	et	Sqr funktsioon [Käitusaeg]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080401.xhp	0	help	bm_id3156027				0	et	\<bookmark_value\>Sqr funktsioon\</bookmark_value\>				20200411 15:09:53
@@ -26650,7 +26650,7 @@ helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	hd_id3147396				0	et	
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3144764				0	et	Sub ExampleDoLoop				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3154791				0	et	Dim sFile As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3149401				0	et	Dim sPath As String				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3155600				0	et	sPath = "c:\\"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3155600				0	et	sPath = "c:"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3150717				0	et	sFile = Dir$( sPath ,22)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3146898				0	et	If sFail <> "" Then				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090201.xhp	0	help	par_id3156333				0	et	Do				20200411 15:09:53
@@ -26908,7 +26908,7 @@ helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	hd_id3154686				0	et	
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3153969				0	et	Sub ExampleUnequal				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3159151				0	et	DIM sFile As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3154909				0	et	DIM sRoot As String REM ' Juurkataloog failisisenid ja -väljundi jaoks				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3150767				0	et	sRoot = "c:\\"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3150767				0	et	sRoot = "c:"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3154125				0	et	sFile = Dir$( sRoot ,22)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3150440				0	et	If sFile <> "" Then				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03110100.xhp	0	help	par_id3147288				0	et	Do				20200411 15:09:53
@@ -27906,7 +27906,7 @@ helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3156442				0	et
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3154319				0	et	MkDir "C:\\Test2"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3159154				0	et	ChDir "C:\\test2"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3151112				0	et	msgbox Curdir				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3147427				0	et	ChDir "\\"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3147427				0	et	ChDir ""				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3153188				0	et	RmDir "C:\\test2"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3146120				0	et	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	et	Üldine				20200411 15:09:53
@@ -28720,7 +28720,7 @@ helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	hd_id3153968				0	et	
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3151381				0	et	Sub ExampleStrComp				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3154685				0	et	Dim iVar As Single				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3148453				0	et	Dim sVar As String				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3153369				0	et	iVar = 123.123				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3153369				0	et	iVar = 123,123				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3145786				0	et	sVar = Str$(iVar)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3146975				0	et	Msgbox strcomp(sVar , Str$(iVar),1)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120403.xhp	0	help	par_id3150487				0	et	end sub				20200411 15:09:53
@@ -30406,7 +30406,7 @@ helpcontent2	source\text\shared\02\12070100.xhp	0	help	hd_id3159399				0	et	Vorm
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	par_id3154380				0	et	Specifies the format for inserting the database fields into the document.				20200411 15:09:53
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	hd_id3156329				0	et	Andmebaasist				20200411 15:09:53
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	par_id3149415				0	et	\<ahelp hid=\"SW:RADIOBUTTON:DLG_AP_INSERT_DB_SEL:RB_DBFMT_FROM_DB\"\>Accepts the database formats.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\02\12070100.xhp	0	help	hd_id3159148				0	et	Select				20200411 15:09:53
+helpcontent2	source\text\shared\02\12070100.xhp	0	help	hd_id3159148				0	et	Vali				20200411 15:09:53
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	par_id3152349				0	et	\<ahelp hid=\"SW:LISTBOX:DLG_AP_INSERT_DB_SEL:LB_DBFMT_FROM_USR\"\>Specifies a format from the list, if the format information of certain data fields is not accepted.\</ahelp\> The formats supplied here are only available for certain database fields, such as numeric or Boolean fields. If you select a database field in text format, you will not be able to select any format from the selection list, since the text format will be automatically maintained.				20200411 15:09:53
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	par_id3144511				0	et	If the format you want is not listed, select "Other Formats..." and define the desired format in the \<link href=\"text/shared/01/05020300.xhp\" name=\"Number Format\"\>\<emph\>Number Format\</emph\>\</link\> dialog.				20200411 15:09:53
 helpcontent2	source\text\shared\02\12070100.xhp	0	help	par_id3154282				0	et	The number format assigned using the selection list always refers to the database field selected in the \<emph\>Database columns\</emph\> list box.				20200411 15:09:53
@@ -36324,7 +36324,7 @@ helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	hd_id3149514				0	
 helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3148563				0	et	Choose \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - \<link href=\"text/shared/optionen/01010200.xhp\" name=\"Load/Save - General\"\>Load/Save - General\</link\>\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3154760				0	et	Märgi kast \<emph\>Automaattaastamise teabe salvestamise intervall\</emph\> ja vali ajavahemik.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3153526				0	et	Märkimise korral salvestatakse info, mida on vaja aktiivse dokumendi taastamiseks krahhi korral. Lisaks püüab %PRODUCTNAME krahhi korral automaatselt salvestada kõigi avatud dokumentide automaattaastamise info, kui see on võimalik.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3148672				0	et	\<link href=\"text/shared/01/01070000.xhp\" name=\"Save As\"\>Save As\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3148672				0	et	\<link href=\"text/shared/01/01070000.xhp\" name=\"Salvesta kui\"\>Salvesta kui\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3159150				0	et	\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - \<link href=\"text/shared/optionen/01010200.xhp\" name=\"Load/Save - General\"\>Load/Save - General\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\version_number.xhp	0	help	tit				0	et	Versioonid ja väljalaskenumbrid				20200411 15:09:53
 helpcontent2	source\text\shared\guide\version_number.xhp	0	help	bm_id3144436				0	et	\<bookmark_value\>versioonid;$[officename]\</bookmark_value\>\<bookmark_value\>$[officename]-i väljalaskenumbrid\</bookmark_value\>\<bookmark_value\>$[officename]-i autoriõigused\</bookmark_value\>				20200411 15:09:53
@@ -38551,7 +38551,7 @@ helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	par_id3150768				0	
 helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	hd_id3146976				0	et	Sätted				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	hd_id3153364				0	et	Mõõtühik				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	par_id3146147				0	et	\<ahelp hid=\"SW_LISTBOX_TP_OPTLOAD_PAGE_LB_METRIC\"\>Määrab tekstidokumentide \<link href=\"text/shared/00/00000003.xhp#metrik\" name=\"mõõtühiku\"\>mõõtühiku\</link\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	hd_id3154944				0	et	Tab stops				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	hd_id3154944				0	et	Tabelduskohad				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040900.xhp	0	help	par_id3150417				0	et	\<ahelp hid=\"SW_METRICFIELD_TP_OPTLOAD_PAGE_MF_TAB\"\>Määrab tabelduskohtade vahelise vahe.\</ahelp\> Valitud vahe on näha horisontaaljoonlaual.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040400.xhp	0	help	tit				0	et	Printimine				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040400.xhp	0	help	bm_id3156156				0	et	\<bookmark_value\>pictures; printing\</bookmark_value\>\<bookmark_value\>tables in text; printing\</bookmark_value\>\<bookmark_value\>drawings; printing in text documents \</bookmark_value\>\<bookmark_value\>controls; printing\</bookmark_value\>\<bookmark_value\>backgrounds; printing\</bookmark_value\>\<bookmark_value\>printing; elements in text documents\</bookmark_value\>\<bookmark_value\>text documents; print settings\</bookmark_value\>\<bookmark_value\>printing; text always in black\</bookmark_value\>\<bookmark_value\>black printing in Calc\</bookmark_value\>\<bookmark_value\>printing; left/right pages\</bookmark_value\>\<bookmark_value\>even/odd pages;printing\</bookmark_value\>\<bookmark_value\>printing; text in reverse order\</bookmark_value\>\<bookmark_value\>reversing printing order\</bookmark_value\>\<bookmark_value\>brochures; printing several\</bookmark_value\>\<bookmark_value\>printing; brochures\</bookmark_value\>\<bookmark_value\>comments; printing in text\</bookmark_value\>\<bookmark_value\>printing; creating individual jobs\</bookmark_value\>\<bookmark_value\>faxes;selecting a fax machine\</bookmark_value\>				20200411 15:09:53
@@ -40214,7 +40214,7 @@ helpcontent2	source\text\shared\01\05210700.xhp	0	help	hd_id3144439				0	et	Algv
 helpcontent2	source\text\shared\01\05210700.xhp	0	help	par_id3150117				0	et	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_TRANSPARENCE:MTR_TRGR_START_VALUE\"\>Sisesta läbipaistvuse suhtarv ülemineku alguses, kusjuures 0% tähistab läbipaistvuse puudumist ja 100% täielikku läbipaistvust.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210700.xhp	0	help	hd_id3152350				0	et	Lõppväärtus				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210700.xhp	0	help	par_id3148924				0	et	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_TRANSPARENCE:MTR_TRGR_END_VALUE\"\>Sisesta läbipaistvuse suhtarv ülemineku lõpus, kusjuures 0% tähistab läbipaistvuse puudumist ja 100% täielikku läbipaistvust.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05210700.xhp	0	help	hd_id3149575				0	et	Preview				20200411 15:09:53
+helpcontent2	source\text\shared\01\05210700.xhp	0	help	hd_id3149575				0	et	Eelvaade				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210700.xhp	0	help	par_id3149798				0	et	Eelvaatealas saab jälgida läbipaistvuse muutumist enne, kui see rakendatakse valitud objekti täitevärvile.				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100300.xhp	0	help	tit				0	et	Teksti vormindus (Otsimine)				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100300.xhp	0	help	hd_id3154840				0	et	Teksti vormindus (Otsimine)				20200411 15:09:53
@@ -41928,7 +41928,7 @@ helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3153848				0	et	\<l
 helpcontent2	source\text\shared\01\04060200.xhp	0	help	tit				0	et	Päring				20200411 15:09:53
 helpcontent2	source\text\shared\01\04060200.xhp	0	help	hd_id3153514				0	et	Päring				20200411 15:09:53
 helpcontent2	source\text\shared\01\04060200.xhp	0	help	par_id3150278				0	et	\<variable id=\"anford\"\>\<ahelp hid=\".uno:TwainTransfer\" visibility=\"visible\"\>Skaneerib pildi ja lisab tulemuse dokumenti. Skaneerimise dialoog sõltub kasutatavast skännerist.\</ahelp\>\</variable\> Dialoogi kasutamisel tuleb abi otsida skänneri dokumentatsioonist.				20200411 15:09:53
-helpcontent2	source\text\shared\01\06040200.xhp	0	help	tit				0	et	Replace				20200411 15:09:53
+helpcontent2	source\text\shared\01\06040200.xhp	0	help	tit				0	et	Asendamine				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040200.xhp	0	help	bm_id3152876				0	et	\<bookmark_value\>automaatkorrektuur; asendustabel\</bookmark_value\>\<bookmark_value\>asendustabel\</bookmark_value\>\<bookmark_value\>asendamine; automaatkorrektuur\</bookmark_value\>\<bookmark_value\>tekst; asendamine koos vormindusega\</bookmark_value\>\<bookmark_value\>paneelid; automaatkorrektuur\</bookmark_value\>\<bookmark_value\>pildid; automaatne lisamine\</bookmark_value\>\<bookmark_value\>automaatkorrektuur; pildid ja paneelid\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040200.xhp	0	help	hd_id3152876				0	et	\<link href=\"text/shared/01/06040200.xhp\" name=\"Asendamine\"\>Asendamine\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040200.xhp	0	help	par_id3151262				0	et	\<ahelp hid=\"HID_OFAPAGE_AUTOCORR_REPLACE\"\>Redigeerib asendustabelit, mida kasutatakse sõnade või lühendite automaatseks asendamiseks või korrigeerimiseks dokumendis.\</ahelp\>				20200411 15:09:53
@@ -43229,7 +43229,7 @@ helpcontent2	source\text\shared\01\02070000.xhp	0	help	hd_id3147477				0	et	Aset
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	par_id3147143				0	et	\<variable id=\"inhalteeinfuegentext\"\>\<ahelp hid=\".uno:PasteSpecial\"\>Asetab lõikepuhvri sisu aktiivsesse dokumenti, kusjuures asetatava sisu vormingut on võimalik määrata.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	hd_id3147576				0	et	Allikas				20200411 15:09:53
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	par_id3149388				0	et	\<ahelp hid=\"HID_PASTE_DLG\"\>Näitab lõikepuhvri sisu originaalallikat.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\02070000.xhp	0	help	hd_id3153684				0	et	Selection				20200411 15:09:53
+helpcontent2	source\text\shared\01\02070000.xhp	0	help	hd_id3153684				0	et	Valik				20200411 15:09:53
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	par_id3149812				0	et	\<ahelp hid=\"SO3:LISTBOX:MD_PASTE_OBJECT:LB_INSERT_LIST\"\>Vali asetatava sisu jaoks vorming.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	par_id3147653	68			0	et	\<switchinline select=\"appl\"\>\<caseinline select=\"WRITER\"\>Kui dokumenti asetatakse HTML-vormingus andmeid, siis saab valida "HTML-vormingu" ja "HTML-vormingu ilma kommentaarideta". Teine valik on ka vaikevalikuks, see asetab kõik HTML-andmed, kuid jätab kommentaarid välja. \</caseinline\>\</switchinline\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\02070000.xhp	0	help	hd_id3155420	15			0	et	\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>Aseta teisti \</caseinline\>\</switchinline\>				20200411 15:09:53
@@ -43383,9 +43383,9 @@ helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3153683				0	et	Vasa
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	par_id3145313				0	et	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_GRFCROP_MF_LEFT\"\>Kui säte \<emph\>Hoitakse mõõtu\</emph\> on valitud, siis positiivse väärtuse korral kärbitakse pildi vasakut serva, negatiivse väärtuse korral lisatakse vasakule servale valge ala. Kui valitud on säte \<emph\>Hoitakse pildi suurust\</emph\>, siis positiivse väärtuse korral suurendatakse pildi horisontaalsuunalist mõõtkava, negatiivse väärtuse korral horisontaalsuunalist mõõtkava vähendatakse.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3163803				0	et	Paremal				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	par_id3145382				0	et	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_GRFCROP_MF_RIGHT\"\>Kui säte \<emph\>Hoitakse mõõtu\</emph\> on valitud, siis positiivse väärtuse korral kärbitakse pildi paremat serva, negatiivse väärtuse korral lisatakse paremale servale valge ala. Kui valitud on säte \<emph\>Hoitakse pildi suurust\</emph\>, siis positiivse väärtuse korral suurendatakse pildi horisontaalsuunalist mõõtkava, negatiivse väärtuse korral horisontaalsuunalist mõõtkava vähendatakse.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3156153				0	et	Top				20200411 15:09:53
+helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3156153				0	et	Üleval				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	par_id3154514				0	et	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_GRFCROP_MF_TOP\"\>Kui säte \<emph\>Hoitakse mõõtu\</emph\> on valitud, siis positiivse väärtuse korral kärbitakse pildi ülemist serva, negatiivse väärtuse korral lisatakse ülemisele servale valge ala. Kui valitud on säte \<emph\>Hoitakse pildi suurust\</emph\>, siis positiivse väärtuse korral suurendatakse pildi vertikaalsuunalist mõõtkava, negatiivse väärtuse korral vertikaalsuunalist mõõtkava vähendatakse.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3149956				0	et	Bottom				20200411 15:09:53
+helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3149956				0	et	All				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	par_id3150084				0	et	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_GRFCROP_MF_BOTTOM\"\>Kui säte \<emph\>Hoitakse mõõtu\</emph\> on valitud, siis positiivse väärtuse korral kärbitakse pildi alumist serva, negatiivse väärtuse korral lisatakse alumisele servale valge ala. Kui valitud on säte \<emph\>Hoitakse pildi suurust\</emph\>, siis positiivse väärtuse korral suurendatakse pildi vertikaalsuunalist mõõtkava, negatiivse väärtuse korral vertikaalsuunalist mõõtkava vähendatakse.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	hd_id3158432				0	et	Mõõtkava				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030800.xhp	0	help	par_id3153257				0	et	Muudab valitud objekti mõõtkava.				20200411 15:09:53
@@ -44101,7 +44101,7 @@ helpcontent2	source\text\shared\01\05080000.xhp	0	help	tit				0	et	Joondus (Teks
 helpcontent2	source\text\shared\01\05080000.xhp	0	help	bm_id3152942				0	et	\<bookmark_value\>joondamine;tekstiobjektid\</bookmark_value\>\<bookmark_value\>tekstiobjektid;joondus\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05080000.xhp	0	help	hd_id3152942				0	et	\<link href=\"text/shared/01/05080000.xhp\" name=\"Joondus (Tekstiobjektid)\"\>Joondus (Tekstiobjektid)\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05080000.xhp	0	help	par_id3150278				0	et	Määrab aktiivse valiku joondamise sätted.				20200411 15:09:53
-helpcontent2	source\text\shared\01\06040000.xhp	0	help	tit				0	et	AutoCorrect				20200411 15:09:53
+helpcontent2	source\text\shared\01\06040000.xhp	0	help	tit				0	et	Automaatkorrektuur				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040000.xhp	0	help	bm_id3153391				0	et	\<bookmark_value\>AutoCorrect function;switching on and off\</bookmark_value\>\<bookmark_value\>AutoComplete, see also AutoCorrect/AutoInput\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040000.xhp	0	help	hd_id3153391				0	et	Automaatkorrektuur				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040000.xhp	0	help	par_id3150838				0	et	\<variable id=\"autoko\"\>\<ahelp hid=\".uno:AutoCorrectDlg\"\>Määrab kirjutamise ajal toimuva teksti asendamise sätted.\</ahelp\>\</variable\>				20200411 15:09:53
@@ -44694,7 +44694,7 @@ helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3152924				0	et	Eelv
 helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3152425				0	et	Faili nimi				20200411 15:09:53
 helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3147291				0	et	eraldaja				20200411 15:09:53
 helpcontent2	source\text\shared\01\01160300.xhp	0	help	par_id3156426				0	et	\<ahelp hid=\"HID_FILESAVE_TEMPLATE\"\>Vali lõigustiil, mille alusel jagatakse lähtedokument alamdokumentideks.\</ahelp\> Vaikimisi on iga uue dokumendi loomise aluseks esimene liigendustase.				20200411 15:09:53
-helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3153311				0	et	File type				20200411 15:09:53
+helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3153311				0	et	Failitüüp				20200411 15:09:53
 helpcontent2	source\text\shared\01\01160300.xhp	0	help	hd_id3145313				0	et	Salvesta				20200411 15:09:53
 helpcontent2	source\text\shared\01\05260500.xhp	0	help	tit				0	et	Paneelile				20200411 15:09:53
 helpcontent2	source\text\shared\01\05260500.xhp	0	help	hd_id3149991				0	et	\<link href=\"text/shared/01/05260500.xhp\" name=\"Paneelile\"\>Paneelile\</link\>				20200411 15:09:53
@@ -45227,7 +45227,7 @@ helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10541				0	et	Adabas D andmebaasi nimi				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10545				0	et	\<ahelp hid=\".\"\>Sisesta andmebaasi faili nimi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10548				0	et	Lehitse				20200411 15:09:53
-helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054C				0	et	\<ahelp hid=\".\"\>Click to open a file selection dialog.\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054C				0	et	\<ahelp hid=\".\"\>Klõpsa failivalimise dialoogi avamiseks.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054F				0	et	\<link href=\"text/shared/explorer/database/dabawiz03auth.xhp\"\>Autentimine\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10560				0	et	\<link href=\"text/shared/explorer/database/dabawiz00.xhp\"\>Andmebaasi loomise nõustaja\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_id1647083				0	et	\<link href=\"text/shared/explorer/database/30000000.xhp\" name=\"Adabas D andmebaasivorming\"\>Adabas D andmebaasivorming\</link\>.				20200411 15:09:53
@@ -46998,7 +46998,7 @@ helpcontent2	source\text\shared\explorer\database\menufilesave.xhp	0	help	par_id
 helpcontent2	source\text\shared\explorer\database\menufilesave.xhp	0	help	par_idN1059E				0	et	\<ahelp hid=\".\"\>Enter the file name for the saved form.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menufilesave.xhp	0	help	par_idN105B5				0	et	Salvesta				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menufilesave.xhp	0	help	par_idN105B9				0	et	\<ahelp hid=\".\"\>Klõpsa vormi salvestamiseks andmebaasi faili.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	tit				0	et	Edit				20200411 15:09:53
+helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	tit				0	et	Redigeerimine				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN1054D				0	et	\<link href=\"text/shared/explorer/database/menuedit.xhp\"\>Redigeerimine\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN1055D				0	et	\<ahelp hid=\".\"\>Andmebaasiakna menüü 'Redigeerimine'.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN10560				0	et	Kopeeri				20200411 15:09:53
@@ -47030,7 +47030,7 @@ helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105E9				0	et	\<ahelp hid=\".\"\>Avab andmebaasi omaduste dialoogi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105EC				0	et	Ühenduse tüüp				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105F0				0	et	\<ahelp hid=\".\"\>Avab ühenduse tüübi nõustaja.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105F3				0	et	Advanced Properties				20200411 15:09:53
+helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105F3				0	et	Täpsemad omadused				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\menuedit.xhp	0	help	par_idN105F7				0	et	\<ahelp hid=\".\"\>Avab täpsemate omaduste dialoogi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\smath\02\03010000.xhp	0	help	tit				0	et	Valemikursor				20200411 15:09:53
 helpcontent2	source\text\smath\02\03010000.xhp	0	help	bm_id3149500				0	et	\<bookmark_value\>valemikursor $[officename] Math'is\</bookmark_value\>\<bookmark_value\>kursor;$[officename] Math'is\</bookmark_value\>				20200411 15:09:53
@@ -47474,7 +47474,7 @@ helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3152766				0	et	Teis
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3157986				0	et	Võrdluseks toome näited size +n. Need on sarnase välimusega:				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3158001				0	et	a_{size 8 n}				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3147332				0	et	a_{size +2 n}				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3155143				0	et	a_{size *1.333 n}				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3155143				0	et	a_{size *1,333 n}				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3147129				0	et	Järgnevad näited ei näe paraku samasugused välja:				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3147073				0	et	x^{a_{size 8 n}}				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3147086				0	et	x^{a_{size +2 n}}				20200411 15:09:53
@@ -47554,7 +47554,7 @@ helpcontent2	source\text\smath\01\03090903.xhp	0	help	tit				0	et	Sümbolid koos
 helpcontent2	source\text\smath\01\03090903.xhp	0	help	hd_id3155959				0	et	\<link href=\"text/smath/01/03090903.xhp\" name=\"Sümbolid koos indeksitega\"\>Sümbolid koos indeksitega\</link\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090903.xhp	0	help	par_id3150300				0	et	See on kolmas näide sümbolite loomise kohta koos indeksitega \<emph\>$[officename] Math\</emph\>'is. Selle näite võib lõikepuhvri abil kopeerida \<emph\>konsooliaknasse\</emph\> ja kasutada seda oma valemis.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090903.xhp	0	help	par_id3148866				0	et	\<image id=\"img_id3153246\" src=\"res/helpimg/smzb3.png\" width=\"5.673cm\" height=\"2.997cm\"\>\<alt id=\"alt_id3153246\"\>Ikoon\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\03090903.xhp	0	help	par_id3153808				0	et	%PHI^{i_1 i_2 dotsaxis i_n}_{k_1 k_2 dotsaxis k_n}				20200411 15:09:53
+helpcontent2	source\text\smath\01\03090903.xhp	0	help	par_id3153808				0	et	%FII^{i_1 i_2 dotsaxis i_n}_{k_1 k_2 dotsaxis k_n}				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	tit				0	et	Fondisuurused				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	bm_id3153816				0	et	\<bookmark_value\>fondisuurused; $[officename] Math\</bookmark_value\>\<bookmark_value\>suurused; fondid $[officename] Math'is\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3153816				0	et	Fondisuurused				20200411 15:09:53
@@ -54008,7 +54008,7 @@ helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3159155				0	e
 helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3150012				0	et	Vali \<emph\>Vaade - Vaade lehepiiridega\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3146974				0	et	You will see the automatic distribution of the sheet across the print pages. The automatically created print ranges are indicated by dark blue lines, and the user-defined ones by light blue lines. The page breaks (line breaks and column breaks) are marked as black lines.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3152578				0	et	You can move the blue lines with the mouse. You will find further options in the Context menu, including adding an additional print range, removing the scaling and inserting additional manual line and column breaks.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3151073				0	et	\<link href=\"text/scalc/01/03100000.xhp\" name=\"View - Page Break Preview\"\>View - Page Break Preview\</link\>				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\print_exact.xhp	0	help	par_id3151073				0	et	\<link href=\"text/scalc/01/03100000.xhp\" name=\"Vaade - Vaade lehepiiridega\"\>Vaade - Vaade lehepiiridega\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\relativ_absolut_ref.xhp	0	help	tit				0	et	Aadressid ja viited, absoluutsed ja suhtelised				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\relativ_absolut_ref.xhp	0	help	bm_id3156423				0	et	\<bookmark_value\>aadressid; suhtelised ja absoluutsed\</bookmark_value\>\<bookmark_value\>viited; absoluutsed/suhtelised\</bookmark_value\>\<bookmark_value\>absoluutsed aadressid arvutustabelites\</bookmark_value\>\<bookmark_value\>suhtelised aadressid\</bookmark_value\>\<bookmark_value\>absoluutsed viited arvutustabelites\</bookmark_value\>\<bookmark_value\>suhtelised viited\</bookmark_value\>\<bookmark_value\>viited; lahtritele\</bookmark_value\>\<bookmark_value\>lahtrid; viited\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\relativ_absolut_ref.xhp	0	help	hd_id3156423				0	et	\<variable id=\"relativ_absolut_ref\"\>\<link href=\"text/scalc/guide/relativ_absolut_ref.xhp\" name=\"Aadressid ja viited, absoluutsed ja suhtelised\"\>Aadressid ja viited, absoluutsed ja suhtelised\</link\>\</variable\>				20200411 15:09:53
@@ -55116,10 +55116,10 @@ helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3156348				0	et	WIDT
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3154920				0	et	Tagastab viidatud veeru laiuse. Ühikuks on nullide (0) arv, mis mahub veeru laiusele vaikimisi fondi ja vaikimisi suuruse korral.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3152355				0	et	PREFIX				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3154230				0	et	Tagastab viidatud lahtri joonduse.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3155946				0	et	' = align left or left-justified				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3147220				0	et	" = align right				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3149038				0	et	^ = centered				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3153129				0	et	\\ = repeating (currently inactive)				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3155946				0	et	' = vasakule joondatud				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3147220				0	et	" = paremale joondatud				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3149038				0	et	^ = keskjoondatud				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3153129				0	et	\\ = korduv (praegu kasutamata)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3154406				0	et	PROTECT				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3145127				0	et	Tagastab lahtri kaitse oleku.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3155794				0	et	1 = lahter on kaitstud				20200411 15:09:53
@@ -59757,7 +59757,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	et	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	et	 Tagastab \<emph\>arvu\</emph\> kootangensi, vastuseks on nurk radiaanides.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	et	Et leida kraadides antud nurga kootangensit, kasuta funktsiooni RADIANS.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	et	Nurga kootangens on võrdne sama nurga tangensi pöördväärtusega.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	et	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	et	Näited:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	et	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	et	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	et	\<bookmark_value\>COTH funktsioon\</bookmark_value\>				20200411 15:09:53
@@ -60506,7 +60506,7 @@ helpcontent2	source\text\scalc\01\04060119.xhp	0	help	hd_id3150026				0	et	PPMT	
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3146942				0	et	\<ahelp hid=\"HID_FUNC_KAPZ\"\>Returns for a given period the payment on the principal for an investment that is based on periodic and constant payments and a constant interest rate.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	hd_id3150459				0	et	Süntaks				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3146878				0	et	PPMT(intressimäär; periood; NPer; PV; FV; tüüp)				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3151228				0	et	\<emph\>Rate\</emph\> is the periodic interest rate.				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3151228				0	et	\<emph\>Intressimäär\</emph\> on perioodide intressimäär.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3148887				0	et	\<emph\>Periood\</emph\> määratleb perioodi, mille jaoks amortisatsiooni arvutatakse. Esimene periood on 1 ja viimane NPer.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3148436				0	et	\<emph\>NPer\</emph\> on perioodide koguarv, mille jooksul annuiteeti makstakse.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3153035				0	et	\<emph\>PV\</emph\> on makse nüüdisväärtus maksete jadas.				20200411 15:09:53
@@ -61196,7 +61196,7 @@ helpcontent2	source\text\scalc\01\12090103.xhp	0	help	hd_id3153970				0	et	Filte
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	par_id3150448				0	et	Määra andmete filtreerimise sätted.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	hd_id3151043				0	et	Filtri kriteeriumid				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	par_id3150440				0	et	You can define a default filter for the data by filtering, for example, field names, using a combination of logical expressions arguments.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12090103.xhp	0	help	hd_id3159153				0	et	Operator				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12090103.xhp	0	help	hd_id3159153				0	et	Tehe				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	par_id3153093				0	et	\<ahelp hid=\"SC:LISTBOX:RID_SCDLG_PIVOTFILTER:LB_OP2\" visibility=\"visible\"\>Vali filtri jaoks loogiline tehe.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	hd_id3152462				0	et	Välja nimi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090103.xhp	0	help	par_id3155306				0	et	\<ahelp hid=\"SC:LISTBOX:RID_SCDLG_PIVOTFILTER:LB_FIELD3\" visibility=\"visible\"\>Vali väli, mida soovid filtris kasutada. Kui väljade nimesid pole saadaval, on loetelus veergude sildid.\</ahelp\>				20200411 15:09:53
@@ -63559,7 +63559,7 @@ helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id3149691				0
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id3155186				0	et	Choose \<emph\>Insert - Horizontal Rule\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id3155902	83			0	et	Klõpsa loendis \<emph\>Valik \</emph\>joonetüübil, mida soovid lisada.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id3147124				0	et	Klõpsa \<emph\>Sobib\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	hd_id5338602				0	et	The "Plain" type				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	hd_id5338602				0	et	"Tavaline" tüüp				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id5342265				0	et	If you select the "Plain" type of rules, an empty paragraph is inserted at the position of the cursor. This paragraph has the style "Horizontal Line", with a line as the lower border of the paragraph. You can edit that Paragraph Style to change the properties of all "Plain" rules in your document. For example you can set the left indent to 3 inches, or you can change the line style, thickness, and color.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	hd_id707113				0	et	To edit the "Plain" rule style				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_line.xhp	0	help	par_id5267494				0	et	Vali stiilide ja vorminduse akna avamiseks \<emph\>Vormindus - Stiilid ja vormindus\</emph\>.				20200411 15:09:53
@@ -64460,11 +64460,11 @@ helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	hd_id6082949		
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id2858668				0	et	Vajalik on tunda leheküljestiilide kasutamise mõjuala %PRODUCTNAME-is. Millistele lehekülgedele dokumendis mõjub leheküljestiili redigeerimine?				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	hd_id3278603				0	et	One Page Long Styles				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id5169225				0	et	A page style can be defined to span one page only. The “First Page” style is an example. You set this property by defining another page style to be the "next style", on the \<item type=\"menuitem\"\>Format - Page - Organizer\</item\> tab page.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6670125				0	et	A one page long style starts from the lower border of the current page style range up to the next page break. The next page break appears automatically when the text flows to the next page, which is sometimes called a "soft page break". Alternatively, you can insert a manual page break.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6670125				0	et	Ühe lehekülje pikkune stiil hõlmab ala aktiivse leheküljestiili alumisest äärisest kuni järgmise leheküljepiirini. Järgmine leheküljepiir tekib automaatselt, kui tekst ulatub uuele leheküljele, seda nimetatakse mõnikord ka "pehmeks leheküljepiiriks". Alternatiivina võib lisada manuaalse leheküljepiiri.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id2118594				0	et	To insert a manual page break at the cursor position, press \<item type=\"keycode\"\>Ctrl+Enter\</item\> or choose \<item type=\"menuitem\"\>Insert - Manual Break\</item\> and just click OK.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	hd_id166020				0	et	Manually Defined Range of a Page style				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6386913				0	et	The “Default” page style does not set a different "next style" on the \<item type=\"menuitem\"\>Format - Page - Organizer\</item\> tab page. Instead, the "next style" is set also to be “Default”. All page styles that are followed by the same page style can span multiple pages. The lower and upper borders of the page style range are defined by "page breaks with style". All the pages between any two "page breaks with style" use the same page style.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6062196				0	et	You can insert a "page break with style" directly at the cursor position. Alternatively, you can apply the "page break with style" property to a paragraph or to a paragraph style.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6062196				0	et	"Stiiliga leheküljepiiri" saab lisada otse kursori asukohta. Alternatiivina võib "stiiliga leheküljepiiri" omaduse omistada lõigule või lõigustiilile.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id6054261				0	et	Kasuta üht järgnevatest käskudest:				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id1811578				0	et	To insert a "page break with style" at the cursor position, choose \<item type=\"menuitem\"\>Insert - Manual Break\</item\>, select a \<emph\>Style\</emph\> name from the listbox, and click OK.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pageorientation.xhp	0	help	par_id9935911				0	et	To apply the "page break with style" property to the current paragraph, choose \<item type=\"menuitem\"\>Format - Paragraph - Text Flow\</item\>. In the Breaks area, activate \<emph\>Enable\</emph\> and \<emph\>With Page Style\</emph\>. Select a page style name from the listbox.				20200411 15:09:53
@@ -65284,7 +65284,7 @@ helpcontent2	source\text\swriter\01\06100000.xhp	0	help	hd_id3151324				0	et	...
 helpcontent2	source\text\swriter\01\06100000.xhp	0	help	par_id3155178				0	et	\<ahelp hid=\"SW_PUSHBUTTON_DLG_SORTING_PB_DELIM\"\>Opens the \<emph\>Special Characters\</emph\> dialog, where you can select the character that you want to use as a separator.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06100000.xhp	0	help	hd_id3149482				0	et	Keel				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06100000.xhp	0	help	par_id3151252				0	et	\<ahelp hid=\"SW_LISTBOX_DLG_SORTING_LB_LANG\"\>Vali keel, mis määrab sortimisreeglid.\</ahelp\> Mõnes keeles sorditakse erimärke teistest keeltest erinevalt.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\06100000.xhp	0	help	hd_id3149104				0	et	Match case				20200411 15:09:53
+helpcontent2	source\text\swriter\01\06100000.xhp	0	help	hd_id3149104				0	et	Erista suurtähti				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06100000.xhp	0	help	par_id3154838				0	et	\<ahelp hid=\"SW_CHECKBOX_DLG_SORTING_CB_CASE\"\>Distinguishes between uppercase and lowercase letters when you sort a table. For Asian languages special handling applies.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06100000.xhp	0	help	par_idN10895				0	et	For Asian languages, select \<emph\>Match case \</emph\>to apply multi-level collation. In the multi-level collation, the primitive forms of the entries are first compared with the cases of the forms and diacritics ignored. If the forms are the same, the diacritics of the forms are compared. If the forms are still the same, the cases, character widths, and Japanese Kana differences of the forms are compared.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04120225.xhp	0	help	tit				0	et	Kirjed (kasutaja määratud register)				20200411 15:09:53
@@ -66055,7 +66055,7 @@ helpcontent2	source\text\swriter\01\05120400.xhp	0	help	hd_id3148489				0	et	Lis
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	par_id3151241				0	et	\<variable id=\"einfuegentext\"\>\<ahelp hid=\"SW:MODALDIALOG:DLG_INS_ROW_COL\"\>Lisab tabelisse rea või veeru.\</ahelp\> See käsk on saadaval vaid siis, kui kursor asub tabelis.\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	hd_id3083447				0	et	Lisa				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	par_id3155626				0	et	\<ahelp hid=\"SW:NUMERICFIELD:DLG_INS_ROW_COL:ED_COUNT\"\>Sisesta soovitud ridade või veergude arv.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05120400.xhp	0	help	hd_id3145829				0	et	Position				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05120400.xhp	0	help	hd_id3145829				0	et	Asukoht				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	par_id3154504				0	et	Määrab, kuhu read või veerud lisada.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	hd_id3150015				0	et	Enne				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05120400.xhp	0	help	par_id3150564				0	et	\<ahelp hid=\"SW:RADIOBUTTON:DLG_INS_ROW_COL:CB_POS_BEFORE\"\>Lisab uusi veerge aktiivsest veerust vasakule või uusi ridu aktiivse rea kohale.\</ahelp\>				20200411 15:09:53
@@ -66116,11 +66116,11 @@ helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3151168				0	et	Joo
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3145412				0	et	Määra valitud tabeli joondus.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3147511				0	et	Automaatne				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3154108				0	et	\<ahelp hid=\"SW:RADIOBUTTON:TP_FORMAT_TABLE:RB_FULL\"\>Extends the table horizontally to the left and to the right page margins.\</ahelp\> This is the recommended setting for tables in HTML documents.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3149807				0	et	Left				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3149807				0	et	Vasakule				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3153540				0	et	\<ahelp hid=\"SW:RADIOBUTTON:TP_FORMAT_TABLE:RB_LEFT\"\>Joondab tabeli vasaku ääre lehekülje vasakule veerisele.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3151311				0	et	Vasak veeris				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3153672	37			0	et	\<ahelp hid=\"SW:RADIOBUTTON:TP_FORMAT_TABLE:RB_FROM_LEFT\"\>Aligns the left edge of the table to the indent that you enter in the \<emph\>Left \</emph\>box in the \<emph\>Spacing \</emph\>area.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3150982				0	et	Right				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3150982				0	et	Paremale				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3154567				0	et	\<ahelp hid=\"SW:RADIOBUTTON:TP_FORMAT_TABLE:RB_RIGHT\"\>Joondab tabeli parema ääre lehekülje paremale veerisele.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	hd_id3155899				0	et	Keskjoondatud				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05090100.xhp	0	help	par_id3149696				0	et	\<ahelp hid=\"SW:RADIOBUTTON:TP_FORMAT_TABLE:RB_CENTER\"\>Joondab tabeli horisontaalselt lehekülje keskele.\</ahelp\>				20200411 15:09:53

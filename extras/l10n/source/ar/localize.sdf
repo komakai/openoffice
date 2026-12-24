@@ -189,12 +189,12 @@ reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	valu
 reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	value	.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.TextBoxBoundContent	DisplayName			0	ar	محتوى منضم لمربع نص				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ar	قياسي				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/Formatting	UIName			0	ar	تنسيق				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	ar	Report Controls				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	ar	عناصر التحكم في التقرير				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	ar	رسم كائنات				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	ar	محاذاة				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionalignmentbar	UIName			0	ar	محاذاة عند مقطع				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionshrinkbar	UIName			0	ar	تقليص عند مقطع				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	ar	Object Resizing				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	ar	تغيير حجم الكائن				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ColumnHeaderFooter	Label			0	ar	رأس/تذييل العمود				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ConditionalFormatting	Label			0	ar	تنسيق شرطي...				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:DbSortingAndGrouping	Label			0	ar	الفرز والتجميع				20200411 15:09:53
@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	ar	
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	ar	التاريخ				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	ar	تعليق				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	ar	بما في ذلك الأنماط				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ar	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ar	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ar	(بحث)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ar	(استبدال)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	ar	ال~بحث عن				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	ar	استبد~ال بـ				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	ar	~بحث...				20200411 15:09:53
@@ -3170,7 +3170,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	ar	ثلاثي
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	ar	أسود 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	ar	أسود 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	ar	أزرق				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	ar	Brown				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	ar	بني				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	ar	عملة				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	ar	عملة ثلاثية الأبعاد				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	ar	عملة رمادية				20200411 15:09:53
@@ -3548,7 +3548,7 @@ svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_NOIOSERVI
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ar	حدث خطأ أثناء قراءة عناصر تحكم النموذج. لم يتم تحميل طبقة النموذج.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_WRITE) & ERRCODE_RES_MASK			0	ar	حدث خطأ أثناء كتابة عناصر تحكم النموذج. لم يتم حفظ طبقة النموذج.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_BULLETITEM_NOBULLET | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ar	حدث خطأ أثناء قراءة إحدى النقاط. تعذر تحميل كل علامات التعداد.				20200411 15:09:53
-svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ar	All changes to the Basic Code are lost. The original VBA Macro Code is saved instead.				20200411 15:09:53
+svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ar	سوف تضيع كافة التعديلات التي تم إدخالها على نص Basic البرمجي. سيتم حفظ نص ماكرو VBA البرمجي بدلاً منه.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_VBASIC_STORAGE_EXIST & ERRCODE_RES_MASK			0	ar	لن يتم حفظ نص VBA Basic البرمجي الأصلي الموجود في المستند.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_WRONGPASS & ERRCODE_RES_MASK			0	ar	كلمة المرور غير صحيحة. لا يمكن فتح المستند.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_READ_FILTER_CRYPT & ERRCODE_RES_MASK			0	ar	طريقة التشفير المستخدمة في هذا المستند غير مدعومة. فقط تشفير كلمة المرور المتوافق مع Microsoft Office 97/2000 هو المدعوم.				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	ar	 ثا
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	ar	 تاسع مستوى ترقيم				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	ar	عاشر مستوى ترقيم				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	ar	<بلا>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ar	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ar	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ar	(نمط فقرة: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ar	(نمط الصفحة: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	ar	[بدون]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	ar	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	ar	الإزاحة والتباعد				20200411 15:09:53
@@ -7010,7 +7010,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	ar	تأث�
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	ar	الموضع				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	ar	تخطيط أسيوي				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	ar	ارتباط تشعبي				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ar	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ar	الخلفية				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	ar	الحرف				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	ar	الخط				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	ar	الخط				20200411 15:09:53
@@ -7818,7 +7818,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	ar	ا�
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	ar	تأثيرات الخطوط				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	ar	الموضع				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	ar	تخطيط أسيوي				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ar	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ar	الخلفية				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	ar	نمط الأحرف				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	ar	الإزاحة والتباعد				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	ar	محاذاة				20200411 15:09:53
@@ -11844,7 +11844,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	ar	إظهار التغييرات المرفو~ضة				20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	ar	-		الحد الأدنى/الحد الأقصىر		20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	ar	إظهار التغييرات				20200411 15:09:53
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ar	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20200411 15:09:53
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ar	يحتوي المستند الذي أنت على وشك تصديره على عنصر واحد أو أكثر من العناصر المحمية بكلمة مرور لا يمكن تصديرها.  يرجى إعادة كتابة كلمة المرور لتتمكن من تصدير المستند.				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	ar	حماية المستند				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	ar	الحالة غير معروفة				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	ar	إعادة كتابة				20200411 15:09:53
@@ -13889,7 +13889,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/moreformcontrols	UIName			0	ar	مزيد من عناصر التحكم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formdesign	UIName			0	ar	تصميم النموذج				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formatobjectbar	UIName			0	ar	التنسيق				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	ar	Insert				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	ar	إدراج				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertcellsbar	UIName			0	ar	إدراج خلية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ar	قياسي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	ar	بحث				20200411 15:09:53
@@ -14443,7 +14443,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	ar	إعادة تسمية الورقة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	ar	الصفحة التالية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	ar	~عرض عادي				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ar	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ar	عا~دي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	ar	إظهار تعليق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	ar	تنسيق الأرقام: حذف منزل عشري				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	ar	تنسيق الأرقام: إضافة منزل عشري				20200411 15:09:53
@@ -14512,7 +14512,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SplitWindow	ContextLabel			0	ar	~تقسيم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StandardTextAttributes	Label			0	ar	سمات النصوص القياسية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDataDialog	Label			0	ar	تعديل نطاق بيانات الرسم البياني				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	ar	Ch~art...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	ar	رس~م بياني				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusDocPos	Label			0	ar	الوضع في المستند				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusPageStyle	Label			0	ar	تنسيق الصفحة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusSelectionMode	Label			0	ar	وضع التحديد				20200411 15:09:53
@@ -14543,24 +14543,24 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ViewValueHighlighting	Label			0	ar	 القيم ~تلميع				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:WrapText	Label			0	ar	فاصل تلقائي للصفوف				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:AuditMenu	Label			0	ar	~Detectiveالمحقق				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:CellContentsMenu	Label			0	ar	Cell Co~ntents				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:CellContentsMenu	Label			0	ar	~محتويات الخلية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:ColumnMenu	Label			0	ar	ال~عمود				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DataMenu	Label			0	ar	ا~لبيانات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DataPilotMenu	Label			0	ar	~Pivot جدول				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DelBreakMenu	Label			0	ar	Delete Manual ~Break				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DrawGraphicMenu	Label			0	ar	Graph~ic				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DelBreakMenu	Label			0	ar	حذف ال~فاصل اليدوي				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DrawGraphicMenu	Label			0	ar	الر~سم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:EditSheetMenu	Label			0	ar	~ورقة العمل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FillCellsMenu	Label			0	ar	تعبئة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FilterMenu	Label			0	ar	~تصفية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FormatCellBorders	Label			0	ar	تنسيق حدود الخلايا				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:GroupOutlineMenu	Label			0	ar	~تجميع وتخطيط				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:InsertBreakMenu	Label			0	ar	~فاصل يدوي				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:MergeCellsMenu	Label			0	ar	M~erge Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:MergeCellsMenu	Label			0	ar	د~مج الخلايا				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:NamesMenu	Label			0	ar	~الاسماء				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:PrintRangesMenu	Label			0	ar	Pri~nt Ranges				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:PrintRangesMenu	Label			0	ar	ن~طاقات الطباعة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:ProtectMenu	Label			0	ar	~حماية المستند				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:RowMenu	Label			0	ar	~صف				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:SendTo	Label			0	ar	Sen~d				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:SendTo	Label			0	ar	إرسا~ل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:SheetMenu	Label			0	ar	~ورقة عمل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterWebWindowState.xcu	0	value	..WriterWebWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ar	قياسي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterWebWindowState.xcu	0	value	..WriterWebWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	ar	بحث				20200411 15:09:53
@@ -14640,7 +14640,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	ar	قياسي (وضع العرض)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	ar	تشغيل الوسائط				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	ar	اللون				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	ar	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	ar	التعليقات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/masterviewtoolbar	UIName			0	ar	عرض رئيسي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	ar	تحسين				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	ar	بحث				20200411 15:09:53
@@ -14846,7 +14846,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActivateStyleApply	Label			0	ar	تعيين التركيز في مربع التحرير والسرد				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActiveHelp	Label			0	ar	تلميحات مو~سعة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDateField	Label			0	ar	حقل التاريخ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	ar	~New				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	ar	ج~ديد				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddField	Label			0	ar	إضافة حقل...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	ar	إضافة جدول...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	ar	تمكين المراقبة				20200411 15:09:53
@@ -14988,10 +14988,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	ar	دائرة، غير ممتلئة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	ar	حذف السجل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	ar	إ~زالة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	ar	~Close				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	ar	إ~غلاق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	ar	Close Preview				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	ar	Close Window				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	ar	Font Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	ar	إغلاق الإطار				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	ar	لون الخط				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	ar	شريط الألوا~ن				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	ar	~Color				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	ar	مربع تحرير وسرد				20200411 15:09:53
@@ -15035,7 +15035,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToScrollBar	Label			0	ar	استبدال بشريط تمرير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToSpinButton	Label			0	ar	استبدال بمفتاح تدوير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToTime	Label			0	ar	الاستبدال بحقل وقت				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	ar	~Copy				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	ar	~نسخ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CountAll	Label			0	ar	سجلات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Crop	Label			0	ar	اقتصاص صورة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrencyField	Label			0	ar	حقل العملة				20200411 15:09:53
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	ar	اللغة الحالية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	ar	نوع قائمة الترقيم الحالية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	ar	الوقت الحالي				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	ar	Cu~t				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	ar	~قص				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	ar	إظهار/إخفاء المستعرض				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	ar	م~صادر البيانات...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	ar	حقل التاريخ				20200411 15:09:53
@@ -15205,7 +15205,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	ar	تحديد صفحة لأسفل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	ar	تحديد لأسفل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	ar	تحريك إلى اليسار				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	ar	Page Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	ar	صفحة لليسار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	ar	تحديد صفحة لليسار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	ar	تحديد لليسار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	ar	تحريك إلى اليمين				20200411 15:09:53
@@ -15255,7 +15255,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	ar	شريط تمرير أفقي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	ar	تحويل هانجل/هانجا...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpChooseFile	Label			0	ar	اختيار ملف التعليمات				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	ar	%PRODUCTNAME ~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	ar	~تعليمات %PRODUCTNAME				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpOnHelp	Label			0	ar	شرح حول التعليمات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpSupport	Label			0	ar	د~عم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpTip	Label			0	ar	~تلميحات				20200411 15:09:53
@@ -15271,7 +15271,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	ar	استيراد مربع حوار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	ar	زيادة الإزاحة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	ar	فيلم و~صوت				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	ar	Comme~nt				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	ar	~تعليق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	ar	~Author				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	ar	إدراج بطاقات عمل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	ar	إدراج فاصل أعمدة				20200411 15:09:53
@@ -15295,7 +15295,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLRM	Label			0	ar	علامة ~يسار إلى اليمين				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLabels	Label			0	ar	إدراج تسميات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertListbox	Label			0	ar	مربع قائمة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	ar	~Formula...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	ar	ال~صيغة...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMode	Label			0	ar	وضع الإدراج				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNonBreakingSpace	Label			0	ar	~مسافة غير فاصلة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNumericField	Label			0	ar	حقل رقمي				20200411 15:09:53
@@ -15369,7 +15369,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	ar	شريط التنقل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	ar	إظهار/إخفاء شريط التنقل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	ar	الم~تصفح				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	ar	New Document From Template				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	ar	مستند جديد من قالب				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	ar	مجموعة إطارات جديدة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	ar	عرض تقديمي جديد				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	ar	سجل جديد				20200411 15:09:53
@@ -15391,12 +15391,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	ar	مستوى للأمام				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	ar	كا~ئن				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	ar	Description...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	ar	~Open...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	ar	~فتح...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	ar	فتح الارتباط التشعبي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	ar	فتح في وضع التصميم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	ar	فتح قائمة العلامات الذكية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	ar	ت~حرير...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	ar	Load URL				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	ar	تحميل URL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	ar	إعدادات مر~شح XML...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	ar	Optimize				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	ar	شريط الخيا~رات				20200411 15:09:53
@@ -15420,7 +15420,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	ar	من اليسار إلى اليمين				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	ar	من اليمين إلى اليسار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	ar	~فقرة...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	ar	~Paste				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	ar	~لصق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	ar	Paste ~Special...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	ar	حقل النمط				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	ar	قطاع دائري للحذف				20200411 15:09:53
@@ -15431,14 +15431,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Polygon_Unfilled	Label			0	ar	مضلّع				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrevRecord	Label			0	ar	السجل السابق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Preview	Label			0	ar	معاينة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	ar	~Print...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	ar	~طباعة...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintDefault	Label			0	ar	طباعة الملف مباشرة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintPreview	Label			0	ar	م~عاينة الصفحة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	ar	P~rinter Settings...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	ar	إعدادات الطاب~عة...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProgressBar	Label			0	ar	شريط التقدم				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProtectTraceChangeMode	Label			0	ar	~Protect Records...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pushbutton	Label			0	ar	زر ضغط				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	ar	E~xit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	ar	إ~نهاء				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RadioButton	Label			0	ar	زر خيار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Radiobutton	Label			0	ar	زر خيار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	ar	نص -> سجل				20200411 15:09:53
@@ -15470,9 +15470,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	ar	الدليل ال~صوتي للغات الأسيوية...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunBasic	Label			0	ar	تنفيذ BASIC				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunMacro	Label			0	ar	تن~فيذ ماكرو...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	ar	~Save				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	ar	حف~ظ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAll	Label			0	ar	حفظ ال~كل				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	ar	Save ~As...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	ar	حفظ باس~م...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsTemplate	Label			0	ar	~حفظ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsUrl	Label			0	ar	حفظ المستند بتنسيق URL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveBasicAs	Label			0	ar	حفظ BASIC				20200411 15:09:53
@@ -15493,7 +15493,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	ar	~Table				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	ar	تحديد				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	ar	إرسال فاكس افتراضي				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	ar	Document as ~E-mail...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	ar	مستند كبري~د إلكتروني...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	ar	البريد الإلكتروني ب~تنسيق Microsoft...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	ar	البريد الإلكتروني بتن~سيق OpenDocument...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	ar	بريد إلكتروني كـ P~DF				20200411 15:09:53
@@ -15502,7 +15502,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	ar	To P~age				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	ar	الحدود				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	ar	التن~سيق الافتراضي				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	ar	Propert~ies...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	ar	~خصائص...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	ar	إلى الخلفية				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	ar	إلى الواجهة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	ar	ظل				20200411 15:09:53
@@ -15566,9 +15566,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	ar	~كتالوج...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	ar	نمط جديد من التحديد				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	ar	تحديث النمط				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	ar	Subscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	ar	منخفض				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	ar	~طرح				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	ar	Superscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	ar	مرتفع				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	ar	انعكاس أفقي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	ar	Flip Vertically				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	ar	خصائص مستند نصي				20200411 15:09:53
@@ -15606,8 +15606,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Text_Marquee	Label			0	ar	تحريك النص				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	ar	اتجاه النص من اليسار إلى اليمين				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	ar	اتجاه النص من أعلى إلى أسفل				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	ar	~Thesaurus...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	ar	Time Field				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	ar	قا~موس المترادفات...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	ar	حقل الوقت				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	ar	Change Anchor				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	ar	إظهار/إخفاء نقطة الفصل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	ar	تمكين/تعطيل نقطة التوقف				20200411 15:09:53
@@ -15645,14 +15645,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	ar	~تكبير/تصغير...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	ar	تكبير 100%				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	ar	ت~كبير				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	ar	Zoom Out				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	ar	تصغير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	ar	تكبير/تصغير التالي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	ar	تكبير/تصغير الكائن				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	ar	الأمثل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	ar	ت~صغير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	ar	تكبير/تصغير صفحة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	ar	تكبير/تصغير عرض الصفحة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	ar	Zoom In				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	ar	تكبير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	ar	تكبير/تصغير السابق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	ar	تكبير/تصغير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	ar	إ~دارة الامتداد...				20200411 15:09:53
@@ -15661,7 +15661,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	ar	إ~رساء				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	ar	تر~تيب				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	ar	ت~غييرات				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	ar	~Edit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	ar	ت~حرير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	ar	~حقول				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	ar	انعكا~س				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	ar	~حرف...				20200411 15:09:53
@@ -15670,13 +15670,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	ar	علامة تنسيق				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	ar	صو~رة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	ar	تج~ميع				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	ar	~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	ar	~تعليمات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	ar	إ~دراج				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	ar	اللغة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	ar	~Macros				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	ar	وحدات ما~كرو				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	ar	~محاذاة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	ar	~كائن				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	ar	~File				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	ar	~ملف				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	ar	أ~شكال				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	ar	فحص				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	ar	إرسا~ل				20200411 15:09:53
@@ -15686,10 +15686,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	ar	تد~قيق إملائي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	ar	~قوالب				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	ar	أشرطة الأ~دوات				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	ar	~Tools				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	ar	أ~دوات				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	ar	ت~غيير حالة الأحرف				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	ar	~View				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	ar	~Window				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	ar	~عرض				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	ar	إ~طار				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	ar	~طرح				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptChange	Label			0	ar	قبول التغيير				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptTracedChange	Label			0	ar	قبول التغيير				20200411 15:09:53
@@ -15729,7 +15729,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	ar	إنقاص مقدار الإزاحة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	ar	مستوى واحد لأسفل				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	ar	مستوى واحد لأسفل مع النقاط الفرعية				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	ar	Delete Row				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	ar	حذف صف				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	ar	حذف حتى نهاية السطر				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	ar	حذف حتى نهاية الفقرة				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	ar	حذف حتى نهاية الجملة				20200411 15:09:53
@@ -16086,7 +16086,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dia	Label			0	ar	انتقال الشرائح				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaAuto	Label			0	ar	الانتقال التلقائي				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaEffect	Label			0	ar	تأثيرات الشريحة				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	ar	Sli~de Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	ar	فارز ~الشرائح				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaSpeed	Label			0	ar	سرعة الانتقال				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaTime	Label			0	ar	الوقت				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dismantle	Label			0	ar	~تقسيم				20200411 15:09:53
@@ -17463,7 +17463,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	ar	اسم ال�
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	ar	تحديث عبر الإنترنت				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	ar	التسجيل				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	ar	سيرشدك هذا المعالج عبر اتفاقية الترخيص، ونقل بيانات المستخدم من %OLD_VERSION وتسجيل %PRODUCTNAME.\n\nانقر فوق "التالي" للمتابعة.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ar	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ar	سيرشدك هذا المعالج عبر تسجيل %PRODUCTNAME.\n\nانقر فوق " التالي" للمتابعة.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	ar	إ~نهاء				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	ar	لديك الآن فرصة لدعم مجتمع المصدر المفتوح الأسرع تطورًا في العالم والمساهمة فيه.\n\nساعدنا على إثبات أن %PRODUCTNAME قد حاز على حصة مميزة في السوق من خلال التسجيل. \n\nعملية التسجيل اختيارية بدون أية التزامات.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	ar	حدث خطأ في تشغيل مستعرض ويب.\nالرجاء التحقق من %PRODUCTNAME وإعدادات مستعرض ويب.				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	ar	سيتم تكي�
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	ar	إنشاء شرائح				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	ar	تعديل تنسيق الصفحة				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	ar	تعديل هوامش الصفحة				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ar	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ar	ت~حرير				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	ar	سيؤدي هذا الإجراء إلى حذف قائمة إجراءات لا يمكن \nاسترجاعها. التغييرات السابقة على المستند ماتزال صحيحة \nو لكن لا يمكن استرجاعها . هل تريد الاستمرار \nوتعيين تصميم صفحة جديدة؟ 				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	ar	~عدم إظهار هذا التحذير مرة أخرى				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	ar	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	ar	~عمود				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ar	إ~دراج طبقة...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ar	تعديل ط~بقة...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ar	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ar	~حذف طبقة...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	ar	ت~طبيق على جميع الشرائح				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	ar	طبق للشرائح ~المحددة				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	ar	عرض معاينة ~كبير				20200411 15:09:53
@@ -19534,7 +19534,7 @@ sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0
 sd	source\ui\dlg\paragr.src	0	pushbutton	TAB_PARAGRAPH	1			50	ar	رجوع				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	tabdialog	TAB_PARAGRAPH				289	ar	فقرة				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_PAGE			0	ar	الصفحة				20200411 15:09:53
-sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	ar	Background				20200411 15:09:53
+sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	ar	الخلفية				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pushbutton	TAB_PAGE	1			50	ar	رجوع				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	tabdialog	TAB_PAGE				289	ar	إعداد الصفحة				20200411 15:09:53
 sd	source\ui\dlg\ins_paste.src	0	fixedline	DLG_INSERT_PASTE	FL_POSITION			80	ar	الموضع				20200411 15:09:53
@@ -20480,7 +20480,7 @@ extensions	source\dbpilots\commonpagesdbp.src	0	string	RID_STR_TYPE_COMMAND				0
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	ar	جارٍ الفحص...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	ar	فشل التحقق من وجود تحديث.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	ar	%PRODUCTNAME %PRODUCTVERSION محدث.				20200411 15:09:53
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ar	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20200411 15:09:53
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ar	%PRODUCTNAME %NEXTVERSION متوفر.\n\nالإصدار المثبت هو %PRODUCTNAME %PRODUCTVERSION.\n\nملاحظة: قبل تنزيل أي تحديث، الرجاء التأكد من توفر حقوق الوصول الكافية لتثبيته.\nوقد يلزم الأمر توفر كلمة مرور، غالبًا ما تكون كلمة مرور المسؤول أو كلمة المرور الأصلية.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	ar	التحقق من وجود تحديثات				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	ar	تنزيل %PRODUCTNAME %NEXTVERSION متوقف مؤقتًا في...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	ar	تنزيل %PRODUCTNAME %NEXTVERSION تباطأ في...				20200411 15:09:53
@@ -21993,7 +21993,7 @@ filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_IMPORT_EXPORT		
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_EXPORT_ONLY				0	ar	عامل تصفية التصدير				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_WARN_DELETE				0	ar	هل تريد بالفعل حذف عامل تصفية XML '%s'؟ لا يمكن التراجع عن هذا الإجراء.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_FILTER_NAME_EXISTS				0	ar	يوجد بالفعل عامل تصفية XML بالاسم '%s'. الرجاء إدخال اسم مختلف.				20200411 15:09:53
-filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ar	The name for the user interface '%s1' is already used by the XML filter '%s2'. Please enter a different name.				20200411 15:09:53
+filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ar	اسم واجهة المستخدم '%s1' مستخدم بالفعل من قِبل عامل تصفية XML '%s2'. الرجاء إدخال اسم مختلف.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_DTD_NOT_FOUND				0	ar	تعذر العثور على DTD. الرجاء إدخال مسار صالح.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_EXPORT_XSLT_NOT_FOUND				0	ar	لا يمكن العثور على XSLT للتصدير. الرجاء إدخال مسار صالح.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_IMPORT_XSLT_NOT_FOUND				0	ar	لا يمكن العثور على XSLT للاستيراد. الرجاء إدخال مسار صالح.				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	ar	~نعم				2020041
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	ar	~لا				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	ar	~تكرار المحاولة				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	ar	~تعليمات				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ar	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ar	المز~يد				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	ar	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	ar	~تجاهل				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	ar	إج~هاض				20200411 15:09:53
@@ -22575,7 +22575,7 @@ vcl	source\src\helptext.src	0	string	SV_SHORTCUT_SPLITTER				0	ar	فاصل ال�
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_SERVICENOTAVAILABLE				0	ar	تعذر تحميل المُكوّن (%s).\nالرجاء تشغيل العداد واستخدام خيار التصليح.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTHINTAGAIN				0	ar	لا تعرض هذه المعلومات مرّة أخرى.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTASKAGAIN				0	ar	لا تعرض هذا السؤال مرّة أخرى.				20200411 15:09:53
-vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ar	Do not show this warning again.				20200411 15:09:53
+vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ar	لا تعرض التحذير مرّة أخرى.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_WRONG_VERSION				0	ar	إصدار خاطئ				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_BRIDGE_MSG				0	ar	يتطلب %PRODUCTNAME %PRODUCTVERSION جسر وصول جافا 1.0.3 أو نسخة أحدث لدعم الموصليّة.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_OK_CANCEL_MSG				0	ar	اضغط '%OK' لبدأ %PRODUCTNAME %PRODUCTVERSION بدون دعم الموصليّة، أو اضغط '%CANCEL' للخروج من %PRODUCTNAME %PRODUCTVERSION.				20200411 15:09:53
@@ -70308,8 +70308,8 @@ cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_EBAS_STG			
 cui	source\options\optfltr.src	0	fixedline	RID_OFAPAGE_MSFILTEROPT	GB_PPOINT			248	ar	Microsoft PowerPoint 97/2000/XP				20200411 15:09:53
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_CODE			236	ar	تحميل التعليمات البرم~جية لـ Basic				20200411 15:09:53
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_STG			236	ar	حفظ التعليمات البرمجي~ة الأصلية لـ Basic				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER1			248	ar	[L]				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	ar	[S]				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER1			248	ar	[ت]				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	ar	[ح]				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER1_EXPLANATION			248	ar	[L]: تحميل وتحويل الكائن				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER2_EXPLANATION			248	ar	[S]: تحويل وحفظ الكائن				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_MATH			248	ar	MathType إلى %PRODUCTNAME Math أو العكس				20200411 15:09:53
@@ -71920,7 +71920,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	ar
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	ar	إنشاء نموذج عن طريق تحديد مصدر السجل وعناصر التحكم وخصائص عناصر التحكم.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	ar	إنشاء تقرير عن طريق تحديد مصدر السجل وعناصر التحكم وخصائص عناصر التحكم.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	ar	سيرشدك المعالج عبر الخطوات اللازمة لإنشاء نموذج.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ar	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ar	إنشاء استعلام عن طريق تحديد عوامل التصفية وجداول الإدخال وأسماء الحقول وخصائص الفرز والتجميع.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	ar	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	ar	سيرشدك المعالج عبر الخطوات اللازمة لإنشاء استعلام.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	ar	إنشاء جدول عن طريق تحديد أسماء الحقول والخصائص، بالإضافة إلى أنواع البيانات.				20200411 15:09:53
@@ -71943,7 +71943,7 @@ dbaccess	source\ui\app\app.src	0	string	STR_FRM_LABEL				0	ar	اسم ال~نمو
 dbaccess	source\ui\app\app.src	0	string	STR_RPT_LABEL				0	ar	ا~سم التقرير				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_FOLDER_LABEL				0	ar	اسم المجل~د				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS				0	ar	يحتوي المستند على نماذج وتقارير ذات وحدات ماكرو مضمّنة.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ar	Macros should be embedded into the database document itself.\n\nYou can continue to use your document as before, however, you are encouraged to migrate your macros. The menu item 'Tools - Migrate Macros...' will assist you with this.\n\nNote that you won't be able to embed macros into the database document itself until this migration is done.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ar	ينبغي تضمين وحدات الماكرو في نفس مستند قاعدة البيانات.\n\nيمكنك متابعة استخدام المستند كما في السابق، ولكننا ننصح بترحيل وحدات الماكرو. وسيساعدك عنصر القائمة "أدوات / ترحيل وحدات الماكرو ..." في هذا الأمر.\n\nلاحظ أنك لن تتمكن من تضمين وحدات ماكرو في مستند قاعدة البيانات ذاته حتى ينتهي هذا الترحيل. 				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_EMBEDDED_DATABASE				0	ar	قاعدة بيانات مضمنة				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_NO_DIFF_CAT				0	ar	لا يمكن تحديد فئات مختلفة.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_UNSUPPORTED_OBJECT_TYPE				0	ar	تم العثور على نوع كائن غير مدعوم ($type$).				20200411 15:09:53
@@ -72244,7 +72244,7 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	a
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ar	المستخدم "$name$: $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	ar	كلمة ال~مرور القديمة				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	ar	~كلمة المرور				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ar	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ar	~تأكيد كلمة المرور				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	ar	تغيير كلمة المرور				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	ar	كلمتا المرور غير متطابقتين. الرجاء إدخال كلمة المرور مرة أخرى.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	ar	اختيار مصدر بيانات:				20200411 15:09:53

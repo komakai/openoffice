@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	sl	
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	sl	Datum				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	sl	Komentar				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	sl	Vključno s slogi				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	sl	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	sl	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	sl	(Išči)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	sl	(Zamenjaj)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	sl	~Išči				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	sl	Za~menjaj z				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	sl	~Najdi				20200411 15:09:53
@@ -3548,7 +3548,7 @@ svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_NOIOSERVI
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	sl	Pri branju kontrolnikov obrazca je prišlo do napake. Plast obrazca se ni naložila.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_WRITE) & ERRCODE_RES_MASK			0	sl	Pri pisanju kontrolnikov obrazca je prišlo do napake. Plast obrazca se ni shranila.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_BULLETITEM_NOBULLET | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	sl	Pri branju ene od oznak je prišlo do napake. Vse oznake niso bile naložene.				20200411 15:09:53
-svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	sl	All changes to the Basic Code are lost. The original VBA Macro Code is saved instead.				20200411 15:09:53
+svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	sl	Vse spremembe kode Basic so izgubljene. Namesto tega bo shranjena izvirna makro koda VBA.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_VBASIC_STORAGE_EXIST & ERRCODE_RES_MASK			0	sl	Izvirna koda VBA Basic, ki jo vsebuje dokument, ne bo shranjena.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_WRONGPASS & ERRCODE_RES_MASK			0	sl	Geslo ni pravilno. Dokumenta ni možno odpreti.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_READ_FILTER_CRYPT & ERRCODE_RES_MASK			0	sl	Metoda šifriranja tega dokumenta ni podprta. Podprto je le šifriranje gesel, združljivo z Microsoft Office 97/2000.				20200411 15:09:53
@@ -5073,7 +5073,7 @@ xmlsecurity	source\dialogs\certificateviewer.src	0	string	RID_XMLSECTP_CERTPATH	
 xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR1A			0	sl	Dokument vsebuje makre, njihov podpisnik je:				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR1B			0	sl	Dokument vsebuje makre.				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	pushbutton	RID_XMLSECTP_MACROWARN	PB_VIEWSIGNS			0	sl	Pokaži podpise ...				20200411 15:09:53
-xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR2			0	sl	Macros may contain viruses. Disabling macros for a document is always safe. If you disable macros you may lose functionality provided by the document macros.				20200411 15:09:53
+xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR2			0	sl	Makri lahko vsebujejo viruse. Če onemogočite makre v dokumentih, je to vedno varno. Če makre onemogočite, funkcionalnosti, ki so vsebovane v makrih, ne bodo na voljo.				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	checkbox	RID_XMLSECTP_MACROWARN	CB_ALWAYSTRUST			0	sl	Vedno zaupaj makrom iz tega vira				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	pushbutton	RID_XMLSECTP_MACROWARN	PB_ENABLE			0	sl	Omogoči makre				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	cancelbutton	RID_XMLSECTP_MACROWARN	PB_DISABLE			0	sl	Onemogoči makre				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	sl	Ošte
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	sl	Oštevilčevanje 9				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	sl	Oštevilčevanje 10				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	sl	<brez>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	sl	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	sl	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	sl	(Slog odstavka: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	sl	(Slog strani: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	sl	[brez]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	sl	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	sl	Zamiki in razmiki				20200411 15:09:53
@@ -7010,7 +7010,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	sl	Učinki
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	sl	Položaj				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	sl	Azijska postavitev				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	sl	Hiperpovezava				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	sl	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	sl	Ozadje				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	sl	Znak				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	sl	Pisava				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	sl	Pisava				20200411 15:09:53
@@ -7818,7 +7818,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	sl	Pis
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	sl	Učinki pisave				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	sl	Položaj				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	sl	Azijska postavitev				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	sl	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	sl	Ozadje				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	sl	Znakovni slog				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	sl	Zamiki in razmiki				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	sl	Poravnava				20200411 15:09:53
@@ -11844,7 +11844,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	sl	Pokaži zav~rnjene spremembe				20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	sl	-		Minimiraj/Maksimiraj		20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	sl	Pokaži spremembe				20200411 15:09:53
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	sl	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20200411 15:09:53
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	sl	Dokument, ki ga želite izvoziti, vsebuje enega ali več z geslom zaščitenih elementov, ki jih ni mogoče izvoziti. Prosimo, ponovno vnesite geslo, če želite izvoziti svoj dokument.				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	sl	Zaščita dokumenta				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	sl	Stanje ni znano				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	sl	Ponovno vnesite				20200411 15:09:53
@@ -12469,7 +12469,7 @@ chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	checkbox	RESOURCE_DATA
 chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	checkbox	RESOURCE_DATALABEL( xpos, ypos )	CB_SYMBOL	HID_SCH_DATALABEL_SYMBOL	!defined _CHART2_RESOURCE_DATALABEL_HXX	254	sl	Pokaži ključ ~legende				20200411 15:09:53
 chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	fixedtext	RESOURCE_DATALABEL( xpos, ypos )	FT_LABEL_PLACEMENT		!defined _CHART2_RESOURCE_DATALABEL_HXX	182	sl	Pos~tavitev				20200411 15:09:53
 chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	fixedline	RESOURCE_DATALABEL( xpos, ypos )	FL_LABEL_ROTATE		!defined _CHART2_RESOURCE_DATALABEL_HXX	248	sl	Zasukaj besedilo				20200411 15:09:53
-chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	fixedtext	RESOURCE_DATALABEL( xpos, ypos )	FT_LABEL_DEGREES		!defined _CHART2_RESOURCE_DATALABEL_HXX	46	sl	~Degrees				20200411 15:09:53
+chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	fixedtext	RESOURCE_DATALABEL( xpos, ypos )	FT_LABEL_DEGREES		!defined _CHART2_RESOURCE_DATALABEL_HXX	46	sl	~stopinj				20200411 15:09:53
 chart2	source\controller\dialogs\res_DataLabel_tmpl.hrc	0	fixedtext	RESOURCE_DATALABEL( xpos, ypos )	FT_LABEL_TEXTDIR		!defined _CHART2_RESOURCE_DATALABEL_HXX	64	sl	Smer ~besedila				20200411 15:09:53
 chart2	source\controller\dialogs\res_Trendline_tmpl.hrc	0	fixedline	RESOURCE_TRENDLINE(availablewidth, yoffset)	FL_TYPE		!defined _CHART2_RESOURCE_TRENDLINE_HXX	0	sl	Vrsta regresije				20200411 15:09:53
 chart2	source\controller\dialogs\res_Trendline_tmpl.hrc	0	radiobutton	RESOURCE_TRENDLINE(availablewidth, yoffset)	RB_NONE	HID_SCH_TRENDLINE_RB_NONE	!defined _CHART2_RESOURCE_TRENDLINE_HXX	100	sl	~Brez				20200411 15:09:53
@@ -17463,7 +17463,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	sl	Uporabniško
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	sl	Spletna posodobitev				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	sl	Registracija				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	sl	Ta čarovnik vas bo vodil skozi licenčno pogodbo, prenos uporabniških podatkov iz %OLD_VERSION in registracijo %PRODUCTNAME.\n\nKliknite 'Naprej' za nadaljevanje.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	sl	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	sl	Čarovnik vas bo vodil skozi registracijo programa %PRODUCTNAME.\n\nKliknite 'Naprej' za nadaljevanje.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	sl	~Dokončaj				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	sl	Zdaj imate priložnost, da podprete in prispevate najhitreje rastoči skupnosti odprte kode na svetu.\n\nPomagajte nam dokazati, da ima pisarniški paket %PRODUCTNAME pomemben tržni delež - registrirajte %PRODUCTNAME.\n\nRegistracija je prostovoljna in je brez obvez.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	sl	Prišlo je do napake pri zagonu spletnega brskalnika.\nProsimo, preverite nastavitve %PRODUCTNAME in spletnega brskalnika.				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	sl	Oblika novih str
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	sl	Ustvari prosojnice				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	sl	Spremeni obliko strani				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	sl	Spremeni robove strani				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	sl	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	sl	~Uredi				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	sl	To dejanje zbriše seznam dejanj, ki jih lahko\nrazveljavite. Predhodne spremembe dokumenta so še vedno veljavne,\nvendar jih ni mogoče razveljaviti. Želite nadaljevati in tako\nprosojnici dodeliti novo oblikovanje?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	sl	Tega opozorila ~ne kaži več				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	sl	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -18874,7 +18874,7 @@ sd	source\ui\app\strings.src	0	string	STR_INSERT_TABLE				175	sl	Vstavi tabelo		
 sd	source\ui\app\strings.src	0	string	STR_INSERT_CHART				175	sl	Vstavi grafikon				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_PICTURE				175	sl	Vstavi sliko				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_MOVIE				175	sl	Vstavi film				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	sl	Function Bar (viewing mode)				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	sl	Funkcijska vrstica (ogledovalni način)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_GRAPHIC_VIEWER_TOOLBOX				175	sl	Funkcijska vrstica (ogledovalni način)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_MEDIA_TOOLBOX				175	sl	Predvajanje večpredstavnostnih datotek				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_TABLE_TOOLBOX				175	sl	Tabela				20200411 15:09:53
@@ -18885,9 +18885,9 @@ sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_FORWARD_DRAW				175	sl	%PRODU
 sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_BACKWARD_DRAW				175	sl	%PRODUCTNAME Draw je preiskal do začetka dokumenta. Ali želite nadaljevati na koncu?				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes1				0	sl	Slogi grafike				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes2				0	sl	Slogi predstavitve				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	sl	Applied Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	sl	Custom Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	sl	All Styles				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	sl	Uporabljeni slogi				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	sl	Slogi po meri				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	sl	Vsi slogi				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	1			0	sl	Vsi slogi				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	2			0	sl	Uporabljeni slogi				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	3			0	sl	Slogi po meri				20200411 15:09:53
@@ -18906,8 +18906,8 @@ sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION_LAYOUT	SID_PRESENTATION_LA
 sd	source\ui\app\popup.src	0	menuitem	MN_DIA	SID_SLIDE_TRANSITIONS_PANEL	CMD_SID_SLIDE_TRANSITIONS_PANEL		0	sl	Pre~hod med prosojnicami				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SHOW_SLIDE	SID_SHOW_SLIDE	CMD_SID_SHOW_SLIDE		0	sl	~Pokaži prosojnico				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_HIDE_SLIDE	SID_HIDE_SLIDE	CMD_SID_HIDE_SLIDE		0	sl	~Skrij prosojnico				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	sl	~Group				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	sl	~Ungroup				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	sl	~Združi				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	sl	~Razdruži				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_ENTER_GROUP_IMPRESS	SID_ENTER_GROUP	CMD_SID_ENTER_GROUP		0	sl	~Uredi skupino				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LEAVE_GROUP_IMPRESS	SID_LEAVE_GROUP	CMD_SID_LEAVE_GROUP		0	sl	I~zhod iz skupine				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MNSUB_GROUP	MN_SUB_GROUP	HID_MN_SUB_GROUP		0	sl	~Združi				20200411 15:09:53
@@ -18918,7 +18918,7 @@ sd	source\ui\app\popup.src	0	menuitem	MN_DIAMODE	SID_DIAMODE	CMD_SID_DIAMODE		0	
 sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION	SID_PRESENTATION	CMD_SID_PRESENTATION		0	sl	~Projekcija				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CAPTUREPOINT	SID_CAPTUREPOINT	CMD_SID_CAPTUREPOINT		0	sl	~Točka/črta za pripenjanje ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SET_SNAPITEM	SID_SET_SNAPITEM	CMD_SID_SET_SNAPITEM		0	sl	~Uredi ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	sl	~Delete				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	sl	~Izbriši				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_MODIFY_PAGE	SID_MODIFYPAGE	CMD_SID_MODIFYPAGE		0	sl	~Postavitev prosojnice				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_FORMAT_PAGE	SID_PAGESETUP	CMD_SID_PAGESETUP		0	sl	Nastavitev s~trani ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_INSERT_SLIDE	SID_INSERTPAGE	CMD_SID_INSERTPAGE		0	sl	~Nova prosojnica				20200411 15:09:53
@@ -18939,18 +18939,18 @@ sd	source\ui\app\popup.src	0	menuitem	MN_RENAME_PAGE	SID_RENAMEPAGE	CMD_SID_RENA
 sd	source\ui\app\popup.src	0	menuitem	MN_LINE	SID_ATTRIBUTES_LINE	CMD_SID_ATTRIBUTES_LINE		0	sl	Č~rta ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_AREA	SID_ATTRIBUTES_AREA	CMD_SID_ATTRIBUTES_AREA		0	sl	P~odročje ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXTATTR	SID_TEXTATTR_DLG	CMD_SID_TEXTATTR_DLG		0	sl	~Besedilo ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	sl	~Connector...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	sl	~Konektor ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_NEW_ROUTING	SID_CONNECTION_NEW_ROUTING	CMD_SID_CONNECTION_NEW_ROUTING		0	sl	Ponastavi sme~r				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	sl	Dimen~sions...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	sl	~Mere ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TRANSFORM	SID_ATTR_TRANSFORM	CMD_SID_ATTR_TRANSFORM		0	sl	Položaj in ve~likost ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sl	Edit ~Points				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sl	Uredi ~točke				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_TOP	CMD_SID_FRAME_TO_TOP		0	sl	Pomakni v o~spredje				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	sl	Bring ~Forward				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	sl	Send Back~ward				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	sl	Postavi ~naprej				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	sl	Pošlji na~zaj				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_BOTTOM	CMD_SID_FRAME_TO_BOTTOM		0	sl	~Pomakni v ozadje				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	sl	In Front of ~Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	sl	Be~hind Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	sl	~Reverse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	sl	~Pred predmet				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	sl	Za p~redmet				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	sl	~Obratno				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION	SID_POSITION	CMD_SID_POSITION		0	sl	Ra~zporedi				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR	SID_CHAR_DLG	CMD_SID_CHAR_DLG		0	sl	Z~nak ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR_PARAGRAPH	SID_PARA_DLG	CMD_SID_PARA_DLG		0	sl	Odst~avek ...				20200411 15:09:53
@@ -18969,19 +18969,19 @@ sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_LINESPACE_20	CMD_SID_ATTR_PARA_LINESPACE_20		0	sl	~Dvojni razmik				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR	DUMMY+1			0	sl	Razmik med ~vrsticami				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BULLET	SID_CHARMAP	CMD_SID_CHARMAP		0	sl	~Poseben znak ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	sl	~Left				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	sl	~Right				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	sl	~Centered				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	sl	~Levo				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	sl	~Desno				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	sl	Na ~sredini				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_BLOCK	CMD_SID_ATTR_PARA_ADJUST_BLOCK		0	sl	Obojestransko				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN	DUMMY+2			0	sl	Po~ravnava				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_LEFT	CMD_SID_OBJECT_ALIGN_LEFT		0	sl	~Levo				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_CENTER	CMD_SID_OBJECT_ALIGN_CENTER		0	sl	Na ~sredini				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_RIGHT	CMD_SID_OBJECT_ALIGN_RIGHT		0	sl	~Desno				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	sl	~Top				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	sl	C~enter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	sl	~Bottom				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	sl	~Zgoraj				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	sl	S~redina				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	sl	~Spodaj				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN	SID_OBJECT_ALIGN	CMD_SID_OBJECT_ALIGN		0	sl	Po~ravnava				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	sl	Close ~Object				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	sl	Zapri ~predmet				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sl	Uredi ~točke				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_MOVE	CMD_SID_BEZIER_MOVE		0	sl	Pre~makni točke				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_INSERT	CMD_SID_BEZIER_INSERT		0	sl	Vstavi ~točke				20200411 15:09:53
@@ -19049,21 +19049,21 @@ sd	source\ui\app\popup.src	0	menuitem	MN_STYLEDT	SID_STYLE_EDIT	CMD_SID_STYLE_ED
 sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_HYPERLINK	SID_EDIT_HYPERLINK	CMD_SID_EDIT_HYPERLINK		0	sl	~Hiperpovezava ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POINT_EDITMODE	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sl	Toč~ke				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_GLUE_EDITMODE	SID_GLUE_EDITMODE	CMD_SID_GLUE_EDITMODE		0	sl	Točke ~lepljenja				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sl	~Insert				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sl	~Modify				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sl	~Vstavi				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sl	~Spremeni				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sl	Izbriši				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_RENAMELAYER	CMD_SID_RENAMELAYER		0	sl	P~reimenuj				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE	DUMMY+7			0	sl	La~yer				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	sl	~Table...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	sl	~Merge				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	sl	~Split...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	sl	~Tabela ...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	sl	~Spoji				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	sl	~Razdeli ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_NONE	CMD_SID_TABLE_VERT_NONE		0	sl	~Zgoraj				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_CENTER	CMD_SID_TABLE_VERT_CENTER		0	sl	S~redina				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_BOTTOM	CMD_SID_TABLE_VERT_BOTTOM		0	sl	~Spodaj				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+10			0	sl	~Cell				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	sl	Space ~Equally				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	sl	~Select				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	sl	~Insert...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	sl	~Enakomerno razmakni				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	sl	I~zberi				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	sl	~Vstavi ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DELETE_ROW	CMD_SID_TABLE_DELETE_ROW		0	sl	~Izbriši				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+11			0	sl	~Row				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+12	SID_TABLE_DISTRIBUTE_COLUMNS	CMD_SID_TABLE_DISTRIBUTE_COLUMNS		0	sl	~Enakomerno razmakni				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	sl	Stolpe~c				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sl	~Vstavi plast ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sl	Spremeni ~plast ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sl	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sl	Izbriši p~last ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	sl	Upora~bi za vse prosojnice				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	sl	Uporabi za izbrane pro~sojnice				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	sl	Pokaži ~velik predogled				20200411 15:09:53
@@ -19711,7 +19711,7 @@ sd	source\ui\animations\SlideTransitionPane.src	0	checkbox	DLG_SLIDE_TRANSITION_
 sd	source\ui\animations\SlideTransitionPane.src	0	fixedline	DLG_SLIDE_TRANSITION_PANE	FL_ADVANCE_SLIDE			1	sl	Naslednja prosojnica				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_ON_MOUSE	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_ON_MOUSE		1	sl	S klikom miške				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_AUTO	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_AUTO		1	sl	Samodejno po				20200411 15:09:53
-sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	sl	 sec				20200411 15:09:53
+sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	sl	s				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_APPLY_TO_ALL	HID_SD_SLIDETRANSITIONPANE_PB_APPLY_TO_ALL		1	sl	Uporabi za vse prosojnice				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_PLAY	HID_SD_SLIDETRANSITIONPANE_PB_PLAY		1	sl	Predvajaj				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_SLIDE_SHOW	HID_SD_SLIDETRANSITIONPANE_PB_SLIDE_SHOW		1	sl	Projekcija				20200411 15:09:53
@@ -19745,7 +19745,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	2			0	sl	S prejšnjo				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	3			0	sl	Po prejšnji				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_START_DELAY			0	sl	Zakasnitev				20200411 15:09:53
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	sl	 sec				20200411 15:09:53
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	sl	s				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_DURATION			0	sl	Hitrost				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_REPEAT			0	sl	Ponovi				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_DURATION	CBX_REWIND			0	sl	Previj po zaključenem predvajanju				20200411 15:09:53
@@ -19762,7 +19762,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	6			0	sl	odstavkov 4. ravni				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	7			0	sl	odstavkov 5. ravni				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_GROUP_AUTO			0	sl	Samodejno po				20200411 15:09:53
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	sl	 sec				20200411 15:09:53
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	sl	s				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_ANIMATE_FORM			0	sl	Animiraj pripeti lik				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_REVERSE			0	sl	V obratnem zaporedju				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	tabpage	RID_TP_CUSTOMANIMATION_TEXT				0	sl	Animacija besedila				20200411 15:09:53
@@ -20480,7 +20480,7 @@ extensions	source\dbpilots\commonpagesdbp.src	0	string	RID_STR_TYPE_COMMAND				0
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	sl	Preverjanje ...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	sl	Preverjanje stanja posodobitev ni uspelo.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	sl	%PRODUCTNAME %PRODUCTVERSION je najnovejša različica.				20200411 15:09:53
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	sl	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20200411 15:09:53
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	sl	Na voljo je %PRODUCTNAME %NEXTVERSION.\n\nNameščena je različica %PRODUCTNAME %PRODUCTVERSION.\n\nOpomba: Pred prenosom posodobitve zagotovite, da imate ustrezne pravice za njeno namestitev.\nZagotoviti boste morali upravljalsko ali korensko geslo.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	sl	Preveri stanje posodobitev				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	sl	Prenos %PRODUCTNAME %NEXTVERSION je bil začasno ustavljen pri ...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	sl	Prenos %PRODUCTNAME %NEXTVERSION je zastal pri				20200411 15:09:53
@@ -21993,7 +21993,7 @@ filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_IMPORT_EXPORT		
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_EXPORT_ONLY				0	sl	izvozni filter				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_WARN_DELETE				0	sl	Ali ste prepričani, da želite izbrisati XML-filter '%s'? Tega dejanja ni mogoče razveljaviti.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_FILTER_NAME_EXISTS				0	sl	Filter XML z imenom '%s' že obstaja. Vnesite drugo ime.				20200411 15:09:53
-filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	sl	The name for the user interface '%s1' is already used by the XML filter '%s2'. Please enter a different name.				20200411 15:09:53
+filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	sl	Ime za uporabniški vmesnik '%s1' že uporablja XML-filter '%s2'. Vnesite drugačno ime.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_DTD_NOT_FOUND				0	sl	DTD ni mogoče najti. Vnesite veljavno pot.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_EXPORT_XSLT_NOT_FOUND				0	sl	XSLT za izvoz ni mogoče najti. Vnesite veljavno pot.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_IMPORT_XSLT_NOT_FOUND				0	sl	XSLT za uvoz ni mogoče najti. Vnesite veljavno pot.				20200411 15:09:53
@@ -22293,7 +22293,7 @@ connectivity	source\resource\conn_shared_res.src	0	string	STR_ONL_ONE_COLUMN_PER
 connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_CREATE_INDEX_NOT_UNIQUE				0	sl	Kazala ni mogoče ustvariti. Vrednosti niso enoznačne.				20200411 15:09:53
 connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_CREATE_INDEX				0	sl	Kazala ni mogoče ustvariti. Pojavila se je neznana napaka.				20200411 15:09:53
 connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_CREATE_INDEX_NAME				0	sl	Kazala ni mogoče ustvariti. Datoteka '$filename$' uporablja drugo kazalo.				20200411 15:09:53
-connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_CREATE_INDEX_KEYSIZE				0	sl	The index could not be created. The size of the chosen column is too big.				20200411 15:09:53
+connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_CREATE_INDEX_KEYSIZE				0	sl	Indeksa ni mogoče ustvariti. Izbrani stolpec je preobsežen.				20200411 15:09:53
 connectivity	source\resource\conn_shared_res.src	0	string	STR_SQL_NAME_ERROR				0	sl	Ime '$name$' ne ustreza pravilom poimenovanja SQL.				20200411 15:09:53
 connectivity	source\resource\conn_shared_res.src	0	string	STR_COULD_NOT_DELETE_FILE				0	sl	Datoteke $filename$ ni mogoče izbrisati.				20200411 15:09:53
 connectivity	source\resource\conn_shared_res.src	0	string	STR_INVALID_COLUMN_TYPE				0	sl	Neveljavna vrsta stolpca za stolpec '$columnname$'.				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	sl	~Da				20200411 15
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	sl	~Ne				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	sl	~Poskusi znova				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	sl	~Pomoč				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	sl	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	sl	~Dodatno				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	sl	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	sl	Prezr~i				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	sl	P~rekini				20200411 15:09:53
@@ -22575,7 +22575,7 @@ vcl	source\src\helptext.src	0	string	SV_SHORTCUT_SPLITTER				0	sl	Ločilo deljen
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_SERVICENOTAVAILABLE				0	sl	Komponente (%s) ni mogoče naložiti.\nProsimo, poženite namestitveni program z izbiro popravila.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTHINTAGAIN				0	sl	Teh informacij ne kaži več.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTASKAGAIN				0	sl	Tega vprašanja ne kaži več.				20200411 15:09:53
-vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	sl	Do not show this warning again.				20200411 15:09:53
+vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	sl	Ne kaži več opozorila.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_WRONG_VERSION				0	sl	Napačna različica				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_BRIDGE_MSG				0	sl	%PRODUCTNAME %PRODUCTVERSION zahteva mostiček Java Access Bridge 1.0.3 ali novejšo za podporo pripomočkom za invalide.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_OK_CANCEL_MSG				0	sl	Kliknite '%OK', da zaženete %PRODUCTNAME %PRODUCTVERSION brez podpore pripomočkom za invalide, oziroma kliknite '%CANCEL' za izhod iz programa %PRODUCTNAME %PRODUCTVERSION.				20200411 15:09:53
@@ -27926,7 +27926,7 @@ helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3149019				0	sl	
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3148406				0	sl	\<ahelp hid=\".\"\>Izberite pisavo za prikaz vsebine trenutnega kontrolnika.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147341				0	sl	Valutni simbol				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3146315				0	sl	\<ahelp hid=\".\"\>Vnesite simbol za valuto, ki naj se uporablja v kontrolnikih za valute.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	sl	Date				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	sl	Datum				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id2293771				0	sl	\<ahelp hid=\".\"\>Določa privzeti datum, prikazan v kontrolniku Datum.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3153965				0	sl	Oblika zapisa datuma				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3155334				0	sl	\<ahelp hid=\".\"\>Določite obliko, ki jo želite za kontrolnik za datume. Kontrolnik za datume interpretira vnos uporabnika odvisno od te nastavitve za obliko.\</ahelp\>				20200411 15:09:53
@@ -29473,7 +29473,7 @@ helpcontent2	source\text\sbasic\shared\03070100.xhp	0	help	par_id3156443				0	sl
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	tit				0	sl	Urejevalnik Basic				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	bm_id3148647				0	sl	\<bookmark_value\>shranjevanje;koda Basic\</bookmark_value\>\<bookmark_value\>nalaganje;koda Basic\</bookmark_value\>\<bookmark_value\>urejevalnik Basic\</bookmark_value\>\<bookmark_value\>krmarjenje;po projektih Basic\</bookmark_value\>\<bookmark_value\>dolge vrstice;v urejevalniku Basic\</bookmark_value\>\<bookmark_value\>vrstice besedila;v urejevalniku Basic\</bookmark_value\>\<bookmark_value\>nadaljevanje;dolge vrstice v urejevalniku\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	hd_id3147264				0	sl	\<link href=\"text/sbasic/shared/01030200.xhp\" name=\"Urejevalnik Basic\"\>Urejevalnik Basic\</link\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	sl	The Basic Editor provides the standard editing functions you are familiar with when working in a text document. It supports the functions of the \<emph\>Edit\</emph\> menu (Cut, Delete, Paste), the ability to select text with the Shift key, as well as cursor positioning functions (for example, moving from word to word with \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> and the arrow keys).				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	sl	Urejevalnik Basic nudi običajne možnosti za urejanje, ki jih poznate že iz običajnih urejevalnikov besedil. Podpira funkcije menija \<emph\>Uredi\</emph\> (Izreži, Kopiraj, Prilepi), možnost izbiranja besedila s tipko SHIFT, kot tudi funkcije za krmiljenje kazalke (npr. premikanje od besede do besede s tipko \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> in eno od puščičnih tipk).				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3154686				0	sl	Dolge vrstice lahko razdelite v več vrstic z vstavljanjem presledka in podčrtaja _ kot zadnjih dveh znakov v vrstici. To poveže vrstico z naslednjo v eno logično vrstico. (Če je v istem modulu Basic uporabljena "Možnost združevanja" - "Option Compatible", je možnost nadaljevanja vrstic mogoča tudi za komentarje.)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3151042				0	sl	Če pritisnete ikono \<emph\>Zaženi BASIC\</emph\> v orodni vrstici \<emph\>Makro\</emph\>, se izvajanje programa začne v prvi vrstici urejevalnika Basic. Program izvede prvo proceduro ali funkcijo in se ustavi. "Sub Main" nima prednosti pri izvajanju programa.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id59816				0	sl	Vstavite svojo kodo Basic med vrstici Sub Main in End Sub, ki ju vidite, ko prvič odprete IDE. Lahko pa tudi izbrišete vse vrstice in vstavite svojo kodo Basic.				20200411 15:09:53
@@ -31897,7 +31897,7 @@ helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	sl	Obra
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156117	10			0	sl	\<ahelp hid=\"SID_FM_NEW_FORM\"\>S tem ukazom ustvarite nov obrazec v dokumentu.\</ahelp\> Če želite ustvariti \<link href=\"text/shared/02/01170203.xhp\" name=\"podobrazec\"\>podobrazec\</link\>, dodajte nov obrazec pod želeni nadrejeni obrazec.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3155342				0	sl	Skriti kontrolnik				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3158430				0	sl	\<ahelp hid=\"SID_FM_NEW_HIDDEN\"\>V izbranem obrazcu ustvari skriti kontrolnik, ki ni viden za zaslonu. Skriti kontrolnik uporabljamo za podatke, ki bodo poslani skupaj z obrazcem.\</ahelp\> Vsebuje dodatne informacije ali pojasnilo, ki ga lahko navedete pri ustvarjanju obrazca v \<link href=\"text/shared/02/01170101.xhp\" name=\"Posebne lastnosti\"\>Posebnih lastnostih\</link\> kontrolnika. V \<emph\>Krmarju po obrazcih\</emph\> izberite vnos skritega kontrolnika, nato ukaz \<emph\>Lastnosti\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	sl	You can copy controls in the document through the clipboard (shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C for copying and \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V for inserting). You can copy hidden controls in the \<emph\>Form Navigator\</emph\> by using drag-and-drop while keeping the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> key pressed.				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	sl	Kontrolnike lahko v dokumentu kopirate s pomočjo odložišča (tipke za bližnjico \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C za kopiranje in \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V za vstavljanje). Skrite kontrolnike lahko kopirate v \<emph\>Krmarju po obrazcih\</emph\> s pomočjo načina povleci in spusti in medtem držite pritisnjeno tipko \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3145068				0	sl	Uporabite način povleci in spusti za kopiranje kontrolnikov znotraj istega dokumenta ali med različnimi dokumenti. Odprite drug dokument z obrazcem in povlecite skriti kontrolnik iz \<emph\>Krmarja po obrazcih\</emph\> v \<emph\>Krmarja po obrazcih\</emph\> ciljnega dokumenta. Vidni kontrolnik kliknite neposredno v dokumentu, počakajte toliko, da bo kopija kontrolnika dodana v odložišče, nato povlecite kopijo v drug dokument. Če želite vstaviti kopijo v isti dokument, med vlečenjem držite pritisnjeno tipko \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3152812				0	sl	Izbriši				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3154938				0	sl	\<ahelp hid=\"SID_FM_DELETE\"\>Izbrišite izbrani vnos.\</ahelp\> Tukaj lahko izbrišete posamezne elemente obrazca in celotne obrazce z enim miškinim klikom.				20200411 15:09:53
@@ -33451,7 +33451,7 @@ helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3145154				0	sl	DDE
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154820				0	sl	Povezavo DDE naredite po naslednjem postopku: Izberite celice iz preglednice Calc, jih kopirajte v odložišče in preklopite na drugo preglednico ter izberite pogovorno okno \<emph\>Uredi - Posebno lepljenje\</emph\>. Izberite možnost \<emph\>Povezava\</emph\> za vnos vsebine kot povezave DDE. S klikom povezave se vstavljeno področje celic prebere iz izvirne datoteke.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3150439				0	sl	Neposredno oblikovanje in oblikovanje s slogi				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3159254				0	sl	Če oblikujete dokument brez slogov, to imenujemo "neposredno" oblikovanje. To pomeni  spreminjanje besedila ali drugih predmetov, kot so okviri ali tabele, z neposredno uporabo različnih atributov. Oblikovanje se nanaša le na izbrano področje in vsako spremembo je potrebno narediti posebej. Nasprotno pa se slogi ne vnašajo neposredno v besedilo, ampak jih najprej določite v oknu Slogi in oblikovanje in šele nato uporabite v dokumentu. Ena od prednosti je, da se, ko spremenite slog, vsi deli dokumenta, za katere velja ta slog, spremenijo istočasno.				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	sl	You can remove direct formatting from your document by selecting the entire text with the shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A and then choosing \<emph\>Format - Default Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	sl	Neposredno oblikovanje lahko odstranite iz svojega dokumenta z izbiro celotnega besedila s pomočjo tipk za bližnjice \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A, nato pa izberite \<emph\>Oblika - Privzeto oblikovanje\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	bm_id3155132				0	sl	\<bookmark_value\>okna; definicija sidranja\</bookmark_value\>\<bookmark_value\>sidranje; definicija\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3155132				0	sl	Sidranje				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154638				0	sl	\<variable id=\"andock1\"\>Nekatera okna v $[officename], npr. Krmar ter okno Slogi in oblikovanje, so okna, ki jih je mogoče "sidrati". Ta okna lahko premikate, jim spremenite velikost ali jih zasidrate na rob. Na vsak rob lahko zasidrate več oken, enega nad drugim ali enega zraven drugega; nato lahko s premikanjem robnih črt spremenite relativna razmerja med okni.\</variable\>				20200411 15:09:53
@@ -36171,7 +36171,7 @@ helpcontent2	source\text\shared\guide\copy_drawfunctions.xhp	0	help	par_id315121
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	tit				0	sl	Prilagajanje $[officename]				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	bm_id3152801				0	sl	\<bookmark_value\>prilagajanje; $[officename]\</bookmark_value\>\<bookmark_value\>konfiguriranje; $[officename]\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	hd_id3152801				0	sl	\<variable id=\"configure_overview\"\>\<link href=\"text/shared/guide/configure_overview.xhp\" name=\"Prilagajanje $[officename]\"\>Prilagajanje $[officename]\</link\>\</variable\>				20200411 15:09:53
-helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	sl	You can customize your $[officename] to suit your needs.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	sl	Vaš $[officename] lahko prilagodite tako, da ustreza vašim potrebam.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3155421				0	sl	Use \<link href=\"text/shared/01/06140000.xhp\" name=\"Tools - Customize\"\>\<emph\>Tools - Customize\</emph\>\</link\> to open the \<emph\>Customize\</emph\> dialog to change toolbars, menus and other user interface items.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3145071				0	sl	Spreminjate lahko elemente menijske vrstice. Elemente lahko brišete, dodajate nove, jih kopirate iz enega menija v drugega, jih preimenujete ipd.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3149811				0	sl	Orodne vrstice lahko prosto prilagajate.				20200411 15:09:53
@@ -37282,7 +37282,7 @@ helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3147230			
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3125864				0	sl	Enega ali več zapisov lahko vstavite v trenutni list preglednice tako, da izberete vrstice v pogledu vira podatkov in jih povlečete in spustite v preglednico. Podatki se vstavijo tja, kjer spustite miškin gumb. 				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3149766				0	sl	Vstavljanje kontrolnikov v obliko besedila				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3155132				0	sl	Ko ustvarite obliko besedila, ki je povezana z zbirko podatkov, lahko z načinom povleci in spusti iz pogleda vira podatkov izdelate kontrolnike.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	sl	When you drag a database column into the text document, you insert a field. If you hold down Shift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> while dragging, a text field is inserted, grouped with an appropriate label field. The text field already contains all the database information that you need for the form.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	sl	Ko povlečete stolpec zbirke podatkov v dokument z besedilom, vstavite polje. Če držite med vlečenjem pritisnjeni tipki Shift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>, boste besedilno polje vstavili skupaj z odgovarjajočo oznako. Besedilno polje že vsebuje vse informacije, potrebne za obrazec.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	tit				0	sl	Registracija adresarja				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	bm_id3152823				0	sl	\<bookmark_value\>viri podatkov; registriranje adresarjev\</bookmark_value\>\<bookmark_value\>adresarji; registriranje\</bookmark_value\>\<bookmark_value\>registriranje sistemskega adresarja\</bookmark_value\>\<bookmark_value\>registriranje; adresarji\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	hd_id3154228				0	sl	\<variable id=\"data_addressbook\"\>\<link href=\"text/shared/guide/data_addressbook.xhp\" name=\"Registracija adresarja\"\>Registracija adresarja\</link\>\</variable\>				20200411 15:09:53
@@ -38772,7 +38772,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	s
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	sl	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Določa, ali prikaže grafike in predmete na zaslonu.\</ahelp\>\</variable\> Če so ti elementi skriti, boste videli prazne okvire kot ograde.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	sl	Prikaz slik lahko nadzirate tudi z ikono \<link href=\"text/swriter/02/18120000.xhp\" name=\"Slike\"\>\<emph\>Slika vklopljena/izklopljena\</emph\>\</link\>. Če je odprta datoteka z besedilom, se ta ikona nahaja v vrstici \<emph\>Orodja\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	sl	Če možnost \<emph\>Grafike in predmeti\</emph\> ni izbrana, potem grafike ne bodo prenesene z interneta. Grafike v tabeli brez prikaza njihove velikosti lahko povzročijo težave pri prikazovanju, če na strani, kjer brskate, uporabljajo starejši standard HTML.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	sl	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	sl	Tabele				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	sl	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Prikaže tabele, ki se nahajajo v vašem dokumentu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	sl	\<ahelp hid=\".uno:TableBoundaries\"\>Če želite prikaz mej tabel, z desno tipko miške kliknite katerokoli tabelo in izberite \<emph\>Meje tabele\</emph\> ali pa izberite \<emph\>Tabele - Meje tabele\</emph\> v dokumentu Writer.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	sl	Risbe in kontrolniki				20200411 15:09:53
@@ -40108,7 +40108,7 @@ helpcontent2	source\text\shared\01\05030300.xhp	0	help	par_id3153698				0	sl	\<a
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	hd_id3149763				0	sl	Desno				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	par_id3148491				0	sl	To tabulatorsko mesto se imenuje \<emph\>Desno/Spodaj\</emph\>, če je omogočena podpora za azijske jezike.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	par_id3151384				0	sl	\<ahelp hid=\"SVX:RADIOBUTTON:RID_SVXPAGE_TABULATOR:BTN_TABTYPE_RIGHT\"\>Desni rob besedila se poravna do tabulatorskega mesta, besedilo pa se razširi levo od tabulatorskega mesta.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05030300.xhp	0	help	hd_id3153628				0	sl	Center				20200411 15:09:53
+helpcontent2	source\text\shared\01\05030300.xhp	0	help	hd_id3153628				0	sl	Sredina				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	par_id3154347				0	sl	\<ahelp hid=\"SVX:RADIOBUTTON:RID_SVXPAGE_TABULATOR:BTN_TABTYPE_CENTER\"\>Sredino besedila poravna do tabulatorskega mesta.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	hd_id3148552				0	sl	Decimalno				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030300.xhp	0	help	par_id3144422				0	sl	\<ahelp hid=\"SVX:RADIOBUTTON:RID_SVXPAGE_TABULATOR:BTN_TABTYPE_DECIMAL\"\>Decimalno piko števila poravna na sredino tabulatorskega mesta, besedilo pa levo od tabulatorja.\</ahelp\>				20200411 15:09:53
@@ -42588,7 +42588,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	sl	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	sl	\<ahelp hid=\".\"\>Odpre podmeni za prikaz in skrivanje orodnih vrstic.\</ahelp\> Orodna vrstica vsebuje ikone in možnosti, ki vam omogočajo hiter dostop do $[officename] ukazov.				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	sl	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Prilagodi\"\>Prilagodi\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	sl	Odpre pogovorno okno, kjer lahko dodajate, urejate in odstranite ikone.				20200411 15:09:53
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	sl	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	sl	Ponastavi				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	sl	\<ahelp hid=\".\"\>Izberite \<emph\>Pogled - Orodne vrstice - Ponastavi\</emph\> za ponastavitev orodne vrstice na privzeto kontekstno obnašanje. Nekatere orodne vrstice se bodo glede na kontekst prikazale samodejno.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	tit				0	sl	Zgoraj				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	hd_id3154765				0	sl	\<link href=\"text/shared/01/05100500.xhp\" name=\"Zgoraj\"\>Zgoraj\</link\>				20200411 15:09:53
@@ -44634,7 +44634,7 @@ helpcontent2	source\text\shared\01\05010000.xhp	0	help	bm_id3157959				0	sl	\<bo
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	hd_id3153391				0	sl	\<link href=\"text/shared/01/05010000.xhp\" name=\"Privzeto oblikovanje\"\>Privzeto oblikovanje\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3145829				0	sl	\<ahelp hid=\".uno:StandardTextAttributes\"\>Iz izbora odstrani neposredno oblikovanje in oblikovanje z znakovnimi slogi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3147261				0	sl	\<switchinline select=\"appl\"\>\<caseinline select=\"CHART\"\>\</caseinline\>\<defaultinline\>Neposredno oblikovanje je oblikovanje, ki ste ga uporabili, ne da bi uporabili sloge, kot je nastavitev krepke tipografije s klikom ikone \<emph\>Krepko\</emph\>.\</defaultinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	sl	To stop applying a direct format, such as underlining, while you type new text at the end of a line, press the right arrow key.				20200411 15:09:53
+helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	sl	Če želite ustaviti uporabo neposrednega oblikovanja, kot je podčrtovanje, pritisnite desno puščično tipko, medtem ko tipkate novo besedilo na koncu vrstice. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3146797	4			0	sl	Vse hiperpovezave v izbranem besedilu lahko spremenite nazaj v normalno besedilo s klikom na \<emph\>Oblika - Privzeto oblikovanje.\</emph\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	tit				0	sl	Slog				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	bm_id3147366				0	sl	\<bookmark_value\>besedilo; slogi pisav\</bookmark_value\>\<bookmark_value\>pisave; slogi\</bookmark_value\>				20200411 15:09:53
@@ -48026,7 +48026,7 @@ helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147470				0	sl	\<im
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3145129				0	sl	Deljenje				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151319				0	sl	\<image id=\"Graphic5\" src=\"starmath/res/un21213.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_\"\>Ikona\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147527				0	sl	Logični NE				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	sl	No symbol.				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	sl	Brez simbola.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3150729				0	sl	Poševnica / v krožcu				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id1206701				0	sl	Brez simbola.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151227				0	sl	Mali znak za množenje v krožcu				20200411 15:09:53
@@ -52591,7 +52591,7 @@ helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3150930				0	sl	Vi
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3157970				0	sl	\<ahelp hid=\"SD:METRICFIELD:DLG_COPY:MTR_FLD_HEIGHT\"\>Vnesite vrednost, za katero želite dvojnika povišati ali znižati.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3154866				0	sl	Barve				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3150474				0	sl	Nastavi barve za izbrani predmet in za dvojnika. Če naredite več kot eno kopijo, te barve določajo začetne in končne točke barvnega preliva.				20200411 15:09:53
-helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3155819				0	sl	Start				20200411 15:09:53
+helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3155819				0	sl	Začni				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3155987				0	sl	\<ahelp hid=\"SD:LISTBOX:DLG_COPY:LB_START_COLOR\"\>Izberite barvo za izbrani predmet.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3156258				0	sl	Konec				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3147167	24			0	sl	\<ahelp hid=\"SD:LISTBOX:DLG_COPY:LB_END_COLOR\"\>Izberite barvo dvojnika predmeta. Če želite izdelati več kopij, bo ta barva veljala za zadnjega dvojnika. \</ahelp\>				20200411 15:09:53
@@ -54304,7 +54304,7 @@ helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	tit				0	sl	Premik
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	bm_id3155686				0	sl	\<bookmark_value\>povleci in spusti; premikanje celic\</bookmark_value\>\<bookmark_value\>celice; premikanje s povleci in spusti\</bookmark_value\>\<bookmark_value\>stolpci; premikanje s povleci in spusti\</bookmark_value\>\<bookmark_value\>premikanje; celice s povleci in spusti\</bookmark_value\>\<bookmark_value\>vstavljanje;celice, s povleci in spusti\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	hd_id986358				0	sl	\<variable id=\"move_dragdrop\"\>\<link href=\"text/scalc/guide/move_dragdrop.xhp\"\>Premikanje celic s povleci in spusti\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id2760093				0	sl	Če na delovnem listu povlečete in spustite izbor celic, boste celice, na katere spuščate, običajno prepisali z novo vsebino. To je navadni, \<emph\>prepisovalni način\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	sl	When you hold down the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> key while releasing the mouse button, you enter the \<emph\>insert mode\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	sl	Če ste ob tem, ko spustite miškin gumb, pritisnili tipko \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>, boste vstopili v \<emph\>vstavljalni način\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id79653				0	sl	V vstavljalnem načinu se bodo obstoječe celice, na katere spuščate vsebino, zamaknile na desno ali navzdol in nove celice bodo vstavljene v izpraznjeni prostor, ne da bi prepisali vsebino. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id8676717				0	sl	V vstavljalnem načinu imajo premaknjene celice drugačno obrobo. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id3968932				0	sl	V prepisovalnem načinu je izbrano območje orisano z vsemi štirimi robovi. V vstavljalnem načinu vidite le levi rob, če bodo ciljne celice premaknjene na desno, oziroma le zgornji rob, če bodo ciljne celice premaknjene navzdol. 				20200411 15:09:53
@@ -54715,7 +54715,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	sl	\<ah
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	sl	Skladnja				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	sl	ISLEAPYEAR("datum")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	sl	\<emph\>Datum\</emph\> določi, če dan datum nastopa v prestopnem letu. Parameter datum mora biti veljaven glede na področne nastavitve %PRODUCTNAME.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	sl	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	sl	Primer				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	sl	=ISLEAPYEAR(A1) vrne 1, če A1 vsebuje 1968-02-29, veljaven datum 29. februar 1968 z upoštevanjem vaših krajevnih nastavitev.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	sl	Uporabite lahko tudi =ISLEAPYEAR("1968-02-1968") ali =ISLEAPYEAR("29.2.1968").				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	sl	Nikoli ne uporabite zapisa ISLEAPYEAR(2/29/68), ker se v tem primeru najprej izračuna 2 deljeno z 29 deljeno z 68, šele nato funkcija ISLEAPYEAR iz tega majhnega rezultata izračuna zaporedno številko datuma.				20200411 15:09:53
@@ -59756,7 +59756,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	sl	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	sl	 Vrne (trigonometrični) kotangens \<emph\>števila\</emph\>, kot v radianih.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	sl	Če želite vrnjeno vrednost kotangensa kota v stopinjah, uporabite funkcijo RADIANS.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	sl	Kotangens kota je enak 1, deljeno s tangensom tega kota.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	sl	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	sl	Primeri:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	sl	\<item type=\"input\"\>=COT(PI()/4)\</item\> vrne 1, kotangens PI/4 radianov.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	sl	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> vrne 1, kotangens 45 stopinj.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	sl	\<bookmark_value\>funkcija COTH\</bookmark_value\>				20200411 15:09:53
@@ -64608,7 +64608,7 @@ helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155879
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155895				0	sl	Nastavljanje pogojnega besedila je v tem primeru dvodelni proces. Najprej ustvarite spremenljivko, nato pa pogoj.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	hd_id3153175				0	sl	Določitev pogojne spremenljivke				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3153185	62			0	sl	Prvi del tega primera je določitev spremenljivke za pogojno izjavo. 				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	sl	Choose \<item type=\"menuitem\"\>Insert - Fields - Other\</item\>, and then click the \<item type=\"menuitem\"\>Variables\</item\> tab.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	sl	Izberite \<item type=\"menuitem\"\>Vstavi - Polja - Drugo\</item\> in nato kliknite zavihek \<item type=\"menuitem\"\>Spremenljivke\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147759				0	sl	Click "Set variable" in the \<item type=\"menuitem\"\>Type\</item\> list.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147784				0	sl	Vnesite ime spremenljivke v polje \<item type=\"menuitem\"\>Ime\</item\>, npr. \<item type=\"literal\"\>Opomnik\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147810				0	sl	Click "Text" in the \<item type=\"menuitem\"\>Format\</item\> list.				20200411 15:09:53
@@ -67517,7 +67517,7 @@ helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3154502				0	sl	Ses
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3150020				0	sl	Najmanjša velikost				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	par_id3145241				0	sl	\<ahelp hid=\"OFFMGR:METRICFIELD:RID_OFADLG_PRCNT_SET:ED_RIGHT_MARGIN\"\>Za enovrstične odstavke vnesite najmanjšo možno dolžino, ki je izražena v odstotkih širine strani.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	sl	Sprotna/končna opomba				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	sl	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	sl	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Uredi sprotne/končne opombe\"\>Sprotna/končna opomba\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	sl	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Uredi izbrano sidro sprotne ali končne opombe. Kliknite pred sprotno ali končno opombo in nato izberite ta ukaz.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	sl	Za urejanje besedila v sprotnih ali končnih opombah kliknite v območje sprotnih opomb na dnu strani ali pa na konec dokumenta.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	sl	Za hiter skok na besedilo sprotne ali končne opombe v dokumentu kliknite sidro za opombo. Lahko tudi postavite kazalko pred ali za zaznamovalcem in nato pritisnite Ctrl+Shift+PgDn. Za skok nazaj na sidro za opombo pritisnite PgUp.				20200411 15:09:53
@@ -67641,7 +67641,7 @@ helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3150006				0	sl	Ka
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3155386				0	sl	Oblika vsebuje vse, kar je med začetkom odstavka in za poljem obsega številk.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3146919				0	sl	Besedilo napisa				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3155929				0	sl	Oblika vsebuje besedilo, ki sledi polju obsega številk do konca odstavka.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148733				0	sl	Number				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148733				0	sl	Število				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148755				0	sl	Oblika vsebuje samo sklicno številko				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id0902200804313432				0	sl	\<ahelp hid=\".\" visibility=\"hidden\"\>Polje vstavi kot nespremenljivo vsebino, to pomeni, da polja ni mogoče posodobiti.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	hd_id3153026				0	sl	Plast				20200411 15:09:53
@@ -67793,7 +67793,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	sl	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	sl	\<ahelp hid=\".\"\>Izberite postavitev naslovnega bloka, ki jo želite uporabiti.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	sl	Prepreči izpis vrstic le s praznimi polji				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	sl	\<ahelp hid=\".\"\>Omogočite izpuščanje praznih vrstic iz naslovov.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	sl	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	sl	Dodatno				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	sl	\<ahelp hid=\".\"\>Odpre pogovorno okno \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Izberi naslovni blok\</link\>.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	sl	Ujemanje polj				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	sl	\<ahelp hid=\".\"\>Odpre pogovorno okno \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Ujemanje polj\</link\>.\</ahelp\>				20200411 15:09:53
@@ -70533,7 +70533,7 @@ cui	source\tabpages\backgrnd.src	0	radiobutton	RID_SVXPAGE_BACKGROUND	BTN_TILE		
 cui	source\tabpages\backgrnd.src	0	fixedline	RID_SVXPAGE_BACKGROUND	FL_GRAPH_TRANS			153	sl	Prosojnost				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	checkbox	RID_SVXPAGE_BACKGROUND	BTN_PREVIEW			141	sl	Predo~gled				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	string	RID_SVXPAGE_BACKGROUND	STR_BROWSE			141	sl	Najdi grafiko				20200411 15:09:53
-cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	sl	Background				20200411 15:09:53
+cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	sl	Ozadje				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_LEFTINDENT			120	sl	Pred besedilom				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_RIGHTINDENT			120	sl	Za besedilom				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_FLINEINDENT			120	sl	~Prva vrstica				20200411 15:09:53
@@ -71039,7 +71039,7 @@ cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_LOAD			16	sl
 cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_SAVE			16	sl	-		Shrani seznam šrafur		20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	tabpage	RID_SVXPAGE_HATCH		HID_AREA_HATCH		260	sl	Šrafiranje				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedline	RID_SVXPAGE_BITMAP	FL_PROP			248	sl	Lastnosti				20200411 15:09:53
-cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	sl	Pattern Editor				20200411 15:09:53
+cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	sl	Urejevalnik vzorcev				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	control	RID_SVXPAGE_BITMAP	CTL_PIXEL			72	sl	Pattern Editor				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_COLOR			85	sl	Barva o~spredja				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_BACKGROUND_COLOR			85	sl	Barva ~ozadja				20200411 15:09:53
@@ -71922,7 +71922,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	sl
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	sl	Za nov obrazec morate določiti vir zapisov, kontrolnike in lastnosti kontrolnikov.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	sl	Ustvari poročilo z določitvijo vira zapisov, kontrolnikov in lastnosti kontrolnikov.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	sl	Čarovnik vas bo vodil skozi korake za izdelavo obrazca.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	sl	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	sl	Za novo poizvedbo morate določiti filtre, vnosne tabele, imena polj in lastnosti razvrščanja in združevanja.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	sl	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	sl	Čarovnik vas bo vodil po korakih, s katerimi ustvarite poizvedbo.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	sl	Ustvarite tabelo, tako da določite imena polj in njihove lastnosti ter vrste podatkov.				20200411 15:09:53
@@ -71945,7 +71945,7 @@ dbaccess	source\ui\app\app.src	0	string	STR_FRM_LABEL				0	sl	Ime ~obrazca				20
 dbaccess	source\ui\app\app.src	0	string	STR_RPT_LABEL				0	sl	Ime po~ročila				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_FOLDER_LABEL				0	sl	Ime ma~pe				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS				0	sl	Dokument vsebuje obrazce ali poročila z vdelanimi makri.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	sl	Macros should be embedded into the database document itself.\n\nYou can continue to use your document as before, however, you are encouraged to migrate your macros. The menu item 'Tools - Migrate Macros...' will assist you with this.\n\nNote that you won't be able to embed macros into the database document itself until this migration is done.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	sl	Makri morajo biti vdelani v sam dokument zbirke podatkov.\n\nDokument lahko uporabljate na enak način kot prej, razmislite pa o migraciji makrov. Pri tem vam bo pomagal čarovnik, ki ga najdete v meniju 'Orodja / Migriraj makre ...'.\n\nUpoštevajte, da makrov v sam dokument zbirke podatkov ne boste vdelali, vse dokler ne opravite migracije.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_EMBEDDED_DATABASE				0	sl	Vdelana zbirka podatkov				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_NO_DIFF_CAT				0	sl	Ne smete izbrati različnih kategorij.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_UNSUPPORTED_OBJECT_TYPE				0	sl	Najdena nepodprta vrsta predmeta ($type$).				20200411 15:09:53
@@ -72147,8 +72147,8 @@ dbaccess	source\ui\querydesign\query.src	0	string	STR_QRY_CHECK_CASESENSITIVE			
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERYDESIGN				0	sl	 - %PRODUCTNAME Base: oblikovanje poizvedbe				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_VIEWDESIGN				0	sl	 - %PRODUCTNAME Base: oblikovanje pogleda				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERY_SAVEMODIFIED				0	sl	$object$ je bil spremenjen.\nŽelite shraniti spremembe?				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	sl	$object$ is based on an SQL command which could not be parsed.				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	sl	$object$ will be opened in SQL view.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	sl	$object$ temelji na ukazu SQL, ki ga ni mogoče razčleniti (razen ukaza "SQL ukaz", ki tu ni smiseln) bo vstavljen.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	sl	$object$ bo odprt v pogledu SQL (razen ukaza "SQL ukaz", ki tu ni smiseln) bo vstavljen.				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	1			0	sl	Pogled tabele				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	2			0	sl	Poizvedba				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	3			0	sl	SQL-izjava				20200411 15:09:53
@@ -72246,7 +72246,7 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	s
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	sl	Uporabnik "$name$: $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	sl	Staro g~eslo				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	sl	~Geslo				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	sl	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	sl	~Potrditev gesla				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	sl	Sprememba gesla				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	sl	Gesli se ne ujemata. Prosimo, da ponovno vnesete geslo.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	sl	Izberite vir podatkov:				20200411 15:09:53

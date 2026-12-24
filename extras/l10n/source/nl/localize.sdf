@@ -2473,8 +2473,8 @@ svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_ZOOM	ZOOM_WHOLE_PAGE	HID_
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_AVG	HID_MNU_FUNC_AVG		0	nl	Gemiddelde				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_COUNT2	HID_MNU_FUNC_COUNT2		0	nl	Aantal2				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_COUNT	HID_MNU_FUNC_COUNT		0	nl	Aantal				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_MAX	HID_MNU_FUNC_MAX		0	nl	Maximum				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_MIN	HID_MNU_FUNC_MIN		0	nl	Minimum				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_MAX	HID_MNU_FUNC_MAX		0	nl	~Maximumwaarde				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_MIN	HID_MNU_FUNC_MIN		0	nl	M~inimumwaarde				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_SUM	HID_MNU_FUNC_SUM		0	nl	Som				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_PSZ_FUNC	PSZ_FUNC_NONE	HID_MNU_FUNC_NONE		0	nl	Geen				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_XMLSECSTATBAR	XMLSEC_CALL	HID_XMLSEC_CALL		0	nl	Digitale handtekeningen...				20200411 15:09:53
@@ -2535,8 +2535,8 @@ svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_EXTRUSION_COLOR			
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_0				0	nl	~0 mm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_1				0	nl	~1 mm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_2				0	nl	~2,5 cm				20200411 15:09:53
-svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_3				0	nl	~5 cm				20200411 15:09:53
-svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_4				0	nl	10 ~cm				20200411 15:09:53
+svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_3				0	nl	~5 mm				20200411 15:09:53
+svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_4				0	nl	10 ~mm				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_0_INCH				0	nl	0 inch				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_1_INCH				0	nl	0,~5 inch				20200411 15:09:53
 svx	source\tbxctrls\extrusioncontrols.src	0	string	RID_SVXSTR_DEPTH_2_INCH				0	nl	~1 inch				20200411 15:09:53
@@ -3522,7 +3522,7 @@ svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CALENDAR				0	nl	
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_NAVIGATION				0	nl	Navigatie				20200411 15:09:53
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMMUNICATION				0	nl	Communicatie				20200411 15:09:53
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_FINANCES				0	nl	Financiën				20200411 15:09:53
-svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	nl	Computers				20200411 15:09:53
+svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	nl	Computer				20200411 15:09:53
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CLIMA				0	nl	Klimaat				20200411 15:09:53
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_EDUCATION				0	nl	School en universiteit				20200411 15:09:53
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_TROUBLE				0	nl	Probleemoplossing				20200411 15:09:53
@@ -5188,8 +5188,8 @@ sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_OPS	MN_CALC_AND
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_OPS	MN_CALC_NOT	HID_MN_CALC_NOT		0	nl	Booleaans Niet				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP	MN_POP_OPS	HID_MN_POP_OPS		0	nl	Operatoren				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MEAN	HID_MN_CALC_MEAN		0	nl	Gemiddelde				20200411 15:09:53
-sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MIN	HID_MN_CALC_MIN		0	nl	Minimum				20200411 15:09:53
-sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MAX	HID_MN_CALC_MAX		0	nl	Maximum				20200411 15:09:53
+sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MIN	HID_MN_CALC_MIN		0	nl	M~inimumwaarde				20200411 15:09:53
+sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MAX	HID_MN_CALC_MAX		0	nl	~Maximumwaarde				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP	MN_POP_STATISTICS	HID_MN_POP_STATISTICS		0	nl	Statistische functies				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_FUNC	MN_CALC_SIN	HID_MN_CALC_SIN		0	nl	Sinus				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_FUNC	MN_CALC_COS	HID_MN_CALC_COS		0	nl	Cosinus				20200411 15:09:53
@@ -14553,7 +14553,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:DrawGraphicMenu	Label			0	nl	Afbeeldi~ng				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:EditSheetMenu	Label			0	nl	~Blad				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FillCellsMenu	Label			0	nl	Vullen				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FilterMenu	Label			0	nl	~Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FilterMenu	Label			0	nl	Filteren				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:FormatCellBorders	Label			0	nl	Opmaak celranden				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:GroupOutlineMenu	Label			0	nl	Groeperen ~en overzicht maken				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Popups..uno:InsertBreakMenu	Label			0	nl	~Handmatig einde				20200411 15:09:53
@@ -27928,7 +27928,7 @@ helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3149019				0	nl	
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3148406				0	nl	\<ahelp hid=\".\"\>Selecteer het lettertype dat gebruikt moet worden om de inhoud van het huidige besturingselement weer te geven.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147341				0	nl	Valutasymbool				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3146315				0	nl	\<ahelp hid=\".\"\>Voer het valutasymbool in dat voor de valutavelden gebruikt moet worden.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	nl	Date				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	nl	Datum				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id2293771				0	nl	\<ahelp hid=\".\"\>Specificeer de standaarddatum die moet worden getoond in het besturingselement Datum.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3153965				0	nl	Datumnotatie				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3155334				0	nl	\<ahelp hid=\".\"\>Specificeer de gewenste notatie voor een datumveld. Een datumveld interpreteert de gebruikersinvoer afhankelijk van deze opmaakinstelling.\</ahelp\>				20200411 15:09:53
@@ -51289,9 +51289,9 @@ helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3150650				0	n
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3149354				0	nl	Naar de volgende dia of het volgende animatie-effect gaan				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3148728				0	nl	\<item type=\"keycode\"\>Spatiebalk\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153035				0	nl	Naar de volgende dia gaan zonder objectanimatie-effecten af te spelen				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	nl	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	nl	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\\\\\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3154558				0	nl	Naar de vorige dia gaan				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	nl	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	nl	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\\\\\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153003				0	nl	Naar een bepaalde dia gaan				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3154501				0	nl	Typ het paginanummer van de dia en druk vervolgens op \<item type=\"keycode\"\>Enter\</item\>.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3150337				0	nl	Diasorteerder				20200411 15:09:53

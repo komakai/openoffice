@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	ca-
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	ca-XV	Data				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	ca-XV	Comentari				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	ca-XV	Estils inclosos				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ca-XV	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ca-XV	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ca-XV	(Cerca)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ca-XV	(Reemplaça)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	ca-XV	~Cerca				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	ca-XV	Reemplaça ~per				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	ca-XV	~Cerca				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	ca-XV	8�
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	ca-XV	9è nivell de la numeració				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	ca-XV	10è nivell de la numeració				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	ca-XV	<cap>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ca-XV	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ca-XV	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ca-XV	(Estil de paràgraf: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ca-XV	(Estil de pàgina: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	ca-XV	[Cap]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	ca-XV	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	ca-XV	Sagnats i espaiat				20200411 15:09:53
@@ -7010,7 +7010,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	ca-XV	Efec
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	ca-XV	Posició				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	ca-XV	Disposició asiàtica				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	ca-XV	Enllaç				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ca-XV	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ca-XV	Fons				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	ca-XV	Caràcter				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	ca-XV	Tipus de lletra				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	ca-XV	Tipus de lletra				20200411 15:09:53
@@ -7818,7 +7818,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	ca-XV	
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	ca-XV	Efectes del tipus de lletra				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	ca-XV	Posició				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	ca-XV	Disposició asiàtica				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ca-XV	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ca-XV	Fons				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	ca-XV	Estil del caràcter				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	ca-XV	Sagnats i espaiat				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	ca-XV	Alineació				20200411 15:09:53
@@ -11844,7 +11844,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	ca-XV	Mostra els canvis ~rebutjats				20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	ca-XV	-		Minimitza/Maximitza		20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	ca-XV	Mostra els canvis				20200411 15:09:53
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ca-XV	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20200411 15:09:53
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ca-XV	El document que voleu exportar té un o més elements protegits amb contrasenya que no es poden exportar. Torneu a introduir la contrasenya per poder exportar el document.				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	ca-XV	Protecció del document				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	ca-XV	Estat desconegut				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	ca-XV	Torneu a introduir-la				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	ca-XV	El format de 
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	ca-XV	Crea diapositives				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	ca-XV	Modifica el format de la pàgina				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	ca-XV	Modifica els marges de la pàgina				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ca-XV	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ca-XV	~Edita				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	ca-XV	Esta acció suprimeix la llista d'accions que es poden desfer.\nEls canvis fets al document amb anterioritat seguiran sent vàlids,\nperò no es podran desfer. Voleu continuar i\naixí assignar el disseny de diapositiva nou?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	ca-XV	~No tornes a mostrar este avís				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	ca-XV	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -18885,9 +18885,9 @@ sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_FORWARD_DRAW				175	ca-XV	%PR
 sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_BACKWARD_DRAW				175	ca-XV	%PRODUCTNAME Draw has searched to the beginning of the document. Do you want to continue at the end?				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes1				0	ca-XV	Estils de gràfics				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes2				0	ca-XV	Estils de presentació				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	ca-XV	Applied Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	ca-XV	Custom Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	ca-XV	All Styles				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	ca-XV	Estils aplicats				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	ca-XV	Estils personalitzats				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	ca-XV	Tots els estils				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	1			0	ca-XV	Tots els estils				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	2			0	ca-XV	Estils aplicats				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	3			0	ca-XV	Estils personalitzats				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	ca-XV	Colu~mna				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ca-XV	~Insereix una capa...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ca-XV	Modifica la ~capa...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ca-XV	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ca-XV	Suprimeix la ~capa...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	ca-XV	~Aplica a totes les diapositives				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	ca-XV	Aplica a les diapositives ~seleccionades				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	ca-XV	Mostra la previsualització ~gran				20200411 15:09:53
@@ -20361,7 +20361,7 @@ extensions	source\bibliography\sections.src	0	string	ST_ADDRESS				0	ca-XV	~Adre
 extensions	source\bibliography\sections.src	0	string	ST_ISBN				0	ca-XV	~ISBN				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_CHAPTER				0	ca-XV	~Capítol				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_PAGE				0	ca-XV	~Pàgina(es)				20200411 15:09:53
-extensions	source\bibliography\sections.src	0	string	ST_EDITOR				0	ca-XV	Editor				20200411 15:09:53
+extensions	source\bibliography\sections.src	0	string	ST_EDITOR				0	ca-XV	~Coeditor				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_EDITION				0	ca-XV	~Edició				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_BOOKTITLE				0	ca-XV	~Títol del llibre				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_VOLUME				0	ca-XV	Volum				20200411 15:09:53
@@ -20480,7 +20480,7 @@ extensions	source\dbpilots\commonpagesdbp.src	0	string	RID_STR_TYPE_COMMAND				0
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	ca-XV	S'està comprovant...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	ca-XV	Ha fallat la comprovació d'actualitzacions.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	ca-XV	L'%PRODUCTNAME %PRODUCTVERSION ja està actualitzat.				20200411 15:09:53
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ca-XV	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20200411 15:09:53
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ca-XV	Hi ha disponible l'%PRODUCTNAME %NEXTVERSION.\n\nLa versió instal·lada és l'%PRODUCTNAME %PRODUCTVERSION.\n\nNota: abans de baixar una actualització heu de comprovar que teniu els permisos necessaris per instal·lar-la.\nÉs possible que es requerisca una contrasenya, normalment la de l'administrador o superusuari.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	ca-XV	Comprova si hi ha actualitzacions				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	ca-XV	Baixada de l'%PRODUCTNAME %NEXTVERSION en pausa a...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	ca-XV	Baixada de l'%PRODUCTNAME %NEXTVERSION encallada a...				20200411 15:09:53
@@ -21993,7 +21993,7 @@ filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_IMPORT_EXPORT		
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_EXPORT_ONLY				0	ca-XV	exporta un filtre				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_WARN_DELETE				0	ca-XV	Voleu suprimir el filtre XML. «%s»? Esta acció no es pot desfer.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_FILTER_NAME_EXISTS				0	ca-XV	Un filtre XML de nom «%s» ja existeix. Introduïu un altre nom.				20200411 15:09:53
-filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ca-XV	The name for the user interface '%s1' is already used by the XML filter '%s2'. Please enter a different name.				20200411 15:09:53
+filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ca-XV	El nom de la interfície d'usuari «%s1» ja l'utilitza el filtre XML «%s2». Introduïu un altre nom.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_DTD_NOT_FOUND				0	ca-XV	No s'ha trobat el DTD. Introduïu un camí vàlid.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_EXPORT_XSLT_NOT_FOUND				0	ca-XV	No s'ha trobat l'XSLT per exportar. Introduïu un camí vàlid.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_IMPORT_XSLT_NOT_FOUND				0	ca-XV	No s'ha trobat l'XSLT per importar. Introduïu un camí vàlid.				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	ca-XV	~Sí				2020041
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	ca-XV	~No				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	ca-XV	~Reintenta				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	ca-XV	~Ajuda				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ca-XV	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ca-XV	~Més				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	ca-XV	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	ca-XV	~Ignora				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	ca-XV	~Interromp				20200411 15:09:53
@@ -23918,7 +23918,7 @@ helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	bm_id3154141				0	ca-
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3154141				0	ca-XV	\<link href=\"text/sbasic/shared/03020104.xhp\"\>Expressió Reset [Runtime]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156423				0	ca-XV	Tanca tots els fitxers oberts i escriu els continguts de totes les memòries intermèdies de fitxer al disc dur.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3154124				0	ca-XV	Sintaxi:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156281				0	ca-XV	Reset				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156281				0	ca-XV	Reinicia				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3161831				0	ca-XV	Exemple:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3151113				0	ca-XV	Sub ExampleReset				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3148575				0	ca-XV	On Error Goto ErrorHandler				20200411 15:09:53
@@ -24152,9 +24152,9 @@ helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3146985				0	ca
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3153363				0	ca-XV	Dim iVar As Integer				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3153727				0	ca-XV	iVar = Int((15 * Rnd) -2)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3150011				0	ca-XV	Select Case iVar				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3149481				0	ca-XV	Case 1 To 5				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3149481				0	ca-XV	Cas 1 a 5				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3152887				0	ca-XV	Print "Nombre d'1 a 5"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3163713				0	ca-XV	Case 6, 7, 8				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3163713				0	ca-XV	Cas 6, 7, 8				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3148618				0	ca-XV	Print "Nombre de 6 a 8"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3153144				0	ca-XV	Case Is > 8 And iVar < 11				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3147436				0	ca-XV	Print "Superior a 8"				20200411 15:09:53
@@ -28157,7 +28157,7 @@ helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3150011				0	ca
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3148575				0	ca-XV	Select Case iVar				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3154097				0	ca-XV	Case 1 To 5				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3147124				0	ca-XV	Print "Nombre d'1 a 5"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3155418				0	ca-XV	Case 6, 7, 8				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3155418				0	ca-XV	Cas 6, 7, 8				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3154943				0	ca-XV	Print "Nombre de 6 a 8"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3145800				0	ca-XV	Case Is > 8 And iVar < 11				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3151074				0	ca-XV	Print "Superior a 8"				20200411 15:09:53
@@ -28670,12 +28670,12 @@ helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3146970				0	ca
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3153707				0	ca-XV	Line Input #iNumber, sLine				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3156276				0	ca-XV	If sLine <>"" then				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3148993				0	ca-XV	rem				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3153764				0	ca-XV	end if				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3153764				0	ca-XV	Data final				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3154754				0	ca-XV	Next iCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3159264				0	ca-XV	Close #iNumber				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3150042				0	ca-XV	Exit Sub				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3150042				0	ca-XV	Subformulari				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3151251				0	ca-XV	ErrorHandler:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3149106				0	ca-XV	Reset				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3149106				0	ca-XV	Reinicialitza				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3146916				0	ca-XV	MsgBox "Es tancaran tots els fitxers",0,"Error"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03050500.xhp	0	help	par_id3149568				0	ca-XV	End Sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132400.xhp	0	help	tit				0	ca-XV	Funció CreateObject [Runtime]				20200411 15:09:53
@@ -29103,8 +29103,8 @@ helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3151073				0	ca
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3154097				0	ca-XV	dim iInputa as Single				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3150715				0	ca-XV	dim iInputb as Single				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3153416				0	ca-XV	dim iInputc as Single				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3146970				0	ca-XV	iInputa = Int(InputBox$ ("Enter the first number: ","NumberInput"))				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3150329				0	ca-XV	iInputb = Int(InputBox$ ("Enter the second number: ","NumberInput"))				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3146970				0	ca-XV	iInputa = Int(InputBox$ "Introduïu el primer nombre: ","NumberInput"))				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3150329				0	ca-XV	iInputb = Int(InputBox$ "Introduïu el segon nombre: ","NumberInput"))				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3156277				0	ca-XV	iInputc=iInputa				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3150321				0	ca-XV	GoSub SquareRoot				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090301.xhp	0	help	par_id3154756				0	ca-XV	Print "L'arrel quadrada de";iInputa;" és";iInputc				20200411 15:09:53
@@ -29437,11 +29437,11 @@ helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3150441				0	ca
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3152462				0	ca-XV	Dim iVar As Integer				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3149260				0	ca-XV	iVar = Int((15 * Rnd) -2)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3151113				0	ca-XV	Select Case iVar				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3149481				0	ca-XV	Case 1 To 5				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3149481				0	ca-XV	Cas 1 a 5				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3152597				0	ca-XV	Print "Nombre d'1 a 5"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3147428				0	ca-XV	Case 6, 7, 8				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3147428				0	ca-XV	Cas 6, 7, 8				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3147349				0	ca-XV	Print "Nombre de 6 a 8"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3153729				0	ca-XV	Case 8 To 10				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3153729				0	ca-XV	Cas 8 a 10				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3152886				0	ca-XV	Print "Superior a 8"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3155414				0	ca-XV	Case Else				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090102.xhp	0	help	par_id3146975				0	ca-XV	Print "Fora de l'interval de l'1 al 10"				20200411 15:09:53
@@ -29473,7 +29473,7 @@ helpcontent2	source\text\sbasic\shared\03070100.xhp	0	help	par_id3156443				0	ca
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	tit				0	ca-XV	Editor del Basic				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	bm_id3148647				0	ca-XV	\<bookmark_value\>alçar;codi del Basic\</bookmark_value\>\<bookmark_value\>càrrega;codi del Basic\</bookmark_value\>\<bookmark_value\>editor del Basic\</bookmark_value\>\<bookmark_value\>navegació;en projectes del Basic\</bookmark_value\>\<bookmark_value\>línies llargues;a l'editor del Basic\</bookmark_value\>\<bookmark_value\>línies de text;a l'editor del Basic\</bookmark_value\>\<bookmark_value\>continuació;línies llargues a l'editor\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	hd_id3147264				0	ca-XV	\<link href=\"text/sbasic/shared/01030200.xhp\" name=\"L'editor del Basic\"\>L'editor del Basic\</link\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	ca-XV	The Basic Editor provides the standard editing functions you are familiar with when working in a text document. It supports the functions of the \<emph\>Edit\</emph\> menu (Cut, Delete, Paste), the ability to select text with the Shift key, as well as cursor positioning functions (for example, moving from word to word with \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> and the arrow keys).				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	ca-XV	L'editor del Basic ofereix les funcions d'edició estàndard amb les quals esteu familiaritzat quan treballeu en un document de text. Admet les funcions del menú \<emph\>Edita\</emph\> (Retalla, Suprimeix, Enganxa), la possibilitat de seleccionar text amb la tecla Maj, i també funcions de posicionament del cursor (per exemple, moure's de paraula en paraula amb \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> i les tecles de cursor).				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3154686				0	ca-XV	Les línies llargues es poden dividir en diverses parts inserint un espai i un caràcter de subratllat _ com els dos últims caràcters d'una línia. Això connecta la línia amb la línia següent en una línia lògica. (Si s'utilitza "Compatible amb opció" al mateix mòdul del Basic, la funció de continuació de línia també és vàlida per a línies de comentaris.)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3151042				0	ca-XV	Si premeu la icona \<emph\>Executa el BASIC\</emph\> a la barra \<emph\>Macros\</emph\>, l'execució del programa s'inicia a la primera línia de l'editor del Basic. El programa executa la primera Sub o Funció i, a continuació, l'execució del programa s'atura. La "Sub Main" no té precedència a l'execució del programa.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id59816				0	ca-XV	Inseriu el codi del Basic entre les línies Sub Main i End Sub que veureu quan obriu per primer cop l'EID. De forma alternativa, suprimiu totes les línies i, a continuació, introduïu el vostre codi del Basic.				20200411 15:09:53
@@ -31897,7 +31897,7 @@ helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	ca-XV	F
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156117	10			0	ca-XV	\<ahelp hid=\"SID_FM_NEW_FORM\"\>Crea un formulari nou al document.\</ahelp\> Per crear un \<link href=\"text/shared/02/01170203.xhp\" name=\"subformulari\"\>subformulari\</link\>, afegiu el formulari nou sota el formulari pare que voleu.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3155342				0	ca-XV	Control amagat				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3158430				0	ca-XV	\<ahelp hid=\"SID_FM_NEW_HIDDEN\"\>Crea un control amagat al formulari seleccionat que no es mostra a la pantalla. Un control amagat serveix per incloure dades que es transmeten juntament amb el formulari.\</ahelp\> Conté informació addicional o text aclaridor que podeu indicar quan creeu el formulari mitjançant les \<link href=\"text/shared/02/01170101.xhp\" name=\"Propietats especials\"\>Propietats especials\</link\> del control. Seleccioneu l'entrada del control amagat al \<emph\>Navegador de formularis\</emph\> i seleccioneu l'orde \<emph\>Propietats\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	ca-XV	You can copy controls in the document through the clipboard (shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C for copying and \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V for inserting). You can copy hidden controls in the \<emph\>Form Navigator\</emph\> by using drag-and-drop while keeping the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> key pressed.				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	ca-XV	Podeu copiar controls al document mitjançant el porta-retalls (les tecles de drecera són \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C per copiar i \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V per inserir). Podeu copiar controls amagats al \<emph\>Navegador de formularis\</emph\> utilitzant la funció d'arrossegar i deixar anar mentre manteniu premuda la tecla \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3145068				0	ca-XV	Utilitzeu la funció d'arrossegar i deixar anar per copiar controls dins del mateix document o entre documents. Obriu un altre document de formulari i arrossegueu el control amagat del \<emph\>Navegador de formularis\</emph\> al \<emph\>Navegador de formularis\</emph\> del document de destinació. Feu clic directament a un control visible del document, deixeu aturat un moment el ratolí perquè s'afija una còpia del control al porta-retalls d'arrossegar i deixar anar i llavors arrossegueu la còpia a l'altre document. Si voleu una còpia al mateix document, premeu \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> mentre arrossegueu.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3152812				0	ca-XV	Suprimeix				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3154938				0	ca-XV	\<ahelp hid=\"SID_FM_DELETE\"\>Suprimeix l'entrada seleccionada.\</ahelp\> Això vos permet suprimir components individuals del formulari així com formularis sencers amb un clic del ratolí.				20200411 15:09:53
@@ -33451,7 +33451,7 @@ helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3145154				0	ca-XV	
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154820				0	ca-XV	Podeu crear un enllaç DDE amb el mètode següent: seleccioneu cel·les d'un full de càlcul del Calc, copieu-les en el porta-retalls, canvieu a un altre full de càlcul i seleccioneu el diàleg \<emph\>Edita - Enganxament especial\</emph\>. Seleccioneu l'opció \<emph\>Enllaç\</emph\> per inserir els continguts com a enllaç DDE. En activar un enllaç, l'àrea de cel·la inserida es llegirà des del seu fitxer original.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3150439				0	ca-XV	Formatació directa i d'estils				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3159254				0	ca-XV	La formatació sense estils d'un document s'anomena formatació "directa". Això vol dir que modifiqueu text o altres objectes, com marcs o taules, aplicant diferents atributs directament. El format s'aplica només a l'àrea seleccionada i tots els canvis s'han de fer separadament. D'altra banda, els estils no s'apliquen directament al text, sinó que es defineixen a la finestra Estils i formatació i després s'apliquen. Un dels avantatges és que quan canvieu un estil, totes les parts del document que tenen este estil assignat es modifiquen alhora.				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	ca-XV	You can remove direct formatting from your document by selecting the entire text with the shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A and then choosing \<emph\>Format - Default Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	ca-XV	Podeu suprimir la formatació directa del document si seleccioneu el text sencer amb les tecles de drecera \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A i després trieu \<emph\>Format - Formatació per defecte\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	bm_id3155132				0	ca-XV	\<bookmark_value\>finestres; definició d'acoblament\</bookmark_value\>\<bookmark_value\>acoblament; definició\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3155132				0	ca-XV	Acoblament				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154638				0	ca-XV	\<variable id=\"andock1\"\>Algunes finestres de l'$[officename], per exemple la finestra Estils i formatació i el Navegador, són finestres que es poden acoblar. Podeu moure estes finestres, redimensionar-les o acoblar-les a una vora. A cada vora podeu acoblar diverses finestres a la part superior o al costat; llavors, movent les línies de les vores, podeu canviar les proporcions relatives de les finestres.\</variable\>				20200411 15:09:53
@@ -36171,7 +36171,7 @@ helpcontent2	source\text\shared\guide\copy_drawfunctions.xhp	0	help	par_id315121
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	tit				0	ca-XV	Configuració de l'$[officename]				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	bm_id3152801				0	ca-XV	\<bookmark_value\>configuració; $[officename]\</bookmark_value\>\<bookmark_value\>personalització; $[officename]\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	hd_id3152801				0	ca-XV	\<variable id=\"configure_overview\"\>\<link href=\"text/shared/guide/configure_overview.xhp\" name=\"Configuració de l'$[officename]\"\>Configuració de l'$[officename]\</link\>\</variable\>				20200411 15:09:53
-helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	ca-XV	You can customize your $[officename] to suit your needs.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	ca-XV	Podeu personalitzar l'$[officename] perquè s'ajuste a les vostres necessitats.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3155421				0	ca-XV	Use \<link href=\"text/shared/01/06140000.xhp\" name=\"Tools - Customize\"\>\<emph\>Tools - Customize\</emph\>\</link\> to open the \<emph\>Customize\</emph\> dialog to change toolbars, menus and other user interface items.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3145071				0	ca-XV	Podeu canviar els elements de la barra de menú. Podeu suprimir elements, afegir-ne de nous, copiar elements d'un menú a un altre, canviar-los el nom, etc.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3149811				0	ca-XV	Les barres d'eines es poden configurar lliurement.				20200411 15:09:53
@@ -36328,7 +36328,7 @@ helpcontent2	source\text\shared\guide\doc_autosave.xhp	0	help	par_id3159150				0
 helpcontent2	source\text\shared\guide\version_number.xhp	0	help	tit				0	ca-XV	Números de versió i de muntatge				20200411 15:09:53
 helpcontent2	source\text\shared\guide\version_number.xhp	0	help	bm_id3144436				0	ca-XV	\<bookmark_value\>versions; $[officename]\</bookmark_value\>\<bookmark_value\>números de muntatge de l'$[officename]\</bookmark_value\>\<bookmark_value\>copyright per a l'$[officename]\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\version_number.xhp	0	help	hd_id3144436				0	ca-XV	\<variable id=\"version_number\"\>\<link href=\"text/shared/guide/version_number.xhp\" name=\"Versions i números de muntatge\"\>Versions i números de compilació\</link\>\</variable\>				20200411 15:09:53
-helpcontent2	source\text\shared\guide\version_number.xhp	0	help	par_id3149346				0	ca-XV	Choose \<emph\>Help - About $[officename]\</emph\>. This opens a dialog containing information about the program, like the version and build number.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\version_number.xhp	0	help	par_id3149346				0	ca-XV	Trieu \<emph\>Ajuda - Quant a l'$[officename]\</emph\>. Esta orde obri un diàleg que conté informació sobre el programa.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\navigator_setcursor.xhp	0	help	tit				0	ca-XV	Navegació per arribar als objectes ràpidament				20200411 15:09:53
 helpcontent2	source\text\shared\guide\navigator_setcursor.xhp	0	help	bm_id3150774				0	ca-XV	\<bookmark_value\>mapa del document, vegeu Navegador\</bookmark_value\>\<bookmark_value\>cursor;moviment ràpid a un objecte\</bookmark_value\>\<bookmark_value\>objectes;moviment ràpid a\</bookmark_value\>\<bookmark_value\>navegació;en documents\</bookmark_value\>\<bookmark_value\>Navegador;treball amb\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\navigator_setcursor.xhp	0	help	hd_id3150774				0	ca-XV	\<variable id=\"navigator_setcursor\"\>\<link href=\"text/shared/guide/navigator_setcursor.xhp\" name=\"Navegació per arribar als objectes ràpidament\"\>Navegació per arribar als objectes ràpidament\</link\>\</variable\>				20200411 15:09:53
@@ -37282,7 +37282,7 @@ helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3147230			
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3125864				0	ca-XV	Podeu inserir un o més registres al full actual d'un full de càlcul si seleccioneu les files a la visualització de la font de dades i les arrossegueu i deixeu anar al full de càlcul. Les dades s'insereixen en el lloc on voleu deixar anar el botó del ratolí.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3149766				0	ca-XV	Inserció de controls en un formulari de text				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3155132				0	ca-XV	Quan creeu un formulari de text enllaçat amb una base de dades, podeu generar controls amb l'opció d'arrossegar i deixar anar des de la visualització de la font de dades.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	ca-XV	When you drag a database column into the text document, you insert a field. If you hold down Shift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> while dragging, a text field is inserted, grouped with an appropriate label field. The text field already contains all the database information that you need for the form.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	ca-XV	Quan arrossegueu una columna de la base de dades al document de text, inseriu un camp. Si manteniu premudes les tecles Maj+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Orde\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> mentre l'arrossegueu, s'insereix un camp de text, agrupat amb un camp d'etiqueta apropiat. El camp de text ja conté tota la informació de la base de dades que necessiteu per al formulari.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	tit				0	ca-XV	Registre d'una llibreta d'adreces				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	bm_id3152823				0	ca-XV	\<bookmark_value\>fonts de dades; registre de llibretes d'adreces\</bookmark_value\>\<bookmark_value\>llibretes d'adreces; registre\</bookmark_value\>\<bookmark_value\>registre de llibretes d'adreces al sistema\</bookmark_value\>\<bookmark_value\>registre; llibretes d'adreces\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	hd_id3154228				0	ca-XV	\<variable id=\"data_addressbook\"\>\<link href=\"text/shared/guide/data_addressbook.xhp\" name=\"Registre d'una llibreta d'adreces\"\>Registre d'una llibreta d'adreces\</link\>\</variable\>				20200411 15:09:53
@@ -38772,7 +38772,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	c
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	ca-XV	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Especifica si cal mostrar els gràfics i els objectes en pantalla. \</ahelp\>\</variable\> Si estos elements s'amaguen, veureu marcs buits com a espais reservats.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	ca-XV	També podeu controlar la visualització de gràfics mitjançant la icona \<link href=\"text/swriter/02/18120000.xhp\" name=\"Gràfics\"\>\<emph\>Gràfics activats/desactivats\</emph\>\</link\>. Si s'obri un document de text, esta icona es mostra a la barra \<emph\>Eines\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	ca-XV	Si l'opció \<emph\>Gràfics i objectes \</emph\>no està seleccionada, no es carregarà cap gràfic d'Internet. Els gràfics d'una taula i sense una indicació de mida poden provocar problemes de visualització quan s'utilitza un estàndard HTML antic a la pàgina visitada.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	ca-XV	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	ca-XV	Taules				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	ca-XV	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Mostra les taules que conté el document.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	ca-XV	\<ahelp hid=\".uno:TableBoundaries\"\>Per mostrar els límits de la taula, feu clic amb el botó dret a qualsevol taula i seleccioneu \<emph\>Límits de la taula\</emph\>, o bé seleccioneu \<emph\>Taula - Límits de la taula\</emph\> en un document del Writer.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	ca-XV	Dibuixos i controls				20200411 15:09:53
@@ -40363,9 +40363,9 @@ helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id2367931				0	ca-XV	
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id9200109				0	ca-XV	En el quadre\<emph\>Reemplaça per\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id5766472				0	ca-XV	Utilitzeu $ (dòlar) en comptes de \\ (barra inversa) per reemplaçar referències. Utilitzeu $0 per reemplaçar tota la cadena que s'haja trobat.				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3154790				0	ca-XV	[:alpha:]				20200411 15:09:53
-helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3147397				0	ca-XV	Represents an alphabetic character. Use [:alpha:]+ to find one or more of them.				20200411 15:09:53
+helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3147397				0	ca-XV	Representa un caràcter de l'abecedari. Utilitzeu [:alpha:]+ per trobar-ne un.				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3152885				0	ca-XV	[:digit:]				20200411 15:09:53
-helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3150010				0	ca-XV	Represents a decimal digit. Use [:digit:]+ to find one or more of them.				20200411 15:09:53
+helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3150010				0	ca-XV	Representa un dígit decimal. Utilitzeu [:digit:]+ per trobar-ne un.				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3153743				0	ca-XV	[:alnum:]				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3153281				0	ca-XV	Representa un caràcter alfanumèric ([:alpha:] i [:digit:]).				20200411 15:09:53
 helpcontent2	source\text\shared\01\02100001.xhp	0	help	par_id3153726				0	ca-XV	[:space:]				20200411 15:09:53
@@ -41915,7 +41915,7 @@ helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3145367	40			0	ca-X
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3151292				0	ca-XV	el directori de plantilles compartides				20200411 15:09:53
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3144442				0	ca-XV	el directori de plantilles d'usuari \<switchinline select=\"sys\"\>\<caseinline select=\"UNIX\"\>al directori d'inici\</caseinline\>\<defaultinline\>al directori Documents and Settings\</defaultinline\>\</switchinline\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3146905				0	ca-XV	totes les carpetes de plantilles, tal com s'han definit a \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferències\</caseinline\>\<defaultinline\>Eines - Opcions\</defaultinline\>\</switchinline\> - \<link href=\"text/shared/optionen/01010300.xhp\" name=\"%PRODUCTNAME - Camins\"\>%PRODUCTNAME - Camins\</link\>\</emph\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id7375713				0	ca-XV	When you use \<item type=\"menuitem\"\>File - Template - Save\</item\> to save a template, the template will be stored in your user template directory. When you open a document that is based on such a template, the document will be checked for a changed template as described below. The template is associated with the document, it may be called a "sticky template".				20200411 15:09:53
+helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id7375713				0	ca-XV	Si utilitzeu \<item type=\"menuitem\"\>Fitxer - Plantilla - Alça\</item\> per alçar una plantilla, esta plantilla s'emmagatzemarà al directori de plantilles de l'usuari. Quan obriu un document que estiga basat en la plantilla, es verificarà el document per comprovar si s'ha modificat la plantilla tal com es descriu tot seguit. La plantilla està associada al document; podem anomenar-la "plantilla adhesiva".				20200411 15:09:53
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id6930143				0	ca-XV	Si utilitzeu \<item type=\"menuitem\"\>Fitxer - Anomena i alça\</item\> i seleccioneu un filtre de plantilla per alçar una plantilla en un directori que no siga a la llista, no es verificaran els documents que estiguen basats en esta plantilla.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3150105				0	ca-XV	Quan obriu un document que s'ha creat a partir d'una "plantilla adhesiva" (tal com s'ha definit anteriorment), l'\<item type=\"productname\"\>%PRODUCTNAME\</item\> comprova si s'ha modificat la plantilla des de l'última vegada que s'ha obert el document. Si la plantilla s'ha modificat, es mostra un diàleg on podeu seleccionar quins estils s'han d'aplicar al document.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01020000.xhp	0	help	par_id3153096				0	ca-XV	Per aplicar els estils nous de la plantilla al document, feu clic a \<emph\>Sí\</emph\>.				20200411 15:09:53
@@ -42588,7 +42588,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	ca-XV	\
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	ca-XV	\<ahelp hid=\".\"\>Obri un submenú que permet mostrar barres d'eines i amagar-les.\</ahelp\> Les barres d'eines contenen icones i opcions que permeten accedir ràpidament a les ordes de l'$[officename].				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	ca-XV	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Personalitza\"\>Personalitza\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	ca-XV	Obri un diàleg on podeu afegir, editar i eliminar icones.				20200411 15:09:53
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	ca-XV	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	ca-XV	Reinicialitza				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	ca-XV	\<ahelp hid=\".\"\>Trieu \<emph\>Visualitza - Barres d'eines- Reinicialitza\</emph\> per reinicialitzar el comportament contextual per defecte de les barres d'eines. Esta operació permet mostrar automàticament les barres d'eines en funció del context.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	tit				0	ca-XV	Amunt				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	hd_id3154765				0	ca-XV	\<link href=\"text/shared/01/05100500.xhp\" name=\"Amunt\"\>Amunt\</link\>				20200411 15:09:53
@@ -43842,7 +43842,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	ca-XV	 
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	ca-XV	Mostra el temps que el fitxer ha estat obert per editar-lo des de la seua creació. El temps d'edició s'actualitza quan alceu el fitxer.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	ca-XV	Aplica les dades de l'usuari				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	ca-XV	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Alça el nom complet de l'usuari amb el fitxer. Per editar el nom, trieu \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferències\</caseinline\>\<defaultinline\>Eines - Opcions\</defaultinline\>\</switchinline\> - $[officename] - Dades de l'usuari\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	ca-XV	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	ca-XV	Suprimeix				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	ca-XV	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Reinicialitza el temps d'edició a zero, assigna la data i l'hora actuals com a data i hora de creació, i estableix el número de versió a 1. També se suprimeixen les dates de modificació i d'impressió.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	ca-XV	Plantilla:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	ca-XV	Mostra la plantilla que s'ha utilitzat per crear el fitxer.				20200411 15:09:53
@@ -44634,7 +44634,7 @@ helpcontent2	source\text\shared\01\05010000.xhp	0	help	bm_id3157959				0	ca-XV	\
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	hd_id3153391				0	ca-XV	\<link href=\"text/shared/01/05010000.xhp\" name=\"Formatació per defecte\"\>Formatació per defecte\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3145829				0	ca-XV	\<ahelp hid=\".uno:StandardTextAttributes\"\>Elimina la formatació directa i la formatació per estils de caràcter de la selecció.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3147261				0	ca-XV	\<switchinline select=\"appl\"\>\<caseinline select=\"CHART\"\>\</caseinline\>\<defaultinline\>La formatació directa és una formatació que apliqueu sense utilitzar estils, com quan definiu l'estil de negreta en fer clic a la icona \<emph\>Negreta\</emph\>.\</defaultinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	ca-XV	To stop applying a direct format, such as underlining, while you type new text at the end of a line, press the right arrow key.				20200411 15:09:53
+helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	ca-XV	Per revertir l'aplicació d'una formatació directa (p. ex., un subratllat) mentre teclegeu text nou al final d'una línia, premeu la fletxa dreta. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3146797	4			0	ca-XV	Podeu reinicialitzar tots els enllaços del text seleccionat a text normal amb l'opció \<emph\>Format - Formatació per defecte\</emph\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	tit				0	ca-XV	Estil				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	bm_id3147366				0	ca-XV	\<bookmark_value\>text; estils de tipus de lletra\</bookmark_value\>\<bookmark_value\>tipus de lletra; estils\</bookmark_value\>				20200411 15:09:53
@@ -48026,7 +48026,7 @@ helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147470				0	ca-XV	\
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3145129				0	ca-XV	Divisió				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151319				0	ca-XV	\<image id=\"Graphic5\" src=\"starmath/res/un21213.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_\"\>Icona\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147527				0	ca-XV	Booleà NOT				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	ca-XV	No symbol.				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	ca-XV	Sense símbol.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3150729				0	ca-XV	Barra inclinada / encerclada				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id1206701				0	ca-XV	Sense símbol.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151227				0	ca-XV	Símbol de multiplicació petit encerclat				20200411 15:09:53
@@ -51283,9 +51283,9 @@ helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3150650				0	c
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3149354				0	ca-XV	Per avançar a la diapositiva següent o a l'efecte d'animació següent				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3148728				0	ca-XV	\<item type=\"keycode\"\>Barra espaiadora\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153035				0	ca-XV	Per avançar a la diapositiva següent sense reproduir els efectes d'animació de l'objecte				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	ca-XV	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	ca-XV	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Opció\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+Av Pàg\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3154558				0	ca-XV	Per tornar a la diapositiva anterior				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	ca-XV	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	ca-XV	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Opció\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+Re Pàg\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153003				0	ca-XV	Per anar a una diapositiva concreta				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3154501				0	ca-XV	Escriviu el número de pàgina de la diapositiva i premeu \<item type=\"keycode\"\>Retorn\</item\>.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3150337				0	ca-XV	Classificador de diapositives				20200411 15:09:53
@@ -54304,7 +54304,7 @@ helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	tit				0	ca-XV	Mov
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	bm_id3155686				0	ca-XV	\<bookmark_value\>arrossegar i deixar anar; moure cel·les\</bookmark_value\>\<bookmark_value\>cel·les; moure mitjançant la funció d'arrossegar i deixar anar\</bookmark_value\>\<bookmark_value\>columnes;moure mitjançant la funció d'arrossegar i deixar anar\</bookmark_value\>\<bookmark_value\>moure;cel·les arrossegant-les i deixant-les anar\</bookmark_value\>\<bookmark_value\>inserció;cel·les, amb la funció d'arrossegar i deixar anar\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	hd_id986358				0	ca-XV	\<variable id=\"move_dragdrop\"\>\<link href=\"text/scalc/guide/move_dragdrop.xhp\"\>Moviment de cel·les mitjançant la funció d'arrossegar i deixar anar\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id2760093				0	ca-XV	Quan arrossegueu i deixeu anar una selecció de cel·les en un full del Calc, normalment estes cel·les sobreescriuen les cel·les que ja existeixen a l'àrea on les deixeu anar. Este és el \<emph\>mode de sobreescriptura\</emph\> normal.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	ca-XV	When you hold down the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> key while releasing the mouse button, you enter the \<emph\>insert mode\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	ca-XV	Si manteniu premuda la tecla \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Opció\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> mentre deixeu anar el botó del ratolí, entrareu al \<emph\>mode d'inserció\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id79653				0	ca-XV	En el mode d'inserció, les cel·les on deixeu anar continguts es desplaçaran cap a la dreta o cap avall, mentre que les cel·les que es deixen anar s'insereixen a les posicions que ara estan lliures sense sobreescriure les cel·les anteriors.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id8676717				0	ca-XV	El quadre que apareix al voltant de les cel·les que s'han mogut té un aspecte diferent en el mode d'inserció.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id3968932				0	ca-XV	En el mode de sobreescriptura veureu les quatre vores al voltant de l'àrea seleccionada. En el mode d'inserció només veureu la vora esquerra quan les cel·les de destinació es desplacin cap a la dreta. Només veureu la vora superior quan les cel·les de destinació es desplacin cap avall.				20200411 15:09:53
@@ -54715,7 +54715,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	ca-XV	\
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	ca-XV	Sintaxi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	ca-XV	ESANYTRASPAS("Data")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	ca-XV	\<emph\>Data\</emph\> indica si una data indicada cau en any de traspàs. El paràmetre Data ha de ser una data vàlida d'acord amb la configuració regional de l'%PRODUCTNAME.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	ca-XV	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	ca-XV	Exemple				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	ca-XV	=ESANYTRASPAS(A1) retorna 1, si A1 conté 29-02-1968, la data vàlida del 29 de febrer de 1968 en la vostra configuració regional.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	ca-XV	També podeu utilitzar =ESANYTRASPAS("29-02-1968") o =ESANYTRASPAS("29-2-68").				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	ca-XV	No utilitzeu mai =ESANYTRASPAS(29/2/68) perquè això avaluaria en primer lloc 2 dividit entre 29 dividit entre 68 i, tot seguit, calcularia la funció ESANYTRASPAS a partir d'este nombre petit com a nombre de data en sèrie.				20200411 15:09:53
@@ -59756,7 +59756,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	ca-XV	C
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	ca-XV	 Retorna la cotangent (trigonomètrica) de \<emph\>Nombre\</emph\>, l'angle en radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	ca-XV	Per calcular la cotangent d'un angle en graus, utilitzeu la funció RADIANS.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	ca-XV	La cotangent d'un angle és equivalent a 1 dividit entre la tangent d'este angle.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	ca-XV	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	ca-XV	Exemples:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	ca-XV	\<item type=\"input\"\>=COT(PI()/4)\</item\> retorna 1, la cotangent de PI/4 radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	ca-XV	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> retorna 1, la cotangent de 45 graus.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	ca-XV	\<bookmark_value\>funció COTH\</bookmark_value\>				20200411 15:09:53
@@ -60661,7 +60661,7 @@ helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3153321				0	ca-XV	V
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3150630				0	ca-XV	\<emph\>Taxa\</emph\> és la taxa de descompte d'un període.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3150427				0	ca-XV	\<emph\>Valor1;...\</emph\> representen fins a 30 valors, que representen dipòsits o reintegraments.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	hd_id3153538				0	ca-XV	Exemple				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3154800				0	ca-XV	What is the net present value of periodic payments of 10, 20 and 30 currency units with a discount rate of 8.75%. At time zero the costs were paid as -40 currency units.				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3154800				0	ca-XV	Quin és el valor actual net dels pagaments periòdics de 10, 20 i 30 unitats monetàries amb una taxa de descompte del 8,75%? En el moment zero els costos es van pagar com a -40 unitats monetàries.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	par_id3143270				0	ca-XV	\<item type=\"input\"\>=VNA(8,75%;10;20;30)\</item\> = 49,43 unitats monetàries. El valor actual net és el valor retornat menys els costos inicials de 40 unitats monetàries, per tant 9,43 unitats monetàries.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	bm_id3149484				0	ca-XV	\<bookmark_value\>càlcul;tipus d'interés nominal\</bookmark_value\>\<bookmark_value\>tipus d'interés nominal\</bookmark_value\>\<bookmark_value\>funció NOMINAL\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060119.xhp	0	help	hd_id3149484				0	ca-XV	NOMINAL				20200411 15:09:53
@@ -61275,8 +61275,8 @@ helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106AB				0	ca-XV	Ll
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106B0				0	ca-XV	Només permet els valors o les cadenes que s'indiquen en una llista. Les cadenes i els valors es poden barrejar. Els nombres s'avaluen segons el seu valor, per això, si introduïu el nombre 1 a la llista, l'entrada 100% també serà vàlida.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3154756				0	ca-XV	Longitud del text				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3147339				0	ca-XV	Entrades la longitud de les quals correspon a la condició.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	ca-XV	Allow empty cells				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3153967				0	ca-XV	\<ahelp hid=\"SC:TRISTATEBOX:TP_VALIDATION_VALUES:TSB_ALLOW_BLANKS\"\>In conjunction with \<emph\>Tools - Detective - Mark invalid Data\</emph\>, this defines that empty cells are shown as invalid data (disabled) or not (enabled).\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	ca-XV	Permet cel·les en blanc				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3153967				0	ca-XV	\<ahelp hid=\"SC:TRISTATEBOX:TP_VALIDATION_VALUES:TSB_ALLOW_BLANKS\"\>Juntament amb \<emph\>Eines - Detectiu - Marca les dades no vàlides\</emph\>, esta opció defineix que les cel·les en blanc es mostren com a dades no vàlides (desactivades) o no (activades).\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN10709				0	ca-XV	Mostra la llista de selecció				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN1070D				0	ca-XV	\<ahelp hid=\"sc:CheckBox:TP_VALIDATION_VALUES:CB_SHOWLIST\"\>Mostra una llista de totes les cadenes o els valors vàlids que es poden seleccionar. La llista també es pot obrir seleccionant la cel·la i prement Ctrl+D (Orde+D a Mac).\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN10724				0	ca-XV	Ordena les entrades en orde ascendent				20200411 15:09:53
@@ -64608,7 +64608,7 @@ helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155879
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155895				0	ca-XV	La configuració del text condicional en este exemple és un procés que consta de dues parts. En primer lloc heu de crear una variable, i a continuació heu de crear la condició.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	hd_id3153175				0	ca-XV	Per definir una variable condicional				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3153185	62			0	ca-XV	La primera part de l'exemple consisteix a definir una variable per a l'expressió de la condició.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	ca-XV	Choose \<item type=\"menuitem\"\>Insert - Fields - Other\</item\>, and then click the \<item type=\"menuitem\"\>Variables\</item\> tab.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	ca-XV	Trieu \<item type=\"menuitem\"\>Insereix - Camps - Altres\</item\> i feu clic a la pestanya \<item type=\"menuitem\"\>Variables\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147759				0	ca-XV	Click "Set variable" in the \<item type=\"menuitem\"\>Type\</item\> list.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147784				0	ca-XV	Introduïu un nom per a la variable en el quadre \<item type=\"menuitem\"\>Nom\</item\>, per exemple, \<item type=\"literal\"\>Recordatori\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147810				0	ca-XV	Click "Text" in the \<item type=\"menuitem\"\>Format\</item\> list.				20200411 15:09:53
@@ -67517,7 +67517,7 @@ helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3154502				0	ca-XV	
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3150020				0	ca-XV	Mida mínima				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	par_id3145241				0	ca-XV	\<ahelp hid=\"OFFMGR:METRICFIELD:RID_OFADLG_PRCNT_SET:ED_RIGHT_MARGIN\"\>Introduïu la llargada mínima per combinar paràgrafs d'una sola línia com a percentatge de l'amplada de la pàgina.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	ca-XV	Nota al peu/Nota final				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	ca-XV	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	ca-XV	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edita la nota al peu\"\>Nota al peu/Nota final\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	ca-XV	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Edita l'àncora de la nota al peu o de la nota final seleccionada. Feu clic davant o darrere de la nota al peu o de la nota final i, a continuació, trieu esta orde.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	ca-XV	Per editar el text d'una nota al peu o d'una nota final, feu clic a l'àrea de nota al peu a la part inferior de la pàgina o al final del document.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	ca-XV	Per saltar ràpidament al text de la nota final o al peu, feu clic a l'àncora de la nota al document. També podeu col·locar el cursor davant o darrere del marcador i, a continuació, prémer Ctrl+Maj+Av Pàg. Per tornar a l'àncora de la nota, premeu Re Pàg.				20200411 15:09:53
@@ -67793,7 +67793,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	ca-
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	ca-XV	\<ahelp hid=\".\"\>Seleccioneu el format del bloc d'adreça que voleu utilitzar.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	ca-XV	Suprimeix les línies que només contenen camps buits				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	ca-XV	\<ahelp hid=\".\"\>Activeu esta opció per evitar que l'adreça continga línies buides.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	ca-XV	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	ca-XV	Més				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	ca-XV	\<ahelp hid=\".\"\>Obri el diàleg \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Selecciona un bloc d'adreça\</link\>.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	ca-XV	Fes coincidir els camps				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	ca-XV	\<ahelp hid=\".\"\>Obri el diàleg \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Fes coincidir els camps\</link\>.\</ahelp\>				20200411 15:09:53
@@ -70311,7 +70311,7 @@ cui	source\options\optfltr.src	0	fixedline	RID_OFAPAGE_MSFILTEROPT	GB_PPOINT			2
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_CODE			236	ca-XV	Carrega el codi Ba~sic				20200411 15:09:53
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_STG			236	ca-XV	D~esa el codi Basic original				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER1			248	ca-XV	[C]				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	ca-XV	[S]				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	ca-XV	[D]				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER1_EXPLANATION			248	ca-XV	[C]: Carrega i converteix l'objecte				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER2_EXPLANATION			248	ca-XV	[D]: Converteix i guarda l'objecte				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_MATH			248	ca-XV	Del MathType a l'%PRODUCTNAME Math o a la inversa				20200411 15:09:53
@@ -70533,7 +70533,7 @@ cui	source\tabpages\backgrnd.src	0	radiobutton	RID_SVXPAGE_BACKGROUND	BTN_TILE		
 cui	source\tabpages\backgrnd.src	0	fixedline	RID_SVXPAGE_BACKGROUND	FL_GRAPH_TRANS			153	ca-XV	Transparència				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	checkbox	RID_SVXPAGE_BACKGROUND	BTN_PREVIEW			141	ca-XV	Pre~visualització				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	string	RID_SVXPAGE_BACKGROUND	STR_BROWSE			141	ca-XV	Cerca gràfics				20200411 15:09:53
-cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	ca-XV	Background				20200411 15:09:53
+cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	ca-XV	Fons				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_LEFTINDENT			120	ca-XV	Des de l'esquerra				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_RIGHTINDENT			120	ca-XV	Des de la dreta				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_FLINEINDENT			120	ca-XV	Pri~mera línia				20200411 15:09:53
@@ -71922,7 +71922,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	ca
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	ca-XV	Creeu un formulari especificant la font de registres, els controls i les propietats dels controls.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	ca-XV	Creeu un informe especificant la font de registres, els controls i les propietats dels controls.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	ca-XV	Creeu un formulari seguint els passos de l'auxiliar.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ca-XV	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ca-XV	Creeu una consulta especificant els filtres, les taules d'entrada, els noms dels camps i les propietats d'ordenació o agrupació.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	ca-XV	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	ca-XV	Creeu una consulta seguint els passos de l'auxiliar.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	ca-XV	Creeu una taula especificant els noms dels camps i les propietats, així com els tipus de dades.				20200411 15:09:53
@@ -72243,10 +72243,10 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	pushbutton	TAB_PAGE_USERADMIN	PB_DELETEUS
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	TAB_PAGE_USERADMIN	FL_TABLE_GRANTS			0	ca-XV	Drets d'accés per a l'usuari seleccionat				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	querybox	QUERY_USERADMIN_DELETE_USER				0	ca-XV	Segur que voleu suprimir l'usuari seleccionat?				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	ca-XV	La base de dades no permet que l'usuari l'administri.				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ca-XV	User "$name$: $"				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ca-XV	Usuari "$name$:  $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	ca-XV	Contrasenya ~antiga				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	ca-XV	~Contrasenya				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ca-XV	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ca-XV	~Verificació de la contrasenya				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	ca-XV	Canvia la contrasenya				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	ca-XV	Les contrasenyes són diferents, torneu-les a escriure.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	ca-XV	Trieu una font de dades:				20200411 15:09:53

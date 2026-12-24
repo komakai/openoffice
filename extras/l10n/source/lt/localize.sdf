@@ -5101,7 +5101,7 @@ xmlsecurity	source\dialogs\digitalsignaturesdialog.src	0	okbutton	RID_XMLSECDLG_
 xmlsecurity	source\dialogs\digitalsignaturesdialog.src	0	modaldialog	RID_XMLSECDLG_DIGSIG		HID_XMLSEC_DLG_DIGSIG		249	lt	Skaitmeniniai parašai				20200411 15:09:53
 xmlsecurity	source\dialogs\digitalsignaturesdialog.src	0	errorbox	RID_XMLSECDLG_OLD_ODF_FORMAT				249	lt	Dokumente yra ODF 1.1 formato parašų. Dokumentų pasirašymui programoje „%PRODUCTNAME %PRODUCTVERSION“ reikalinga ODF formato 1.2 laida. Dėl šios priežasties šiame dokumente parašų negalima nei pridėti, nei šalinti.\n\nSaugokite dokumentą ODF 1.2 formatu ir darkart pridėkite visus norimus parašus.				20200411 15:09:53
 xmlsecurity	source\dialogs\digitalsignaturesdialog.src	0	querybox	MSG_XMLSECDLG_QUERY_REMOVEDOCSIGNBEFORESIGN				249	lt	Pridėjus arba pašalinus makrokomandos parašą, bus pašalinti visi dokumento parašai.\nAr tikrai tęsti?				20200411 15:09:53
-mysqlc	source\registry\data\org\openoffice\Office\DataAccess\Drivers.xcu	0	value	.Drivers.Installed.sdbc:mysqlc:*	DriverTypeDisplayName			0	lt	MySQL (Connector/OOo)				20200411 15:09:53
+mysqlc	source\registry\data\org\openoffice\Office\DataAccess\Drivers.xcu	0	value	.Drivers.Installed.sdbc:mysqlc:*	DriverTypeDisplayName			0	lt	„MySQL“ (OOo šliuzas)				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	menuitem	RID_INSERT_FIELD_CTRL	FN_INSERT_FLD_DATE	CMD_FN_INSERT_FLD_DATE		0	lt	Data				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	menuitem	RID_INSERT_FIELD_CTRL	FN_INSERT_FLD_TIME	CMD_FN_INSERT_FLD_TIME		0	lt	Laikas				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	menuitem	RID_INSERT_FIELD_CTRL	FN_INSERT_FLD_PGNUMBER	CMD_FN_INSERT_FLD_PGNUMBER		0	lt	Puslapių numeriai				20200411 15:09:53
@@ -7466,7 +7466,7 @@ sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_LEFT				0	lt	Kairysis pusla
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_RIGHT				0	lt	Dešinysis puslapis				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_JAKET				0	lt	Vokas				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_REGISTER				0	lt	Rodyklė				20200411 15:09:53
-sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_HTML				0	lt	HTML				20200411 15:09:53
+sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_HTML				0	lt	HTML dokumentas				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_FOOTNOTE				0	lt	Puslapinė išnaša				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLPAGE_ENDNOTE				0	lt	Galinė išnaša				20200411 15:09:53
 sw	source\ui\utlui\poolfmt.src	0	string	STR_POOLNUMRULE_NUM1				0	lt	Numeravimas 1				20200411 15:09:53
@@ -7580,7 +7580,7 @@ sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_TITLE				0	lt	Antraštė		
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_TYPE				0	lt	Ataskaitos atmaina				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_VOLUME				0	lt	Tomas				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_YEAR				0	lt	Metai				20200411 15:09:53
-sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_URL				0	lt	URL				20200411 15:09:53
+sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_URL				0	lt	URL adresas				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM1				0	lt	Naudotojo apibrėžta 1				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM2				0	lt	Naudotojo apibrėžta 2				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM3				0	lt	Naudotojo apibrėžta 3				20200411 15:09:53
@@ -13711,10 +13711,10 @@ officecfg	registry\data\org\openoffice\Office\Common.xcu	0	value	..Common.Menus.
 officecfg	registry\data\org\openoffice\Office\Common.xcu	0	value	..Common.Menus.Wizard.m12	Title			0	lt	Eurovaliutų keitiklis…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\Common.xcu	0	value	..Common.Menus.Wizard.m14	Title			0	lt	Adresų duomenų šaltinis…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.copy-exporter	Name			0	lt	Pradinis bylų formatas				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-writer-exporter	Name			0	lt	HTML				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-calc-exporter	Name			0	lt	HTML				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-impress-exporter	Name			0	lt	HTML				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-draw-exporter	Name			0	lt	HTML				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-writer-exporter	Name			0	lt	HTML dokumentas				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-calc-exporter	Name			0	lt	HTML dokumentas				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-impress-exporter	Name			0	lt	HTML dokumentas				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.html-draw-exporter	Name			0	lt	HTML dokumentas				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.pdf-writer-exporter	Name			0	lt	PDF – atitaikyta spausdinti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.pdf-calc-exporter	Name			0	lt	PDF – atitaikyta spausdinti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\WebWizard.xcu	0	value	..WebWizard.WebWizard.Exporters.pdf-impress-exporter	Name			0	lt	PDF – atitaikyta spausdinti				20200411 15:09:53
@@ -16480,7 +16480,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.2	Name			0	lt	Rodyti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.3	Name			0	lt	Dokumentai				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.4	Name			0	lt	Taisyti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.5	Name			0	lt	BASIC				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.5	Name			0	lt	„BASIC“				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.6	Name			0	lt	Nuostatos				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.7	Name			0	lt	Matematikos rašyklė				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.8	Name			0	lt	Žvalgyti				20200411 15:09:53
@@ -17326,7 +17326,7 @@ wizards	source\template\template.src	0	string	CorrespondenceFields+14				0	lt	Na
 wizards	source\template\template.src	0	string	CorrespondenceFields+15				0	lt	Darbo telefonas				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+16				0	lt	Faksas				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+17				0	lt	E. paštas				20200411 15:09:53
-wizards	source\template\template.src	0	string	CorrespondenceFields+18				0	lt	URL				20200411 15:09:53
+wizards	source\template\template.src	0	string	CorrespondenceFields+18				0	lt	URL adresas				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+19				0	lt	Prierašai				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+20				0	lt	1 pakaitinis laukelis				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+21				0	lt	2 pakaitinis laukelis				20200411 15:09:53
@@ -18336,7 +18336,7 @@ basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIB				0	lt	Ar nori
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIBREF				0	lt	Ar norite ištrinti nuorodą į XX biblioteką?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELMODULE				0	lt	Ar norite ištrinti XX modulį?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_OBJNOTFOUND				0	lt	Objektas arba metodas nerastas				20200411 15:09:53
-basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	lt	BASIC				20200411 15:09:53
+basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	lt	„BASIC“				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_LINE				0	lt	Eil.				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_COLUMN				0	lt	Stlp.				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_DOC				0	lt	Dokumentas				20200411 15:09:53
@@ -20987,7 +20987,7 @@ sfx2	source\appl\app.src	0	string	GID_APPLICATION				0	lt	Programa				20200411 1
 sfx2	source\appl\app.src	0	string	GID_VIEW				0	lt	Rodyti				20200411 15:09:53
 sfx2	source\appl\app.src	0	string	GID_DOCUMENT				0	lt	Dokumentai				20200411 15:09:53
 sfx2	source\appl\app.src	0	string	GID_EDIT				0	lt	Taisyti				20200411 15:09:53
-sfx2	source\appl\app.src	0	string	GID_MACRO				0	lt	BASIC				20200411 15:09:53
+sfx2	source\appl\app.src	0	string	GID_MACRO				0	lt	„BASIC“				20200411 15:09:53
 sfx2	source\appl\app.src	0	string	GID_OPTIONS				0	lt	Nuostatos				20200411 15:09:53
 sfx2	source\appl\app.src	0	string	GID_MATH				0	lt	Matematikos rašyklė				20200411 15:09:53
 sfx2	source\appl\app.src	0	string	GID_NAVIGATOR				0	lt	Žvalgyti				20200411 15:09:53
@@ -21537,7 +21537,7 @@ svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_HOMETEL				50	lt	N
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_WORKTEL				50	lt	Darbo tel.				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_FAX				50	lt	Faksas				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_EMAIL				50	lt	E. paštas				20200411 15:09:53
-svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_URL				50	lt	URL				20200411 15:09:53
+svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_URL				50	lt	URL:				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_NOTE				50	lt	Prierašas				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_USER1				50	lt	Naudotojas 1				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_USER2				50	lt	Naudotojas 2				20200411 15:09:53
@@ -21639,7 +21639,7 @@ svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_STARMATH				0	lt	„St
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_STARMATH_40				0	lt	„StarMath 4.0“ objektas				20200411 15:09:53
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_STARMATH_50				0	lt	„StarMath 5.0“ objektas				20200411 15:09:53
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_STAROBJECT_PAINTDOC				0	lt	„StarObject Paint“ objektas				20200411 15:09:53
-svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_HTML				0	lt	HTML (HyperText Markup Language)				20200411 15:09:53
+svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_HTML				0	lt	Hipertekstas (HTML)				20200411 15:09:53
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_HTML_SIMPLE				0	lt	HTML formatas				20200411 15:09:53
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_BIFF_5				0	lt	Biff5 („Microsoft Excel 5.0/95“)				20200411 15:09:53
 svtools	source\dialogs\formats.src	0	string	STR_FORMAT_ID_BIFF_8				0	lt	Biff8 („Microsoft Excel 97/2000/XP“)				20200411 15:09:53
@@ -43846,7 +43846,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	lt	 Edi
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	lt	Displays the amount of time that the file has been open for editing since the file was created. The editing time is updated when you save the file.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	lt	Apply User Data				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	lt	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Saves the user's full name with the file. You can edit the name by choosing \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - $[officename] - User Data\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	lt	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	lt	Delete				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	lt	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Resets the editing time to zero, the creation date to the current date and time, and the version number to 1. The modification and printing dates are also deleted.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	lt	Template:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	lt	Displays the template that was used to create the file.				20200411 15:09:53

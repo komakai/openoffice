@@ -3331,7 +3331,7 @@ svx	source\dialog\rubydialog.src	0	fixedtext	RID_SVXDLG_RUBY	FT_PREVIEW			195	om
 svx	source\dialog\rubydialog.src	0	okbutton	RID_SVXDLG_RUBY	PB_APPLY			50	om	Fayyadami				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	pushbutton	RID_SVXDLG_RUBY	PB_CLOSE			50	om	Cufi				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	modelessdialog	RID_SVXDLG_RUBY		HID_RUBY_DIALOG		227	om	Qajeelcha Fonitikii Warra Eeshiyaa				20200411 15:09:53
-svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	om	[All]				20200411 15:09:53
+svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	om	[Mara]				20200411 15:09:53
 svx	source\src\app.src	0	errorbox	RID_ERRBOX_MODULENOTINSTALLED				0	om	Gochaa kana raawwachuu hin dandeenye. Mojuuliin sagantaa %PRODUCTNAME gocha kanaaf barbaachisu ammaaf hin ijaaramne.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_ERROR			0	om	Doggogora				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_WARNING			0	om	Hubachiisa				20200411 15:09:53
@@ -7626,7 +7626,7 @@ sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_REGION				0	om	Kutaalee		
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_URLFIELD				0	om	Geessituuwwan				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_REFERENCE				0	om	Wabiilee				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_INDEX				0	om	Kasaawwan				20200411 15:09:53
-sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_DRAWOBJECT				0	om	Drawing objects				20200411 15:09:53
+sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_DRAWOBJECT				0	om	Wantoota Fakkasaa				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_POSTIT				0	om	Yaadota				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_OUTLINE				0	om	Mataduree				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_TABLE				0	om	Gabatee 				20200411 15:09:53
@@ -17784,7 +17784,7 @@ framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_SELECTION			
 framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_PARAGRAPH				0	om	Keewwataaf Afaan Qindeessi				20200411 15:09:53
 framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_ALL_TEXT				0	om	Barruu Maraaf Afaan Qindeessi				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOME			0	om	Baga nagaan				20200411 15:09:53
-framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOMEPRODUCT			0	om	%PRODUCTNAME				20200411 15:09:53
+framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOMEPRODUCT			0	om	%PRODUCTNAMEtti dhufte				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_CREATE			0	om	Galmee haaraa uumi				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_TEMPLATE			0	om	Qajojiilee...				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_FILE			0	om	~Bani...				20200411 15:09:53
@@ -21147,7 +21147,7 @@ svtools	source\misc\imagemgr.src	0	string	STR_DESCRIPTION_EXTENSION				0	om	Dhee
 svtools	source\misc\undo.src	0	string	STR_UNDO				0	om	Gaabbi: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REDO				0	om	Irradeebi'i: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REPEAT				0	om	~Irradeebi'i: 				20200411 15:09:53
-svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	om	[None]				20200411 15:09:53
+svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	om	[Homaa]				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_DONTKNOW			0	om	Kan hinbeekkamne				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_SYSTEM			0	om	Durtii				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_AFRIKAANS			0	om	Afaan Afrikaa (Afrikaa Lixaa)				20200411 15:09:53
@@ -23893,7 +23893,7 @@ helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3154142				0	om
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3156023				0	om	Yoo ulaagaalee omtiyyuu hin dabarfamne, waraantoo duwwaatu uumama(akka  Dim A() kan tartiiba dheerina 0 Uno keessaatiin walfakkaata). Yoo ulaagaaleen adda baafaman, ulaagaalee maraaf garri ni uumama.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3154760				0	om	Ulaagaalee:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3159414				0	om	\<emph\>Tarree qajeelfamaa:\</emph\> Tarree baay'ina qajeelfamootaa kamiyyuu kanneen qoodduudhaan addan bahani dha.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3150358				0	om	Example:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3150358				0	om	Fakkeenya:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3154939				0	om	DimArray( 2, 2, 4 ) walfakkaataa DIM a( 2, 2, 4 )				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	tit				0	om	Hima Rem [Runtime]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	bm_id3154347				0	om	\<bookmark_value\>Hima Rem \</bookmark_value\>\<bookmark_value\>yaadota;hima Rem\</bookmark_value\>				20200411 15:09:53
@@ -23976,7 +23976,7 @@ helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	tit				0	om	Hima Sub 
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	bm_id3147226				0	om	\<bookmark_value\>Hima Sub \</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3147226				0	om	\<link href=\"text/sbasic/shared/03090409.xhp\" name=\"Sub Statement [Runtime]\"\>Hima Sub [Runtime]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3153311				0	om	sagantaa xiqqaa qindeessi.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3149416				0	om	Syntax				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3149416				0	om	Caasimaa				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_idN105E7				0	om	Sub Name[(VarName1 [As Type][, VarName2 [As Type][,...]])]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3147530				0	om	statement block				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3146795				0	om	End Sub				20200411 15:09:53
@@ -24000,7 +24000,7 @@ helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	hd_id3145172				0	om	
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3151042				0	om	\<emph\>Text:\</emph\> Himamsa diraa kammiiyyuu kan faayilii ifa ta'e of keessa qabu. kanas fayyadamuu ni dandeessa \<link href=\"text/sbasic/shared/00000002.xhp\" name=\"URL notation\"\>Sirnasxa URL\</link\>.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3161831				0	om	Faankishiniin kun amala faayilii ibsamee  murteessu fi haala laklamee erga deebise booda amaloota faayilii armaan gadii addaan baasuuf gargaara.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	hd_id3145364				0	om	Gatii				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3147349				0	om	0 : Normal files.				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3147349				0	om	0 : Faayilii Baratamoo.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3147434				0	om	1: Faayilii dubbisuu qofaa. 				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3159154				0	om	8 : Maqaa qabee deebisi.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3145271				0	om	16 :Maqaa galeeloo gofa deebisi.				20200411 15:09:53
@@ -24092,7 +24092,7 @@ helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3149346				0	om
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3155419				0	om	Caasimaa:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3156152				0	om	Fix (Expression)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3154923				0	om	Gatii deebii:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3148947				0	om	Double				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3148947				0	om	dachaa				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3154760				0	om	Ulaagaalee:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3149457				0	om	\<emph\>Himanoo:\</emph\> Himanoo lakkoofsa gatii itergaa deebisuu barbaadde.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3150447				0	om	Fakkeenya:				20200411 15:09:53
@@ -24249,8 +24249,8 @@ helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1055E				0	om	
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10562				0	om	CVErr(Expression)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10565				0	om	Gatii Debisi:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10569				0	om	Addaba'aa.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1056C				0	om	Parameter:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10570				0	om	Expression: Any string or numeric expression that you want to convert.				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1056C				0	om	Ulaagaa:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10570				0	om	Himannoo:Himannoo diraa ykn lakkoofsaa kamuu geeddaruu barbaaddu.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	tit				0	om	Faankishinii DateSerial  [Runtime]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	bm_id3157896				0	om	\<bookmark_value\>Faankishinii DateSerial \</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	hd_id3157896				0	om	\<link href=\"text/sbasic/shared/03030101.xhp\" name=\"DateSerial Function [Runtime]\"\> Faankishinii DateSerial  [Runtime]\</link\>				20200411 15:09:53
@@ -24314,7 +24314,7 @@ helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3149457				0	om
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3153360				0	om	garee himaa				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3148797				0	om	[Exit Function]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3145419				0	om	garee himaa				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3150449				0	om	End Function				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3150449				0	om	Faankishiinii Xumuraa				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3156281				0	om	Ulaagaalee				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3153193				0	om	\<emph\>Maqaa:\</emph\> Maqaa sagantaa xiqqaa gatii faankishiniidhan deebi'u qabatuuf.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3147229				0	om	\<emph\>VarName:\</emph\> Ulaagaalee sagantaa xiqqaatti darbe.				20200411 15:09:53
@@ -25006,8 +25006,8 @@ helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3149959				0	om
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3153417				0	om	aFile = "c:\\data.txt"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3150752				0	om	iNumber = Freefile				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3153707				0	om	Open aFile For Output As #iNumber				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3150321				0	om	Print #iNumber, "This is a line of text"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3154756				0	om	Print #iNumber, "This is another line of text"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3150321				0	om	Print #iNumber, "Kun barruu sararaati"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3154756				0	om	Print #iNumber, "Kun sarara barruu kan biraati"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3148408				0	om	Close #iNumber				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3155937				0	om	iNumber = Freefile				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020202.xhp	0	help	par_id3154702				0	om	Open aFile For Input As iNumber				20200411 15:09:53
@@ -25396,8 +25396,8 @@ helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	hd_id3147531				0	om	
 helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3147265				0	om	\<emph\>Barruu:\</emph\>Himata diraa kamiyyuu yookiin akaakuu jijjiiramaa kan biraa ti. 				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	hd_id3153360				0	om	Fakkeenya:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3150792				0	om	Sub ExampleBeep				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3151211				0	om	Dim sText as String				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3154125				0	om	sText = "Las Vegas"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3151211				0	om	Dim sTemp As String				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3154125				0	om	StrComp Function [Runtime]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3156214				0	om	MsgBox Len(sText) REM Returns 9				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120402.xhp	0	help	par_id3125864				0	om	End Sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	tit				0	om	Faankishinii [Runtime] Magariisa				20200411 15:09:53
@@ -26224,9 +26224,9 @@ helpcontent2	source\text\sbasic\shared\03030000.xhp	0	help	hd_id3150502				0	om	
 helpcontent2	source\text\sbasic\shared\03030000.xhp	0	help	par_id3153255				0	om	Himootaa fi faankishinoota asitti ibsaman  guyyaa  fi yeroo herreeguuf fayyadami. 				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030000.xhp	0	help	par_id3152363				0	om	\<item type=\"productname\"\>%PRODUCTNAME\</item\> Bu'uurri garagarummaa yeroo ykn  guyyaa gara yeroo fi guyyaa ittifufaa gatii numeerikaalaati geedara. Erga garaagarumman shallagamee booda faankishinoonni adda ta'an gatii yeroo waaltinaatti ykn guyyaa akkataa qophii ti irra deebi'ee geedara.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030000.xhp	0	help	par_id3151054				0	om	Gatii guyyaa fi yeroo  gara lakkoofsa qeenxee bololi'aa kurniitee walitti makuun ni dandeessa.Guyyaan gara itergaatti fi yeroon immo gara gatii kurniiteetti jijjiirame. \<item type=\"productname\"\>%PRODUCTNAME\</item\> Kanamalees, bu'uurrii  yeroo ibsame guyyaaa fi yeroo  of keessaa qabu qosa guyyaa gegeedarama ni deegara.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	tit				0	om	Open Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	tit				0	om	Hima[Runtime] bani				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	bm_id3150791				0	om	\<bookmark_value\>Hima bani\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	hd_id3150791				0	om	\<link href=\"text/sbasic/shared/03020103.xhp\" name=\"Open Statement [Runtime]\"\>Open Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	hd_id3150791				0	om	\<link href=\"text/sbasic/shared/03020103.xhp\" name=\"Open Statement[Runtime]\"\>Hima[Runtime] bani\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	par_id3150769				0	om	Karaa deetaa bani.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	hd_id3147230				0	om	Caasimaa:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020103.xhp	0	help	par_id3154124				0	om	Open FileName As String [For Mode] [Access IOMode] [Protected] As [#]FileNumber As Integer [Len = DatasetLength]				20200411 15:09:53
@@ -26771,8 +26771,8 @@ helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3149124				0	om
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3150330				0	om	Open aFile For Random As #iNumber Len=32				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3156278				0	om	Seek #iNumber,1 REM Position to start writing				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3153711				0	om	Put #iNumber,, "Kun sarara barruu tokkoffaati" REM Sarara barruudhaan guuta. 				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3155446				0	om	Put #iNumber,, "This is the second line of text"				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3154255				0	om	Put #iNumber,, "This is the third line of text"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3155446				0	om	Put #iNumber,, "Kun sarara barruu lammffaati"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3154255				0	om	Put #iNumber,, "Kun sarara barruu sadaffaati"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3150045				0	om	Seek #iNumber,2				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3145149				0	om	Get #iNumber,,sText				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3147363				0	om	Print sText				20200411 15:09:53
@@ -28955,9 +28955,9 @@ helpcontent2	source\text\sbasic\shared\03060400.xhp	0	help	par_id3148645				0	om
 helpcontent2	source\text\sbasic\shared\03060400.xhp	0	help	par_id3156441				0	om	vOut = Not(vB > vA) REM Returns -1				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03060400.xhp	0	help	par_id3152596				0	om	vOut = Not(vA > vB) REM Returns 0				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03060400.xhp	0	help	par_id3154319				0	om	end Sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	tit				0	om	Set Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	tit				0	om	Hima Qindeessi[Runtime]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	bm_id3154422				0	om	\<bookmark_value\>Hima Qindeessi\</bookmark_value\>\<bookmark_value\>Wanta omaa\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	hd_id3154422				0	om	\<link href=\"text/sbasic/shared/03103700.xhp\" name=\"Set Statement [Runtime]\"\>Set Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	hd_id3154422				0	om	\<link href=\"text/sbasic/shared/03103700.xhp\" name=\"Set Statement[Runtime]\"\>Hima Qindeessi [Runtime]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	par_id3159149				0	om	Jijjiiramaa ykn amala irratti wabii wantaa qindeessa.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	hd_id3153105				0	om	Caasimaa:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03103700.xhp	0	help	par_id3154217				0	om	Set ObjectVar = Object				20200411 15:09:53
@@ -30061,7 +30061,7 @@ helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3149283				0	om	Maqa
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	par_id3150789				0	om	Maqaa unkaa ifteessi. Maqaa kun unkaa\<link href=\"text/shared/02/01170600.xhp\" name=\"Form Navigator\"\>unkaa naanna'aa\</link\>adda baasuf gargaara .				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3152425				0	om	URL				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	par_id3147226				0	om	URL deetaan unkaa dhumatee akka darbe ifteessa.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3154751				0	om	Frame				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3154751				0	om	Goodayyaa				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	par_id3154823				0	om	Galtee goodayyaa URL fe'amaan itti argamu ibsa				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3152551				0	om	Gosa tamsaasa				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	par_id3155338				0	om	\<ahelp hid=\"HID_PROP_SUBMIT_METHOD\"\>Tooftaa unkaan odeeffannoo dhumate itti dabru ibsa.\</ahelp\>				20200411 15:09:53
@@ -30112,7 +30112,7 @@ helpcontent2	source\text\shared\02\14020100.xhp	0	help	bm_id3154788				0	om	\<bo
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	hd_id3154788				0	om	Gabateewwan Dabali				20200411 15:09:53
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	par_id3152821	2			0	om	\<variable id=\"tabellehinzufuegentext\"\>\<ahelp hid=\"HID_JOINSH_ADDTAB_TABLELIST\" visibility=\"hidden\"\>Gabateewwan gara wixinee fooddatti saagaman ifteessa.\</ahelp\> Qaaqa\<emph\> Gabatee Dabalaa \</emph\>keessaa, gabatee barbaadde hojii ammeef fili. \</variable\> Weyta galfata ykn galfata gabatee haaraa uumnu, gabatee galfata ykn dhiheessi gabatee agarsiisu walsimu filuuf. Weyta kuusaalee deetaa firummaan hojjatu, gabateewwan firummaa  giddutti barbaaddu ijaaruf fili.				20200411 15:09:53
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	par_id3149760				0	om	Gabateewwan fooddaa addabahaa wixinee galfataa ykn fooddawwan firummaa keessatti argamu, tarree dirreewwan gabatee keessatti argaman wajjiin saaga.				20200411 15:09:53
-helpcontent2	source\text\shared\02\14020100.xhp	0	help	hd_id3154927				0	om	Table				20200411 15:09:53
+helpcontent2	source\text\shared\02\14020100.xhp	0	help	hd_id3154927				0	om	Gabtee				20200411 15:09:53
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	par_id030520091208059				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Gabateewwan qofa agarsiisi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	par_id0305200912080616				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Gaafataa qofa agarsiisi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\14020100.xhp	0	help	hd_id3150713				0	om	Maqaa gabteee				20200411 15:09:53
@@ -30778,7 +30778,7 @@ helpcontent2	source\text\shared\02\01170203.xhp	0	help	par_id3156444				0	om	Saj
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	hd_id3148616				0	om	Deeta qofa fili				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	par_id3153139				0	om	\<ahelp hid=\"HID_PROP_DATAENTRY\"\>Yoo unkaan deetaa haaraa qofti dabalataan hayyamamu (Eeyyee) ykn yoo amaloota biroo akka gaaritti hayyama (miti)t ilmaama.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	par_id3148575				0	om	Yoo \<emph\>Deetaa qofa dabali\</emph\> gara "Eeyye" qindaa'e, deetaa jijjiirun ykn haquun hin danda'amu.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170203.xhp	0	help	hd_id3148455				0	om	Navigation bar				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170203.xhp	0	help	hd_id3148455				0	om	Kamshaa naannawinsaa				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	par_id3157976				0	om	\<ahelp hid=\"HID_PROP_NAVIGATION\"\>Dalagaawwan naannawinsaa kabala unkaa xiqqaa keessaa fayyadaman ifteessa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	par_id3149485				0	om	Filannoo "Unkaa Haadhoo" citaunkaawwan fayyada. Yoo filannoo kana citaunkaatif filte, kuusawwan unkaa guddaa fayyadamuun yoo qareen citaunkaa keessa qabate naannessu dandeessa. Citniunkaa gara unkaa haadhoo hariiroo 1:1 koronyate, so naannawinsaa yeroo mara kan hojjatamu unkaa haadhoo keessatti.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170203.xhp	0	help	hd_id3151051				0	om	Maroo				20200411 15:09:53
@@ -31519,7 +31519,7 @@ helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3153689				0	om	"Ga
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3159226				0	om	Gatiin gara galfatatti ramadame("SanduuqaTarree1=Gatii")				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3155944				0	om	<OPTION VALUE="">Maalimaa				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3155147				0	om	SanduuqaTarree1.filannoowwan[0].gatii="gatii"				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3154763				0	om	"$$$empty$$$"				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3154763				0	om	"$$$duwwaa$$$"				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3151012				0	om	Diraa duwwaa ("SanduuqaTarree1=")				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	hd_id3148901				0	om	Diraa duwwaan HUMAA				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	par_id3145357				0	om	\<ahelp hid=\"HID_PROP_EMPTY_IS_NULL\"\>Naqni diraa duwwaa akkamitti akka qabamu ibsa.\</ahelp\> Yoo amalli kun qindaa'e (Eeyyee), diraan edda tokko ykn tokkoo oli ta'e akka gatii HUMAA tti hiikkama akkasumas kuusaa deetaa keessatti kuufame. Yoo amalli kun hin qindoofne (Miti),diraan akka gatii duwwatti yaalama.				20200411 15:09:53
@@ -33088,7 +33088,7 @@ helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3154094				0	om	Kab
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3155449				0	om	\<image id=\"img_id3155577\" src=\"res/commandimagelist/sc_undo.png\" width=\"0.2228in\" height=\"0.2228in\"\>\<alt id=\"alt_id3155577\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3148563				0	om	Gaabbi				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3145068				0	om	\<emph\>Guulaali-Irradebii\</emph\>Fili				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3153897				0	om	On the \<emph\>Standard\</emph\> Bar, click				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3153897				0	om	Kabala \<emph\>Durtti\</emph\> irraa,				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3154938				0	om	\<image id=\"img_id3150358\" src=\"res/commandimagelist/sc_redo.png\" width=\"0.2228in\" height=\"0.2228in\"\>\<alt id=\"alt_id3150358\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3151211				0	om	Irradebi'i				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000402.xhp	0	help	par_id3154365				0	om	\<variable id=\"letzter\"\>\<emph\>Guulaali - Irradebi'i\</emph\>Fili\</variable\>				20200411 15:09:53
@@ -33864,7 +33864,7 @@ helpcontent2	source\text\shared\04\01020000.xhp	0	help	hd_id3145297				0	om	F6		
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	par_id3151016				0	om	Fodda gidduu utaala.				20200411 15:09:53
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	hd_id3153965				0	om	Caancala				20200411 15:09:53
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	par_id3153535				0	om	Filannoo dirreewwaan too'annoo				20200411 15:09:53
-helpcontent2	source\text\shared\04\01020000.xhp	0	help	hd_id3152484				0	om	Shift+Tab				20200411 15:09:53
+helpcontent2	source\text\shared\04\01020000.xhp	0	help	hd_id3152484				0	om	Jijjiirraa + Caancala				20200411 15:09:53
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	par_id3149257				0	om	Filannoo dirreewwaan too'annoo kallatti faalaa keessaa.				20200411 15:09:53
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	hd_id3154967				0	om	\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Ajaja\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+Enter				20200411 15:09:53
 helpcontent2	source\text\shared\04\01020000.xhp	0	help	par_id3147255				0	om	Too'annoo filatamee saaga.				20200411 15:09:53
@@ -34255,7 +34255,7 @@ helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3155413				0	om
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	hd_id3148616				0	om	Jijjiiri				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3150011				0	om	\<ahelp hid=\"HID_DLGCONVERT_CBGOON\"\>Adeemsa jijjiiruu kaasa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3146975				0	om	Yeroo jijjiirraa, fuulli agarsiistuu itti fufiinsaa ni mul'ifama.				20200411 15:09:53
-helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	hd_id3155308				0	om	Back				20200411 15:09:53
+helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	hd_id3155308				0	om	Duuba				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3153953				0	om	\<ahelp hid=\"HID_DLGCONVERT_CBBACK\"\>Fuula jalqabaa jijjiirtuu Euro deebisa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3154640				0	om	\<ahelp hid=\"HID_DLGCONVERT_CBBACK\"\> Yoo galmee ammeen galmee ykn qajojii $[officename] Calc ta'e, sajoo Jijjiirtuu Euro isaa kamshaalee keessatti argamu waamuu dandeessa.\</ahelp\> Sajoon kun durtiidhaan dhokfame. Sajoo jijjiirtuu Euro mul'isuuf, xiyya dhuma kamshaaleerra jiru cuqaasi, Ajaja \<emph\>Qabduuwwan Mul'atan \</emph\>jedhu filiitii sajoo \<emph\>Jijjiirtuu Euro \</emph\>jedhu kaasi.				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01150000.xhp	0	help	par_id3155415				0	om	\<image id=\"img_id3150417\" src=\"res/commandimagelist/sc_euroconverter.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3150417\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
@@ -34418,7 +34418,7 @@ helpcontent2	source\text\shared\autopi\01010500.xhp	0	help	par_id3154988				0	om
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	tit				0	om	Masaka gabaasaa - filannoo dirree				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	hd_id3155599				0	om	\<link href=\"text/shared/autopi/01100100.xhp\" name=\"Report Wizard - Field Selection\"\>Masaka gabaasaa - filannoo dirree\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	par_id3150476				0	om	\<ahelp hid=\".\"\>Gabatee yookin gafataalee gabaasa uumtuu fi dirree gabaasa keessatti hammachiisuu barbaaddu ifteessa.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	hd_id3156136				0	om	Tables or queries				20200411 15:09:53
+helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	hd_id3156136				0	om	Gabateewwan yookin gaafatalee				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	par_id3147043				0	om	\<ahelp hid=\"HID_DLGREPORT_1_LBTABLES\"\>Gabatee yookin gaafata gaabasni itti uumamu filadhu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	hd_id3147008				0	om	Dirreewwan argaman				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01100100.xhp	0	help	par_id3155338				0	om	\<ahelp hid=\"HID_DLGREPORT_1_FIELDSAVAILABLE\"\>Maqaa kuusaa deetaa dirreewwanii gabatee yookin gaafata filatame keessaa mul'isa.\</ahelp\> Dirree filachuuf cuqaasi yookin yemmuu dirreewwan baayyee cuqaastuu \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Ajajaa\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> yookin Shiftii dhiibi.				20200411 15:09:53
@@ -35626,17 +35626,17 @@ helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3148874	
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3149964				0	om	-env				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id2439039				0	om	Qeeyyaa gara biraa eegala sagantaaf qindeessa.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id2789086				0	om	Yeroo soffice -env:UserInstallation=$(URL) fayyadami $(URL) iin ukaankaa URL kan ukaankaa"user" of keessatti qabu dha.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3159238				0	om	-p {filename1} {filename2} ...				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3159238				0	om	-p {maqaafaayilii1} {maqaafaayilii2} ...				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3163666				0	om	Faayiloota \<emph\>{filename1} {filename2} ...\</emph\> maxxansaa durtiitiin maxansee xumura. Argiin splashii hin mul'atu.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150828				0	om	Maqaan faayilichaa iddoolee yoo of keessaa qabaate, mallattoo waraabbiitiin marsamuu qaba.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150883				0	om	-pt {Printername} {filename1} {filename2} ...				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150883				0	om	-pt {Maqaamaxansaa} {maqaafaayilii1} {maqaafaayilii2} ...				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3155081				0	om	Faayiloota \<emph\>{filename1} {filename2} ...\</emph\> gara maxansaa \<emph\>{Printername}\</emph\>tti maxansa. Argiin splashii hin mul'atu.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3153655				0	om	Maqaan faayilichaa iddoolee yoo of keessaa qabaate, mallattoo waraabbiitiin marsamuu qaba.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3154372				0	om	-o {filename}				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3154372				0	om	-o {maqaafaayilii}				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150309				0	om	Gulaaluuf \<emph\>{filename}\</emph\> bana, qajoojii ta'u illee.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3151182				0	om	-view {filename}				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3151182				0	om	-view {maqaafaayilii}				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3145268				0	om	Garagalcha ammaafii \<emph\>{filename}\</emph\> uumee dubbisuu-qofaatiin bana.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3166421				0	om	-n {filename}				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3166421				0	om	-n {maqaafaayilii}				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3154259				0	om	\<emph\>{filename}\</emph\> fayyadamuun galmee haaraa akka qajojiitti uuma.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3155126				0	om	-nologo				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3151334				0	om	Yoo sagantaan jalqabu argii splashii dhaamsa.				20200411 15:09:53
@@ -35644,7 +35644,7 @@ helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3159171	
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3153306				0	om	Argii splashii irraa kan hafe homa tokko utuu hin mul'isiin eegala.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id2211676				0	om	-nofirststartwizard				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id1641895				0	om	Masaka Baga nagaan dhufte gadqabuuf, ulaagaa kana ajaja sagantaa jalqabaa irratti ida'i.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3153915				0	om	-display {display}				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3153915				0	om	-display {agarsiisa}				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3146786	46			0	om	Jijjiiramaa qeeyyaa \<emph\>AGARSIISA \</emph\> kan hujeffannoowwan bu'uura UNIX gara gatii \<emph\>{display}\</emph\> tti qindeessa. Ulaagaan kuni barruu eegalaa mosajjii $[officename] hujeffannoowwan bu'uura UNIX irratti qofaa deegarama.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3149595				0	om	-headless				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150530				0	om	"Haalata mataa hin qabnee"tiin eegala, fayyadama walquunnama fayyadamaa malee akka fayyadamuuf hayyama.				20200411 15:09:53
@@ -36263,7 +36263,7 @@ helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id43818
 helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id1336710				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Kaadimaa WebDAV tti seenuuf maqaa fayyadamaa kee galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id1221655				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Iggitaa ke galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id3397320				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Yoo \<emph\>Hanga dhuma tursaa tti iggitaa yaadadhu\</emph\> dandeessifte, iggitaan ke hanga %PRODUCTNAME keessaa baatutti walindhaawwan WebDAV itti aananiif yaadatama.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id3204443				0	om	\<link href=\"https://wiki.openoffice.org/wiki/How_to_use_digital_Signatures\"\>English Wiki page on digital signatures\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id3204443				0	om	\<link href=\"https://wiki.openoffice.org/wiki/How_to_use_digital_Signatures\"\>Fuula Wiki Ingiliffaa mallattoowwan lakqurxaawaan irraa\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\digitalsign_receive.xhp	0	help	par_id2182378				0	om	\<link href=\"text/shared/guide/digital_signatures.xhp\"\>Waa'ee Mallattoowwan lakqurxaawaa\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_graphic_drawit.xhp	0	help	tit				0	om	Wantoota Saxaatoo Gulaaluu 				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_graphic_drawit.xhp	0	help	bm_id3145136				0	om	\<bookmark_value\>hammamtaa jijjiiruu, see also scaling/zooming\</bookmark_value\>      \<bookmark_value\>scaling, see also zooming\</bookmark_value\>      \<bookmark_value\>drawings, see also draw objects\</bookmark_value\>      \<bookmark_value\>text; drawing pictures\</bookmark_value\>      \<bookmark_value\>inserting; drawings\</bookmark_value\>      \<bookmark_value\>pictures; drawing\</bookmark_value\>      \<bookmark_value\>objects; copying when moving in presentations\</bookmark_value\>      \<bookmark_value\>draw objects; adding/editing/copying\</bookmark_value\>      \<bookmark_value\>circle drawings\</bookmark_value\>      \<bookmark_value\>square drawings\</bookmark_value\>      \<bookmark_value\>handles; scaling\</bookmark_value\>      \<bookmark_value\>scaling; objects\</bookmark_value\>      \<bookmark_value\>objects;moving and resizing with mouse\</bookmark_value\>      \<bookmark_value\>resizing;objects, by mouse\</bookmark_value\>      \<bookmark_value\>copying; draw objects\</bookmark_value\>      \<bookmark_value\>pasting;draw objects\</bookmark_value\>      \<bookmark_value\>editing;draw objects\</bookmark_value\>      \<bookmark_value\>adding;draw objects\</bookmark_value\>      \<bookmark_value\>pictures;scaling/resizing\</bookmark_value\>				20200411 15:09:53
@@ -37970,7 +37970,7 @@ helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3153682				0	o
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153311				0	om	Sararoota kamtu akka mul'atan ifteessa.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3147242				0	om	Sararoota tarsaa				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153088				0	om	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_GRID\"\>Specifies whether to display grid lines between the cells.\</ahelp\>\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>For printing, choose \<emph\>Format - Page - \</emph\>\<link href=\"text/scalc/01/05070500.xhp\" name=\"Sheet\"\>\<emph\>Sheet\</emph\>\</link\> and mark the \<emph\>Grid\</emph\> check box.\</caseinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	om	Color				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	om	Halluu				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3154286				0	om	\<ahelp hid=\"SC_LISTBOX_RID_SCPAGE_CONTENT_LB_COLOR\"\>Specifies a color for the grid lines in the current document.\</ahelp\> To see the grid line color that was saved with the document, go to \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - Appearance\</emph\>, under \<emph\>Scheme\</emph\> find the entry \<emph\>Spreadsheet - Grid lines\</emph\> and set the color to "Automatic".				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3152349				0	om	Addaan baasaa fuulaa				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3151245				0	om	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_PAGEBREAKS\"\>Akka addaan baasaa fuulaa bal'ina maxxansaa murtaa'e keessatti argitu ifteessa.\</ahelp\>				20200411 15:09:53
@@ -38799,7 +38799,7 @@ helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN105D2				0	om	\<ahelp hid=\".\"\>Yoo kaadimni SMTP kee maqaa fayyadamaa fi eenyummeessaa barbaade filadhu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN105E5				0	om	Maqaa fayyadamaa				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN105EA				0	om	\<ahelp hid=\".\"\>Kaadima SMTP tiif maqaa fayyadamaa galchi.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN105FD				0	om	Password				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN105FD				0	om	Eanyumeessaa				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN10602				0	om	\<ahelp hid=\".\"\>Maqaa fayyadamaatiif eenyummeessaa galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN10615				0	om	Kaadimni ergaa-e bahuu kaadima ergaa-e lixuu faana dhugoomsa wal fakkaatu fayyadama.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\serverauthentication.xhp	0	help	par_idN1061A				0	om	\<ahelp hid=\".\"\>Ergaa-e kee erguun duratti jalqaba ergaa-e kee dubbisuu yoo barbaadde filadhu.\</ahelp\> Malli kunis "SMTP booda POP3" jedhama.				20200411 15:09:53
@@ -39967,11 +39967,11 @@ helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3154380				0	om	Jala
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3153348				0	om	\<ahelp hid=\"SVX:CHECKBOX:RID_SVXPAGE_FOOTER:CB_TURNON\"\>Jalaantoo haalata fuula ammeetti ida'i.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3145087				0	om	Qabeentaa walfakkaataa bitaa/mirga				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3149575	21			0	om	\<ahelp hid=\"SVX:CHECKBOX:RID_SVXPAGE_FOOTER:CB_SHARED\"\>Fuulotni guutuu fi hanquun qabeentaa walfakkaatu hiratu.\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\> Jalaantoo adda addaa fuulota guutuu fi hanquutti ramaduuf, dirqaala kana haqi, sana booda \<emph\>Gulaali\</emph\> cuqaasi. \</caseinline\>\</switchinline\>\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3147264				0	om	Left margin				20200411 15:09:53
+helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3147264				0	om	Muudana bitaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3156434				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_FOOTER:ED_LMARGIN\"\>Xiyyoo bitaa fuulaa fi xiyyoo bitaa jalaantoo gidduutti dhiisuuf hanga iddoo galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3154073				0	om	Muudana mirgaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3154224				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_FOOTER:ED_RMARGIN\"\>Xiyyoo mirga fuulaa fi xiyyoo mirga jalaantoo gidduutti iddoo duwwaa dhiisuuf hanga iddoo galchi.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3154140				0	om	Spacing				20200411 15:09:53
+helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3154140				0	om	Addaan fageessuu				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3154908				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_FOOTER:ED_DIST\"\>Xiyyoo jala barruu galmee fi xiyyoo irra jalaantoo gidduu suphuu barbaadduf hanga iddoo galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	hd_id3158409				0	om	Addaan fageenya kamaatii fayyadami				20200411 15:09:53
 helpcontent2	source\text\shared\01\05040400.xhp	0	help	par_id3144760	35			0	om	\<ahelp hid=\"SVX_CHECKBOX_RID_SVXPAGE_FOOTER_CB_DYNSPACING\"\>Qindaa'ina \<emph\>Addaan fageenya \</emph\>faccisa, jalaantoo akka bal'ina gidduu irraantoo fi barruu galmeetti bal'isuu heeyyama.\</ahelp\>				20200411 15:09:53
@@ -40034,9 +40034,9 @@ helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3149511				0	om	Hand
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	par_id3153114				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_GRADIENT:MTR_CENTER_X\"\>Bakka 0% argama surdaala ammeetti walitti galoo halluu dhuma gargaarttootti surdaala iddoodaa gargaartoodhaf garagalchi. Halluun qabxii dhuma halluu sanduuqa \<emph\>Gara\</emph\> keessatti filatamee dha.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3157896				0	om	Handhuura Y				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	par_id3154751				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_GRADIENT:MTR_CENTER_Y\"\>Bakka 0% argama sarjaa ammeetti walitti galoo halluu dhuma gargaarttootti sarjaa iddoodaa gargaartoodhaf garagalchi. Halluun qabxii dhuma halluu sanduuqa \<emph\>Gara\</emph\> keessatti filatamee dha.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3151226				0	om	Angle				20200411 15:09:53
+helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3151226				0	om	Kofa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	par_id3149177				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_GRADIENT:MTR_ANGLE\"\>Gargaaroo filatameef kofa naannawaa galchi.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3149827				0	om	Border				20200411 15:09:53
+helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3149827				0	om	Handaara				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	par_id3155941				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_GRADIENT:MTR_BORDER\"\>Hanga bal'ina halluu qabxii dhumaa gargaartoo irraa kan sirreessuuu barbaade galchi. Halluun qabxii dhumaa halluu sanduuqa \<emph\>Gara\</emph\> keessatti filatamee dha.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	hd_id3152551				0	om	Irraa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05210300.xhp	0	help	par_id3153527				0	om	\<ahelp hid=\"SVX:LISTBOX:RID_SVXPAGE_GRADIENT:LB_COLOR_FROM\"\>Halluu qabxii jalqabaa gargaartoo fili.\</ahelp\>				20200411 15:09:53
@@ -40157,11 +40157,11 @@ helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3147834				0	om	Qabx
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3147008				0	om	\<ahelp hid=\"HID_TPPOSITION_CTRL\"\>Qabxii bu'uuraa tarsaa keessaa cuqaasii, itti aansuudhaan hanga wanta sadhatawwan gara qabxii bu'uuraatti sanduuqota \<emph\>Qubannoo Y\</emph\> fi \<emph\>Qubannoo X\</emph\> qubannoo keessatti filatamee filattu cuqaasi. Qabxiin ka'umsaa filannoo qabannoo wantoota irraatti walii gala.\</ahelp\> 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3155942				0	om	Hammamtaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3150774				0	om	Hangii wantaa filaatamee wanta qabxii bu'uuraa waliin filattan kan hammamtaa isaa jijjiiruu barbaaddee ifteessa.				20200411 15:09:53
-helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3143267				0	om	Width				20200411 15:09:53
+helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3143267				0	om	Yabbina				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3149811				0	om	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_POSITION_SIZE_MTR_FLD_WIDTH\"\>Yabbina wanta filatameef galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3150443				0	om	Hojjaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3147209				0	om	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_POSITION_SIZE_MTR_FLD_HEIGHT\"\>Hojjaa wanta filatameef galchi.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3149796				0	om	Keep ratio				20200411 15:09:53
+helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3149796				0	om	Qooda eegi				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3155341				0	om	\<ahelp hid=\"SVX_CHECKBOX_RID_SVXPAGE_POSITION_SIZE_CBX_SCALE\"\>yeroo hanga wanta filatamee jijjiirruu hammamtaa tursiisa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	hd_id3148686				0	om	Qabxii bu'uuraa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3154897				0	om	\<ahelp hid=\"HID_TPSIZE_CTRL\"\>Qaabxi bu'uura tarsaa keessa cuqaasi, itti aansuudhaan bal'ina fi dheerina hammamtaa wanta haaraa filatameef sanduuqota\<emph\>Yabbina\</emph\> fi \<emph\>Dheerina\</emph\> keessatti cuqaasi.\</ahelp\>				20200411 15:09:53
@@ -40232,7 +40232,7 @@ helpcontent2	source\text\shared\01\05030100.xhp	0	help	hd_id3154689				0	om	\<li
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	par_id3155069				0	om	\<ahelp hid=\"HID_FORMAT_PARAGRAPH_STD\"\>Galuumsaa fi addaan fageenya dirqalawwanii keewwataaf qindeessa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	par_id3153910	64			0	om	To change the measurement units used in this dialog, choose \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME Writer - General, and then select a new measurement unit in the Settings area. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	par_id3154823				0	om	Dabalataanis \<link href=\"text/swriter/guide/ruler.xhp\" name=\"ruler\"\>galuumsawwan sarara fayyadamuun qindessuu ni dandeessa.\</link\> sarartoo agarsiisuuf, \<emph\>Sarara - Mul'annoo\</emph\> fili.				20200411 15:09:53
-helpcontent2	source\text\shared\01\05030100.xhp	0	help	hd_id3158430				0	om	Indent				20200411 15:09:53
+helpcontent2	source\text\shared\01\05030100.xhp	0	help	hd_id3158430				0	om	Galuumsaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	par_id3155419				0	om	Hangaa iddo gidduu bitaa fi mirga mudana fuulaa fi keewwataa irra darbamuu ifteessi.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	hd_id3153698				0	om	Barruu duraa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030100.xhp	0	help	par_id3148990				0	om	\<ahelp hid=\"SVX:METRICFIELD:RID_SVXPAGE_STD_PARAGRAPH:ED_LEFTINDENT\"\>Hanga iddoo kan keewwata mudana fuula irraa galumsa barbadde galchi yoo barbaadde keewwata gara mudana fuulaatti dheeressuiuf,lakkoofsa hi'eentaa galchi.Afaanota Bitaa irraa gara mirga keessa,qarreen bitaa keewwataa bitaa mudana fuulaa waliin galeera.Afaanota mirga gara bitaa keessaa qarreen mirga keewwataa mudana fuula mirga waliin galeera.\</ahelp\>				20200411 15:09:53
@@ -40410,7 +40410,7 @@ helpcontent2	source\text\shared\01\05030700.xhp	0	help	hd_id3150495				0	om	Arii
 helpcontent2	source\text\shared\01\05030700.xhp	0	help	par_id3154331				0	om	\<ahelp hid=\"SVX_CHECKBOX_RID_SVXPAGE_ALIGN_PARAGRAPH_CB_SNAP\"\>Keewwata gara tarsaa barruutti hiriirsa. Tarsaa barruu kakaasuuf, \<link href=\"text/swriter/01/05040800.xhp\" name=\"Format - Page - Text Grid\"\>\<emph\>Dhangii - Fuula - Tarsaa - Barruu\</emph\>fili\</link\>.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030700.xhp	0	help	hd_id3148672				0	om	Hiriira - barruu - gara =barruutti				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030700.xhp	0	help	par_id3149807				0	om	\<ahelp hid=\"SVX_LISTBOX_RID_SVXPAGE_ALIGN_PARAGRAPH_LB_VERTALIGN\"\>Dirqala hiriiraa arfiilee guuddatan ykn xiqqaatankeewwata keessaa walitti dhufeenya barruu keewwata keessaa fili.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05030700.xhp	0	help	hd_id3144434				0	om	Properties				20200411 15:09:53
+helpcontent2	source\text\shared\01\05030700.xhp	0	help	hd_id3144434				0	om	Amala				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030700.xhp	0	help	hd_id3154631				0	om	Kallatti barruu				20200411 15:09:53
 helpcontent2	source\text\shared\01\05030700.xhp	0	help	par_id3157960				0	om	\<ahelp hid=\"SVX_LISTBOX_RID_SVXPAGE_ALIGN_PARAGRAPH_LB_TEXTDIRECTION\"\>Keewwata teessuma barruu walxaxxaaf (CTL) kallattii barruu ifteessi. Amali kun kan jireessu yoo deegarsi teessumni barruu walxaxxaan dandeessisame qofa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\moviesound.xhp	0	help	tit				0	om	Fiilmii fi sagalee 				20200411 15:09:53
@@ -40554,7 +40554,7 @@ helpcontent2	source\text\shared\01\04150100.xhp	0	help	hd_id3153127				0	om	...B
 helpcontent2	source\text\shared\01\04150100.xhp	0	help	par_id3156326				0	om	\<ahelp hid=\"SO3:PUSHBUTTON:MD_INSERT_OLEOBJECT:BTN_FILEPATH\"\>Faayilii saaguuf barbaadde hundeessi ittaasuudhaan \<emph\>Bani\</emph\> cuqaasi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\04150100.xhp	0	help	hd_id4174321				0	om	Faayiliitti kornyi				20200411 15:09:53
 helpcontent2	source\text\shared\01\04150100.xhp	0	help	par_id6636555				0	om	\<ahelp hid=\".\"\>Haalojii kana akka kornyootti wanta OLE faayilii xabbootti saaguuf dandeenye, wanti OLE galmee kee keessatti ida'amuu danda'a.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\06040100.xhp	0	help	tit				0	om	Options				20200411 15:09:53
+helpcontent2	source\text\shared\01\06040100.xhp	0	help	tit				0	om	Dirqaalee				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040100.xhp	0	help	bm_id3155620				0	om	\<bookmark_value\>AutoCorrect function; options\</bookmark_value\>         \<bookmark_value\>replacement options\</bookmark_value\>         \<bookmark_value\>words; automatically replacing\</bookmark_value\>         \<bookmark_value\>abbreviation replacement\</bookmark_value\>         \<bookmark_value\>capital letters; AutoCorrect function\</bookmark_value\>         \<bookmark_value\>bold; AutoFormat function\</bookmark_value\>         \<bookmark_value\>underlining; AutoFormat function\</bookmark_value\>         \<bookmark_value\>spaces; ignoring double\</bookmark_value\>         \<bookmark_value\>numbering; using automatically\</bookmark_value\>         \<bookmark_value\>paragraphs; numbering automatically\</bookmark_value\>         \<bookmark_value\>tables in text; creating automatically\</bookmark_value\>         \<bookmark_value\>titles; formatting automatically\</bookmark_value\>         \<bookmark_value\>empty paragraph removal\</bookmark_value\>         \<bookmark_value\>paragraphs; removing blank ones\</bookmark_value\>         \<bookmark_value\>styles; replacing automatically\</bookmark_value\>         \<bookmark_value\>user-defined styles; automatically replacing\</bookmark_value\>         \<bookmark_value\>bullets; replacing\</bookmark_value\>         \<bookmark_value\>paragraphs; joining\</bookmark_value\>         \<bookmark_value\>joining; paragraphs\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040100.xhp	0	help	hd_id3155620				0	om	\<link href=\"text/shared/01/06040100.xhp\" name=\"Options\"\>Dirqaalee\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040100.xhp	0	help	par_id3146946				0	om	\<ahelp hid=\"HID_OFAPAGE_AUTOFORMAT_CLB\"\>Dirqaalee dogoggora ofumaan sirreessuu akka barreessitutti fifli. Ittaansuudhaan \<emph\>TOLE\</emph\> cuqaasi.\</ahelp\>				20200411 15:09:53
@@ -40835,7 +40835,7 @@ helpcontent2	source\text\shared\01\05250600.xhp	0	help	tit				0	om	Gara Durduubb
 helpcontent2	source\text\shared\01\05250600.xhp	0	help	hd_id3146959				0	om	\<variable id=\"background\"\>\<link href=\"text/shared/01/05250600.xhp\" name=\"To Background\"\>Gara Durduubbeetti\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05250600.xhp	0	help	par_id3146902				0	om	\<ahelp hid=\".uno:SetObjectToBackground\"\>Wanta filamee kan gara barruu biratti siksa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05250600.xhp	0	help	par_id3148731				0	om	\<link href=\"text/shared/01/05250000.xhp\" name=\"Layer\"\>Baqqaana\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05110400.xhp	0	help	tit				0	om	Strikethrough				20200411 15:09:53
+helpcontent2	source\text\shared\01\05110400.xhp	0	help	tit				0	om	Irra Sarari				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110400.xhp	0	help	bm_id3152942				0	om	\<bookmark_value\>irra sarari;arfiilee\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110400.xhp	0	help	hd_id3152942				0	om	\<link href=\"text/shared/01/05110400.xhp\" name=\"Strikethrough\"\>Irra Sarari\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110400.xhp	0	help	par_id3153391				0	om	\<ahelp hid=\".uno:Strikeout\" visibility=\"visible\"\>Barruu filatame keessatti sarara fakkaasa, ykn yoo qareen jecha keessa taate, jechi marri irra sararama.\</ahelp\>				20200411 15:09:53
@@ -41117,7 +41117,7 @@ helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3145669				0	om	Col
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3153683				0	om	\<ahelp hid=\".\" visibility=\"hidden\"\>Sanduuqawwan halluu maddaa afran keessaa tokko fili. Qaree hantuuttee calaqqee filatame irraa sochoosi, ittaansuudhaan halluu bakka buusuu barbaadde cuqaasi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3149827				0	om	Color Replacer color				20200411 15:09:53
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3146957				0	om	\<ahelp hid=\".\"\>Displays the color in the selected image that directly underlies the current mouse pointer position. This features only works if the Color Replacer tool is selected.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3154823				0	om	Replace				20200411 15:09:53
+helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3154823				0	om	Bakkabuusa				20200411 15:09:53
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3154983	8			0	om	\<ahelp hid=\"SVX:PUSHBUTTON:RID_SVXDLG_BMPMASK:BTN_EXEC\"\>Halluuwwan madda filatamee kan calqqee ammee keessaa haalluuwwan waliin sanduuqawwan \<emph\>Bakka buusii waliin\</emph\>keessatti ifteessitu bakka buusa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3147275				0	om	Halluuwwan				20200411 15:09:53
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3153031				0	om	Halluuwwan maddaa fi bakka buu'iins halluuwwanii tarreessa.				20200411 15:09:53
@@ -41145,7 +41145,7 @@ helpcontent2	source\text\shared\01\06200000.xhp	0	help	hd_id3154673				0	om	Barb
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	par_id3156560				0	om	\<ahelp hid=\"SVX_PUSHBUTTON_RID_SVX_MDLG_HANGULHANJA_PB_FIND\"\>Naqa Hangulkee galmee hiika jechootaa keessaa barbaaduun walitti galoo Hanjaan bakka buusa.\</ahelp\> Faankishinii barbaadii haquuf \<emph\>Tuffadhuu\</emph\>cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	hd_id3147291				0	om	Yaada dhihaate				20200411 15:09:53
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	par_id3154823				0	om	\<ahelp hid=\"SVX_LISTBOX_RID_SVX_MDLG_HANGULHANJA_LB_SUGGESTIONS\"\>Bakka bu'iinsa jireessa mara galmee hiikaa jechootaa keessati agarsiisa.\</ahelp\> yoo sanduuqni\<emph\> Arfiin Bakka buusii\</emph\> dandeessifame, tarsaa arfilee ilaalta. Yoo saanduqni \<emph\>Arfiileen bakka buussii\</emph\> hin mirkanoofne, tarree jechoota ilaalta.				20200411 15:09:53
-helpcontent2	source\text\shared\01\06200000.xhp	0	help	hd_id3157958				0	om	Format				20200411 15:09:53
+helpcontent2	source\text\shared\01\06200000.xhp	0	help	hd_id3157958				0	om	Dhangiii				20200411 15:09:53
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	par_id3155941				0	om	Bakkabu'iinsota agarsiisuuf  dhangiicuqaasi				20200411 15:09:53
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	hd_id3153749				0	om	Hangul lHanjaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	par_id3150775				0	om	\<ahelp hid=\"SVX_RADIOBUTTON_RID_SVX_MDLG_HANGULHANJA_RB_SIMPLE_CONVERSION\"\>Arfiiwwan xabboo arfiiwwan yaada dhiyeessatin bakka buufamu.\</ahelp\>				20200411 15:09:53
@@ -41625,7 +41625,7 @@ helpcontent2	source\text\shared\01\06040500.xhp	0	help	hd_id3149283				0	om	Ida'
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	par_id3158405				0	om	\<ahelp hid=\"HID_LINGU_ADD_WORD\"\>Jecha shoolame gara galmee hiikaa jechoota fayyadamaa ida'a.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	hd_id3152924				0	om	Mara tuffadhuu				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	par_id3151226				0	om	\<ahelp hid=\"HID_LINGU_IGNORE_WORD\"\>Miseensota jecha shoolamee galmee ammee keessaa mara tuffata.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\06040500.xhp	0	help	hd_id3157958				0	om	AutoCorrect				20200411 15:09:53
+helpcontent2	source\text\shared\01\06040500.xhp	0	help	hd_id3157958				0	om	OfSirreessaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	par_id3149177				0	om	\<ahelp hid=\"HID_LINGU_AUTOCORR\"\>Yeroo hunda jecha shoolame bakka busuuf, jecha tarree keessaa cuqaasi. Jechi dachaa bakka bu'iinsa gabatee Meshaalee - OfSirreessaa - Bakka buusii jalaatti kuufamu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	hd_id3146797				0	om	Jechi <name of language> dha				20200411 15:09:53
 helpcontent2	source\text\shared\01\06040500.xhp	0	help	par_id3150443				0	om	\<ahelp hid=\"HID_LINGU_WORD_LANGUAGE\"\>Qindaa'ina aafaanii jecha shoolameef jijjira, yoo jechii galmee hiikaa jeechoota biroo keessatti argaman.\</ahelp\>				20200411 15:09:53
@@ -41689,7 +41689,7 @@ helpcontent2	source\text\shared\01\02180100.xhp	0	help	tit				0	om	Kornyoowwan f
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	bm_id3149877				0	om	\<bookmark_value\>Kornyoowwan; fooyyessuu\</bookmark_value\>\<bookmark_value\> jijjiirraa; kornyoo\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	hd_id3149877				0	om	\<link href=\"text/shared/01/02180100.xhp\" name=\"Modify Links\"\>Kornyoowwan fooyyessuu \</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	par_id3150838				0	om	Amala \<link href=\"text/shared/00/00000005.xhp#dde\" name=\"DDE link\"\>kornyoo DDE\</link\> filatameef jijjiiri.				20200411 15:09:53
-helpcontent2	source\text\shared\01\02180100.xhp	0	help	hd_id3149549				0	om	Edit Links				20200411 15:09:53
+helpcontent2	source\text\shared\01\02180100.xhp	0	help	hd_id3149549				0	om	Kornyoowwan Gulaali				20200411 15:09:53
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	par_id3153114				0	om	Mee amala kornyoo filatameef qindeessi				20200411 15:09:53
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	hd_id3148548				0	om	Fayyadama:				20200411 15:09:53
 helpcontent2	source\text\shared\01\02180100.xhp	0	help	par_id3154751				0	om	\<ahelp hid=\"SO3:EDIT:MD_DDE_LINKEDIT:ED_DDE_APP\"\>Fayyadama faaylii madda dhuma olka'ame tarreessa.\</ahelp\>				20200411 15:09:53
@@ -42743,7 +42743,7 @@ helpcontent2	source\text\shared\01\05100100.xhp	0	help	par_id3154370				0	om	Kab
 helpcontent2	source\text\shared\01\05100100.xhp	0	help	par_id3153996				0	om	\<image id=\"img_id3154002\" src=\"res/commandimagelist/sc_mergecells.png\" width=\"0.423cm\" height=\"0.423cm\"\>\<alt id=\"alt_id3154002\"\>sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100100.xhp	0	help	par_id3150662				0	om	Mandheewwan Maki				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100100.xhp	0	help	par_id3153718				0	om	Mandheewwan makuun yeroo foormulaa gabatee keessatti dogoggora shallaggii akka argannuuf fayyada.				20200411 15:09:53
-helpcontent2	source\text\shared\01\05240200.xhp	0	help	tit				0	om	Horizontally				20200411 15:09:53
+helpcontent2	source\text\shared\01\05240200.xhp	0	help	tit				0	om	Dalgataan				20200411 15:09:53
 helpcontent2	source\text\shared\01\05240200.xhp	0	help	hd_id3147543				0	om	\<link href=\"text/shared/01/05240200.xhp\" name=\"Horizontally\"\>Dalgataan\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05240200.xhp	0	help	par_id3146936				0	om	\<ahelp hid=\".uno:ObjectMirrorHorizontal\"\>wanta(toota) bitaa irraa gara mirgaatti dalgata meelcha.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\04110000.xhp	0	help	tit				0	om	Kabala Geessituu				20200411 15:09:53
@@ -42934,7 +42934,7 @@ helpcontent2	source\text\shared\01\05020301.xhp	0	help	hd_id3148575				0	om	Sada
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3155312				0	om	Dhhngii lakkoofsaa hiikuu nidandeessa, kunis yeroo haalawwan ifteessitu walsime qofa fayyada. Haalawwan arfakkuudhaan marfamaniiru.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3159179				0	om	Walmakiinsa lakkoofsaa kamuufayyadamuu nidandeessa <, <=, >, >=, = fi <> ogeejjii.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3159196				0	om	Fakkeenyaaf,halluuwwan addaadda yoo fsyyadamuu barbaadee haala qilleensaa adda addaa deetaa galichii:				20200411 15:09:53
-helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3150872				0	om	[BLUE][<0]#,0 "°C";[RED][>30]#,0 "°C";[BLACK]#,0 "°C"				20200411 15:09:53
+helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3150872				0	om	[CUQULIISA][<0]#,0 "°C";[DIMAA][>30]#,0 "°C";[GURAACHA]#,0 "°C"				20200411 15:09:53
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3157870				0	om	Haali qilleensa zeeroo gadii martuucuquliisa, haali qilleensa 0 fi 30°C guuraacha fi haali qilleensa 30°C caaluu dimaadha.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	hd_id3154833				0	om	Lakkoofsota pozotivii hi'eentaa				20200411 15:09:53
 helpcontent2	source\text\shared\01\05020301.xhp	0	help	par_id3147295				0	om	Dhangii lakkoofsa kan barruu adda addaatti ida'uu lakkofsi yoo lakkofsa pozatiivii irratte bu'uureefata, hi'eenta, walqixa zeeroo hikkuuf dhangii armaan gadii fayyadamii:				20200411 15:09:53
@@ -45224,7 +45224,7 @@ helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10541				0	om	Maqaa kuusdeetaa Adabas D				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10545				0	om	\<ahelp hid=\".\"\>Faayila maqaa kuusdeetaa galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10548				0	om	Sakatta'i				20200411 15:09:53
-helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054C				0	om	\<ahelp hid=\".\"\>Click to open a file selection dialog.\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054C				0	om	\<ahelp hid=\".\"\>Qaaqa filaman banuuf cuqaasi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN1054F				0	om	\<link href=\"text/shared/explorer/database/dabawiz03auth.xhp\"\>Dhugoomsuu\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_idN10560				0	om	\<link href=\"text/shared/explorer/database/dabawiz00.xhp\"\>Masaka Kuusdeetaa\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02adabas.xhp	0	help	par_id1647083				0	om	\<link href=\"text/shared/explorer/database/30000000.xhp\" name=\"Adabas D database format\"\>Dhangii kuusdeetaa Adabas D \</link\>.				20200411 15:09:53
@@ -46745,7 +46745,7 @@ helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_i
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN1057D				0	om	\<ahelp hid=\"HID_DSADMIN_LDAP_HOSTNAME\"\>Maqaa kaadhimaa LDAP dhangii "ldap.server.com" fayyadamuun galchi..\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN10594				0	om	Base DN				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN10598				0	om	\<ahelp hid=\"HID_DSADMIN_LDAP_BASEDN\"\>Kuusdeetaa LDAP barbaaduuf iddoo jalqabaa galchi, fakkeenyaaf, dc=com.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN105B7				0	om	Port number				20200411 15:09:53
+helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN105B7				0	om	Lakkoofsa Buufataa				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN105BB				0	om	\<ahelp hid=\"HID_DSADMIN_LDAP_PORTNUMBER\"\>Buufata sarvarii LDAP galchi, beekkamoon 389.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN105CA				0	om	Walindhaa hayyisaa fayyadami(SSL)				20200411 15:09:53
 helpcontent2	source\text\shared\explorer\database\dabawiz02ldap.xhp	0	help	par_idN105CE				0	om	\<ahelp hid=\"HID_DSADMIN_USESSL_LDAP\"\>Gara waliindhaa hayyiisaan (SSL)kaadhimaa LDAP walitti hidha.\</ahelp\> Durtiin, SSLn walindhaa buufataa 636 fayyadama. Walindhaa idileen buufata 389 fayyadama.				20200411 15:09:53
@@ -47565,7 +47565,7 @@ helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3150935				0	om	Barru
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	par_id3148774				0	om	\<ahelp hid=\"STARMATH:METRICFIELD:RID_FONTSIZEDIALOG:4\"\>Hamamta barruu foormulaa keessattiif sadhata hamamta bu'uura fili.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3148392				0	om	Kasaalee				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	par_id3149029				0	om	\<ahelp hid=\"STARMATH:METRICFIELD:RID_FONTSIZEDIALOG:5\"\>Hamamta sadhata kasaalee foormulaa keessa hamamta bu'uura wajjiin gitaawa ta'e fili.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3155371				0	om	Functions				20200411 15:09:53
+helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3155371				0	om	Fankishinoota				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	par_id3153923				0	om	\<ahelp hid=\"STARMATH:METRICFIELD:RID_FONTSIZEDIALOG:6\"\>Hamamta sadhata maqoota fi miseensota faankishinii foormulaa keessa kabiroo hamamta bu'uuratti gitaawa ta'e fili.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	hd_id3147171				0	om	Ogeejjiilee				20200411 15:09:53
 helpcontent2	source\text\smath\01\05020000.xhp	0	help	par_id3083280				0	om	\<ahelp hid=\"STARMATH:METRICFIELD:RID_FONTSIZEDIALOG:7\"\>Hamamta sadhata ogeejjii herreega foormulaa keessa hamamta bu'uuratti gitaawaa ta'e fili.\</ahelp\>				20200411 15:09:53
@@ -49048,7 +49048,7 @@ helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id9449446				
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id8122196				0	om	Sararoota tarsaa argaman				20200411 15:09:53
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id9909665				0	om	Haalataa gulaali keessaa maalimoota dabalataaf taattoo baafata Saagi  gargaarami.				20200411 15:09:53
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id9141819				0	om	Siiqqoota lammataa				20200411 15:09:53
-helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id6354869				0	om	Minor grids				20200411 15:09:53
+helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id6354869				0	om	Tarsaalee maddee				20200411 15:09:53
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id2685323				0	om	Moggaasa deetaa				20200411 15:09:53
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id6042664				0	om	Xiinannoo, fakkeenyaaf gatiiwwan gidduu galeessaa, dogoggora kabala y fi sararoota xurree				20200411 15:09:53
 helpcontent2	source\text\schart\01\type_column_line.xhp	0	help	par_id7889950				0	om	Moggaasa deetaa adda addaa tokko tokkoo deetaaa walfaanneef qindeessuuf, amaloota qaaqa deetaa walfaannee gargaarami.				20200411 15:09:53
@@ -50724,7 +50724,7 @@ helpcontent2	source\text\simpress\04\01020000.xhp	0	help	hd_id3153625	40			0	om	
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	par_id3150262				0	om	Galtee itti aanu taphadhu (yoo kamiyyuu, yookin islaayidii itti aanutti deemi)				20200411 15:09:53
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	hd_id3155848				0	om	\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Filannoo\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+Page Down				20200411 15:09:53
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	par_id3149984				0	om	Galteewwan osoo hin taphatin islaayidii itti aanutti deemi.				20200411 15:09:53
-helpcontent2	source\text\simpress\04\01020000.xhp	0	help	hd_id3149290				0	om	[number] + Enter				20200411 15:09:53
+helpcontent2	source\text\simpress\04\01020000.xhp	0	help	hd_id3149290				0	om	[lakkoofsa] + Enter				20200411 15:09:53
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	par_id3149757				0	om	lakkoofsa islaayidii barreesitii Enter dhiibi gara islaayidii deemuuf.				20200411 15:09:53
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	par_id7291787				0	om	Xiyya Bitaa ykn xiyya Olii ykn Page Up ykn Backspace ykn P 				20200411 15:09:53
 helpcontent2	source\text\simpress\04\01020000.xhp	0	help	par_id945158				0	om	Galtee darbe deebi'iitii taphadhu. Yoo galteen darbe islaayidii kana irra hin jiraanne, islaayidii darbe agarsiisi.				20200411 15:09:53
@@ -50911,7 +50911,7 @@ helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3154702				0
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3148485				0	om	\<emph\>Fe'i\</emph\> cuqaasi				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3145384				0	om	\<emph\>Akaakuuwwan\</emph\> jalatti, akaakuu saxaxa islaayidii fili.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3153915	26			0	om	\<emph\>Qajojiiwwan\</emph\> jalatti, qajojii fayyaddamu barbaaddu saxaxa waliin fili. Qajojiiwwan mul'isuuf,\<emph\>Dabala\</emph\>cuqaasi, kana booda sanduuqa \<emph\>Durargii\</emph\> fili				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3154652				0	om	Click \<emph\>OK\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3154652				0	om	\<emph\>Tole\</emph\>cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3145115				0	om	Kanneen itti aanana keessaa tokko hojadhu:				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3150436				0	om	Islaayidoota dhiyeessai keeti keessa jiran hundaaf saxaxa islaayidii fayyadamuuf, sanduuqa filannoo \<emph\>Fuula duubbee waljijjiiri\</emph\> fili kana booda \<emph\>TOLE\</emph\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\masterpage.xhp	0	help	par_id3151387				0	om	Islaayidoota ammaa qofaaf saxaxa islaayidii fayyadamuuf, sanduuqa filannoo \<emph\>Fuula duubbee waljijjiiri\</emph\> qulqulleessi, kana booda \<emph\>TOLE\</emph\> cuqaasi.				20200411 15:09:53
@@ -51579,7 +51579,7 @@ helpcontent2	source\text\simpress\01\03150300.xhp	0	help	par_id3154491				0	om	\
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	tit				0	om	Galtee				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_idN10682				0	om	\<variable id=\"effect\"\>\<link href=\"text/simpress/01/effectoptionseffect.xhp\"\>Galtee\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_idN106A0				0	om	Galtee haraa qaaqa \<link href=\"text/simpress/01/effectoptions.xhp\"\>Galtee Dirqaaloota\</link\> keessaaf qinda`inaafi guddinna murtessa.				20200411 15:09:53
-helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_idN106B1				0	om	Settings				20200411 15:09:53
+helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_idN106B1				0	om	Qinda`iinotta				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_idN106B5				0	om	Galteewwan tokko tokkoof qinda`inii \<emph\>Galtee\</emph\> cancala fuula irrattii murteffamuu danda`a.				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	hd_id950041				0	om	Qixxa				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionseffect.xhp	0	help	par_id2195196				0	om	\<ahelp hid=\".\"\>Galtichaaf kallattii ifteessa.\</ahelp\>				20200411 15:09:53
@@ -51641,7 +51641,7 @@ helpcontent2	source\text\simpress\01\06100000.xhp	0	help	hd_id3153073				0	om	Gu
 helpcontent2	source\text\simpress\01\06100000.xhp	0	help	par_id3150431				0	om	\<ahelp hid=\"SD_PUSHBUTTON_DLG_CUSTOMSHOW_BTN_EDIT\"\>\<link href=\"text/simpress/01/06100100.xhp\" name=\"Add, remove or reorder\"\>Islaayidoota Ida'ii, haqi, yookiin deebisi sadarkeessi\</link\> akkasumas maqicha islaayidii baratamoo filattee jijjiirii.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06100000.xhp	0	help	hd_id3151393				0	om	Jalteessi				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06100000.xhp	0	help	par_id3145236				0	om	\<ahelp hid=\"SD_PUSHBUTTON_DLG_CUSTOMSHOW_BTN_COPY\"\>Garagalcha agarsiisa islaayidii uuma. \<emph\>Gulaali\</emph\>cuqaasuun maqicha agarsiisiicha fooyyeessuu dandeessa.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\simpress\01\06100000.xhp	0	help	hd_id3153121				0	om	Start				20200411 15:09:53
+helpcontent2	source\text\simpress\01\06100000.xhp	0	help	hd_id3153121				0	om	Eegali				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06100000.xhp	0	help	par_id3157907				0	om	\<ahelp hid=\"SD_PUSHBUTTON_DLG_CUSTOMSHOW_BTN_STARTSHOW\"\>Agarsiisii islaayidiichaa adeemsisa. Yoo pirezenteshinii baratamoo adeemsisuu barbaadee \<emph\>Agarsiisii Islaayidii Baratamoo\</emph\> fayyadamuu akka filattee mirkaneessii.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\04080100.xhp	0	help	tit				0	om	Table				20200411 15:09:53
 helpcontent2	source\text\simpress\01\04080100.xhp	0	help	hd_id3148576				0	om	\<link href=\"text/shared/01/04080100.xhp\"\>Table\</link\>				20200411 15:09:53
@@ -51767,7 +51767,7 @@ helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN1067C
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN10683				0	om	\<emph\>Kan duraattii bodattii\</emph\> - sochiin fakkinichaa bataluumma sochii fakkinichaa duraanii dhummeen adeemsifama.				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN10583				0	om	Turi`insa				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN10693				0	om	\<ahelp hid=\"878844420\"\>Hanga galtichii jalqabuttii turiinsa dabalattaa sakondiin ta`ee murtessii.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN10587				0	om	Speed				20200411 15:09:53
+helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN10587				0	om	Saffisa				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN106A0				0	om	\<ahelp hid=\"878841862\"\>Turmaaticha galticha murtssii.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN1058B				0	om	Irra debi`ii				20200411 15:09:53
 helpcontent2	source\text\simpress\01\effectoptionstiming.xhp	0	help	par_idN106AD				0	om	\<ahelp hid=\"878841864\"\>Galtii ammaa irra debi`uu barbaadu keetii fi akkamittii irra debi`uu barbaadu murtessa.\</ahelp\> Lakkoofsa irra deebi'ii saagii ykn tarree keessaa fili:				20200411 15:09:53
@@ -53246,7 +53246,7 @@ helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3150042				0
 helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3147340	13			0	om	Ajajni yoo wardiin dhorki barreessuu banaa ta'uun yoo banamee ture hin mul'atu.Haala kanaan,sajoo \<emph\>Faayilii gulaali \</emph\> kabala \<emph\>Durtii\</emph\>irraa cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3146916	14			0	om	Caancala \<emph\>Wardii\</emph\> filadhu.Bal'ina \<emph\>Maxxansi \</emph\> keessatti waa'ee maxxansitu mallatttoo itti gochiitii TOLE cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3145789				0	om	Galmee maxxansi				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3150345				0	om	\<link href=\"text/scalc/01/03100000.xhp\" name=\"View - Page Break Preview\"\>View - Page Break Preview\</link\>				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\print_details.xhp	0	help	par_id3150345				0	om	\<link href=\"text/scalc/01/03100000.xhp\" name=\"View - Page Break Preview\"\>Argi - Durargii muraa fuulaa\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\calc_date.xhp	0	help	tit				0	om	Guyyootaa fi yeroodhaan shallaguu				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\calc_date.xhp	0	help	bm_id3146120				0	om	\<bookmark_value\>guyyoota; man'eelee keessatti\</bookmark_value\>      \<bookmark_value\>yeroo; man'eelee keessatti\</bookmark_value\>      \<bookmark_value\>man'eelee;dhangiiwwan guyyaa fi yeroo\</bookmark_value\>\<bookmark_value\>gatiiwwan guyyaa fi yeroo ammee\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\calc_date.xhp	0	help	hd_id3146120				0	om	\<variable id=\"calc_date\"\>\<link href=\"text/scalc/guide/calc_date.xhp\" name=\"Calculating With Dates and Times\"\>Guyyootaa fi yeroodhaan shallaguu\</link\>\</variable\>				20200411 15:09:53
@@ -54777,7 +54777,7 @@ helpcontent2	source\text\scalc\01\05050100.xhp	0	help	tit				0	om	Maqaa Waardii 
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	bm_id3147336				0	om	\<bookmark_value\>maqaa wardii hojii\</bookmark_value\>\<bookmark_value\>jijjiiruun; maqoota wardii\</bookmark_value\>\<bookmark_value\>wardiiwwan; maqaa jijjiiruu\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	hd_id3147336				0	om	Maqaa Waardii Jijjiiri				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	par_id3150792				0	om	\<variable id=\"umbenennentext\"\>\<ahelp hid=\".uno:RenameTable\"\>Ajajni kun qaaqa itti wardii ammeef maqaa adda addaa itti ramadamu bana.\</ahelp\>\</variable\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\05050100.xhp	0	help	hd_id3153968				0	om	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\05050100.xhp	0	help	hd_id3153968				0	om	Maqaa:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	par_id3155131				0	om	\<ahelp hid=\"HID_SC_APPEND_NAME\"\>Bakka kanatti maqaa wardii haaraa galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	par_id3153092	5			0	om	Akeektuu hantuutee caancala wardii kan foddaa garaa gaditi argmu karaa barruu halqara keessaan irra ka'uun Qaaqa \<emph\>Maqaa Wardii Jijjiiri\</emph\> banuu dandeessa, yommuu too'anna\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>to'annaa dhiibaa cuqaasuu\</caseinline\>\<defaultinline\>qabdoo hantuutee mirgaa cuqaasuu\</defaultinline\>\</switchinline\> cuuqaasi.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05050100.xhp	0	help	par_id3147396				0	om	Karaa biraan, yommuu furtuu \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Ajaja \</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> dhiibdu, caancalaa wardii cuqaasi. Ammaa maqaa kallatidhaan jijjiruu dandeessa. \<switchinline select=\"sys\"\>\<caseinline select=\"UNIX\"\>\<embedvar href=\"text/shared/00/00000099.xhp#winmanager\"/\>\</caseinline\>\</switchinline\>				20200411 15:09:53
@@ -55598,7 +55598,7 @@ helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3154490				0	om	Caanc
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3149378				0	om	\<link href=\"text/scalc/01/04060100.xhp\" name=\"List of Categories and Functions\"\>Tarree Akaakuuwwanii fi Faankishinootaa\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3154730				0	om	Akaakuu				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3153417	37			0	om	\<variable id=\"kategorienliste\"\>\<ahelp hid=\"SC:LISTBOX:RID_SCTAB_FUNCTION:LB_CATEGORY\"\>Akaakuuwwan Faankishinoonni garagaraa itti mogga'an hunda tarreessa.Faankishinii sirrii dirree tarree armaan gadii keessa jiru agarsiisuuf akaakuu filadhu.\</ahelp\> Faankishinoota hunda tartiiba ABtiin akaakuu malee agarsiisuuf "Hunda" filadhu."Maayii kan fayyadamame" faankishinoota yeroo dhihootti fayyadamte tarreessa. \</variable\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3150749				0	om	Function				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3150749				0	om	Faankishinii				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3155445				0	om	\<ahelp hid=\"SC:LISTBOX:RID_SCTAB_FUNCTION:LB_FUNCTION\"\>Faankishinoota akaakuu filatame jala jiran mul'isa.Faankkishinii filachuuf hantuutee lama-cuqaasi.\</ahelp\> Cuqaasni al tokkee ibsa gabaabaa faankishinii mul'isa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3159264				0	om	Waraantoo				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3149566	9			0	om	\<ahelp hid=\"SC:CHECKBOX:RID_SCDLG_FORMULA:BTN_MATRIX\"\>Faankishiniin filatame akka waraantoo foormulaatti hangii man'ee filatamee keessatti saagamuu  isaa adda baasa. \</ahelp\> Foormuloonni waraantoo man'ee hedduu irratti hojjetu.Man'een hundi waraantoo keessa jiru foormulaa foormulaa akka garagalchaatti osoo hin taane akka foormulaa baratamaa man'eewwan tarreentaa hundaan hiramaniitti of keessatti qabata.				20200411 15:09:53
@@ -55634,7 +55634,7 @@ helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3149350				0	om	Osoo
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	hd_id3149014				0	om	Caasaa				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3150481				0	om	\<ahelp hid=\"HID_SC_FAP_STRUCT\"\>Sadarkaa Bakka bu'iinsa faankishinii ammee mul'isa.\</ahelp\> Mallattoo ida'uu ykn hir'isuu fuldura jiru cuqaasuun qajeelfamoota dhoksuu ykn agarsiisuu ni dandeessa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060000.xhp	0	help	par_id3148886				0	om	Tuqaa cuquliisni qajeelfamoota sirnaan galan bakka bu'a.Tuqaa diimaan gosoota deetaa sirrii hin taan mul'isa.Fakkeenyaaf: osoo faankishiniin IDA'UU qajeelfama akka barruutti gale toko qabaate, kun akka IDA'UUn galiinsa lakkoofsaa qofa eeyyamutti diimaadhaan shoolama.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\05070500.xhp	0	help	tit				0	om	Sheet				20200411 15:09:53
+helpcontent2	source\text\scalc\01\05070500.xhp	0	help	tit				0	om	Wardii				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05070500.xhp	0	help	bm_id3150542				0	om	\<bookmark_value\>fuuloota; ajaja yommuu maxxansituu\</bookmark_value\>\<bookmark_value\>maxxansuu; Tartiiba fuulaa\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05070500.xhp	0	help	hd_id3156329				0	om	\<link href=\"text/scalc/01/05070500.xhp\" name=\"Sheet\"\>Wardii\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\05070500.xhp	0	help	par_id3151384				0	om	\<ahelp hid=\"HID_SCPAGE_TABLE\"\>Akkaataalee fuulaa ammeen wardiiwwan huundaa keessatti miseensota hammatamuu qabu ifteessa.Dabalata, ajaja dabalata, lakkoofsa fuulaa duraa, fi safara fuulaa qindeessuu dandeessa.\</ahelp\>				20200411 15:09:53
@@ -55705,7 +55705,7 @@ helpcontent2	source\text\scalc\01\12090105.xhp	0	help	tit				0	om	Dirree Deetaa	
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	bm_id7292397				0	om	\<bookmark_value\>calculating;pivot table\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	hd_id3150871				0	om	Dirree Deetaa 				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	par_id3154124				0	om	The contents of this dialog is different for data fields in the \<emph\>Data\</emph\> area, and data fields in the \<emph\>Row\</emph\> or \<emph\>Column\</emph\> area of the \<link href=\"text/scalc/01/12090102.xhp\" name=\"Pivot table\"\>Pivot Table\</link\> dialog.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12090105.xhp	0	help	hd_id3152596				0	om	Subtotals				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12090105.xhp	0	help	hd_id3152596				0	om	Hundamtaa xiqqaa				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	par_id3151113				0	om	\<ahelp hid=\"HID_SC_PIVOTSUBT\"\>Hundamtaa xiqqaa shallaguu barbaadduu ifteessi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	hd_id3145366				0	om	Homaa				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090105.xhp	0	help	par_id3152576				0	om	\<ahelp hid=\"SC:RADIOBUTTON:RID_SCDLG_PIVOTSUBT:BTN_NONE\"\>Hundaamtaa xiqqaa hin shallaguu.\</ahelp\>				20200411 15:09:53
@@ -55833,7 +55833,7 @@ helpcontent2	source\text\scalc\01\04060103.xhp	0	help	bm_id3147556				0	om	\<boo
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	hd_id3147556				0	om	PV				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3153301				0	om	\<ahelp hid=\"HID_FUNC_BW\"\>Gatii ammee inveestimeentii kan kanfaltii yeroo hundaa irraa argame deebisa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3146099				0	om	Faankishinii kana hamma qarshii makkii dhaabataa har'a inveestiidhaaf barbaashisu shallaguuf fayyadamaa,hanga murtaa'e fudhachuuf,lakkoofsa yeroo murtaa'e irratti.Yeroo muraasaan booda qarshii hanga hafe  murteessuu ni dandeessu.Yoo hangi kanfalame jalqaba irratti ykn dhuma irratti adda baasa.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3153334				0	om	Enter these values either as numbers, expressions or references. If, for example, interest is paid annually at 8%, but you want to use month as your period, enter 8%/12 under \<emph\>Rate\</emph\> and \<item type=\"productname\"\>%PRODUCTNAME\</item\> Calc will automatically calculate the correct factor.				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3153334				0	om	Gatii kana akka lakkoofsotaatti,ibsaatti ykn akka wabiitti galchaa.Yoo, fakkeenyaaf,dhalli waggaatti 8% kanfalame,garuu yoo ji'a akka yeroo keessaniitti fayyadamuu barbaaddan,8%/12 makkii jala  \<emph\>galchuu\</emph\>fi\<item type=\"productname\"\>%PRODUCTNAME\</item\>Calc batalumatti faaktarii sirrii shallaga.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	hd_id3147407				0	om	Caasima				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3150395				0	om	PV(Makkii; NPer; Pmt; FV; Gosa)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060103.xhp	0	help	par_id3151341	9			0	om	            \<emph\>Rate\</emph\> defines the interest rate per period.				20200411 15:09:53
@@ -56295,7 +56295,7 @@ helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10D86				0	om	{=IF(
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10D8C				0	om	eeyyee				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10D94				0	om	2				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10D9B				0	om	0				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10DA1				0	om	{=IF(A1:A3>0;"yes";"no")}				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10DA1				0	om	{=IF(A1:A3>0;"eeyyee";"miti")}				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10DA7				0	om	miti				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10DAF				0	om	3				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060107.xhp	0	help	par_idN10DB6				0	om	1				20200411 15:09:53
@@ -56655,7 +56655,7 @@ helpcontent2	source\text\scalc\01\12010000.xhp	0	help	par_id3155922				0	om	\<va
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	par_id3149456				0	om	Hangii man'ee reektaangulaawaa qofa filachuu dandeessa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	hd_id3156422				0	om	Maqaa:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	par_id3150770				0	om	\<ahelp hid=\"SC:COMBOBOX:RID_SCDLG_DBNAMES:ED_NAME\"\>Hangii kuusaa deetaa hiikuu barbaadduuf maqaa galchi, ykn maqaa duraan tarree keessa jiru fili.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12010000.xhp	0	help	hd_id3147228				0	om	Range				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12010000.xhp	0	help	hd_id3147228				0	om	Hangiiwwan				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	par_id3150441				0	om	\<ahelp hid=\"SC:EDIT:RID_SCDLG_DBNAMES:ED_DBAREA\"\>Hangii man'ee filamee agarsiisi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	hd_id3153188				0	om	Ida'ii/Fooyyessi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12010000.xhp	0	help	par_id3153726				0	om	\<ahelp hid=\"SC:PUSHBUTTON:RID_SCDLG_DBNAMES:BTN_ADD\"\>Tarree hangii kuusaa deetaatti hangii man'ee filamee dabala.\</ahelp\>				20200411 15:09:53
@@ -56751,9 +56751,9 @@ helpcontent2	source\text\scalc\01\12080400.xhp	0	help	tit				0	om	Garbaasi				20
 helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3148492				0	om	\<link href=\"text/scalc/01/12080400.xhp\" name=\"Ungroup\"\>Garbaasi\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12080400.xhp	0	help	par_id3151384				0	om	\<variable id=\"gruppierungauf\"\>\<ahelp hid=\".uno:Ungroup\" visibility=\"visible\"\>Filatamoo garbaasa.Garee walxaxaa keessatti tarjaawwan ykn tarreewwan xumura irratti dabalaman garee keessaa ni haaqamu.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3151210				0	om	kaka'uumsala kanaaf				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3156280				0	om	Rows				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3156280				0	om	Tarreewwaan				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12080400.xhp	0	help	par_id3125864				0	om	Garee keessaa tarreewwan filataman haaqa.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3147230				0	om	Columns				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12080400.xhp	0	help	hd_id3147230				0	om	Tarjaawwan				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12080400.xhp	0	help	par_id3154685				0	om	Garee keessaa tarjaawwan filataman haaqa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090200.xhp	0	help	tit				0	om	Haroomsi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090200.xhp	0	help	hd_id3151385				0	om	\<link href=\"text/scalc/01/12090200.xhp\" name=\"Refresh\"\>Haroomsi\</link\>				20200411 15:09:53
@@ -56797,7 +56797,7 @@ helpcontent2	source\text\scalc\01\12070000.xhp	0	help	hd_id3147397				0	om	Hamma
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	par_id3153836	13			0	om	\<ahelp hid=\"SC:EDIT:RID_SCDLG_CONSOLIDATE:ED_DATA_AREA\"\>Hammanga man'ee kan hammangawwan man'ee sanduuqa \<emph\>Hammanga gamtaa'inaa\</emph\> keessatti tarreeffan wajjin gamteessuu barbaaddee ifteessa.Hammanga man'ee wardii kessaa fili,sana booda\<emph\>ida'i\</emph\> cuqaasi.Akkasumas maqaa man'ee durmurtawaa tarree \<emph\>Hammanga deetaa maddaa\</emph\> irraa filuu dandeessa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	hd_id3155768				0	om	Bu'aawwan garagalchi gara 				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	par_id3147341				0	om	\<ahelp hid=\"SC:EDIT:RID_SCDLG_CONSOLIDATE:ED_DEST_AREA\"\>Man'ee duraa iddoo bu'aawwan gamtaa'inaa itti agrsiifaman agarsiisa.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12070000.xhp	0	help	hd_id3147345				0	om	Add				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12070000.xhp	0	help	hd_id3147345				0	om	Ida'i				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	par_id3155335	18			0	om	\<ahelp hid=\"SC:PUSHBUTTON:RID_SCDLG_CONSOLIDATE:BTN_ADD\"\>Hammanga man'ee sanduuqa \<emph\>Hammanga deetaa maddaa\</emph\> fi sanduuqa \<emph\>hammngawwan gamtaa'inaa\</emph\>keessatti ifteessaman walitti ida'a.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	hd_id3148630				0	om	Dabala>>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12070000.xhp	0	help	par_id3159239				0	om	\<ahelp hid=\"SC:MOREBUTTON:RID_SCDLG_CONSOLIDATE:BTN_MORE\"\>Dirqalaalee dabalataa \<link href=\"text/scalc/01/12070100.xhp\" name=\"options\"\>agarsiisa\</link\>.\</ahelp\>				20200411 15:09:53
@@ -58074,7 +58074,7 @@ helpcontent2	source\text\scalc\01\12050200.xhp	0	help	hd_id3145252				0	om	Dhang
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	par_id3147125				0	om	\<ahelp hid=\"SC:CHECKBOX:RID_SCPAGE_SUBT_OPTIONS:BTN_FORMATS\"\>Yommuu fooyinsaa amaloota dhangii ni dabalata.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	hd_id3155418				0	om	Tartiiba fooyi mammiloo 				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	par_id3149400				0	om	\<ahelp hid=\"SC:LISTBOX:RID_SCPAGE_SUBT_OPTIONS:LB_USERDEF\"\>Uses a custom sorting order that you defined in the Options dialog box at \<emph\>%PRODUCTNAME Calc - Sort Lists\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12050200.xhp	0	help	hd_id3149121				0	om	Ascending				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12050200.xhp	0	help	hd_id3149121				0	om	Olee				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	par_id3155068				0	om	\<ahelp hid=\"SC:RADIOBUTTON:RID_SCPAGE_SUBT_OPTIONS:BTN_ASCENDING\"\>Sorts beginning with the lowest value. You can define the sort rules on Data - Sort - Options.\</ahelp\> You define the default on Tools - Options - Language settings - Languages.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	hd_id3155443				0	om	Gadee				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12050200.xhp	0	help	par_id3153766				0	om	\<ahelp hid=\"SC:RADIOBUTTON:RID_SCPAGE_SUBT_OPTIONS:BTN_DESCENDING\"\>Sorts beginning with the highest value. You can define the sort rules on Data - Sort - Options.\</ahelp\> You define the default on Tools - Options - Language settings - Languages.				20200411 15:09:53
@@ -58193,13 +58193,13 @@ helpcontent2	source\text\scalc\01\02120100.xhp	0	help	par_id3157904				0	om	Yero
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	tit				0	om	Gurmeessuu				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1054D				0	om	Gurmeessuu				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10551				0	om	Grouping pivot tables displays the \<emph\>Grouping\</emph\> dialog for either values or dates.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10568				0	om	Start				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10568				0	om	Eegali				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1056C				0	om	Jalqaba gurmeessuu ifteessa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1056F				0	om	Ofumaan				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10573				0	om	Gurmeessuun akka gatii isa xiqqaa irraa eegaluu ifteessa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10576				0	om	Hujeekaan bakka				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1057A				0	om	Akkaa gatii eegala gurmeessuu matakee galchitu ifteessa.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1057D				0	om	End				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN1057D				0	om	Dhuma				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10581				0	om	Jalqaba gurmeessuu ifteessa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10584				0	om	Ofumaan				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12090400.xhp	0	help	par_idN10588				0	om	Gurmeessuun akka gatii isa guddaa irraatti xumuuramu  ifteessa.				20200411 15:09:53
@@ -58924,10 +58924,10 @@ helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3146982				0	om	Xumur
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3152985				0	om	\<ahelp hid=\"HID_SC_NAVIPI_DOWN\"\>Man'ee dhuma hammanga deetaa ammee irra jirutti hiiqsa,kanas qabduu \<emph\>Hammanga Deetaa\</emph\> fayyadamuudhaan shooluu ni dandeessa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3159170				0	om	\<image id=\"img_id3148871\" src=\"sc/res/imglst/navipi/na06.png\" width=\"0.2228in\" height=\"0.2228in\"\>\<alt id=\"alt_id3148871\"\>Icon\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3147072				0	om	Xumura				20200411 15:09:53
-helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3150107				0	om	Content View				20200411 15:09:53
-helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3159098				0	om	\<ahelp hid=\"HID_SC_NAVIPI_ROOT\"\>Switches to content view. Only the selected Navigator element and its subelements are displayed.\</ahelp\> Click the icon again to restore all elements for viewing.				20200411 15:09:53
+helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3150107				0	om	Ceesistuu				20200411 15:09:53
+helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3159098				0	om	\<ahelp hid=\"HID_SC_NAVIPI_ROOT\"\>Mul'annoo qabentaa ceesisa.Maalima naannessaa filatameefi citni maalimootaa isaa qofti ni mul'atu.\</ahelp\> Maalimoota agarsiisaaf oolan hunda bakkatdeebisuuf sajoo irra deebi'iiti cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3152869				0	om	\<image id=\"img_id3149126\" src=\"sc/res/imglst/navipi/na010.png\" width=\"0.2228in\" height=\"0.2228in\"\>\<alt id=\"alt_id3149126\"\>Icon\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3159229				0	om	Switch Content View				20200411 15:09:53
+helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3159229				0	om	Ceesistuu				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3149381				0	om	Qabeentoota				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3150051				0	om	\<ahelp hid=\"HID_SC_NAVIPI_ZOOM\"\>Qabeentoota akka dhoksitu yookiin agarsiiftu si dandeessisa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3155597				0	om	\<image id=\"img_id3154738\" src=\"sc/res/imglst/navipi/na011.png\" width=\"0.2228in\" height=\"0.2228in\"\>\<alt id=\"alt_id3154738\"\>Icon\</alt\>\</image\>				20200411 15:09:53
@@ -59547,7 +59547,7 @@ helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3147505				0	om	AND		
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3153959				0	om	\<ahelp hid=\"HID_FUNC_UND\"\>Yoo qocolloon hunduu DHUGAA ta'an DHUGAA deebisa.\</ahelp\> Yoo elementiin tokko SOBA ta'e,faankishiniin kun gatii SOBAA deebisa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3146100				0	om	Qocolloon sirna yaadaa (DHUGAA,1<5,2+3=7,B8<10) gatii sirna yaadaa deebisa,ykn aareen(A1:C3)gatii sirna yaadaa of keessaa qaba. 				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3150538				0	om	yeroo faankishiniin gatii qeenxee abdatee,garuu ati hammangaa man'ee yoo saagde,gatiin hammangaa man'eerraa tarjaa ykn tarree walfakkaatu akka foormulaatti fudhatama.    				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3149128				0	om	If the entered range is outside of the current column or row of the formula, the function returns the error value #VALUE!				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3149128				0	om	Yoo hammangaa galchame foormulaa tarjaa ykn tarree ammeetiin ala ta'e,faankishiniin gatii dogogaraa  #VALUE!deebisa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3150374				0	om	Caasima				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3159123				0	om	FI(Gatii sirna yaadaa 1;Gatii sirna yaadaa 2; ...Gatii sirna yaadaa 30)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3150038	33			0	om	           \<emph\>Gatiiyaayaa1; Gatiiyaayaa2 ...Gatiiyaayaa30\</emph\> haalota mirkaneeffamaniidha. Haalonni hunduu TRUE ykn FALSE ta'uu danda'u. Yoo hammangaan akka jijjiiramaatti galfame, faankishiniin gatii hammanga kan tarjaa ykn tarree ammee keessaa fayyadama. Yoo gatiin yaayyaa man'eewwan hunda keessa hammangaa man'ee wajjin jiran TRUE ta'an firiin TRUE ta'a.				20200411 15:09:53
@@ -59601,7 +59601,7 @@ helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3149027				0	om	Yoo 
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3155517				0	om	Caasima				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3150468				0	om	ykn(Gatii Yaayaa1;Gatii Yaayaa2 ...Gatii Yaayaa30)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3155819	24			0	om	            \<emph\>Gatii Yaayaa1;Gatii Yaayaa2 ...Gatii Yaayaa30\</emph\> ulaagaalee mirkaneeffamani dha.Ulaagaaleen huundi dhugaa ykn soba ta'u.Yoo hangiin akka jijjiramaatti gale,fankishiniin gatii hangii kan tarree ykn tarjaa ammee keessatti argamu fayyadama.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3153228				0	om	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3153228				0	om	Fakkeenya				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3154870				0	om	Gatii yaayyaa kan 12<11;13>12, fi 45=45 hunduu mirkaneeffamuu qaba.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3155371	27			0	om	            \<item type=\"input\"\>=OR(12<11;13>22;45=45)\</item\> DHUGAA deebisa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3158412	59			0	om	            \<item type=\"input\"\>=OR(SOBA;DHUGAA)\</item\> DHUGAA deebisa.				20200411 15:09:53
@@ -61737,7 +61737,7 @@ helpcontent2	source\text\swriter\02\19030000.xhp	0	help	hd_id3147167				0	om	\<l
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	par_id3145241	2			0	om	Kamshaa tokko dalagalee hedduu waliin saxaatoo, gabateewwan, galmeewwan, akkasuumas arfiilee addaa saaguuf, xiyya sajootti aanee jiru cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	par_id3151171				0	om	\<image id=\"img_id3151178\" src=\"res/commandimagelist/sc_grid.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3151178\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	par_id3149801				0	om	Saagi				20200411 15:09:53
-helpcontent2	source\text\swriter\02\19030000.xhp	0	help	par_id3155898				0	om	You can select the following functions:				20200411 15:09:53
+helpcontent2	source\text\swriter\02\19030000.xhp	0	help	par_id3155898				0	om	Dalagaa kanaan gadii filuu nidandeesa:				20200411 15:09:53
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	hd_id3149689				0	om	\<link href=\"text/swriter/01/04130000.xhp\" name=\"Insert single-column frame manually\"\>Goodayyaa tarjaa altokkee hujeekaan saagi\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	hd_id3143278				0	om	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>Faayilii irraa\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\19030000.xhp	0	help	hd_id3149104				0	om	\<link href=\"text/swriter/01/04150000.xhp\" name=\"Insert Table\"\>Gabatee Saagi\</link\>				20200411 15:09:53
@@ -62735,7 +62735,7 @@ helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	bm_id3149694				0	
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	hd_id3149694				0	om	\<variable id=\"print_small\"\>\<link href=\"text/swriter/guide/print_small.xhp\" name=\"Printing Multiple Pages on One Sheet\"\>Printing Multiple Pages on One Sheet\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3149829				0	om	On the \<emph\>Page Layout\</emph\> tab page of the \<item type=\"menuitem\"\>File - Print\</item\> dialog, you have the option to print multiple pages on one sheet.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3156098				0	om	Choose \<emph\>File - Print\</emph\> and click the \<emph\>Page Layout\</emph\> tab.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3155055				0	om	Do one of the following:				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3155055				0	om	Kan armaan gadii keessaa tokko hojjadhu:				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3149603				0	om	To print two pages side by side on the same sheet, select "2" in the \<emph\>Pages per sheet\</emph\> box.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3153388	22			0	om	To print multiple pages on the same sheet, select the number of pages per sheet and optionally set the order of pages. The small preview shows the arrangement of pages. 				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\print_small.xhp	0	help	par_id3154841				0	om	Click \<emph\>Print\</emph\>.				20200411 15:09:53
@@ -62806,7 +62806,7 @@ helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id314978
 helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3150224				0	om	Goodayyaa barruu keessa galchii fi yoo barbaadee, hammamtaa goodayyaa jijjirii.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3150242				0	om	Choose \<item type=\"menuitem\"\>Format - Frame/Object\</item\>, and then click the \<item type=\"menuitem\"\>Options\</item\> tab.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3145227				0	om	Iddoo \<emph\>Amalootaa\</emph\> keessaa, saanduqa filannoo \<emph\>Maxxansaa\</emph\> haqi.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3150320				0	om	Click \<emph\>OK\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3150320				0	om	\<emph\>TOLEE\</emph\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\nonprintable_text.xhp	0	help	par_id3138828				0	om	\<link href=\"text/swriter/guide/hidden_text.xhp\" name=\"Hiding Text\"\>Barruu dhoskuu\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_graphic_gallery.xhp	0	help	tit				0	om	Saxaatoo Kuusaa Faayaa Harkisuu-fi-Kaa'uu waliinii irraa Saaguu				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\insert_graphic_gallery.xhp	0	help	bm_id3145083				0	om	\<bookmark_value\>inserting; from Gallery into text\</bookmark_value\>\<bookmark_value\>pictures; inserting from Gallery into text\</bookmark_value\>\<bookmark_value\>replacing;objects from Gallery\</bookmark_value\>				20200411 15:09:53
@@ -62817,7 +62817,7 @@ helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	tit				0	om
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	bm_id3145084				0	om	\<bookmark_value\>fill format mode\</bookmark_value\>      \<bookmark_value\>copying; styles, by fill format mode\</bookmark_value\>      \<bookmark_value\>brush for copying styles\</bookmark_value\>      \<bookmark_value\>styles; transferring\</bookmark_value\>      \<bookmark_value\>formats; copying and pasting\</bookmark_value\>      \<bookmark_value\>text formats; copying and pasting\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	hd_id3145084				0	om	\<variable id=\"stylist_fillformat\"\>\<link href=\"text/swriter/guide/stylist_fillformat.xhp\" name=\"Applying Styles in Fill Format Mode\"\>Haalata dhangii guutuu keessatti akkaataalee fayyadamuu\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3155855				0	om	Haala dhangii guutuu, foddaa Akkaataalee fi Dangeessaa keessaa fayyadamuudhaan akkaataalee, kunis akkaataalee keewwataa fi akkaataalee arfii galmee kee keessaa atatamaan fayyadamuu nidandeessa.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3156114				0	om	Choose \<emph\>Format - Styles and Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3156114				0	om	\<emph\>Dhangi'i - Akaataalee fi dhangeessuu\</emph\> filadhu.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3153128				0	om	Sajoo akkaakuu haalataa isa fayyadamuudhaaf barbaaddu cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3145090	17			0	om	Akkaataa cuqaasitii, kana booda sajoo \<item type=\"menuitem\"\>Haala Dhangii Guutuu\</item\> cuqaasi \<image id=\"img_id3149644\" src=\"res/commandimagelist/sc_fillstyle.png\" width=\"0.1665in\" height=\"0.1665in\"\>\<alt id=\"alt_id3149644\"\>Sajoo\</alt\>\</image\> foddaa \<item type=\"menuitem\"\>Akkaataalee fi Dangeessaa\</item\> keessaa cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\stylist_fillformat.xhp	0	help	par_id3153371				0	om	Galmee keessatti bakka akkaataa hojii irra oolchuu barbaaddutti qaree hantuutee hiiqsiiti cuqaasi. Akkaataa wanta tokkoo olitti hojii irra oolchuuf, wantoota filachuuf harkisiiti sana booda gad dhiisi.				20200411 15:09:53
@@ -63123,7 +63123,7 @@ helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3149991				0
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3793450				0	om	mallattoo filannoo baafata \<emph\>Mul'annoo - Keewwatawwan Dhoksaman \</emph\> irraa haquudhan amala kana dandeessisuu qabda.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	hd_id3148675				0	om	Kutaa dhoksuuf				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3148697				0	om	Barruu galmee kee keessa dhoksuu barbaaddu fili.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3153019				0	om	Choose \<emph\>Insert - Section\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3153019				0	om	\<emph\>Saagi - Kutaa\</emph\> fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3148950				0	om	Naanno \<item type=\"menuitem\"\>Dhoksi\</item\> keessa, \<item type=\"menuitem\"\>Dhoksi\</item\> fili, sana booda himannoo sanduuqa \<item type=\"menuitem\"\>Haala\</item\> keessatti galchi. Fakkeenyaf, jijjiirama dura hiikte fayyadamuudhan, \<item type=\"literal\"\>Dhoksi==1\</item\> galchi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3153636				0	om	\<item type=\"menuitem\"\>Saagi\</item\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\hidden_text.xhp	0	help	par_id3846858				0	om	\<link href=\"text/swriter/guide/hidden_text_display.xhp\" name=\"Displaying Hidden Text\"\>Barruu dhokataa agarsiisuu\</link\>				20200411 15:09:53
@@ -63433,7 +63433,7 @@ helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id315316
 helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id3145256				0	om	Saduuqa \<item type=\"literal\"\>Fuula > 1\</item\> keessatti \<item type=\"menuitem\"\>Otoola\</item\> katabi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id3145280				0	om	Saduuqa \<item type=\"literal\"\>Fuulota\</item\> keessatti \<item type=\"menuitem\"\>itti aansee\</item\> katabi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id3145305				0	om	Saduuqa \<item type=\"literal\"\>Fuula\</item\> keessatti \<item type=\"menuitem\"\>yoo ta'uu baate\</item\> katabi.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id3155535				0	om	Click \<emph\>Insert\</emph\>, and then click \<emph\>Close\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\conditional_text2.xhp	0	help	par_id3155535				0	om	\<emph\>Saagi\</emph\> cuqaasi, kana booda \<emph\>Cufi\</emph\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	tit				0	om	OfDhangi'aa fi OfiinSirreessaa Dhaamsuu				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	bm_id3154250				0	om	\<bookmark_value\>sirreessa ofumaanii dhaamsuu\</bookmark_value\>      \<bookmark_value\>barruu;sirreessa ofumaanii dhaamsuu\</bookmark_value\>      \<bookmark_value\>qubeewwan guguddaa;gara qubeewwan xixiqqaatti jijjiiruu\</bookmark_value\>      \<bookmark_value\>qubeewwan guguddaa;tuqaan booda gara qubeewwan xixiqqaatti jijjiiruu\</bookmark_value\>      \<bookmark_value\>mallattoo waraabbii;ofumaan jijjiiruu\</bookmark_value\>      \<bookmark_value\>jechoota;bakka bu'iinsa banaa/cufaa\</bookmark_value\>      \<bookmark_value\>sararoota;fakkaasaa ofumaanii banaa/cufaa\</bookmark_value\>      \<bookmark_value\>jala sararuu;saffisaa\</bookmark_value\>      \<bookmark_value\>handaara; fakkasaa ofumanii banuu/cufuu\</bookmark_value\>      \<bookmark_value\>jijjiirama ofumaa banuu/cufuu\</bookmark_value\>      \<bookmark_value\>jijjiirraa;ofumaan\</bookmark_value\>      \<bookmark_value\>ofiinsirreessaa faankishinii;dhaamsuu\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	hd_id3147812				0	om	\<variable id=\"auto_off\"\>\<link href=\"text/swriter/guide/auto_off.xhp\" name=\"Turning Off AutoFormat and AutoCorrect\"\>OfDhangi'aa fi OfiinSirreessaa Dhaamsuu\</link\>\</variable\>				20200411 15:09:53
@@ -63451,7 +63451,7 @@ helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3151220				0	om
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3151245				0	om	Clear the "Replace" check box(es).				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	hd_id3155076				0	om	Himtii irratti qubee jalqabaa qubguddaaleessaa dhaabuuf:				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3155099	10			0	om	\<item type=\"menuitem\"\>Meeshaalee – Dirqaalawwan OfSirreessaa\</item\> fili.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3155123				0	om	Click the \<emph\>Options\</emph\> tab.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3155123				0	om	Caancala \<emph\>Dirqaleewwan\</emph\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3155148				0	om	Clear the "Capitalize first letter of every sentence" check box.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	hd_id3155401				0	om	Yeroo arfiilee sadee walfakkaataan barreessiitu, sarara fakkasaa dhaabuudhaaf:				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\auto_off.xhp	0	help	par_id3155415				0	om	$[officename] ofumaan,  yammuu arfiilee armaan gadii sadi barreessiitte, galchii gad-dhiibdu, sarara fakkasa: - _ = * ~ #				20200411 15:09:53
@@ -63977,7 +63977,7 @@ helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108A2			
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108A5				0	om	Galmee Walfakkatuu keessaati duubeewwan fuulaa adda addaa fayyadamuuf				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108A9				0	om	Jalqabuukeetiin dura, haalata fuulaa kan fuula duubee fayyadamu uumuu kee mirkaneessi. \<link href=\"text/swriter/guide/pagebackground.xhp#define\"\>Duubee fuulaa Jijjiiruufi bal'inaan hubachuuf\</link\> ilaali.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108BD				0	om	Fuuldura arfii tokkoffaa keeyyata iddoo fuula duubee jijjiiru barbaadu irratti cuqaasi.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108C1				0	om	Choose \<emph\>Insert - Manual Break\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108C1				0	om	\<emph\>Saagii - kutaa (qurxinsa) hujeekaa\</emph\> fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108C9				0	om	\<emph\>kutaa Fuulaa\</emph\> fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108D1				0	om	Saanduuqa \<item type=\"menuitem\"\>Haalata\</item\> keessaa, haalata fuulaa fuula duubeetti fayyadamu fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\pagebackground.xhp	0	help	par_idN108DB				0	om	To change the background of the current page only, select a page style where the Next Style option is set to "Default".				20200411 15:09:53
@@ -64028,7 +64028,7 @@ helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3148473				0
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	hd_id3150503				0	om	Akkaataa Handaara Durmurtaawaa Qindeessuu				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3148491				0	om	\<emph\>Dhangi'i - Fuula - Handaaroota\</emph\> fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3150771				0	om	Naannoo \<emph\>Durtii\</emph\> keessatti akkaataalee handaaraa durtii tokko fili.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3154046				0	om	Select a line style and color for the selected border style in the \<emph\>Line\</emph\> area. These settings apply to all border lines that are included in the selected border style.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3154046				0	om	Naannoo \<emph\>Sarara\</emph\> irratti Akkaataa handaaraa filamanif halluufi Akkaataa sarara fili. Qindaa'inoota kun handaaraa sarara mara wara Akkaataa handaaraa filaman irra dabalaate fayyadama.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3152472				0	om	Naannoo \<emph\>fageenya gara qabeentootti \</emph\> irratti qabeentootti fuulafi fageenya sarara handaaraa gidu fili.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3156023				0	om	Jijjiirraa fayyadamuf \<emph\>Tole\</emph\> cuqaasi.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	hd_id3145068				0	om	Akkaataa Handaaraa Maamilaa'ee Qindeessuu				20200411 15:09:53
@@ -64986,7 +64986,7 @@ helpcontent2	source\text\swriter\01\04210000.xhp	0	help	tit				0	om	Sarartuu Dal
 helpcontent2	source\text\swriter\01\04210000.xhp	0	help	hd_id3145249				0	om	Sarartuu Dalgataa Saagi				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04210000.xhp	0	help	par_id3150758				0	om	\<variable id=\"horizontaltext\"\>\<ahelp hid=\".uno:InsertGraphicRuler\"\>Qubannoo qaree ammaatti sarara surdalaa tokko saaga.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04210000.xhp	0	help	par_id3149806	5			0	om	Fakkaattiiwwan kan sararawwan caatoowoo, dhuunfaa dhamsa \<emph\>Sarartuuwwan \</emph\>\<link href=\"text/shared/01/gallery.xhp\" name=\"Gallery\"\>Kuusfaayaa\</link\> kanaatti. Yoo fakkaattiiwwan dabalataa tarree irratti ida'uu barbaadde, \<emph\>Kuusfaayaa\</emph\> bani.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04210000.xhp	0	help	hd_id3151315				0	om	Selection				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04210000.xhp	0	help	hd_id3151315				0	om	Filannoo				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04210000.xhp	0	help	par_id3152960				0	om	\<ahelp hid=\"HID_VS_RULER\"\>Akaakuu sararaa, isa saaguudhaaf barbaaddu filadhuutii, \<emph\>TOLE\</emph\> cuqaasi. Akaakuun ini "leexaa"n keewata duwwaa, isa akka daangaa gadiitti sarara qabu, tokko saaga.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04210000.xhp	0	help	par_idN10667				0	om	\<embedvar href=\"text/swriter/guide/insert_line.xhp#insert_line\"/\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04120227.xhp	0	help	tit				0	om	Galfatoowwan (Moorquusa)				20200411 15:09:53
@@ -65567,7 +65567,7 @@ helpcontent2	source\text\swriter\01\04020200.xhp	0	help	par_id3148970				0	om	\<
 helpcontent2	source\text\swriter\01\04020200.xhp	0	help	par_id3149032				0	om	\<link href=\"text/swriter/01/04090000.xhp\" name=\"Field commands\"\>Ajajoota Dirree\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02110100.xhp	0	help	tit				0	om	Naanna'iinsa				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02110100.xhp	0	help	hd_id3147745				0	om	Naanna'iinsa				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02110100.xhp	0	help	par_id3149844				0	om	\<ahelp hid=\"HID_SCRL_NAVI\"\>If you click this icon, a toolbar will appear which enables you to choose among the existing targets within a document.\</ahelp\> You can then use the up and down arrow icons to position the text cursor in the document on the previous or next target.				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02110100.xhp	0	help	par_id3149844				0	om	\<ahelp hid=\"HID_SCRL_NAVI\"\>Nanna'aa yk mirga gadii kan foddaa galmee keessaa, saajo kana yoo cuqaastee, galmee keessaa kamshaa galteewwan keessaa filachuu sidndeesiissuutu mul'atta.\</ahelp\> Kana boodaa, saajolee xiyya oliif gadii fayyadamtee gara qubannoo qaree barruu galtee duranii yk itti aanuu irraa, galmee keessaa fayyadamuu nidandeessa.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02110100.xhp	0	help	par_id3153293				0	om	\<ahelp hid=\"HID_SCRL_PAGEUP\"\>Gara fuula yk wantaa  duraanitti maruuf qabduu olii cuqaasi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02110100.xhp	0	help	par_id3156098				0	om	\<ahelp hid=\"HID_SCRL_PAGEDOWN\"\>Gara fuula yk wantaa  duraanitti maruuf qabduu gadii cuqaasi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02110100.xhp	0	help	par_id3155076				0	om	Duraantoon, galfata kabiirroo hamma ati hinfilaaneetti, qabduuleen xiyyaa gara fuulaa durraanii yk itti aanuu galmee keessatti utaala. Fuuloota keessaa yammuu sakattaatuu, qabduuleen xiyyaa gurraacha ta'a, wantaa kabiirrootti yammuu utaaltuu immoo cuquliisa ta'a.				20200411 15:09:53
@@ -65679,7 +65679,7 @@ helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3154633				0	om	\<
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3150677				0	om	\<image id=\"img_id3154020\" src=\"sd/res/imagelst/nv05.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3154020\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3149965				0	om	Xiyya Mirga				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3155539				0	om	Galafatoota kasaatti\<link href=\"text/swriter/01/02110100.xhp\" name=\"Navigation Bar\"\>Kabala Naanna'iinsaa\</link\> waliin atattaammaan utaaluu ni dandeessa.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mm_newaddblo.xhp	0	help	tit				0	om	New Address Block				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mm_newaddblo.xhp	0	help	tit				0	om	Garee Teessoo Filadhu				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mm_newaddblo.xhp	0	help	par_idN10542				0	om	Garee Teessoo Haaraa				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mm_newaddblo.xhp	0	help	par_idN10546				0	om	Kaa'uumsa teessoo dirree deeta garee teessoo kan \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>makiinsa ergannoo\</link\> galmee keessa ifteessi.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mm_newaddblo.xhp	0	help	par_idN10569				0	om	Miseensa Teessoo				20200411 15:09:53
@@ -66030,13 +66030,13 @@ helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id31542781				0	om	\
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3154097				0	om	Dirqalawwan				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3149802				0	om	Mataduree				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id3153535				0	om	\<ahelp hid=\"SW:CHECKBOX:DLG_CONV_TEXT_TABLE:CB_HEADER\"\>Jalqaba tardaa kan gabatee haaraa akka mataduree tokkootti dhangeessa.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3150359				0	om	Repeat heading				20200411 15:09:53
+helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3150359				0	om	Mataduree bakkabuusi				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id3150973				0	om	\<ahelp hid=\"SW:CHECKBOX:DLG_CONV_TEXT_TABLE:CB_REPEAT_HEADER\"\>Mata mataa fuulaa irratti irraantoo gabatee akkaata taakkuu gabateen irradeebi'a.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id5971251				0	om	Tarreewwaan ... isa jalqaba				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id4136478				0	om	\<ahelp hid=\".\"\>Tarreewwan n warra jalqabaa akka irraantoo tokkootti irra deebi'a.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3151315				0	om	Gabatee Addaan Hinbaasin				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id3147530				0	om	\<ahelp hid=\"SW:CHECKBOX:DLG_CONV_TEXT_TABLE:CB_DONT_SPLIT\"\>Gabaticha, fuulawwan gidduutti hinqoodu.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3154472				0	om	Border				20200411 15:09:53
+helpcontent2	source\text\swriter\01\06090000.xhp	0	help	hd_id3154472				0	om	Handaara				20200411 15:09:53
 helpcontent2	source\text\swriter\01\06090000.xhp	0	help	par_id3154570				0	om	\<ahelp hid=\"SW:CHECKBOX:DLG_CONV_TEXT_TABLE:CB_BORDER\"\>Handaaraa tokko gabatchaa fi maadheewwan gabatichatti ida'a.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04120000.xhp	0	help	tit				0	om	Kasaawwaniif Gabateewwan				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04120000.xhp	0	help	hd_id3151380				0	om	\<link href=\"text/swriter/01/04120000.xhp\" name=\"Indexes and Tables\"\>Kasaawwaniif Gabatee\</link\>				20200411 15:09:53
@@ -66081,7 +66081,7 @@ helpcontent2	source\text\swriter\01\05040500.xhp	0	help	hd_id3145421				0	om	Xiy
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	par_id3153576				0	om	\<ahelp hid=\"SW_IMAGEBUTTON_TP_COLUMN_BTN_UP\"\>Agarsiissaa tarjaa, tarjaa tokko gara mirgaatti siqsa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	par_id3152938				0	om	\<image id=\"img_id3152948\" src=\"res/sc06300.png\" width=\"0.222in\" height=\"0.222in\"\>\<alt id=\"alt_id3152948\"\>Sajoo\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	par_id3153540				0	om	Xiyya Mirgaa				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05040500.xhp	0	help	hd_id3154470				0	om	Width				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05040500.xhp	0	help	hd_id3154470				0	om	Yabbina				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	par_id3152963				0	om	\<ahelp hid=\"SW_METRICFIELD_TP_COLUMN_ED_3\"\>Bal'ina tarjicha galchi.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	hd_id3151308				0	om	Addaan Fageegna				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05040500.xhp	0	help	par_id3153672				0	om	\<ahelp hid=\"SW_METRICFIELD_TP_COLUMN_ED_DIST2\"\>Tarjaawwan gidduuti, iddoo hamma dhiisuu barbaadduu galchi.\</ahelp\>				20200411 15:09:53
@@ -66956,7 +66956,7 @@ helpcontent2	source\text\swriter\01\04180400.xhp	0	help	par_id3153925				0	om	Ta
 helpcontent2	source\text\swriter\01\04180400.xhp	0	help	par_id3147169				0	om	Tarree \<emph\>Kuusdeetaawwan Jiraataa\</emph\> keessaa, iddoomaa gabatee kuusdeetaa filadhu.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04180400.xhp	0	help	par_id3151273				0	om	\<emph\>indeessi\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060200.xhp	0	help	tit				0	om	Maraa				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05060200.xhp	0	help	hd_id3153527				0	om	\<link href=\"text/swriter/01/05060200.xhp\" name=\"Wrap\"\>Wrap\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05060200.xhp	0	help	hd_id3153527				0	om	\<link href=\"text/swriter/01/05060200.xhp\" name=\"Wrap\"\>Maraa\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060200.xhp	0	help	par_id3154478				0	om	\<variable id=\"umlauftext\"\>\<ahelp hid=\".uno:TextWrap\"\>Akkamitiin barruun wantatti akka dhangefamuu ifteessi.\</ahelp\> Akkasuumas, addaan fageenya barrichaa fi wantichaa gidduu ifteessuu nidandeessa. \</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060200.xhp	0	help	par_id3151249				0	om	Naannoo gabatee tokkotti barruu dhangeessuudhaaf, gabaticha goodayyaa tokko keessa kaa'i, kana booda barricha naannoo goodayyiichaatti mari.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060200.xhp	0	help	hd_id3154829				0	om	Qindaa'ina				20200411 15:09:53
@@ -67791,7 +67791,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	om	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	om	\<ahelp hid=\".\"\>Teessumaa garee teessoo isa fayyadamuudhaaf barbaaddu fili.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	om	Sararawwan dirreewwan duwwaa tahaan gadqaba				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	om	\<ahelp hid=\".\"\>Teessoo keessaa sararawwan duwwaa akka hafu dandeessisi.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	om	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	om	Dabalata				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	om	\<ahelp hid=\".\"\>Qaaqa \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Garee Teessoo Fili\</link\> bana.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	om	Dirreewwan Firomsi				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	om	\<ahelp hid=\".\"\>Qaaqa \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Dirreewwan Firoomsi\</link\> bana.\</ahelp\>				20200411 15:09:53
@@ -69438,7 +69438,7 @@ cui	source\dialogs\insrc.src	0	modaldialog	DLG_INS_ROW_COL				136	om	Galchi				2
 cui	source\dialogs\passwdomdlg.src	0	fixedline	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FL_FILE_ENCRYPTION			165	om	Iggita inkiripshinii faayilii				20200411 15:09:53
 cui	source\dialogs\passwdomdlg.src	0	fixedtext	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FT_PASSWD_TO_OPEN			159	om	~Banuuf furtuu galchi				20200411 15:09:53
 cui	source\dialogs\passwdomdlg.src	0	fixedtext	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FT_REENTER_PASSWD_TO_OPEN			159	om	Furtuu mirkaneessai				20200411 15:09:53
-cui	source\dialogs\passwdomdlg.src	0	fixedtext	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FT_PASSWD_NOTE			159	om	Note: After a password has been set, the document will only open with the password. Should you lose the password, there will be no way to recover the document. Please also note that this password is case-sensitive.				20200411 15:09:53
+cui	source\dialogs\passwdomdlg.src	0	fixedtext	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FT_PASSWD_NOTE			159	om	Yaadadhu: Erga furtuu galee booda, galmeen kan banamuu danda'u				20200411 15:09:53
 cui	source\dialogs\passwdomdlg.src	0	fixedline	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FL_FILE_SHARING_OPTIONS			165	om	Furtuu faayiliin ittiin hiramu				20200411 15:09:53
 cui	source\dialogs\passwdomdlg.src	0	checkbox	RID_DLG_PASSWORD_TO_OPEN_MODIFY	CB_OPEN_READONLY	HID_DLG_PASSWORD_TO_OPEN_MODIFY_FILE_READONLY		159	om	Faayilii dubbis-qofaan bani				20200411 15:09:53
 cui	source\dialogs\passwdomdlg.src	0	fixedtext	RID_DLG_PASSWORD_TO_OPEN_MODIFY	FT_PASSWD_TO_MODIFY			159	om	Furtuu gulaluuf ta'u galchi				20200411 15:09:53
@@ -72535,8 +72535,8 @@ dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_SEPARATORCONTROLGR
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_SEPARATORCONTROLGROUP(AUTO_Y,AUTOPAGE_X)	FT_AUTODECIMALSEPARATOR			0	om	Gargareessaa kurnyee				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	FT_AUTOTHOUSANDSSEPARATOR				0	om	Gargareessaa lakkoofsaa				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	checkbox	CB_AUTOHEADER		HID_DSADMIN_TEXT_HEADER		150	om	Barruun irraantoota ofkeessaa qaba				20200411 15:09:53
-dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOTEXT_FIELD_SEP_NONE				150	om	{None}				20200411 15:09:53
-dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOFIELDSEPARATORLIST				150	om	;\t59\t,\t44\t:\t58\t{Tab}\t9\t{Space}\t32				20200411 15:09:53
+dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOTEXT_FIELD_SEP_NONE				150	om	{Homaa}				20200411 15:09:53
+dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOFIELDSEPARATORLIST				150	om	;\t59\t,\t44\t:\t58\t{Caancala}\t9\t{Iddoo Duwwaa}\t32				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTODELIMITER_MISSING				150	om	#1 qindeefamuu qaba.				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTODELIMITER_MUST_DIFFER				150	om	#1 fi #2 adda ta'uu qabu.				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTONO_WILDCARDS				150	om	Arfii bakka bu'oonni kan akka ?,* #1 keessatti hin hayyamaman.				20200411 15:09:53

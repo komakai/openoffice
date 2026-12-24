@@ -4967,7 +4967,7 @@ extensions	source\bibliography\sections.src	0	string	ST_ADDRESS				0	de	A~dresse
 extensions	source\bibliography\sections.src	0	string	ST_ISBN				0	de	~ISBN				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_CHAPTER				0	de	~Kapitel				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_PAGE				0	de	S~eite(n)				20200411 15:09:53
-extensions	source\bibliography\sections.src	0	string	ST_EDITOR				0	de	Editor				20200411 15:09:53
+extensions	source\bibliography\sections.src	0	string	ST_EDITOR				0	de	~Herausgeber				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_EDITION				0	de	Aus~gabe				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_BOOKTITLE				0	de	Bu~chtitel				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_VOLUME				0	de	Band				20200411 15:09:53
@@ -6589,7 +6589,7 @@ helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3150792				0	de
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3154138				0	de	\<emph\>VarName:\</emph\> Parameter, der der Subroutine übergeben werden soll.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3154908				0	de	\<emph\>Typ:\</emph\> Typendeklarations-Schlüsselwort.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3153770				0	de	Beispiel:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3151113				0	de	Sub Example				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3151113				0	de	Sub ExampleShell				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_idN1063F				0	de	REM Einige Anweisungen				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3154319				0	de	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	tit				0	de	GetAttr-Funktion [Laufzeit]				20200411 15:09:53
@@ -7423,7 +7423,7 @@ helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	hd_id3156281				0	de	
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3154685				0	de	MsgBox (Text As String [,Typ As Integer [,Dialogtitel As String]])				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	hd_id3153771				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3146985				0	de	Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	hd_id3153363				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	hd_id3153363				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3153727	8			0	de	\<emph\>Text\</emph\>: Zeichenkettenausdruck, der im Dialog als Meldung angezeigt wird. Zeilenumbrüche können Sie mit Chr$(13) einfügen.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3147317	9			0	de	\<emph\>Dialogtitel\</emph\>: Zeichenkettenausdruck, der in der Titelleiste des Dialogs angezeigt wird. Wird dieser Parameter übergangen, so wird der Name der jeweiligen Anwendung angezeigt.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3153954	10			0	de	\<emph\>Typ:\</emph\> Ein beliebiger Integer-Ausdruck, der den Dialogtyp angibt und Anzahl und Art der angezeigten Schaltflächen oder Symbole festlegt. \<emph\>Typ\</emph\> stellt eine Kombination von Bitmustern dar. Die Dialogelemente werden durch Addition ihrer jeweiligen Werte definiert:				20200411 15:09:53
@@ -7461,11 +7461,11 @@ helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	bm_id3148932				0	de	
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3148932				0	de	\<link href=\"text/sbasic/shared/03010201.xhp\" name=\"InputBox-Function [Runtime]\"\>InputBox-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3151262				0	de	Zeigt einen Dialog mit einem Eingabefeld und erlaubt dem Benutzer die Eingabe einer Zeichenfolge bis zur Bestätigung von OK. Die Eingabe wird in einer Variablen aufgenommen.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3151100				0	de	Die \<emph\>InputBox\</emph\>-Anweisung bietet eine komfortable Möglichkeit der Eingabe über einen Dialog. Die Eingabeebene kann durch die Eingabetaste oder die Schaltfläche OK verlassen werden; die vom Anwender bis dahin eingegebene Zeichenfolge wird als Funktionsergebnis zurückgegeben. Wird der Dialog hingegen mit Abbrechen verlassen, liefert \<emph\>InputBox\</emph\> eine Nullzeichenfolge ("") zurück.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3152347				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3152347				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3159201	5			0	de	InputBox (Meld As String[, Titel As String[, Standard As String[, x_pos As Integer, y_pos As Integer]]]])				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3150713				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3145090				0	de	Zeichenkette				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3149346				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3149346				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3153311	9			0	de	\<emph\>Meld\</emph\>: Zeichenkettenausdruck, der im Dialog als Meldung angezeigt wird.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3145315	10			0	de	\<emph\>Titel\</emph\>: Zeichenkettenausdruck, der in der Titelleiste des Dialogs angezeigt wird.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3154307	11			0	de	\<emph\>Standard\</emph\>: Zeichenkettenausdruck, der im Textfeld des Dialogs als Standard angezeigt wird, wenn keine andere Eingabe übergeben wird.				20200411 15:09:53
@@ -8008,11 +8008,11 @@ helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	tit				0	de	Green-Fun
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	bm_id3148947				0	de	\<bookmark_value\>Green-Funktion\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3148947				0	de	\<link href=\"text/sbasic/shared/03010302.xhp\" name=\"Green-Function [Runtime]\"\>Grün-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	par_id3153361				0	de	Ermittelt den Grün-Anteil des angegebenen Farbcodes.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3154140				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3154140				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	par_id3153969				0	de	Green (Farbe As Long)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3154124				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	par_id3153194				0	de	Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3154909				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3154909				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	par_id3153770				0	de	\<emph\>Farbe\</emph\>: Long Integer-Ausdruck, der einen \<link href=\"text/sbasic/shared/00000003.xhp#farbcodes\" name=\"Farbcode\"\>Farbcode\</link\> definiert, dessen Grünkomponente zurückgegeben werden soll.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	hd_id3149664				0	de	Beispiel:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010302.xhp	0	help	par_id3156442				0	de	Sub ExampleColor				20200411 15:09:53
@@ -8078,11 +8078,11 @@ helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	tit				0	de	Red-Funkt
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	bm_id3148947				0	de	\<bookmark_value\>Red-Funktion\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3148947				0	de	\<link href=\"text/sbasic/shared/03010303.xhp\" name=\"Red Function [Runtime]\"\>Rot-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	par_id3149656				0	de	Ermittelt den Rot-Anteil des angegebenen Farbcodes.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3148799				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3148799				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	par_id3150448				0	de	Red (Farbe As Long)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3151042				0	de	Rückgabe:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	par_id3145173				0	de	Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3154685				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3154685				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	par_id3150440	8			0	de	\<emph\>Farbe\</emph\>: Long Integer-Ausdruck, der einen \<link href=\"text/sbasic/shared/00000003.xhp#farbcodes\" name=\"Farbcode\"\>Farbcode\</link\> definiert, dessen Rotkomponente zurückgegeben werden soll.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	hd_id3148575				0	de	Beispiel:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010303.xhp	0	help	par_id3145365				0	de	Sub ExampleColor				20200411 15:09:53
@@ -8413,7 +8413,7 @@ helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	bm_id3147143				0	de	
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	hd_id3155310				0	de	\<link href=\"text/sbasic/shared/03132100.xhp\" name=\"GetGuiType Function [Runtime]\"\>GetGuiType-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	par_id3152459				0	de	Gibt einen numerischen Wert zurück, der angibt, welches grafische Benutzer-Interface verwendet wird.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	par_id3153323				0	de	Diese Runtimefunktion ist aus Gründen der Abwärtskompatibilität noch vorhanden. Der Rückgabewert ist in Client-Server-Umgebungen nicht definiert!				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	hd_id3154894				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	hd_id3154894				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	par_id3147143				0	de	GetGUIType()				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	hd_id3149346				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03132100.xhp	0	help	par_id3153748				0	de	Integer				20200411 15:09:53
@@ -8690,9 +8690,9 @@ helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3154365				0	de
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3159149				0	de	OLE-Objekt				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3148451				0	de	Grafiken				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3125863				0	de	Rahmen				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3154216				0	de	AutoText				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3154216				0	de	\<emph\>AutoText\</emph\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3145785				0	de	ImageMap-Bereich				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3153138				0	de	Hyperlink				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3153138				0	de	\<emph\>Hyperlink\</emph\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3155306				0	de	Objekt anklicken				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3152460				0	de	Objekt wird ausgewählt.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3147348				0	de	x				20200411 15:09:53
@@ -9164,11 +9164,11 @@ helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	tit				0	de	Blue-Funk
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	bm_id3149180				0	de	\<bookmark_value\>Blue-Funktion\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3149180				0	de	\<link href=\"text/sbasic/shared/03010301.xhp\" name=\"Blau-Funktion [Runtime]\"\>Blau-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	par_id3156343				0	de	Ermittelt den Blau-Anteil des angegebenen Farbcodes.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3149670				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3149670				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	par_id3149457				0	de	Blue (Farbe As Long)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3149656				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	par_id3154365				0	de	Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3156423				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3156423				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	par_id3150448				0	de	\<emph\>Farbe\</emph\>: Long Integer-Ausdruck, der einen \<link href=\"text/sbasic/shared/00000003.xhp#farbcodes\" name=\"Farbcode\"\>Farbcode\</link\> definiert, dessen Blaukomponente zurückgegeben werden soll.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	hd_id3153091				0	de	Beispiel:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010301.xhp	0	help	par_id3153143				0	de	Sub ExampleColor				20200411 15:09:53
@@ -9356,7 +9356,7 @@ helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	bm_id3150360				0	de	
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	hd_id3150360				0	de	\<link href=\"text/sbasic/shared/03020204.xhp\" name=\"Put Statement [Runtime]\"\>Put-Anweisung [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3154909				0	de	Schreibt einen Datensatz in eine relative Datei oder eine Folge von Bytes in eine binäre Datei.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3156281				0	de	Siehe auch: \<link href=\"text/sbasic/shared/03020201.xhp\" name=\"Get\"\>\<item type=\"literal\"\>Get\</item\>\</link\>-Anweisung				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	hd_id3125863				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	hd_id3125863				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3155132				0	de	Put [#] Dateinummer As Integer, [Position], Variable  				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	hd_id3153190				0	de	Parameter:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020204.xhp	0	help	par_id3146120				0	de	\<emph\>Dateinummer:\</emph\> Ein beliebiger Integerausdruck, der die Datei definiert, in die Sie schreiben möchten.				20200411 15:09:53
@@ -9458,7 +9458,7 @@ helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	tit				0	de	Log-Funkt
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	bm_id3149416				0	de	\<bookmark_value\>Log-Funktion\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	hd_id3149416				0	de	\<link href=\"text/sbasic/shared/03080202.xhp\" name=\"Log-Funktion [Runtime]\"\>Log-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	par_id3145066				0	de	Liefert den natürlichen Logarithmus eines numerischen Ausdrucks.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	hd_id3159414				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	hd_id3159414				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	par_id3154760				0	de	Log (Zahl)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	hd_id3149457				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080202.xhp	0	help	par_id3150791				0	de	Double				20200411 15:09:53
@@ -9685,7 +9685,7 @@ helpcontent2	source\text\sbasic\shared\03120401.xhp	0	help	par_id3145173				0	de
 helpcontent2	source\text\sbasic\shared\03120401.xhp	0	help	par_id3145786				0	de	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	tit				0	de	Grundlagen				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	bm_id4488967				0	de	\<bookmark_value\>Grundlagen\</bookmark_value\>\<bookmark_value\>Subroutinen\</bookmark_value\>\<bookmark_value\>Variablen;global und lokal\</bookmark_value\>\<bookmark_value\>Module;Subroutinen und Funktionen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	hd_id3154927				0	de	\<link href=\"text/sbasic/shared/01010210.xhp\" name=\"Basics\"\>Basics\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	hd_id3154927				0	de	\<link href=\"text/sbasic/shared/01010210.xhp\" name=\"$[officename] Basic ist modular\"\>$[officename] Basic ist modular\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	par_id3156023				0	de	Dieser Abschnitt beschreibt die Grundlagen für die Arbeit mit $[officename] Basic.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	par_id3147560				0	de	$[officename] Basic-Code basiert auf Prozeduren und Funktionen, die zwischen \<emph\> sub...end sub\</emph\> und \<emph\>function...end function\</emph\>-Abschnitten definiert werden. Jede "Sub" oder "Function" kann andere Subs und Functions aufrufen. Wenn Sie sich bemühen, den Code für eine Sub oder Function möglichst allgemein zu halten, können Sie ihn wahrscheinlich in anderen Programmen wieder verwenden. Lesen Sie hierzu auch \<link href=\"text/sbasic/shared/01020300.xhp\" name=\"Prozeduren und Funktionen\"\>Prozeduren und Funktionen\</link\>.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01010210.xhp	0	help	par_id314756320				0	de	Es gelten Einschränkungen für die Benennung öffentlicher Variablen, Prozeduren (sub) und Funktionen (function). Der Name eines Moduls derselben Makrobibliothek darf nicht verwendet werden.				20200411 15:09:53
@@ -10069,11 +10069,11 @@ helpcontent2	source\text\sbasic\shared\03102300.xhp	0	help	par_id3155132				0	de
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	tit				0	de	RGB-Funktion [Laufzeit]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3150792				0	de	\<link href=\"text/sbasic/shared/03010305.xhp\" name=\"RGB-Function [Runtime]\"\>RGB-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3150447				0	de	Gibt einen \<link href=\"text/sbasic/shared/00000003.xhp#farbcodes\" name=\"Long-Integer-Farbwert\"\>Long-Integer-Farbwert\</link\> aus Rot-, Grün- und Blauanteilen zurück.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3147229				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3147229				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3155132				0	de	RGB (Rot, Gruen, Blau)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3156442				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3159153				0	de	Lang				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3154013				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	hd_id3154013				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3152597	8			0	de	\<emph\>Rot\</emph\>: Ein beliebiger Integerausdruck, der die Rotkomponente (0-255) der Kompositfarbe angibt.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3146974	9			0	de	\<emph\>Gruen\</emph\>: Ein beliebiger Integerausdruck, der die Grünkomponente (0-255) der Kompositfarbe angibt.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010305.xhp	0	help	par_id3151113	10			0	de	\<emph\>Blau\</emph\>: Ein beliebiger Integerausdruck, der die Blaukomponente (0-255) der Kompositfarbe angibt.				20200411 15:09:53
@@ -10259,9 +10259,9 @@ helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	tit				0	de	Print-Anw
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	bm_id3147230				0	de	\<bookmark_value\>Print-Anweisung\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	hd_id3147230				0	de	\<link href=\"text/sbasic/shared/03010103.xhp\" name=\"Print Statement [Runtime]\"\>Print-Anweisung [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	par_id3156281				0	de	Gibt die angegebenen Zeichenfolgen oder numerischen Ausdrücke in einem Dialog oder eine Datei aus.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	hd_id3145785				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	hd_id3145785				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	par_id3153188	4			0	de	Print [#FileName,] Expression1[{;|,} [Spc(Number As Integer);] [Tab(pos As Integer);] [Expression2[...]] 				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	hd_id3147348				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	hd_id3147348				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	par_id2508621				0	de	\<emph\>Dateiname:\</emph\> Ein beliebiger numerischer Ausdruck, der die von der Open-Anweisung für die jeweilige Datei gesetzte Dateinummer enthält.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	par_id3163712				0	de	\<emph\>Ausdruck\</emph\>: Ein beliebiger auszugebender numerischer oder Zeichenkettenausdruck. Mehrere Ausdrücke können durch Strichpunkte getrennt angegeben werden. Wird ein Komma als Trenner verwendet, so werden die Ausdrücke zum nächsten Tabstopp eingerückt. Die Tabulatorpositionen können nicht geändert werden.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010103.xhp	0	help	par_id3153092				0	de	\<emph\>Zahl\</emph\>: Die Anzahl von Leerzeichen, die die Funktion \<emph\>Spc\</emph\> einfügen soll.				20200411 15:09:53
@@ -10529,7 +10529,7 @@ helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3149019				0	de	
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3148406				0	de	\<ahelp hid=\".\"\>Wählen Sie die Schriftart für die Anzeige des Inhalts des aktuellen Steuerelements aus.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147341				0	de	Währungssymbol				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3146315				0	de	\<ahelp hid=\".\"\>Geben Sie das Währungssymbol für Währungs-Steuerelemente ein.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	de	Date				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7936643				0	de	Datum				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id2293771				0	de	\<ahelp hid=\".\"\>Hiermit legen Sie das im Steuerelement "Datum" angezeigte Standarddatum fest.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3153965				0	de	Datumsformat				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3155334				0	de	\<ahelp hid=\".\"\>Geben Sie das gewünschte Format für das Datums-Steuerelement an. Datums-Steuerelemente interpretieren die Benutzereingaben gemäß dieser Formateinstellung.\</ahelp\>				20200411 15:09:53
@@ -10745,7 +10745,7 @@ helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	tit				0	de	Rnd-Funkt
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	bm_id3148685				0	de	\<bookmark_value\>Rnd-Funktion\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	hd_id3148685				0	de	\<link href=\"text/sbasic/shared/03080302.xhp\" name=\"Rnd Function [Runtime]\"\>Rnd-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3149669				0	de	Ermittelt einen Zufallswert zwischen 0 und 1.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	hd_id3153897				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	hd_id3153897				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3150543				0	de	Rnd [(Ausdruck)]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	hd_id3149655				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080302.xhp	0	help	par_id3154365				0	de	Double				20200411 15:09:53
@@ -10925,9 +10925,9 @@ helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	tit				0	de	MsgBox-An
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	bm_id1807916				0	de	\<bookmark_value\>MsgBox-Anweisung\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	hd_id3154927				0	de	\<link href=\"text/sbasic/shared/03010101.xhp\"\>MsgBox-Anweisung [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	par_id3148947				0	de	Stellt einen Dialog auf dem Bildschirm dar, der einen Hinweistext enthält.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	hd_id3153897				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	hd_id3153897				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	par_id3148664				0	de	MsgBox Text As String [,Type As Integer [,Dialogtitle As String]] (As Statement) or MsgBox (Text As String [,Type As Integer [,Dialogtitle As String]]) (As Function)				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	hd_id3153361				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	hd_id3153361				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	par_id3148798	6			0	de	\<emph\>Text\</emph\>: Zeichenkettenausdruck, der im Dialog als Meldung angezeigt wird. Zeilenumbrüche können Sie mit Chr$(13) einfügen.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	par_id3150769	7			0	de	\<emph\>Dialogtitel\</emph\>: Zeichenkettenausdruck, der in der Titelleiste des Dialogs angezeigt wird. Wird dieser Parameter übergangen, so erscheint in der Titelleiste der Name der jeweiligen Anwendung.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010101.xhp	0	help	par_id3147228	8			0	de	\<emph\>Typ\</emph\>: Ein beliebiger Integer-Ausdruck, der den Dialogtyp angibt und Anzahl und Art der angezeigten Schaltflächen sowie die Art des Symbols festlegt. \<emph\>Typ\</emph\> stellt eine Kombination von Bitmustern dar. Durch Addition ihrer jeweiligen Werte können also mehrere Dialogelemente definiert werden:				20200411 15:09:53
@@ -11197,7 +11197,7 @@ helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	tit				0	de	Write-Anw
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	bm_id3147229				0	de	\<bookmark_value\>Write-Anweisung\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	hd_id3147229				0	de	\<link href=\"text/sbasic/shared/03020205.xhp\" name=\"Write Statement [Runtime]\"\>Write-Anweisung [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	par_id3154685				0	de	Schreibt Daten in eine sequenzielle Datei.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	hd_id3150449				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	hd_id3150449				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	par_id3145785				0	de	Write [#Dateiname], [Ausdrucksliste]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	hd_id3151116				0	de	Parameter:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020205.xhp	0	help	par_id3153728				0	de	\<emph\>Dateiname:\</emph\> Ein beliebiger numerischer Ausdruck, der die von der Open-Anweisung für die jeweilige Datei gesetzte Dateinummer enthält.				20200411 15:09:53
@@ -11612,9 +11612,9 @@ helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3154217				0	de
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3150448				0	de	sInput = InputBox("Geben Sie bitte ein Datum im englischen Format MM-DD-YYYY ein")				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3149203				0	de	sGe_date = Mid(sInput, 4, 2)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3150439				0	de	sGe_date = sGe_date  & "."				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3153770				0	de	sUS_date = sUS_date & Right(sInput, 2)				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3153770				0	de	sGe_date = sGe_date  & Left(sInput, 2)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3161833				0	de	sGe_date = sGe_date  & "."				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3147215				0	de	sUS_date = sUS_date & Left(sInput, 4)				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3147215				0	de	sGe_date = sGe_date  & Right(sInput, 4)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3149666				0	de	MsgBox sGe_date				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120303.xhp	0	help	par_id3153138				0	de	End Sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010300.xhp	0	help	tit				0	de	Farbberechnungsfunktionen				20200411 15:09:53
@@ -11664,7 +11664,7 @@ helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	hd_id3150344				0	de	
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3150206				0	de	Sub ExampleDim1				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3154201				0	de	Dim sVar As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3146134				0	de	Dim iVar As Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3154657				0	de	sVar = "Office"				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3154657				0	de	sVar = "Star Office"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3148459				0	de	End Sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3166424				0	de	Sub ExampleDim2				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102100.xhp	0	help	par_id3149036				0	de	REM Zweidimensionales Datenfeld				20200411 15:09:53
@@ -11925,11 +11925,11 @@ helpcontent2	source\text\sbasic\shared\03110000.xhp	0	help	par_id3153528				0	de
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	tit				0	de	QBColor-Funktion [Laufzeit]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3149670				0	de	\<link href=\"text/sbasic/shared/03010304.xhp\" name=\"QBColor-Function [Runtime]\"\>QBColor-Funktion [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3150359				0	de	Gibt den \<link href=\"text/sbasic/shared/03010305.xhp\" name=\"RGB\"\>RGB\</link\>-Farbcode der Farbe zurück, die der Funktion als Farbnummer eines älteren MS-DOS-Programmiersystems übergeben wurde.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3154140				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3154140				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3151042				0	de	QBColor (Farbe As Integer)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3145172				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3154685				0	de	Lang				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3156560				0	de	Parameter:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	hd_id3156560				0	de	\<emph\>Parameter\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3161832				0	de	\<emph\>Farbe\</emph\>: Ein beliebiger Integerausdruck, der den Farbwert einer Farbe angibt, die von einem älteren MS-DOS-Programmiersystem übergeben wurde.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3147318				0	de	\<emph\>ColorNumber\</emph\> können die folgenden Werte zugewiesen werden:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010304.xhp	0	help	par_id3152576				0	de	0 : Schwarz				20200411 15:09:53
@@ -11984,7 +11984,7 @@ helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	tit				0	de	Mod-Opera
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	bm_id3150669				0	de	\<bookmark_value\>MOD-Operator (mathematisch)\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	hd_id3150669				0	de	\<link href=\"text/sbasic/shared/03070600.xhp\" name=\"Mod-Operator [Runtime]\"\>Mod-Operator [Laufzeit]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	par_id3148686				0	de	Liefert den ganzzahligen Rest einer Division.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	hd_id3146795				0	de	Syntax:				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	hd_id3146795				0	de	\<emph\>Syntax\</emph\>:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	par_id3147560				0	de	Ergebnis = Ausdruck1 MOD Ausdruck2				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	hd_id3149657				0	de	Rückgabewert:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070600.xhp	0	help	par_id3153380				0	de	Integer				20200411 15:09:53
@@ -12824,7 +12824,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3154703				0	de	\<li
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3149566				0	de	\<bookmark_value\>ISTSCHALTJAHR (Funktion)\</bookmark_value\>\<bookmark_value\>Schaltjahrfeststellung\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149566				0	de	ISTSCHALTJAHR				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	de	\<ahelp hid=\".\"\>Hier wird ermittelt, ob das Jahr eines Datums ein Schaltjahr ist.\</ahelp\> Ist das der Fall, liefert diese Funktion den Wert 1 (WAHR), andernfalls 0 (FALSCH).				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	de	ISTSCHALTJAHR("Datum")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	de	\<emph\>Datum\</emph\> gibt an, ob ein gegebenes Datum in ein Schaltjahr fällt. Der Parameter Datum muss entsprechend den lokalen Einstellungen von %PRODUCTNAME gültig sein.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	de	Beispiel				20200411 15:09:53
@@ -12834,7 +12834,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	de	Verwe
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3154656				0	de	\<bookmark_value\>JAHRE (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Jahren zwischen zwei Datumsangaben\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3154656				0	de	JAHRE				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150886				0	de	\<ahelp hid=\"HID_DAI_FUNC_DIFFYEARS\"\>Bestimmt die Jahresdifferenz zweier Daten.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3154370				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3154370				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3146114				0	de	JAHRE(Anfangsdatum; Enddatum; Typ)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3145387				0	de	\<emph\>Anfangsdatum\</emph\> ist das erste Datum				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3156290				0	de	\<emph\>Enddatum\</emph\> ist das zweite Datum				20200411 15:09:53
@@ -12842,7 +12842,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3152893				0	de	\<em
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3152898				0	de	\<bookmark_value\>MONATE (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Monaten zwischen zwei Datumsangaben\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3152898				0	de	MONATE				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3153066				0	de	\<ahelp hid=\"HID_DAI_FUNC_DIFFMONTHS\"\>Bestimmt die Monatsdifferenz zweier Daten.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3151240				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3151240				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3146869				0	de	MONATE(Anfangsdatum; Enddatum; Typ)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3145075				0	de	\<emph\>Anfangsdatum\</emph\> ist das erste Datum				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3157981				0	de	\<emph\>Enddatum\</emph\> ist das zweite Datum				20200411 15:09:53
@@ -12850,13 +12850,13 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150111				0	de	\<em
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3159094				0	de	\<bookmark_value\>ROT13 (Funktion)\</bookmark_value\>\<bookmark_value\>Text verschlüsseln\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3159094				0	de	ROT13				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3146781				0	de	\<ahelp hid=\"HID_DAI_FUNC_ROT13\"\>Verschlüsselt eine Zeichenkette durch Verschiebung der Zeichen um 13 Zeichen im Alphabet.\</ahelp\> Nach dem Buchstaben Z wird das Alphabet erneut durchlaufen (Rotation). Durch erneutes Anwenden der Verschlüsselungsfunktion auf den entstandenen Code kann der Text wieder entschlüsselt werden.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3150893				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3150893				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159205				0	de	ROT13(Text)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3153249				0	de	\<emph\>Text\</emph\> ist die Zeichenkette, die verschlüsselt werden soll. ROT13(ROT13(Text)) entschlüsselt den Code.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3151300				0	de	\<bookmark_value\>TAGEIMJAHR (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Tagen;in einem bestimmten Jahr\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3151300				0	de	TAGEIMJAHR				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3143220				0	de	\<ahelp hid=\"HID_DAI_FUNC_DAYSINYEAR\"\>Hiermit berechnen Sie die Anzahl an Tagen in dem Jahr, in dem das eingegebene Datum eintritt.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3145358				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3145358				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3154651				0	de	TAGEIMJAHR(Datum)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3153803				0	de	\<emph\>Datum\</emph\> ist ein Datum im entsprechenden Jahr. Der Parameter Datum muss entsprechend den lokalen Einstellungen von %PRODUCTNAME gültig sein.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3153487				0	de	Beispiel				20200411 15:09:53
@@ -12864,7 +12864,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3153811				0	de	=TAG
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3154737				0	de	\<bookmark_value\>TAGEIMMONAT (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Tagen;in einem bestimmten Monat eines Jahres\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3154737				0	de	TAGEIMMONAT				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3149316				0	de	\<ahelp hid=\"HID_DAI_FUNC_DAYSINMONTH\"\>Hiermit berechnen Sie die Anzahl an Tagen in dem Monat, in dem das eingegebene Datum eintritt.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3145114				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3145114				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150955				0	de	TAGEIMMONAT(Datum)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3147501				0	de	\<emph\>Datum\</emph\> ist ein Datum im entsprechenden Monat des betreffenden Jahres. Der Parameter Datum muss entsprechend den lokalen Einstellungen von %PRODUCTNAME gültig sein.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149871				0	de	Beispiel				20200411 15:09:53
@@ -12872,7 +12872,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3155742				0	de	=TAG
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3149048				0	de	\<bookmark_value\>WOCHEN (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Wochen;zwischen zwei Datumsangaben\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149048				0	de	WOCHEN				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3153340				0	de	\<ahelp hid=\"HID_DAI_FUNC_DIFFWEEKS\"\>Bestimmt die Wochendifferenz zweier Daten.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3150393				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3150393				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3147402				0	de	WOCHEN(Anfangsdatum; Enddatum; Typ)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3151387				0	de	\<emph\>Anfangsdatum\</emph\> ist das erste Datum				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3146324				0	de	\<emph\>Enddatum\</emph\> ist das zweite Datum				20200411 15:09:53
@@ -12880,7 +12880,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3166467				0	de	\<em
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	bm_id3145237				0	de	\<bookmark_value\>WOCHENIMJAHR (Funktion)\</bookmark_value\>\<bookmark_value\>Anzahl an Wochen;in einem bestimmten Jahr\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3145237				0	de	WOCHENIMJAHR				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3147410				0	de	\<ahelp hid=\"HID_DAI_FUNC_WEEKSINYEAR\"\>Hiermit berechnen Sie die Anzahl an Wochen in dem Jahr, in dem das eingegebene Datum eintritt.\</ahelp\> Die Kalenderwoche ist dabei so definiert, dass die Woche zum Jahreswechsel dem Jahr zugerechnet wird, in dem die meisten Tage der Woche liegen.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149719				0	de	Syntax				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149719				0	de	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3145638				0	de	WOCHENIMJAHR(Datum)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3149946				0	de	\<emph\>Datum\</emph\> ist ein Datum im entsprechenden Jahr. Der Parameter Datum muss entsprechend den lokalen Einstellungen von %PRODUCTNAME gültig sein.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3150037				0	de	Beispiel				20200411 15:09:53
@@ -12976,8 +12976,8 @@ helpcontent2	source\text\scalc\01\04060104.xhp	0	help	bm_id3147247				0	de	\<boo
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	hd_id3147247				0	de	Kategorie Information				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3147499				0	de	\<variable id=\"informationtext\"\>Diese Kategorie enthält die Funktionen \<emph\>Information\</emph\>.\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3159128				0	de	Die Daten in der folgenden Tabelle dienen als Grundlage für einige der Beispiele in den Funktionsbeschreibungen:				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3146885				0	de	C				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3149944				0	de	D				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3146885				0	de	\<emph\>C\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3149944				0	de	\<emph\>D\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3150457				0	de	\<emph\>2\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3150024				0	de	x-\<item type=\"input\"\>Wert\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060104.xhp	0	help	par_id3148725				0	de	y-\<item type=\"input\"\>Wert\</item\>				20200411 15:09:53
@@ -13626,7 +13626,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3145247				0	de	DELT
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3149002				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3151020				0	de	\<item type=\"input\"\>=DELTA(1;2)\</item\> ergibt 0.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3157971				0	de	\<bookmark_value\>DEC2BIN (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Dezimalzahlen, in Binärzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3157971				0	de	DEC2BIN				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3157971				0	de	DEZINBIN				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153043				0	de	\<ahelp hid=\"HID_AAI_FUNC_DEC2BIN\"\> Das Ergebnis ist die Binärzahl der eingegebenen Dezimalzahl zwischen -512 und 511.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3145349				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3150569				0	de	DEC2BIN(Zahl; Stellen)				20200411 15:09:53
@@ -13635,7 +13635,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3149537				0	de	\<em
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3150265				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3150662				0	de	\<item type=\"input\"\>=DEC2BIN(100;8)\</item\> ergibt 01100100.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3149388				0	de	\<bookmark_value\>DEC2HEX (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Dezimalzahlen, in Hexadezimalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3149388				0	de	DEC2HEX				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3149388				0	de	DEZINHEX				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3149030				0	de	\<ahelp hid=\"HID_AAI_FUNC_DEC2HEX\"\>Das Ergebnis ist die Hexadezimalzahl der eingegebenen Dezimalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3150691				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3147535				0	de	DEC2HEX(Zahl; Stellen)				20200411 15:09:53
@@ -13644,7 +13644,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153221				0	de	\<em
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154869				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3150476				0	de	\<item type=\"input\"\>=DEC2HEX(100;4)\</item\> ergibt 0064.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3154948				0	de	\<bookmark_value\>DEC2OCT (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Dezimalzahlen, in Oktalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154948				0	de	DEC2OCT				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154948				0	de	DEZINOKT				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153920				0	de	\<ahelp hid=\"HID_AAI_FUNC_DEC2OCT\"\>Das Ergebnis ist die Oktalzahl der eingegebenen Dezimalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3153178				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3148427				0	de	DEC2OCT(Zahl;Stellen)				20200411 15:09:53
@@ -13677,7 +13677,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3145212				0	de	GGAN
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3153275				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3156132				0	de	\<item type=\"input\"\>=GGANZZAHL(5;1)\</item\> ergibt 1.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3147276				0	de	\<bookmark_value\>HEX2BIN (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Hexadezimalzahlen, in Binärzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3147276				0	de	HEX2BIN				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3147276				0	de	HEXINBIN				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3150258				0	de	\<ahelp hid=\"HID_AAI_FUNC_HEX2BIN\"\>Das Ergebnis ist die Binärzahl der eingegebenen Hexadezimalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3156117				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3155847				0	de	HEX2BIN(Zahl; Stellen)				20200411 15:09:53
@@ -13686,7 +13686,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153758				0	de	\<em
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154052				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3156002				0	de	\<item type=\"input\"\>=HEX2BIN(64;8)\</item\> ergibt 01100100.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3154742				0	de	\<bookmark_value\>HEX2DEC (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Hexadezimalzahlen, in Dezimalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154742				0	de	HEX2DEC				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154742				0	de	HEXINDEZ				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153626				0	de	\<ahelp hid=\"HID_AAI_FUNC_HEX2DEC\"\>Das Ergebnis ist die Dezimalzahl der eingegebenen Hexadezimalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3143233				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3149293				0	de	HEX2DEC(Zahl)				20200411 15:09:53
@@ -13694,7 +13694,7 @@ helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3159176				0	de	\<em
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3154304				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3146093				0	de	\<item type=\"input\"\>=HEX2DEC(64)\</item\> ergibt 100.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	bm_id3149750				0	de	\<bookmark_value\>HEX2OCT (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Hexadezimalzahlen, in Oktalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3149750				0	de	HEX2OCT				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3149750				0	de	HEXINOKT				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3153983				0	de	\<ahelp hid=\"HID_AAI_FUNC_HEX2OCT\"\>Das Ergebnis ist die Oktalzahl der eingegebenen Hexadezimalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	hd_id3145660				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060115.xhp	0	help	par_id3151170				0	de	HEX2OCT(Zahl; Stellen)				20200411 15:09:53
@@ -14795,7 +14795,7 @@ helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	hd_id3155259				0	de	
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3155823				0	de	BRTEILJAHRE(Anfangsdatum; Enddatum; Basis)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3145144				0	de	\<emph\>Anfangsdatum\</emph\> und \<emph\>Enddatum\</emph\> sind zwei Datumswerte.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3149954				0	de	\<emph\>Basis\</emph\> wird aus einer Liste von Optionen ausgewählt und zeigt an, wie das Jahr zu berechnen ist.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3146847				0	de	Basis				20200411 15:09:53
+helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3146847				0	de	\<emph\>Basis\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3155956				0	de	Berechnung				20200411 15:09:53
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3154502				0	de	0 oder fehlend				20200411 15:09:53
 helpcontent2	source\text\scalc\01\func_yearfrac.xhp	0	help	par_id3149877				0	de	US-Methode (NASD), 12 Monate je 30 Tage				20200411 15:09:53
@@ -15471,8 +15471,8 @@ helpcontent2	source\text\scalc\01\04060108.xhp	0	help	bm_id3153018				0	de	\<boo
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	hd_id3153018				0	de	Kategorie Statistik				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3157874	2			0	de	\<variable id=\"statistiktext\"\>Hier erhalten Sie die zu der Kategorie \<emph\>Statistik\</emph\> zur Verfügung stehenden Funktionen mit einem Beispiel dargestellt.\</variable\> Es handelt sich um die folgenden Funktionen:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3149001				0	de	Einige Beispiele beruhen auf der folgenden Datentabelle:				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3148775				0	de	C				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3145297				0	de	D				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3148775				0	de	\<emph\>C\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3145297				0	de	\<emph\>D\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3150661				0	de	2				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3153551				0	de	x-Wert				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060108.xhp	0	help	par_id3147536				0	de	y-Wert				20200411 15:09:53
@@ -16247,7 +16247,7 @@ helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3147350				0	de	Neu e
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3149262				0	de	\<ahelp hid=\"SC_RADIOBUTTON_RID_SCDLG_INSERT_TABLE_RB_NEW\"\>Erzeugt eine neue Tabelle. Geben Sie in das Feld \<emph\>Name\</emph\> einen Namen für die Tabelle ein.\</ahelp\>Namen dürfen Buchstaben, Zahlen, Leerzeichen und den Unterstrich enthalten.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3155418				0	de	Anzahl				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3148457				0	de	\<ahelp hid=\"SC:NUMERICFIELD:RID_SCDLG_INSERT_TABLE:NF_COUNT\"\>Hier legen Sie fest, wie viele Tabellen erstellt werden sollen.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3149379				0	de	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3149379				0	de	Namen				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3150718				0	de	\<ahelp hid=\"SC:EDIT:RID_SCDLG_INSERT_TABLE:ED_TABNAME\"\>Spezifiziert den Namen des neuen Tabellenblattes.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3155066				0	de	Aus Datei erstellen				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3153714				0	de	\<ahelp hid=\"SC_RADIOBUTTON_RID_SCDLG_INSERT_TABLE_RB_FROMFILE\"\>Fügt eine Tabelle aus einer vorhandenen Datei in das aktuelle Dokument ein.\</ahelp\>				20200411 15:09:53
@@ -16257,7 +16257,7 @@ helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3149255				0	de	Ausge
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3155336				0	de	\<ahelp hid=\"SC:MULTILISTBOX:RID_SCDLG_INSERT_TABLE:LB_TABLES\"\>Haben Sie mithilfe der Schaltfläche \<emph\>Durchsuchen\</emph\> eine Datei ausgewählt, werden die Tabellen der ausgewählten Datei im Listenfeld angezeigt. Unterhalb des Feldes wird der Pfad der Datei eingeblendet. Wählen Sie die einzufügende Tabelle aus der Liste aus.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	hd_id3145791				0	de	Verketten				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04050000.xhp	0	help	par_id3152580				0	de	\<ahelp hid=\"SC_CHECKBOX_RID_SCDLG_INSERT_TABLE_CB_LINK\"\>Die Tabelle wird nicht als Kopie, sondern als Verknüpfung eingefügt. Die Verknüpfungen können an den aktuellen Inhalt angeglichen werden.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\02200000.xhp	0	help	tit				0	de	Sheet				20200411 15:09:53
+helpcontent2	source\text\scalc\01\02200000.xhp	0	help	tit				0	de	Tabelle				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	hd_id3146794				0	de	\<link href=\"text/scalc/01/02200000.xhp\" name=\"Tabelle\"\>Tabelle\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	par_id3149456				0	de	\<ahelp hid=\".\"\>Hier finden Sie Befehle zum Bearbeiten ganzer Tabellenblätter.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	hd_id3150792				0	de	\<link href=\"text/scalc/01/02180000.xhp\" name=\"Verschieben/Kopieren\"\>Verschieben/Kopieren\</link\>				20200411 15:09:53
@@ -16722,9 +16722,9 @@ helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3163821				0	de	\<em
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3149708				0	de	\<emph\>SW\</emph\> (optional) ist ein Schätzwert, der für die internen Zinsfuß eingegeben werden kann. 10% ist der Standardwert.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	hd_id3145085				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3149273				0	de	Berechne den internen Zinsfuß für folgende fünf Zahlungen:				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3155838				0	de	A				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3152934				0	de	B				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3154638				0	de	C				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3155838				0	de	\<emph\>A\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3152934				0	de	\<emph\>B\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3154638				0	de	\<emph\>C\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3147083				0	de	1				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3151187				0	de	1.1.2001				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060118.xhp	0	help	par_id3145212				0	de	-\<item type=\"input\"\>10000\</item\>				20200411 15:09:53
@@ -17024,7 +17024,7 @@ helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3156422				0	de	\<ah
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3145271				0	de	Wählen Sie zum Anzeigen des Navigators \<emph\>Bearbeiten - Navigator\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3159155				0	de	Spalte				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3146984				0	de	\<ahelp hid=\"HID_SC_NAVIPI_COL\"\>Geben Sie den Spaltenbuchstaben ein. Drücken Sie die Eingabetaste, um den Zellencursor auf die angegebene Spalte in derselben Zeile zu setzen.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3147126				0	de	Row				20200411 15:09:53
+helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3147126				0	de	Zeile				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3149958				0	de	\<ahelp hid=\"HID_SC_NAVIPI_ROW\"\>Geben Sie eine Zeilennummer ein. Drücken Sie die Eingabetaste, um den Zellencursor auf die angegebene Zeile in derselben Spalte zu setzen.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	hd_id3150717				0	de	Datenbereich				20200411 15:09:53
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	par_id3150752				0	de	\<ahelp hid=\"HID_SC_NAVIPI_DATA\"\>Gibt den Datenbereich an der aktuellen Position des Zellencursors an.\</ahelp\>				20200411 15:09:53
@@ -17506,7 +17506,7 @@ helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3153984	222			0	de	\
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3147493				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3147260	224			0	de	\<item type=\"input\"\>=OCT2BIN(3;3)\</item\> ergibt 011.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	bm_id3152791				0	de	\<bookmark_value\>OCT2DEC (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Oktalzahlen, in Dezimalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3152791				0	de	OCT2DEC				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3152791				0	de	OKTINDEZ				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3149199				0	de	\<ahelp hid=\"HID_AAI_FUNC_OCT2DEZ\"\>Das Ergebnis ist die Dezimalzahl der eingegebenen Oktalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3159337				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3153902				0	de	OCT2DEC(Zahl)				20200411 15:09:53
@@ -17514,7 +17514,7 @@ helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3155326	229			0	de	\
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3154698				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3154930	231			0	de	\<item type=\"input\"\>=OCT2DEC(144)\</item\> ergibt 100.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	bm_id3155391				0	de	\<bookmark_value\>OCT2HEX (Funktion)\</bookmark_value\>\<bookmark_value\>Umwandeln;Oktalzahlen, in Hexadezimalzahlen\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3155391				0	de	OCT2HEX				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3155391				0	de	OKTINHEX				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3148831				0	de	\<ahelp hid=\"HID_AAI_FUNC_OCT2HEX\"\> Das Ergebnis ist die Hexadezimalzahl der eingegebenen Oktalzahl.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	hd_id3146988				0	de	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060116.xhp	0	help	par_id3150523				0	de	OCT2HEX(Zahl; Stellen)				20200411 15:09:53
@@ -18510,8 +18510,8 @@ helpcontent2	source\text\scalc\01\04060199.xhp	0	help	hd_id3156445				0	de	Opera
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3155812				0	de	In $[officename] Calc stehen Ihnen die folgenden Operatoren zur Verfügung:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	hd_id3153066				0	de	Arithmetische Operatoren				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3148601				0	de	Diese Operatoren liefern numerische Ergebnisse.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3144768				0	de	Operator				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3157982				0	de	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3144768				0	de	\<emph\>Operator\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3157982				0	de	\<emph\>Name\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3159096				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149126				0	de	+ (Plus)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150892				0	de	Addition				20200411 15:09:53
@@ -18536,8 +18536,8 @@ helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3159127				0	de	Pote
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3157873				0	de	3^2				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	hd_id3152981				0	de	Vergleichsoperatoren				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3157902				0	de	Diese Operatoren liefern den Wahrheitswert WAHR oder FALSCH.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149889				0	de	Operator				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150743				0	de	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149889				0	de	\<emph\>Operator\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150743				0	de	\<emph\>Name\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3146877				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3148888				0	de	= (Gleichheitszeichen)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3154845				0	de	Gleich				20200411 15:09:53
@@ -18559,8 +18559,8 @@ helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150019				0	de	Ungl
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149878				0	de	A1<>B1				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	hd_id3145241				0	de	Textoperator				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3155438				0	de	Der Operator verknüpft einzelne Texte zu einem Gesamttext.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150566				0	de	Operator				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3153048				0	de	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3150566				0	de	\<emph\>Operator\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3153048				0	de	\<emph\>Name\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149001				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3148769				0	de	& (Und)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	bm_id3157975				0	de	\<bookmark_value\>Textverkettung UND\</bookmark_value\>				20200411 15:09:53
@@ -18569,8 +18569,8 @@ helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3157993				0	de	"Son
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	hd_id3153550				0	de	Bezugsoperatoren				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3149024				0	de	Diese Operatoren geben einen Zellbereich von null, einer oder mehreren Zellen zurück.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id2324900				0	de	Bereich hat die höchste Priorität, dann folgt Schnittmenge und dann Vereinigungsmenge.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3158416				0	de	Operator				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3152822				0	de	Name				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3158416				0	de	\<emph\>Operator\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3152822				0	de	\<emph\>Name\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3154949				0	de	Beispiel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3156257				0	de	: (Doppelpunkt)				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060199.xhp	0	help	par_id3153924				0	de	Bereich				20200411 15:09:53
@@ -18924,11 +18924,11 @@ helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3154016				0	de	Die 
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	hd_id3150329				0	de	Beispieldaten:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3153713				0	de	In einigen der Funktionsbeschreibungen werden die folgenden Daten als Beispiel herangezogen:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3155766				0	de	Der Bereich A1:E10 enthält die zu Tims Geburtstagsfeier eingeladenen Kinder. Jeder Eintrag umfasst die folgenden Informationen: In Spalte A sehen Sie den Namen, in Spalte B die Klasse, dann das Alter in Jahren, die Entfernung zur Schule in Metern und das Gewicht in Kilogramm.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3145232				0	de	A				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3146316				0	de	B				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150297				0	de	C				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150344				0	de	D				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150785				0	de	E				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3145232				0	de	\<emph\>A\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3146316				0	de	\<emph\>B\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150297				0	de	\<emph\>C\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150344				0	de	\<emph\>D\</emph\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150785				0	de	\<emph\>E\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150090				0	de	1				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3152992				0	de	\<item type=\"input\"\>Name\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3155532				0	de	\<item type=\"input\"\>Klasse\</item\>				20200411 15:09:53
@@ -30561,11 +30561,11 @@ helpcontent2	source\text\shared\02\09010000.xhp	0	help	tit				0	de	Name des URL	
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	hd_id3147588				0	de	\<link href=\"text/shared/02/09010000.xhp\" name=\"Name des URL\"\>Name des URL\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3150476				0	de	\<ahelp hid=\"HID_OFA_HYPERLINK_NAME\"\>Hier weisen Sie einer Internet-URL oder Datei einen Namen zu.\</ahelp\> Sie können auch Suchkriterien für eine Internet-Suchmaschine eingeben.				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3153539				0	de	Folgende Syntax ist für die Textsuche möglich:				20200411 15:09:53
-helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3154673				0	de	"Suite+Office"				20200411 15:09:53
+helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3154673				0	de	Star+Office				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3148548				0	de	Sucht alle Seiten, in welchen die Wörter "Suite" UND "Office" enthalten sind, wobei die Position der Wörter keine Rolle spielt.				20200411 15:09:53
-helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3155805				0	de	"Suite,Office"				20200411 15:09:53
+helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3155805				0	de	Star,Office				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3147008				0	de	Findet alle Seiten, die "Suite" ODER "Office" enthalten.				20200411 15:09:53
-helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3156410				0	de	Suite Office				20200411 15:09:53
+helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3156410				0	de	Star Office				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3153346				0	de	Findet alle Seiten, die diesen Text enthalten. Derartige Wortfolgen werden direkt an die gewünschte Suchmaschine im Internet weitergereicht. In den meisten Fällen behandeln diese Suchmaschinen die Wortfolge wie eine ODER-Verbindung, finden also Seiten, in denen mindestens eines der Wörter vorkommt.				20200411 15:09:53
 helpcontent2	source\text\shared\02\09010000.xhp	0	help	par_id3150669				0	de	Nicht alle Internet-\<link href=\"text/shared/00/00000002.xhp#suchmaschine\" name=\"Suchmaschinen\"\>Suchmaschinen\</link\> unterstützen alle logischen Kombinationen. Verwenden Sie in jedem Fall pro Suchaufruf nur eine der drei Möglichkeiten zur Verkettung von Suchbegriffen.				20200411 15:09:53
 helpcontent2	source\text\shared\02\03140000.xhp	0	help	tit				0	de	Linienstil				20200411 15:09:53
@@ -32181,7 +32181,7 @@ helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156347				0	de	Mit
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3153662				0	de	Das Kontextmenü eines ausgewählten Eintrags im \<emph\>Formular-Navigator\</emph\> umfasst die folgenden Funktionen:				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3153252				0	de	Neu				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3153561	8			0	de	\<ahelp hid=\"SID_FM_NEW\"\>Fügt neue Elemente in das Formular ein. Die Funktion \<emph\>Neu\</emph\> kann nur aufgerufen werden, wenn im \<emph\>Formular-Navigator\</emph\> ein Formular ausgewählt ist.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	de	Form				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	de	Formular				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156117	10			0	de	\<ahelp hid=\"SID_FM_NEW_FORM\"\>Erzeugt ein neues Formular im Dokument. \</ahelp\> Wenn Sie ein \<link href=\"text/shared/02/01170203.xhp\" name=\"Unterformular\"\>Unterformular\</link\> erstellen möchten, fügen Sie in das gewünschte übergeordnete Formular ein neues Formular ein.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3155342				0	de	Verstecktes Kontrollfeld				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3158430				0	de	\<ahelp hid=\"SID_FM_NEW_HIDDEN\"\>Erzeugt im ausgewählten Formular ein verstecktes Kontrollelement, das auf dem Bildschirm nicht sichtbar ist und für den Benutzer verborgen bleibt. Versteckte Kontrollelemente dienen zur Aufnahme von Daten, die zusammen mit dem Formular übertragen werden sollen.\</ahelp\> Sie enthalten zusätzliche Informationen oder erklärenden Text, die Sie beim Entwurf des Formulars über die \<link href=\"text/shared/02/01170101.xhp\" name=\"speziellen Eigenschaften\"\>speziellen Eigenschaften\</link\> der Kontrollfelder festlegen können. Wählen Sie den Eintrag des verborgenen Kontrollelements im \<emph\>Formular-Navigator\</emph\> aus, und wählen Sie den Befehl \<emph\>Eigenschaften\</emph\>.				20200411 15:09:53
@@ -34018,7 +34018,7 @@ helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	tit				0	de	Brief-Ass
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	hd_id3155354				0	de	\<link href=\"text/shared/autopi/01010200.xhp\" name=\"Letter Wizard - Letterhead layout\"\>Brief-Assistent - Briefpapier-Layout\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	par_id3146856				0	de	\<ahelp hid=\"HID_LETTER_PAGE2\" visibility=\"visible\"\>In diesem Bereich wählen Sie ein Logo für Ihre Vorlage aus.\</ahelp\> Je nach gewähltem Logo ändern sich die verfügbaren Optionen auf dieser Seite.				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	hd_id3156211				0	de	Welche Art Logo möchten Sie auf dem Brief?				20200411 15:09:53
-helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	hd_id3149549				0	de	Logo				20200411 15:09:53
+helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	hd_id3149549				0	de	Kein Logo				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	par_id3154186				0	de	\<ahelp hid=\"HID_LTRWIZ_CHKPAPERCOMPANYLOGO\"\>Gibt an, dass kein Logo in den Brief bzw. das Fax eingefügt wird.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	hd_id3151245				0	de	Höhe				20200411 15:09:53
 helpcontent2	source\text\shared\autopi\01010200.xhp	0	help	par_id3148944				0	de	\<ahelp hid=\"HID_LTRWIZ_NUMLOGOHEIGHT\"\>Bestimmt die Höhe des Logos.\</ahelp\>				20200411 15:09:53
@@ -41793,7 +41793,7 @@ helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3150930				0	de	H�
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3157970				0	de	\<ahelp hid=\"SD:METRICFIELD:DLG_COPY:MTR_FLD_HEIGHT\"\>Geben Sie hier ein, um welchen Wert Sie die Höhe der Kopie vergrößern oder verkleinern möchten.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3154866				0	de	Farben				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3150474				0	de	Wählen Sie hier eine Farbe für das ausgewählte Objekt und die Kopie. Wenn Sie mehrere Kopien erstellen, geben die hier gewählten Farben den Anfangs- und Endpunkt eines Farbverlaufs an.				20200411 15:09:53
-helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3155819				0	de	Start				20200411 15:09:53
+helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3155819				0	de	Anfang				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3155987				0	de	\<ahelp hid=\"SD:LISTBOX:DLG_COPY:LB_START_COLOR\"\>Wählen Sie hier eine Farbe für das ausgewählte Objekt aus.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	hd_id3156258				0	de	Ende				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02120000.xhp	0	help	par_id3147167	24			0	de	\<ahelp hid=\"SD:LISTBOX:DLG_COPY:LB_END_COLOR\"\>Wählen Sie eine Farbe für die Kopie aus. Wenn Sie mehr als eine Kopie erstellen, erhält die letzte Kopie diese Farbe.\</ahelp\>				20200411 15:09:53
@@ -42073,7 +42073,7 @@ helpcontent2	source\text\simpress\02\04010000.xhp	0	help	par_id3148772				0	de	\
 helpcontent2	source\text\simpress\02\04010000.xhp	0	help	par_id3156061				0	de	Folie anzeigen				20200411 15:09:53
 helpcontent2	source\text\simpress\02\04040000.xhp	0	help	tit				0	de	Geschwindigkeit				20200411 15:09:53
 helpcontent2	source\text\simpress\02\04040000.xhp	0	help	hd_id3152596				0	de	\<link href=\"text/simpress/02/04040000.xhp\" name=\"Geschwindigkeit\"\>Geschwindigkeit\</link\>				20200411 15:09:53
-helpcontent2	source\text\simpress\02\10050000.xhp	0	help	tit				0	de	Text				20200411 15:09:53
+helpcontent2	source\text\simpress\02\10050000.xhp	0	help	tit				0	de	Initialentext				20200411 15:09:53
 helpcontent2	source\text\simpress\02\10050000.xhp	0	help	bm_id3152994				0	de	\<bookmark_value\>Text; Symbolleiste\</bookmark_value\>\<bookmark_value\>Unverankert; Text\</bookmark_value\>\<bookmark_value\>Legenden; in Präsentationen einfügen\</bookmark_value\>\<bookmark_value\>Einfügen; Legenden in Präsentationen\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\simpress\02\10050000.xhp	0	help	hd_id3152994				0	de	\<link href=\"text/simpress/02/10050000.xhp\" name=\"Text\"\>Text\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\02\10050000.xhp	0	help	par_id3163709				0	de	\<ahelp hid=\".uno:TextToolbox\"\>Die Symbolleiste \<emph\>Text\</emph\> enthält einige Symbole für das Hinzufügen verschiedener Arten von Textfeldern.\</ahelp\>				20200411 15:09:53
@@ -43834,7 +43834,7 @@ helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN10298				0	de	\<ima
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3154926				0	de	Division (Bruch)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3155125				0	de	\<ahelp hid=\"HID_SMA_XOVERY\"\>Sie fügen mit dem Symbol einen \<emph\>Bruch\</emph\> mit zwei Platzhaltern ein.\</ahelp\> Statt des Symbols können Sie \<emph\><?>over<?> \</emph\>eingeben.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN102D1				0	de	\<image id=\"img_id3148765\" src=\"starmath/res/un21211.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3148765\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3151377				0	de	Division				20200411 15:09:53
+helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3151377				0	de	Division (Doppelpunkt-Strich)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3149536				0	de	\<ahelp hid=\"HID_SMA_XDIVY\"\>Sie fügen mit dem Symbol eine \<emph\>Division\</emph\> mit zwei Platzhaltern ein.\</ahelp\> Wollen Sie lieber manuell eingeben, erreichen Sie dies durch die Zeichenfolge \<emph\><?>div<?>\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN1030A				0	de	\<image id=\"img_id3147418\" src=\"starmath/res/un21212.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3147418\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3147487				0	de	Division (Schrägstrich)				20200411 15:09:53
@@ -44196,7 +44196,7 @@ helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_idN13117				0	de	\<ite
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3184717				0	de	\<image id=\"img_id3184724\" src=\"starmath/res/co21908.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3184724\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3184838				0	de	Rechter Exponent				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3184864				0	de	\<image id=\"img_id3184871\" src=\"starmath/res/co21905.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3184871\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3184985				0	de	Binom				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3184985				0	de	Binom (binom)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3185011				0	de	\<image id=\"img_id3185018\" src=\"starmath/res/co21901.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3185018\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3185093				0	de	Neue Zeile				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091509.xhp	0	help	par_id3185119				0	de	\<image id=\"img_id3185126\" src=\"starmath/res/co21912.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3185126\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
@@ -44659,9 +44659,9 @@ helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3166584				0	de	Drei
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144936				0	de	\<image id=\"img_id3144943\" src=\"starmath/res/fo21606.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_id3144943\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3145056				0	de	Doppeltes Integral				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144789				0	de	\<image id=\"img_id3144796\" src=\"starmath/res/fo21605.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_id3144796\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144909				0	de	Integral				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167350				0	de	Limes inferior				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167458				0	de	Limes superior				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144909				0	de	Integral (int)				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167350				0	de	Limes inferior (liminf)				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167458				0	de	Limes superior (limsup)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3166719				0	de	\<image id=\"img_id3166725\" src=\"starmath/res/fo21609.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_id3166725\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3166839				0	de	Kurvenintegral				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3166866				0	de	\<image id=\"img_id3166872\" src=\"starmath/res/fo21610.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_id3166872\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
@@ -44676,7 +44676,7 @@ helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144361				0	de	Summ
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167161				0	de	\<image id=\"img_id3167167\" src=\"starmath/res/fo21615.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3167167\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3167242				0	de	Obere Grenze eines Operators				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144093				0	de	\<image id=\"img_id3144100\" src=\"starmath/res/fo21601.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3144100\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144214				0	de	Limes				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091505.xhp	0	help	par_id3144214				0	de	Limes (lim)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090902.xhp	0	help	tit				0	de	Symbol mit Indizes				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090902.xhp	0	help	hd_id3155959				0	de	\<link href=\"text/smath/01/03090902.xhp\" name=\"Symbol mit Indizes\"\>Symbol mit Indizes\</link\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03090902.xhp	0	help	par_id3150300				0	de	Hier finden Sie ein zweites Beispiel dafür, wie Sie mit\<emph\> $[officename] Math\</emph\> Symbole mit Indizes erstellen. Falls Sie die Beispielsyntax für Ihre Arbeit übernehmen wollen, können Sie sie über die Zwischenablage in das Fenster \<emph\>Kommandos\</emph\> kopieren.				20200411 15:09:53
@@ -45781,7 +45781,7 @@ helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3149696				0	de	F�
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3155183				0	de	Für fixe Datums- und Zeitfelder wird das Datum bzw. die Uhrzeit durch den Parameter SDVAL festgelegt.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3149485				0	de	Die folgende Tabelle zeigt Beispiele für besondere HTML-Tags für Datums- und Uhrzeitangaben, die von $[officename] als Feldbefehle erkannt werden:				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3151257				0	de	Feldbefehl				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3148970				0	de	$[officename] Tag				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3148970				0	de	\<emph\>$[officename] Tag\</emph\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3147102				0	de	Datum fix				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3153634				0	de	<SDFIELD TYPE=DATETIME SDVAL="35843,4239988426" SDNUM="1031;1031;TT.MM.JJ">17.02.98</SDFIELD>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3155137				0	de	Datum variabel				20200411 15:09:53
@@ -46095,7 +46095,7 @@ helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3157557				0	de	\<l
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	par_id3154644				0	de	Legt die Eigenschaften des Bereichs fest.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3151170				0	de	Neuer Bereich				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	par_id3145420				0	de	\<ahelp hid=\"SW:COMBOBOX:TP_INSERT_SECTION:ED_RNAME\"\>Geben Sie einen Namen für den neuen Bereich ein.\</ahelp\> Standardmäßig gibt $[officename] neuen Bereichen automatisch einen Namen der Form "Bereich X", wobei X eine fortlaufende Nummer ist.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3154102				0	de	Link				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3154102				0	de	Verknüpfung				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3149806				0	de	Verknüpfung				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	par_id3154472				0	de	\<ahelp hid=\"SW:CHECKBOX:TP_INSERT_SECTION:CB_FILE\"\>Fügt den Inhalt eines anderen Dokuments oder eines Bereichs aus einem anderen Dokument in den aktuellen Bereich ein.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04020100.xhp	0	help	hd_id3153672				0	de	DDE				20200411 15:09:53
@@ -49049,7 +49049,7 @@ helpcontent2	source\text\swriter\01\05150101.xhp	0	help	hd_id3159201				0	de	Mus
 helpcontent2	source\text\swriter\01\05150101.xhp	0	help	par_id3151325				0	de	\<ahelp hid=\"SW:CHECKBOX:DLG_AUTOFMT_TABLE:BTN_PATTERN\"\>Schließt die Hintergrundstile in der ausgewählten Tabellenvorlage ein.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150101.xhp	0	help	hd_id3149302				0	de	Umbenennen				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150101.xhp	0	help	par_id3149490				0	de	\<ahelp hid=\"SW:PUSHBUTTON:DLG_AUTOFMT_TABLE:BTN_RENAME\"\>Hiermit ändern Sie den Namen der ausgewählten Tabellenvorlage. Die Tabellenvorlage "Standard" kann nicht umbenannt werden.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05060800.xhp	0	help	tit				0	de	Hyperlink				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05060800.xhp	0	help	tit				0	de	\<emph\>Hyperlink\</emph\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060800.xhp	0	help	bm_id3150980				0	de	\<bookmark_value\>Objekte; Hyperlinks definieren\</bookmark_value\>\<bookmark_value\>Rahmen; Hyperlinks definieren\</bookmark_value\> \<bookmark_value\>Bilder; Hyperlinks definieren\</bookmark_value\>\<bookmark_value\>Hyperlinks; für Objekte\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060800.xhp	0	help	hd_id3150980				0	de	\<link href=\"text/swriter/01/05060800.xhp\" name=\"Hyperlink\"\>Hyperlink\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060800.xhp	0	help	par_id3154188				0	de	\<ahelp hid=\"HID_FRM_URL\" visibility=\"visible\"\>Legen Sie die Eigenschaften des Hyperlinks für die ausgewählte Grafik, den Rahmen oder das OLE-Objekt fest.\</ahelp\>				20200411 15:09:53
@@ -50406,7 +50406,7 @@ helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	tit				0	de	Be
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	bm_id3153398				0	de	\<bookmark_value\>Feldbefehle; Benutzerdaten\</bookmark_value\>\<bookmark_value\>Benutzerdaten; abfragen\</bookmark_value\>\<bookmark_value\>Bedingungen; Feldbefehle für Benutzerdaten\</bookmark_value\>\<bookmark_value\>Verbergen;Text, bei bestimmten Benutzern\</bookmark_value\>\<bookmark_value\>Text; ausblenden bei bestimmten Benutzern, mit Bedingung\</bookmark_value\>\<bookmark_value\>Benutzervariablen in Bedingungen/Feldbefehlen\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	hd_id3153398				0	de	\<variable id=\"fields_userdata\"\>\<link href=\"text/swriter/guide/fields_userdata.xhp\" name=\"Benutzerdaten in Bedingungen abfragen\"\>Benutzerdaten in Bedingungen abfragen\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3154239				0	de	Aus Bedingungen und Feldbefehlen haben Sie Zugriff auf bestimmte Benutzerdaten, mit denen Sie Vergleiche anstellen können. Beispielsweise können Sie Benutzerdaten mit den folgenden Operatoren vergleichen:				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3155889				0	de	Operator				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3155889				0	de	\<emph\>Operator\</emph\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3147110				0	de	Bedeutung				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3150508				0	de	== oder EQ				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\fields_userdata.xhp	0	help	par_id3150531				0	de	ist gleich				20200411 15:09:53
@@ -56503,7 +56503,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..D
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/graffilterbar	UIName			0	de	Grafikfilter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	de	Einfügen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/linesbar	UIName			0	de	Linien				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	de	Position				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	de	Reihenfolge				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/rectanglesbar	UIName			0	de	Rechtecke				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/textbar	UIName			0	de	Text				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawWindowState.xcu	0	value	..DrawWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	de	Textformat				20200411 15:09:53
@@ -59644,7 +59644,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_MAX			0	de	MAX		
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_MIN			0	de	MIN				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_PROD			0	de	PRODUKT				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_COUNT2			0	de	ANZAHL2				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV			0	de	STDEV				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV			0	de	STABW				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV2			0	de	STABWN				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_VAR			0	de	VARIANZ				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_VAR2			0	de	VARIANZEN				20200411 15:09:53
@@ -61544,19 +61544,19 @@ scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_N
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Besselj			0	de	BESSELJ				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Besselk			0	de	BESSELK				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bessely			0	de	BESSELY				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Dec			0	de	BIN2DEC				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Hex			0	de	BIN2HEX				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Oct			0	de	BIN2OCT				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Dec			0	de	BININDEZ				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Hex			0	de	BININHEX				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Bin2Oct			0	de	BININOKT				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Delta			0	de	DELTA				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Bin			0	de	DEC2BIN				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Hex			0	de	DEC2HEX				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Oct			0	de	DEC2OCT				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Bin			0	de	DEZINBIN				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Hex			0	de	DEZINHEX				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Dec2Oct			0	de	DEZINOKT				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Erf			0	de	GAUSSFEHLER				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Erfc			0	de	GAUSSFKOMPL				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Gestep			0	de	GGANZZAHL				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Bin			0	de	HEX2BIN				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Dec			0	de	HEX2DEC				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Oct			0	de	HEX2OCT				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Bin			0	de	HEXINBIN				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Dec			0	de	HEXINDEZ				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Hex2Oct			0	de	HEXINOKT				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Imabs			0	de	IMABS				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Imaginary			0	de	IMAGINÄRTEIL				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Impower			0	de	IMAPOTENZ				20200411 15:09:53
@@ -61583,9 +61583,9 @@ scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_N
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Imsech			0	de	IMSECH				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Imcsch			0	de	IMCSCH				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Complex			0	de	KOMPLEXE				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Bin			0	de	OCT2BIN				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Dec			0	de	OCT2DEC				20200411 15:09:53
-scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Hex			0	de	OCT2HEX				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Bin			0	de	OKTINBIN				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Dec			0	de	OKTINDEZ				20200411 15:09:53
+scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Oct2Hex			0	de	OKTINHEX				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Convert			0	de	UMWANDELN				20200411 15:09:53
 scaddins	source\analysis\analysis_funcnames.src	0	string	RID_ANALYSIS_FUNCTION_NAMES	ANALYSIS_FUNCNAME_Factdouble			0	de	ZWEIFAKULTÄT				20200411 15:09:53
 scaddins	source\datefunc\datefunc.src	0	string	RID_DATE_FUNCTION_DESCRIPTIONS.DATE_FUNCDESC_DiffWeeks	1			0	de	Berechnet die Anzahl der Wochen in einem bestimmten Zeitraum.				20200411 15:09:53
@@ -67465,7 +67465,7 @@ svx	source\svdraw\svdstr.src	0	string	STR_ObjNameSingulGRAFMAC				0	de	Mac-Grafi
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNamePluralGRAFMAC				0	de	Mac-Grafiken				20200411 15:09:53
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNameSingulGRAFMACLNK				0	de	verknüpfte Mac-Grafiken				20200411 15:09:53
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNamePluralGRAFMACLNK				0	de	verknüpfte Mac-Grafik				20200411 15:09:53
-svx	source\svdraw\svdstr.src	0	string	STR_ObjNameSingulGRAFSVG				0	de	SVG				20200411 15:09:53
+svx	source\svdraw\svdstr.src	0	string	STR_ObjNameSingulGRAFSVG				0	de	SVB				20200411 15:09:53
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNamePluralGRAFSVG				0	de	SVG's				20200411 15:09:53
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNameSingulOLE2				0	de	eingebettetes Objekt (OLE)				20200411 15:09:53
 svx	source\svdraw\svdstr.src	0	string	STR_ObjNamePluralOLE2				0	de	eingebettete Objekte (OLE)				20200411 15:09:53
@@ -69207,7 +69207,7 @@ sw	source\ui\dbui\mmlayoutpage.src	0	fixedtext	DLG_MM_LAYOUT_PAGE	FT_UP			45	de	
 sw	source\ui\dbui\mmlayoutpage.src	0	pushbutton	DLG_MM_LAYOUT_PAGE	MF_UP			50	de	~Oben				20200411 15:09:53
 sw	source\ui\dbui\mmlayoutpage.src	0	fixedtext	DLG_MM_LAYOUT_PAGE	FT_DOWN			45	de	Nach				20200411 15:09:53
 sw	source\ui\dbui\mmlayoutpage.src	0	pushbutton	DLG_MM_LAYOUT_PAGE	PB_DOWN			50	de	~Unten				20200411 15:09:53
-sw	source\ui\dbui\mmlayoutpage.src	0	fixedtext	DLG_MM_LAYOUT_PAGE	FT_ZOOM			40	de	~Zoom				20200411 15:09:53
+sw	source\ui\dbui\mmlayoutpage.src	0	fixedtext	DLG_MM_LAYOUT_PAGE	FT_ZOOM			40	de	~Maßstab				20200411 15:09:53
 sw	source\ui\dbui\mmlayoutpage.src	0	stringlist	DLG_MM_LAYOUT_PAGE.LB_ZOOM	1			0	de	Ganze Seite				20200411 15:09:53
 sw	source\ui\dbui\mmmergepage.src	0	fixedtext	DLG_MM_MERGE_PAGE	FI_HEADER			248	de	Personalisieren Sie die Serienbrief-Dokumente				20200411 15:09:53
 sw	source\ui\dbui\mmmergepage.src	0	fixedtext	DLG_MM_MERGE_PAGE	FI_EDIT			248	de	Sie können jetzt die Dokumente personalisieren. Ein Klick auf die Schaltfläche '%1' schließt vorübergehend den Assistenten. Durch Klicken der 'Zurück zum Seriendruck-Assistenten' Schaltfläche - sichtbar in einem kleinen Fenster - gelangen Sie zurück zum Assistenten.				20200411 15:09:53
@@ -70625,7 +70625,7 @@ sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_OPS	MN_CALC_AND
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_OPS	MN_CALC_NOT	HID_MN_CALC_NOT		0	de	Logisches Nicht				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP	MN_POP_OPS	HID_MN_POP_OPS		0	de	Operatoren				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MEAN	HID_MN_CALC_MEAN		0	de	Mittel				20200411 15:09:53
-sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MIN	HID_MN_CALC_MIN		0	de	Minimum				20200411 15:09:53
+sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MIN	HID_MN_CALC_MIN		0	de	Mi~nimalwert				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_STATISTICS	MN_CALC_MAX	HID_MN_CALC_MAX		0	de	Maximalwert				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP	MN_POP_STATISTICS	HID_MN_POP_STATISTICS		0	de	Statistische Funktionen				20200411 15:09:53
 sw	source\ui\ribbar\inputwin.src	0	menuitem	MN_CALC_POPUP.MN_POP_FUNC	MN_CALC_SIN	HID_MN_CALC_SIN		0	de	Sinus				20200411 15:09:53

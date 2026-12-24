@@ -87,7 +87,7 @@ basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_NO_CHANNEL & ERRC
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_INVALID_LINK & ERRCODE_RES_MASK			0	hr	Neispravan format DDE veze.				20181231 09:50:43
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_QUEUE_OVERFLOW & ERRCODE_RES_MASK			0	hr	DDE poruka je izgubljena.				20181231 09:50:43
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_LINK_ALREADY_EST & ERRCODE_RES_MASK			0	hr	Umetni već izvršenu vezu.				20181231 09:50:43
-basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_LINK_INV_TOPIC & ERRCODE_RES_MASK			0	hr	Link mode cannot be set due to invalid link topic.				20181231 09:50:43
+basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_LINK_INV_TOPIC & ERRCODE_RES_MASK			0	hr	Nije moguće uspostaviti vezu zbog krive teme veze FIX ME				20181231 09:50:43
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_DDE_DLL_NOT_FOUND & ERRCODE_RES_MASK			0	hr	DDE zahtijeva DDEML.DLL datoteku.				20181231 09:50:43
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_CANNOT_LOAD & ERRCODE_RES_MASK			0	hr	Modul se ne može učitati; neispravni format.				20181231 09:50:43
 basic	source\classes\sb.src	0	string	RID_BASIC_START	SbERR_BAD_INDEX & ERRCODE_RES_MASK			0	hr	Neispravan indeks objekta.				20181231 09:50:43
@@ -615,7 +615,7 @@ uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_NOTREADY_VOLUME_REMOV
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_WRONGMEDIUM & ERRCODE_RES_MASK)			0	hr	Molimo, umetnite disk $(ARG1)				20181231 09:50:43
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_CANTCREATE_NONAME & ERRCODE_RES_MASK)			0	hr	Objekt ne može biti stvoren u direktoriju $(ARG1)				20181231 09:50:43
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_UNSUPPORTEDOVERWRITE & ERRCODE_RES_MASK)			0	hr	%PRODUCTNAME ne može sadržavati datoteke iz ponovo napisanih dok se koristi ovaj transmisijski protokol. Želite li nastaviti?				20181231 09:50:43
-uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE & ERRCODE_RES_MASK)			0	hr	The file '$(ARG1)' is corrupt and therefore cannot be opened. %PRODUCTNAME can try to repair the file.\n\nThe corruption could be the result of document manipulation or of structural document damage due to data transmission.\n\nWe recommend that you do not trust the content of the repaired document.\nExecution of macros is disabled for this document.\n\nShould %PRODUCTNAME repair the file?\n				20181231 09:50:43
+uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE & ERRCODE_RES_MASK)			0	hr	Datoteka '$(ARG1)' je oštećena i stoga ne može biti otvorena. Treba li %PRODUCTNAME popraviti datoteku?				20181231 09:50:43
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE_CANTREPAIR & ERRCODE_RES_MASK)			0	hr	Datoteka '$(ARG1)' ne može biti popravljena i stoga ne može biti otvorena.				20181231 09:50:43
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_CONFIGURATION_BROKENDATA_NOREMOVE & ERRCODE_RES_MASK)			0	hr	Osobna konfiguracijska datoteka '$(ARG1)' je oštećena. Bez tih podataka neke vunkcije neće ispravno raditi.\n Želite li nastaviti pokretanje %PRODUCTNAME bez nepostojećih konfiguracijskih podataka?				20181231 09:50:43
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_CONFIGURATION_BROKENDATA_WITHREMOVE & ERRCODE_RES_MASK)			0	hr	Osobna konfiguracijska datoteka '$(ARG1)' je oštećena i za nastavak se mora obrisati. Postoji mogućnost da će neke vaše osobne postavke biti izgubljene.\n Želite li nastaviti pokretanje %PRODUCTNAME bez nepostojećih konfiguracijskih podataka?				20181231 09:50:43
@@ -2366,7 +2366,7 @@ svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_NAVIGATOR			!defined _GLOBLMN_HRC	0
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_BIBLIOGRAPHY			!defined _GLOBLMN_HRC	0	hr	~Baza podataka bibliografije				20181231 09:50:43
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_PLUGINS_ACTIVE			!defined _GLOBLMN_HRC	0	hr	Umetak				20181231 09:50:43
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_IMAP			!defined _GLOBLMN_HRC	0	hr	Mapa slika				20181231 09:50:43
-svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_OBJECT			!defined _GLOBLMN_HRC	0	hr	~Object				20181231 09:50:43
+svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_OBJECT			!defined _GLOBLMN_HRC	0	hr	~Objekt				20181231 09:50:43
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_ATTR_ZOOM			!defined _GLOBLMN_HRC	0	hr	Uvećaj/umanji...				20181231 09:50:43
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEFUNCTIONBAR			!defined _GLOBLMN_HRC	0	hr	~Traka s funkcijama				20181231 09:50:43
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEOBJECTBAR			!defined _GLOBLMN_HRC	0	hr	~Traka objekata				20181231 09:50:43
@@ -3317,7 +3317,7 @@ svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_OFF	HID_FONTWORK_TBI_SHADOW_OFF		0	hr	Bez sjene				20181231 09:50:43
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_NORMAL	HID_FONTWORK_TBI_SHADOW_NORMAL		0	hr	Okomito				20181231 09:50:43
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_SLANT	HID_FONTWORK_TBI_SHADOW_SLANT		0	hr	Odstupanje				20181231 09:50:43
-svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_X			48	hr	 degrees		Udaljenost X		20181231 09:50:43
+svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_X			48	hr	 stupnjeva		Udaljenost X		20181231 09:50:43
 svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_Y			48	hr	-		Udaljenost Y		20181231 09:50:43
 svx	source\dialog\fontwork.src	0	listbox	RID_SVXDLG_FONTWORK	CLB_SHADOW_COLOR			71	hr	-		Boja sjene		20181231 09:50:43
 svx	source\dialog\fontwork.src	0	dockingwindow	RID_SVXDLG_FONTWORK		CMD_SID_FONTWORK		89	hr	FontWork				20181231 09:50:43
@@ -4523,7 +4523,7 @@ svx	source\form\datanavi.src	0	pageitem	RID_SVXWIN_DATANAVIGATOR.TC_ITEMS	TID_IN
 svx	source\form\datanavi.src	0	pageitem	RID_SVXWIN_DATANAVIGATOR.TC_ITEMS	TID_SUBMISSION			0	hr	Prilozi				20181231 09:50:43
 svx	source\form\datanavi.src	0	pageitem	RID_SVXWIN_DATANAVIGATOR.TC_ITEMS	TID_BINDINGS			0	hr	Poveznice				20181231 09:50:43
 svx	source\form\datanavi.src	0	menuitem	RID_SVXWIN_DATANAVIGATOR.MB_INSTANCES	MID_INSTANCES_ADD	HID_MN_XFORMS_INSTANCES_ADD		0	hr	~Dodaj...				20181231 09:50:43
-svx	source\form\datanavi.src	0	menuitem	RID_SVXWIN_DATANAVIGATOR.MB_INSTANCES	MID_INSTANCES_EDIT	HID_MN_XFORMS_INSTANCES_EDIT		0	hr	~Edit...				20181231 09:50:43
+svx	source\form\datanavi.src	0	menuitem	RID_SVXWIN_DATANAVIGATOR.MB_INSTANCES	MID_INSTANCES_EDIT	HID_MN_XFORMS_INSTANCES_EDIT		0	hr	Ur~edi...				20181231 09:50:43
 svx	source\form\datanavi.src	0	menuitem	RID_SVXWIN_DATANAVIGATOR.MB_INSTANCES	MID_INSTANCES_REMOVE	HID_MN_XFORMS_INSTANCES_REMOVE		0	hr	~Ukloni				20181231 09:50:43
 svx	source\form\datanavi.src	0	menuitem	RID_SVXWIN_DATANAVIGATOR.MB_INSTANCES	MID_SHOW_DETAILS	HID_MN_XFORMS_SHOW_DETAILS		0	hr	~Prikaži detalje				20181231 09:50:43
 svx	source\form\datanavi.src	0	menubutton	RID_SVXWIN_DATANAVIGATOR	MB_INSTANCES	HID_XFORMS_INSTANCES_MENUBTN		50	hr	~Instanca				20181231 09:50:43
@@ -7007,7 +7007,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	hr	Efekti 
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	hr	Položaj				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	hr	Azijski izgled				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	hr	Hiperveza				20181231 09:50:43
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	hr	Background				20181231 09:50:43
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	hr	Pozadina				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	hr	Znak				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	hr	Pismo				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	hr	Pismo				20181231 09:50:43
@@ -7826,7 +7826,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	hr	Pis
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	hr	Efekti na pismu				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	hr	Položaj				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	hr	Azijski izgled				20181231 09:50:43
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	hr	Background				20181231 09:50:43
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	hr	Pozadina				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	hr	Stil znakova				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	hr	Uvlake i razmaci				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	hr	Poravnanje				20181231 09:50:43
@@ -9392,7 +9392,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_MODIFIED			0	hr	Mijenj
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_PRINTED			0	hr	Ispisano				20181231 09:50:43
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_THEME			0	hr	Subjekt				20181231 09:50:43
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_KEYWORDS			0	hr	Ključne riječi				20181231 09:50:43
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_COMMENT			0	hr	Comments				20181231 09:50:43
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_COMMENT			0	hr	Komentari				20181231 09:50:43
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_BY			0	hr	od				20181231 09:50:43
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_ON			0	hr	uključeno				20181231 09:50:43
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_RELOAD_TABLES			0	hr	Ova datoteka sadrži poveznice na druge datoteke.\nTrebaju li i one biti osvježene?				20181231 09:50:43
@@ -14328,7 +14328,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBUserAdmin	Label			0	hr	Korisnička administracija...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewAliases	Label			0	hr	Nadimak (alias)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewForms	Label			0	hr	Obrasci				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	hr	Functions				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	hr	Funkcije				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewQueries	Label			0	hr	Upiti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewReports	Label			0	hr	Izvještaji				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewTableNames	Label			0	hr	Ime tablice				20181231 09:50:43
@@ -14843,7 +14843,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	hr	Preimenuj list				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	hr	Sljedeća stranica				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	hr	~Normalno				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	hr	~Normal				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	hr	~Normalno				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	hr	Pokaži zabilješku				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	hr	Format broja : obriši decimalno mjesto				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	hr	Format broja : dodaj decimalno mjesto				20181231 09:50:43
@@ -15911,16 +15911,16 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	hr	Alati				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	hr	Cijeli zaslon				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	hr	Standard (Način pogleda)				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	hr	Drawing				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	hr	Crtanje				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	hr	Reprodukcija medija				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	hr	Boja				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	hr	Podesi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	hr	Basic Shapes				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	hr	Block Arrows				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/flowchartshapes	UIName			0	hr	Flowchart				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/starshapes	UIName			0	hr	Stars and Banners				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/symbolshapes	UIName			0	hr	Symbol Shapes				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/calloutshapes	UIName			0	hr	Callouts				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	hr	Glavni oblici				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	hr	Blok strelice				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/flowchartshapes	UIName			0	hr	Blokdijagram				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/starshapes	UIName			0	hr	Zvijezde i zastave 				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/symbolshapes	UIName			0	hr	Simboli oblika				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/calloutshapes	UIName			0	hr	Oblačići				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkobjectbar	UIName			0	hr	FontWork				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkshapetype	UIName			0	hr	Fontwork oblik				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathWindowState.xcu	0	value	..MathWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	hr	Standardno				20181231 09:50:43
@@ -18799,7 +18799,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	hr	~Stupac				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	hr	Umetni sloj...				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	hr	Promijeni sloj...				20181231 09:50:43
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	hr	Delete ~Layer...				20181231 09:50:43
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	hr	Obriši sloj...				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	hr	~Primjeni na sve slajdove				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	hr	Primjeni na ~Odabrane Slajdove				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	hr	Prikaži ~veći pogled				20181231 09:50:43
@@ -18908,7 +18908,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	hr	Format novih str
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	hr	Napravi slajdove				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	hr	Promijeni format stranice				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	hr	Promijeni margine stranice				20181231 09:50:43
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	hr	~Edit				20181231 09:50:43
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	hr	Ur~eđivanje				20181231 09:50:43
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	hr	Ova akcija briše popis akcija koje\nse mogu poništiti. Prethodne izmjene na dokumentu su i dalje valjane,\nali ne mogu biti poništene. Želite li nastaviti i\ntako postaviti novi dizajn slajda?				20181231 09:50:43
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	hr	Ne pokazuj upozorenja ponovo				20181231 09:50:43
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	hr	%PRODUCTNAME %PRODUCTVERSION				20181231 09:50:43
@@ -20466,7 +20466,7 @@ extensions	source\dbpilots\listcombopages.src	0	string	RID_STR_COMBOWIZ_DBFIELD	
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	hr	Provjeravam...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	hr	Nije uspjelo provjeravanje postoje li nove nadogradnje.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	hr	%PRODUCTNAME %PRODUCTVERSION je ažuran.				20181231 09:50:43
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	hr	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20181231 09:50:43
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	hr	Dostupan je %PRODUCTNAME %NEXTVERSION.\n\nInstalirana inačica je %PRODUCTNAME %PRODUCTVERSION.\n\nZabilješka: Prije preuzimanja nadogradnje, provjerite imate li pravo instaliranja.\nMožza ćete morati upisati lozinku, to je lozinka korisnika adninistrator ili root.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	hr	Provjera ažuriranja.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	hr	Preuzimanje programa %PRODUCTNAME %NEXTVERSION je zaustavljeno na...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	hr	Preuzimanje %PRODUCTNAME %NEXTVERSION je prekinuto na				20181231 09:50:43
@@ -39018,7 +39018,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	h
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	hr	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	hr	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	hr	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20181231 09:50:43
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	hr	Tables				20181231 09:50:43
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	hr	Tablice				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	hr	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	hr	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	hr	Crtanje i kontrole				20181231 09:50:43
@@ -39956,7 +39956,7 @@ helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3155535				0	hr	Uobi
 helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3154317				0	hr	Display area				20181231 09:50:43
 helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3147209				0	hr	Ime datoteke				20181231 09:50:43
 helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3152996				0	hr	Tip datoteke				20181231 09:50:43
-helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3148539				0	hr	Export				20181231 09:50:43
+helpcontent2	source\text\shared\01\01070001.xhp	0	help	hd_id3148539				0	hr	Spremi				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010001.xhp	0	help	tit				0	hr	Nadzorni dokument				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010001.xhp	0	help	hd_id3153514				0	hr	\<link href=\"text/shared/01/01010001.xhp\" name=\"Master Document\"\>Master Document\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010001.xhp	0	help	par_id3154682	2			0	hr	Use a \<emph\>Master Document\</emph\> to organize complex projects, such as a book. \<ahelp hid=\".\"\>A \<emph\>Master Document\</emph\> can contain the individual files for each chapter of a book, as well as a table of contents, and an index.\</ahelp\>				20181231 09:50:43
@@ -40963,7 +40963,7 @@ helpcontent2	source\text\shared\01\01100100.xhp	0	help	hd_id3145669				0	hr	Subj
 helpcontent2	source\text\shared\01\01100100.xhp	0	help	par_id3147571				0	hr	\<ahelp hid=\"SFX2:EDIT:TP_DOCINFODESC:ED_THEMA\"\>Enter a subject for the document. You can use a subject to group documents with similar contents.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100100.xhp	0	help	hd_id3156426				0	hr	Ključne riječi				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100100.xhp	0	help	par_id3155338				0	hr	\<ahelp hid=\"SFX2:EDIT:TP_DOCINFODESC:ED_KEYWORDS\"\>Enter the words that you want to use to index the content of your document.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\01100100.xhp	0	help	hd_id3148620				0	hr	Comments				20181231 09:50:43
+helpcontent2	source\text\shared\01\01100100.xhp	0	help	hd_id3148620				0	hr	Komentari				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100100.xhp	0	help	par_id3155391				0	hr	\<ahelp hid=\"SFX2:MULTILINEEDIT:TP_DOCINFODESC:ED_COMMENT\"\>Enter comments to help identify the document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	tit				0	hr	Hangul/Hanja konverzija				20181231 09:50:43
 helpcontent2	source\text\shared\01\06200000.xhp	0	help	bm_id3155757				0	hr	\<bookmark_value\>converting;Hangul/Hanja\</bookmark_value\>\<bookmark_value\>Hangul/Hanja\</bookmark_value\>				20181231 09:50:43
@@ -41307,7 +41307,7 @@ helpcontent2	source\text\shared\01\05210500.xhp	0	help	hd_id3150275				0	hr	Doda
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	par_id3154306	10			0	hr	\<ahelp hid=\"SVX:PUSHBUTTON:RID_SVXPAGE_BITMAP:BTN_ADD\"\>Adds a bitmap that you created in the \<emph\>Pattern Editor \</emph\>to the current list.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	hd_id3158432				0	hr	Izmijeni				20181231 09:50:43
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	par_id3153827				0	hr	\<ahelp hid=\"SVX:PUSHBUTTON:RID_SVXPAGE_BITMAP:BTN_MODIFY\"\>Replaces a bitmap that you created in the \<emph\>Pattern Editor\</emph\> with the current bitmap pattern. If you want, you can save the pattern under a different name.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05210500.xhp	0	help	hd_id3149516				0	hr	Import				20181231 09:50:43
+helpcontent2	source\text\shared\01\05210500.xhp	0	help	hd_id3149516				0	hr	Uvoz				20181231 09:50:43
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	par_id3148473				0	hr	\<ahelp hid=\"SVX:PUSHBUTTON:RID_SVXPAGE_BITMAP:BTN_IMPORT\"\>Locate the bitmap that you want to import, and then click \<emph\>Open\</emph\>. The bitmap is added to the end of the list of available bitmaps.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	hd_id3159166				0	hr	Učitaj listu bitmapa				20181231 09:50:43
 helpcontent2	source\text\shared\01\05210500.xhp	0	help	par_id3155341				0	hr	\<ahelp hid=\"SVX:IMAGEBUTTON:RID_SVXPAGE_BITMAP:BTN_LOAD\"\>Loads a different list of bitmaps.\</ahelp\>				20181231 09:50:43
@@ -42200,7 +42200,7 @@ helpcontent2	source\text\shared\01\06020000.xhp	0	help	hd_id3647571				0	hr	Arro
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	par_id369233				0	hr	\<ahelp hid=\".\"\>Recalls the previous contents of the "Current word" text box.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	hd_id3154983				0	hr	Značenje				20181231 09:50:43
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	par_id3149182				0	hr	\<ahelp hid=\"SVX:LISTBOX:RID_SVXDLG_THESAURUS:LB_MEAN\"\>Select the meaning that matches the context of the current word, and then select a word in the \<emph\>Synonym\</emph\> list.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\06020000.xhp	0	help	hd_id3155892				0	hr	Replace with				20181231 09:50:43
+helpcontent2	source\text\shared\01\06020000.xhp	0	help	hd_id3155892				0	hr	Zamijeni				20181231 09:50:43
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	par_id3150693				0	hr	\<ahelp hid=\"SVX:EDIT:RID_SVXDLG_THESAURUS:ED_REPL\"\>Displays a suggested replacement for the current word. You can also type a new word in this box, or click a word in the \<emph\>Synonym\</emph\> list.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	hd_id3146775				0	hr	Jezik				20181231 09:50:43
 helpcontent2	source\text\shared\01\06020000.xhp	0	help	par_id3159157				0	hr	\<ahelp hid=\".\"\>Select a language for the thesaurus.\</ahelp\> You can install languages with a thesaurus library from the \<link href=\"https://extensions.openoffice.org/\"\>Extensions\</link\> web page.				20181231 09:50:43
@@ -42327,9 +42327,9 @@ helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3147084				0	hr	Lije
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	par_id3151176				0	hr	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_BORDER_MF_LEFT\"\>Enter the distance that you want to have between the left border and the contents of the selection.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3150650				0	hr	Desno				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	par_id3153104				0	hr	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_BORDER_MF_RIGHT\"\>Enter the distance that you want to have between the right border and the contents of the selection.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3150495				0	hr	Top				20181231 09:50:43
+helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3150495				0	hr	Gornje				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	par_id3156212				0	hr	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_BORDER_MF_TOP\"\>Enter the distance that you want to have between the top border and the contents of the selection.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3150767				0	hr	Bottom				20181231 09:50:43
+helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3150767				0	hr	Niže				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	par_id3158410				0	hr	\<ahelp hid=\"SVX_METRICFIELD_RID_SVXPAGE_BORDER_MF_BOTTOM\"\>Enter the distance that you want to have between the bottom border and the contents of the selection.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	hd_id3155429				0	hr	Sinkronizacija				20181231 09:50:43
 helpcontent2	source\text\shared\01\05030500.xhp	0	help	par_id3154299				0	hr	\<ahelp hid=\"SVX_CHECKBOX_RID_SVXPAGE_BORDER_CB_SYNC\"\>Applies the same \<emph\>spacing to contents\</emph\> setting to all four borders when you enter a new distance.\</ahelp\>				20181231 09:50:43
@@ -42750,7 +42750,7 @@ helpcontent2	source\text\shared\01\01990000.xhp	0	help	tit				0	hr	Skorašnji do
 helpcontent2	source\text\shared\01\01990000.xhp	0	help	hd_id3150279				0	hr	\<variable id=\"picktitle\"\>\<link href=\"text/shared/01/01990000.xhp\" name=\"Recent Documents\"\>Recent Documents\</link\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01990000.xhp	0	help	par_id3154794				0	hr	\<ahelp hid=\".\"\>Lists the most recently opened files. To open a file in the list, click its name.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01990000.xhp	0	help	par_id3159079				0	hr	The file is opened by the \<item type=\"productname\"\>%PRODUCTNAME\</item\> module that saved it.				20181231 09:50:43
-helpcontent2	source\text\shared\01\01010203.xhp	0	help	tit				0	hr	Options				20181231 09:50:43
+helpcontent2	source\text\shared\01\01010203.xhp	0	help	tit				0	hr	Odrednice				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010203.xhp	0	help	hd_id3155599				0	hr	\<link href=\"text/shared/01/01010203.xhp\" name=\"Options\"\>Options\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010203.xhp	0	help	par_id3154497				0	hr	\<ahelp hid=\"HID_LAB_PRT\" visibility=\"visible\"\>Sets additional options for your labels or business cards, including text synchronization and printer settings.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010203.xhp	0	help	hd_id3150713				0	hr	Cijela stranica				20181231 09:50:43
@@ -42780,11 +42780,11 @@ helpcontent2	source\text\shared\01\05100200.xhp	0	help	par_id3150616				0	hr	Raz
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3154558				0	hr	Split cell into				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	par_id3150021				0	hr	\<ahelp hid=\"SW:NUMERICFIELD:DLG_SPLIT:ED_COUNT\"\>Enter the number of rows or columns that you want to split the selected cell(s) into.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3145249				0	hr	Smjer				20181231 09:50:43
-helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3150568				0	hr	Horizontally				20181231 09:50:43
+helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3150568				0	hr	Vodoravno				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	par_id3153927	8			0	hr	\<ahelp hid=\"SW:IMAGERADIOBUTTON:DLG_SPLIT:RB_HORZ\"\>Splits the selected cell(s) into the number of rows that you specify in the \<emph\>Split cell into \</emph\>box.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3147566				0	hr	Into equal proportions				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	par_id3154638				0	hr	\<ahelp hid=\"SW_CHECKBOX_DLG_SPLIT_CB_PROP\"\>Splits cells into rows of equal height.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3150765				0	hr	Vertically				20181231 09:50:43
+helpcontent2	source\text\shared\01\05100200.xhp	0	help	hd_id3150765				0	hr	Okomito				20181231 09:50:43
 helpcontent2	source\text\shared\01\05100200.xhp	0	help	par_id3145410	10			0	hr	\<ahelp hid=\"SW:IMAGERADIOBUTTON:DLG_SPLIT:RB_VERT\"\>Splits the selected cell(s) into the number of columns that you specify in the \<emph\>Split cell into \</emph\>box.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06201000.xhp	0	help	tit				0	hr	Hangul/Hanja Opcije				20181231 09:50:43
 helpcontent2	source\text\shared\01\06201000.xhp	0	help	par_idN10542				0	hr	Hangul/Hanja Opcije				20181231 09:50:43
@@ -42925,7 +42925,7 @@ helpcontent2	source\text\shared\01\05230100.xhp	0	help	par_id3145606				0	hr	\<l
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	tit				0	hr	Korisnik				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	hd_id3155069				0	hr	\<link href=\"text/shared/01/01100300.xhp\" name=\"User\"\>User\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	par_id3155934				0	hr	\<ahelp hid=\"HID_DOCINFOUSER\" visibility=\"visible\"\>Allows you to assign custom information fields to your document.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\01100300.xhp	0	help	hd_id3151234				0	hr	Properties				20181231 09:50:43
+helpcontent2	source\text\shared\01\01100300.xhp	0	help	hd_id3151234				0	hr	Info 1 to Info 4				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	par_id3152551				0	hr	\<ahelp visibility=\"visible\" hid=\"SFX2:EDIT:TP_DOCINFOUSER:ED_INFO4\"\>Enter your custom content. If you want, you can change the label for the content by clicking the \<emph\>Info Fields \</emph\>button.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	hd_id0811200812071796				0	hr	Add				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100300.xhp	0	help	par_id0811200812071785				0	hr	\<ahelp hid=\".\"\>Click to add a new row to the Properties list.\</ahelp\>				20181231 09:50:43
@@ -43083,7 +43083,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	hr	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	hr	\<ahelp hid=\".\"\>Opens a submenu to show and hide toolbars.\</ahelp\> A toolbar contains icons and options that let you quickly access $[officename] commands.				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	hr	\<link href=\"text/shared/01/06140401.xhp\" name=\"Customize Toolbar\"\>Customize Toolbar\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	hr	Opens a dialog where you can add, edit, and remove icons.				20181231 09:50:43
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	hr	Reset				20181231 09:50:43
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	hr	Vrati izvorno				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	hr	\<ahelp hid=\".\"\>Choose \<emph\>View - Toolbars - Reset\</emph\> to reset the toolbars to their default context sensitive behavior. Now some toolbars will be shown automatically, dependent on the context.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	tit				0	hr	Odrednice				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	bm_id4096499				0	hr	\<bookmark_value\>numbering;options\</bookmark_value\>\<bookmark_value\>bullet lists; formatting options\</bookmark_value\>\<bookmark_value\>font sizes;bullets\</bookmark_value\>				20181231 09:50:43
@@ -43719,7 +43719,7 @@ helpcontent2	source\text\shared\01\02100200.xhp	0	help	hd_id3145203				0	hr	Proz
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	par_id3153105	45			0	hr	Finds the \<emph\>Widow Control\</emph\> attribute.				20181231 09:50:43
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	hd_id3149560				0	hr	Sljubljivanje				20181231 09:50:43
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	par_id3155132				0	hr	Finds \<emph\>Spacing\</emph\> (standard, expanded, condensed) attributes and Pair Kerning.				20181231 09:50:43
-helpcontent2	source\text\shared\01\02100200.xhp	0	help	hd_id3145261				0	hr	Outline				20181231 09:50:43
+helpcontent2	source\text\shared\01\02100200.xhp	0	help	hd_id3145261				0	hr	Kontura				20181231 09:50:43
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	par_id3153143				0	hr	Finds the \<emph\>Outline\</emph\> attribute.				20181231 09:50:43
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	hd_id3148575				0	hr	Položaj				20181231 09:50:43
 helpcontent2	source\text\shared\01\02100200.xhp	0	help	par_id3146922	17			0	hr	Finds characters using the \<emph\>Normal, Superscript\</emph\> or \<emph\>Subscript \</emph\>attributes.				20181231 09:50:43
@@ -44028,7 +44028,7 @@ helpcontent2	source\text\shared\01\05020200.xhp	0	help	hd_id3154129				0	hr	Olak
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	par_id3146974				0	hr	\<ahelp hid=\"SVX_LISTBOX_RID_SVXPAGE_CHAR_EFFECTS_LB_RELIEF\"\>Select a relief effect to apply to the selected text. The embossed relief makes the characters appear as if they are raised above the page. The engraved relief makes the characters appear as if they are pressed into the page.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	hd_id3147287				0	hr	Outlines				20181231 09:50:43
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	par_id3159126				0	hr	\<ahelp hid=\"SVX_TRISTATEBOX_RID_SVXPAGE_CHAR_EFFECTS_CB_OUTLINE\"\>Displays the outline of the selected characters. This effect does not work with every font.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05020200.xhp	0	help	hd_id3163714				0	hr	Shadow				20181231 09:50:43
+helpcontent2	source\text\shared\01\05020200.xhp	0	help	hd_id3163714				0	hr	Sjene				20181231 09:50:43
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	par_id3150962				0	hr	\<ahelp hid=\"SVX_TRISTATEBOX_RID_SVXPAGE_CHAR_EFFECTS_CB_SHADOW\"\>Adds a shadow that casts below and to the right of the selected characters.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	bm_id410168				0	hr	\<bookmark_value\>blinking fonts\</bookmark_value\>\<bookmark_value\>flashing fonts\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05020200.xhp	0	help	hd_id3152941				0	hr	Ispisujem				20181231 09:50:43
@@ -45129,7 +45129,7 @@ helpcontent2	source\text\shared\01\06150000.xhp	0	help	hd_id3153960				0	hr	Pomo
 helpcontent2	source\text\shared\01\06150000.xhp	0	help	par_id3150865				0	hr	\<ahelp hid=\"HID_XML_FILTER_SETTINGS_DIALOG\"\>Displays the help page for this dialog.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06150000.xhp	0	help	hd_id3152772				0	hr	Zatvori				20181231 09:50:43
 helpcontent2	source\text\shared\01\06150000.xhp	0	help	par_id3159086				0	hr	\<ahelp hid=\"HID_XML_FILTER_CLOSE\"\>Closes the dialog.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	tit				0	hr	General				20181231 09:50:43
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	tit				0	hr	Općenito				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	bm_id3149955				0	hr	\<bookmark_value\>version numbers of documents\</bookmark_value\>\<bookmark_value\>documents; version numbers\</bookmark_value\>\<bookmark_value\>files; version numbers\</bookmark_value\>\<bookmark_value\>editing time of documents\</bookmark_value\>\<bookmark_value\>documents; editing time\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3148668				0	hr	\<link href=\"text/shared/01/01100200.xhp\" name=\"General\"\>General\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3154863				0	hr	\<ahelp hid=\"HID_DOCINFODOC\"\>Contains basic information about the current file.\</ahelp\>				20181231 09:50:43
@@ -46279,7 +46279,7 @@ helpcontent2	source\text\shared\explorer\database\rep_datetime.xhp	0	help	par_id
 helpcontent2	source\text\shared\explorer\database\rep_datetime.xhp	0	help	par_id8561052				0	hr	\<ahelp hid=\".\" visibility=\"hidden\"\>Select a format to display the time.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\explorer\database\rep_datetime.xhp	0	help	par_id5992919				0	hr	Click OK to insert the field.				20181231 09:50:43
 helpcontent2	source\text\shared\explorer\database\rep_datetime.xhp	0	help	par_id4320810				0	hr	You can click the date or time field and drag to another position within the same area, or edit the properties in the Properties window.				20181231 09:50:43
-helpcontent2	source\text\shared\explorer\database\dabaadvprop.xhp	0	help	tit				0	hr	Advanced Properties				20181231 09:50:43
+helpcontent2	source\text\shared\explorer\database\dabaadvprop.xhp	0	help	tit				0	hr	Napredna svojstva				20181231 09:50:43
 helpcontent2	source\text\shared\explorer\database\dabaadvprop.xhp	0	help	par_idN10550				0	hr	\<link href=\"text/shared/explorer/database/dabaadvprop.xhp\"\>Advanced Properties\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\explorer\database\dabaadvprop.xhp	0	help	par_idN10560				0	hr	Specifies advanced properties for the database.				20181231 09:50:43
 helpcontent2	source\text\shared\explorer\database\dabaadvprop.xhp	0	help	par_id3998840				0	hr	In a database window, choose \<emph\>Edit - Database - Properties\</emph\>, click \<emph\>Advanced Properties\</emph\> tab				20181231 09:50:43
@@ -48554,7 +48554,7 @@ helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN10298				0	hr	\<ima
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3154926				0	hr	Dijeljenje (razlomak)				20181231 09:50:43
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3155125				0	hr	\<ahelp hid=\"HID_SMA_XOVERY\"\>Inserts a fraction with two placeholders.\</ahelp\> You can also type \<emph\><?>over<?>\</emph\> in the \<emph\>Commands\</emph\> window.				20181231 09:50:43
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN102D1				0	hr	\<image id=\"img_id3148765\" src=\"starmath/res/un21211.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3148765\"\>Icon\</alt\>\</image\>				20181231 09:50:43
-helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3151377				0	hr	Division				20181231 09:50:43
+helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3151377				0	hr	Dijeljenje				20181231 09:50:43
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3149536				0	hr	\<ahelp hid=\"HID_SMA_XDIVY\"\>Inserts a division sign with two placeholders.\</ahelp\> You can also type \<emph\><?>div<?>\</emph\> in the \<emph\>Commands\</emph\> window.				20181231 09:50:43
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_idN1030A				0	hr	\<image id=\"img_id3147418\" src=\"starmath/res/un21212.png\" width=\"0.3335inch\" height=\"0.3335inch\"\>\<alt id=\"alt_id3147418\"\>Icon\</alt\>\</image\>				20181231 09:50:43
 helpcontent2	source\text\smath\01\03090100.xhp	0	help	par_id3147487				0	hr	Dijeljenje (kosa crta)				20181231 09:50:43
@@ -49199,7 +49199,7 @@ helpcontent2	source\text\schart\01\04070000.xhp	0	help	par_id3147004				0	hr	\<a
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	par_id3150344				0	hr	\<variable id=\"sytextygitter\"\>\<ahelp hid=\".uno:ToggleGridVertical\"\>The \<emph\>Vertical Grid On/Off\</emph\> icon on the \<emph\>Formatting\</emph\> bar toggles the visibility of the grid display for the Y axis. Note: This only works if the X-axis \<emph\>Minor grid\</emph\> is not selected in \<emph\>Insert - Grids\</emph\>.\</ahelp\>\</variable\> Otherwise, the minor grid remains visible when the major grid is turned off.				20181231 09:50:43
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	hd_id3166430				0	hr	Z os				20181231 09:50:43
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	par_id3155378				0	hr	\<ahelp hid=\"SCH:CHECKBOX:DLG_GRID:CB_Z_MAIN\"\>Adds gridlines to the Z axis of the chart.\</ahelp\> This option is only available if you're working with 3D charts.				20181231 09:50:43
-helpcontent2	source\text\schart\01\04070000.xhp	0	help	hd_id3146978				0	hr	Minor grids				20181231 09:50:43
+helpcontent2	source\text\schart\01\04070000.xhp	0	help	hd_id3146978				0	hr	Manja mreža				20181231 09:50:43
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	par_id3156449				0	hr	Use this area to assign a minor grid for each axis. Assigning minor grids to the axis reduces the distance between the major grids.				20181231 09:50:43
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	hd_id3153308				0	hr	X os				20181231 09:50:43
 helpcontent2	source\text\schart\01\04070000.xhp	0	help	par_id3148704				0	hr	\<ahelp hid=\"SCH:CHECKBOX:DLG_GRID:CB_X_HELP\"\>Adds gridlines that subdivide the X axis into smaller sections.\</ahelp\>				20181231 09:50:43
@@ -51154,9 +51154,9 @@ helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3150650				0	h
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3149354				0	hr	Advance to the next slide or to the next animation effect				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3148728				0	hr	\<item type=\"keycode\"\>Spacebar\</item\>				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153035				0	hr	Advance to the next slide without playing object animation effects				20181231 09:50:43
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	hr	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20181231 09:50:43
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	hr	\<item type=\"keycode\"\>Alt+PageDown\</item\>				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3154558				0	hr	Return to previous slide				20181231 09:50:43
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	hr	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20181231 09:50:43
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	hr	\<item type=\"keycode\"\>Alt+PageUp\</item\>				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153003				0	hr	Go to a specific slide				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3154501				0	hr	Type the page number of the slide, and then press \<item type=\"keycode\"\>Enter\</item\>.				20181231 09:50:43
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3150337				0	hr	Sortiranje slajdova				20181231 09:50:43
@@ -53456,7 +53456,7 @@ helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3156442			
 helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3151075				0	hr	You can change the currency format in the \<emph\>Format Cells\</emph\> dialog (choose \<emph\>Format - Cells - Numbers\</emph\> tab) by two country settings. In the \<emph\>Language\</emph\> combo box select the basic setting for currency symbol, decimal and thousands separators. In the \<emph\>Format\</emph\> list box you can select possible variations from the default format for the language.				20181231 09:50:43
 helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3150749				0	hr	For example, if the language is set to "Default" and you are using a german locale setting, the currency format will be "1.234,00 €". A point is used before the thousand digits and a comma before the decimal places. If you now select the subordinate currency format "$ English (US)" from the \<emph\>Format\</emph\> list box , you will get the following format: "$ 1.234,00". As you can see, the separators have remained the same. Only the currency symbol has been changed and converted, but the underlying format of the notation remains the same as in the locale setting.				20181231 09:50:43
 helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3145640				0	hr	If, under \<emph\>Language\</emph\>, you convert the cells to "English (US)", the English-language locale setting is also transferred and the default currency format is now "$ 1,234.00".				20181231 09:50:43
-helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3154255				0	hr	\<link href=\"text/shared/01/05020300.xhp\" name=\"Format - Cells - Numbers\"\>Format - Cells - Numbers\</link\>				20181231 09:50:43
+helpcontent2	source\text\scalc\guide\currency_format.xhp	0	help	par_id3154255				0	hr	\<link href=\"text/shared/01/05020300.xhp\" name=\"Format - Cell - Numbers\"\>Format - Cell - Numbers\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\guide\matrixformula.xhp	0	help	tit				0	hr	Entering Matrix Formulas				20181231 09:50:43
 helpcontent2	source\text\scalc\guide\matrixformula.xhp	0	help	bm_id3153969				0	hr	\<bookmark_value\>matrices; entering matrix formulas\</bookmark_value\>\<bookmark_value\>formulas; matrix formulas\</bookmark_value\>\<bookmark_value\>inserting;matrix formulas\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\scalc\guide\matrixformula.xhp	0	help	hd_id3153969				0	hr	\<variable id=\"matrixformula\"\>\<link href=\"text/scalc/guide/matrixformula.xhp\" name=\"Entering Matrix Formulas\"\>Entering Matrix Formulas\</link\>\</variable\>				20181231 09:50:43
@@ -55114,7 +55114,7 @@ helpcontent2	source\text\scalc\01\02120000.xhp	0	help	tit				0	hr	Zaglavlja i Po
 helpcontent2	source\text\scalc\01\02120000.xhp	0	help	hd_id3145251				0	hr	Zaglavlja i Podnožja				20181231 09:50:43
 helpcontent2	source\text\scalc\01\02120000.xhp	0	help	par_id3151073				0	hr	\<variable id=\"kopfundfusszeilentext\"\>\<ahelp hid=\".uno:EditHeaderAndFooter\"\>Allows you to define and format headers and footers.\</ahelp\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\02120000.xhp	0	help	par_id3153415	3			0	hr	The\<emph\> Headers/Footers \</emph\>dialog contains the tabs for defining headers and footers. There will be separate tabs for the left and right page headers and footers if the \<emph\>Same content left/right\</emph\> option was marked in the \<link href=\"text/scalc/01/05070000.xhp\" name=\"Page Style\"\>Page Style\</link\> dialog.				20181231 09:50:43
-helpcontent2	source\text\scalc\01\02200000.xhp	0	help	tit				0	hr	Sheet				20181231 09:50:43
+helpcontent2	source\text\scalc\01\02200000.xhp	0	help	tit				0	hr	List				20181231 09:50:43
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	hd_id3146794				0	hr	\<link href=\"text/scalc/01/02200000.xhp\" name=\"Sheet\"\>Sheet\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	par_id3149456				0	hr	\<ahelp hid=\".\"\>Edit commands for entire sheets.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\02200000.xhp	0	help	hd_id3150792				0	hr	\<link href=\"text/scalc/01/02180000.xhp\" name=\"Move/Copy\"\>Move/Copy\</link\>				20181231 09:50:43
@@ -58790,7 +58790,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	hr	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	hr	 Returns the (trigonometric) cotangent of \<emph\>Number\</emph\>, the angle in radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	hr	To return the cotangent of an angle in degrees, use the RADIANS function.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	hr	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	hr	Examples:				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	hr	Primjeri:				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	hr	COT(PI()/4) returns 1, the cotangent of PI/4 radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	hr	COT(RADIANS(45)) returns 1, the cotangent of 45 degrees.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	hr	\<bookmark_value\>COTH function\</bookmark_value\>				20181231 09:50:43
@@ -58864,7 +58864,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3151221				0	hr	GCD_A
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3153257				0	hr	\<ahelp hid=\"HID_AAI_FUNC_GCD\"\> The result is the greatest common divisor of a list of numbers.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3147548				0	hr	Syntax				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3156205				0	hr	GCD_ADD(Number(s))				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3145150				0	hr	\<emph\>Number(s)\</emph\> is a list of up to 30 numbers.				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3145150				0	hr	\<emph\>Number(s)\</emph\>: a list of up to 30 numbers.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3150239				0	hr	Primjer				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3159192				0	hr	=GCD_ADD(5;15;25) returns 5.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3156048				0	hr	\<bookmark_value\>ISEVEN function\</bookmark_value\>\<bookmark_value\>even integers\</bookmark_value\>				20181231 09:50:43
@@ -59212,7 +59212,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143658				0	hr	=SUB
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3143672				0	hr	\<bookmark_value\>Euro; converting in\</bookmark_value\>\<bookmark_value\>CONVERT function\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3143672				0	hr	CONVERT				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143708				0	hr	\<ahelp hid=\"HID_FUNC_UMRECHNEN\"\>Converts old European national currency to and from Euros.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143731				0	hr	\<emph\>Syntax\</emph\>				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143731				0	hr	\<emph\>Syntax:\</emph\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143748				0	hr	CONVERT(value;"currency1"; "currency2")				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143763				0	hr	\<emph\>value\</emph\> is the amount of the currency to be converted.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3143782				0	hr	\<emph\>currency1\</emph\> and \<emph\>currency2\</emph\> are the currency units to convert from and to respectively. These must be text, the official abbreviation for the currency (for example, "EUR"), as shown in the table below. The rates (shown per Euro) were set by the European Commission.				20181231 09:50:43
@@ -61208,7 +61208,7 @@ helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3149727	52			0	hr	\<
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3155828	53			0	hr	\<emph\>Then_value\</emph\> (optional) is the value that is returned if the logical test is TRUE.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3154811	54			0	hr	\<emph\>Otherwise_value\</emph\> (optional) is the value that is returned if the logical test is FALSE.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_idN107FA				0	hr	\<embedvar href=\"text/scalc/00/00000004.xhp#optional\"/\>				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3149507				0	hr	Examples				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3149507				0	hr	Primjeri				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3150867	57			0	hr	IF(A1>5;100;"too small") If the value in A1 is higher than 5, the value 100 is entered in the current cell; otherwise, \<emph\>too small\</emph\> is entered in text format.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	bm_id3155954				0	hr	\<bookmark_value\>NOT function\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3155954				0	hr	NE				20181231 09:50:43
@@ -65335,7 +65335,7 @@ helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3156134				0	hr	<S
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3155077				0	hr	Modification date				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3154330				0	hr	<SDFIELD TYPE=DOCINFO SUBTYPE=CHANGE FORMAT=DATE SDNUM="1031;1031;NN DD MMM, YY">Mo 23 Feb, 98</SDFIELD>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	hr	Edit  Footnotes				20181231 09:50:43
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	hr	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20181231 09:50:43
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	hr	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit  Footnotes\"\>Edit Footnotes\</link\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	hr	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Edits the selected footnote or endnote anchor. Click in front of or behind the footnote or endnote, and then choose this command.\</ahelp\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	hr	To edit the text of a footnote or endnote, click in the footnote area at the bottom of the page, or at the end of the document.				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	hr	To quickly jump to the footnote or endnote text, click the anchor for note in the document. You can also position the cursor in front of or behind the marker, and then press Ctrl+Shift+PgDn. To jump back to the anchor for the note, press PgUp.				20181231 09:50:43
@@ -66947,7 +66947,7 @@ helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3150006				0	hr	Ca
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3155386				0	hr	The format contains everything between the beginning of the paragraph and directly after the number-range field				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3146919				0	hr	Caption text				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3155929				0	hr	The format contains the text following the number-range field up to the end of the paragraph				20181231 09:50:43
-helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148733				0	hr	Number				20181231 09:50:43
+helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148733				0	hr	Broj				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id3148755				0	hr	The format only contains the reference number				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	par_id0902200804313432				0	hr	\<ahelp hid=\".\" visibility=\"hidden\"\>Inserts the field as static content, that is, the field cannot be updated.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090001.xhp	0	help	hd_id3153026				0	hr	Sloj				20181231 09:50:43
@@ -67805,7 +67805,7 @@ helpcontent2	source\text\swriter\01\02170000.xhp	0	help	par_id3149104	5			0	hr	\
 helpcontent2	source\text\swriter\01\02170000.xhp	0	help	par_id3149040				0	hr	The current write protection status of a section is indicated by the lock symbol in front of the section name in the list. An open lock is unprotected and a closed lock is protected. Similarly, visible sections are indicated by a glasses symbol.				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02170000.xhp	0	help	hd_id3153638				0	hr	Odrednice				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02170000.xhp	0	help	par_id3152773				0	hr	\<ahelp hid=\"HID_REGION_TREE\"\>Opens the \<link href=\"text/swriter/01/05040501.xhp\" name=\"Options\"\>\<emph\>Options\</emph\>\</link\> dialog, where you can edit the column layout, background, footnote and endnote behavior of the selected section.\</ahelp\> If the section is password protected, you must enter the password first.				20181231 09:50:43
-helpcontent2	source\text\swriter\01\02170000.xhp	0	help	hd_id3155143				0	hr	Remove				20181231 09:50:43
+helpcontent2	source\text\swriter\01\02170000.xhp	0	help	hd_id3155143				0	hr	Vrati				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02170000.xhp	0	help	par_id3145413				0	hr	\<ahelp hid=\"SW:PUSHBUTTON:MD_EDIT_REGION:CB_DISMISS\"\>Removes the selected section from the document, and inserts the contents of the section into the document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\03050000.xhp	0	help	tit				0	hr	Ravnalo				20181231 09:50:43
 helpcontent2	source\text\swriter\01\03050000.xhp	0	help	hd_id3149287				0	hr	\<link href=\"text/swriter/01/03050000.xhp\" name=\"Ruler\"\>Ruler\</link\>				20181231 09:50:43
@@ -68038,7 +68038,7 @@ helpcontent2	source\text\swriter\01\02160000.xhp	0	help	tit				0	hr	Uređivanje 
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	hd_id3154567				0	hr	Uređivanje stavaka indeksa 				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3151314				0	hr	\<variable id=\"verzeichniseintragtext\"\>\<ahelp hid=\".uno:IndexEntryDialog\"\>Edits the selected index entry. Click in front of or in the index entry, and then choose this command.\</ahelp\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3155896				0	hr	To insert an index entry, select a word in the document, and then choose \<link href=\"text/swriter/01/04120100.xhp\" name=\"Insert - Indexes and Tables - Entry\"\>\<emph\>Insert - Indexes and Tables - Entry\</emph\>\</link\>.				20181231 09:50:43
-helpcontent2	source\text\swriter\01\02160000.xhp	0	help	hd_id3159193				0	hr	Selection				20181231 09:50:43
+helpcontent2	source\text\swriter\01\02160000.xhp	0	help	hd_id3159193				0	hr	Odabir				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3149486				0	hr	Edits the selected index entry.				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	hd_id3143272				0	hr	Indeks				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02160000.xhp	0	help	par_id3151251				0	hr	\<ahelp hid=\"SW:LISTBOX:DLG_MULTMRK:LB_TOX\"\>Displays the type of index that the selected entry belongs to.\</ahelp\> You cannot change the index type of an index entry in this dialog. Instead, you must delete the index entry from the document, and then insert it again in a different index type.				20181231 09:50:43
@@ -71905,7 +71905,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				1	hr
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				1	hr	Kreiraj formu navodeći izvore podataka, kontrole, i postavke kontrola.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				1	hr	Napravi izvješće određivanjem izvora zapisa, kontrole i svojstvima kontrole.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				1	hr	Čarobnjak će vas voditi kroz korake nužne za kreiranje forme.				20181231 09:50:43
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	hr	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20181231 09:50:43
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	hr	Kreirajte upit zadavanjem filtera, ulaznih tablica, imena polja, i postavki za sortiranje i grupiranje.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				1	hr	Create a query by entering an SQL statement directly.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				1	hr	Ovaj Čarobnjak će vas voditi kroz korake nužne za kreiranje upita.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				1	hr	Stvorite tablicu specificirajući imena polja i svojstva, kao i tipove podataka.				20181231 09:50:43
@@ -72130,8 +72130,8 @@ dbaccess	source\ui\querydesign\query.src	0	string	STR_QRY_CHECK_CASESENSITIVE			
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERYDESIGN				0	hr	 - %PRODUCTNAME Base: DIzajn Upita				20181231 09:50:43
 dbaccess	source\ui\querydesign\query.src	0	string	STR_VIEWDESIGN				0	hr	- %PRODUCTNAME Base:: Pogledaj dizajn				20181231 09:50:43
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERY_SAVEMODIFIED				0	hr	$object$ je promjenjen.\nŽelite li snimiti promjene?				20181231 09:50:43
-dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	hr	$object$ is based on an SQL command which could not be parsed.				20181231 09:50:43
-dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	hr	$object$ will be opened in SQL view.				20181231 09:50:43
+dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	hr	SQL naredba koja sadržava upit ne može biti prevedena.				20181231 09:50:43
+dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	hr	Upit će biti otvoren kao pogled na SQL naredbu.				20181231 09:50:43
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	1			0	hr	Upit				20181231 09:50:43
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	2			0	hr	Tablični pogled				20181231 09:50:43
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	3			0	hr	SQL tip naredbe				20181231 09:50:43
@@ -72346,10 +72346,10 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	pushbutton	TAB_PAGE_USERADMIN	PB_DELETEUS
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	TAB_PAGE_USERADMIN	FL_TABLE_GRANTS			0	hr	Pristupna prava za odabranog korisnika				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	querybox	QUERY_USERADMIN_DELETE_USER				0	hr	Želite li uistinu izbrisati korisnika?				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	hr	Baza podataka ne podržava korisničku administraciju				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	hr	User "$name$: $"				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	hr	Korisnik "$name$: $"				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	hr	Stara ~lozinka				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	hr	~Lozinka				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	hr	~Confirm password				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	hr	~Potvrdite lozinku				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	hr	Promjena lozinke				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	hr	Lozinke se ne podudaraju. Molimo, unesite lozinku ponovo.				20181231 09:50:43
 dbaccess	source\ui\dlg\queryfilter.src	0	stringlist	DLG_FILTERCRIT.LB_WHERECOND2	1			0	hr	I				20181231 09:50:43
@@ -72427,7 +72427,7 @@ dbaccess	source\ui\dlg\indexdialog.src	0	string	STR_INDEXDESIGN_DOUBLE_COLUMN_NA
 dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedline	PAGE_CONNECTION	FL_SEPARATOR1			0	hr	Općenito				20181231 09:50:43
 dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedtext	PAGE_CONNECTION	FT_HOSTNAME			0	hr	I~me računala				20181231 09:50:43
 dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedline	PAGE_CONNECTION	FL_SEPARATOR2			0	hr	Provjera autenticnosti korisnika				20181231 09:50:43
-dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedtext	PAGE_CONNECTION	FT_USERNAME			90	hr	~User name				20181231 09:50:43
+dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedtext	PAGE_CONNECTION	FT_USERNAME			90	hr	~Korisničko ime				20181231 09:50:43
 dbaccess	source\ui\dlg\ConnectionPage.src	0	checkbox	PAGE_CONNECTION	CB_PASSWORD_REQUIRED			105	hr	Lozinka je nužna				20181231 09:50:43
 dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedline	PAGE_CONNECTION	FL_SEPARATOR3			0	hr	JDBC svojstva				20181231 09:50:43
 dbaccess	source\ui\dlg\ConnectionPage.src	0	fixedtext	PAGE_CONNECTION	FT_JDBCDRIVERCLASS			90	hr	~Klasa JDBC upravljačkog programa				20181231 09:50:43
@@ -72506,7 +72506,7 @@ dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	pushbutton	AUTO_BROWSECONTROLGROU
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_NAMECONTROLGROUP(AUTO_Y, AUTO_HID)	FT_AUTODATABASENAME			0	hr	Name of the database				20181231 09:50:43
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_HOSTCONTROLGROUP(AUTO_Y, AUTO_HID)	FT_AUTOHOSTNAME			0	hr	Server ~URL				20181231 09:50:43
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_BASEDNCONTROLGROUP(AUTO_Y, AUTO_HID)	FT_AUTOBASEDN			0	hr	Base ~DN				20181231 09:50:43
-dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_PORTCONTROLGROUP(AUTO_Y, AUTO_HID)	FT_AUTOPORTNUMBER			0	hr	~Port number				20181231 09:50:43
+dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_PORTCONTROLGROUP(AUTO_Y, AUTO_HID)	FT_AUTOPORTNUMBER			0	hr	~Broj priključka				20181231 09:50:43
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedline	AUTO_CHARSET( AUTO_Y, AUTOPAGE_X )	FL_DATACONVERT			0	hr	Data conversion				20181231 09:50:43
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_CHARSET( AUTO_Y, AUTOPAGE_X )	FT_CHARSET			0	hr	~Character set				20181231 09:50:43
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_SEPARATORCONTROLGROUP(AUTO_Y,AUTOPAGE_X)	FT_AUTOEXTENSIONHEADER			0	hr	Specify the type of files you want to access				20181231 09:50:43

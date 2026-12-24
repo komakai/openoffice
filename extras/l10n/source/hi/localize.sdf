@@ -2269,7 +2269,7 @@ scp2	source\ooo\module_langpack.ulf	0	LngText	STR_NAME_MODULE_LANGPACK_GD				0	h
 scp2	source\ooo\module_langpack.ulf	0	LngText	STR_DESC_MODULE_LANGPACK_GD				0	hi	%PRODUCTNAME %PRODUCTVERSION में गेलिक समर्थन संस्थापित करता है				20200411 15:09:53
 scp2	source\ooo\folderitem_ooo.ulf	0	LngText	STR_FI_NAME_FROMTEMPLATE				0	hi	नमूना से...				20200411 15:09:53
 scp2	source\ooo\folderitem_ooo.ulf	0	LngText	STR_FI_NAME_OPENDOCUMENT				0	hi	दस्तावेज़ खोलें				20200411 15:09:53
-scp2	source\ooo\folderitem_ooo.ulf	0	LngText	STR_FI_TOOLTIP_SOFFICE				0	hi	The office productivity suite compatible to the open and standardized ODF document format. Supported by The Apache Software Foundation.				20200411 15:09:53
+scp2	source\ooo\folderitem_ooo.ulf	0	LngText	STR_FI_TOOLTIP_SOFFICE				0	hi	मुक्त और मानकीकृत ODF दस्तावेज़ प्रारूप के अनुरुप आफिस उत्पादकता सूट। अपाचे सॉफ्टवेयर फाउंडेशन द्वारा समर्थित।				20200411 15:09:53
 scp2	source\ooo\module_systemint.ulf	0	LngText	STR_NAME_MODULE_OPTIONAL_SYSTEMINTEGRATION				0	hi	डेस्कटाप एकीकरण				20200411 15:09:53
 scp2	source\ooo\module_systemint.ulf	0	LngText	STR_DESC_MODULE_OPTIONAL_SYSTEMINTEGRATION				0	hi	%PRODUCTNAME %PRODUCTVERSION का डेस्कटाप का एकीकरण।				20200411 15:09:53
 scp2	source\ooo\registryitem_ooo.ulf	0	LngText	STR_REG_VAL_NEW				0	hi	नया				20200411 15:09:53
@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	hi	
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	hi	तिथि				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	hi	टिप्पणी				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	hi	शैलियों के साथ				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	hi	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	hi	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	hi	(खोज)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	hi	(प्रतिस्थापन)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	hi	इसके लिए खोज				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	hi	इससे प्रतिस्थापित करें				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	hi	ढूँढ़ें (~F)				20200411 15:09:53
@@ -3170,7 +3170,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	hi	3D				2020
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	hi	काला 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	hi	काला 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	hi	नीला				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	hi	Brown				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	hi	भूरा				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	hi	मुद्रा				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	hi	मुद्रा 3D				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	hi	मुद्रा धूसर				20200411 15:09:53
@@ -3548,7 +3548,7 @@ svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_NOIOSERVI
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	hi	प्रपत्र नियंत्रण पढ़ते समय त्रुटि हुई। प्रपत्र स्तर भारित नहीं किया गया है।				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_WRITE) & ERRCODE_RES_MASK			0	hi	प्रपत्र नियंत्रण लिखने के समय त्रुटि आई। प्रपत्र स्तर सहेजा नहीं गया है।				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_BULLETITEM_NOBULLET | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	hi	किसी एक बुल्लेट पढ़ते समय त्रुटि आई। सभी बुल्लेट भारित नहीं था।				20200411 15:09:53
-svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	hi	All changes to the Basic Code are lost. The original VBA Macro Code is saved instead.				20200411 15:09:53
+svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	hi	बेसिक कोड में किया सभी परिवर्तन नष्ट हो गया। इसके बदले मौलिक VBA मैक्रो कोड सहेजा है।				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_VBASIC_STORAGE_EXIST & ERRCODE_RES_MASK			0	hi	दस्तावेज़ का मौलिक VBA बेसिक कोड को सहेजा नहीं जाएगा।				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_WRONGPASS & ERRCODE_RES_MASK			0	hi	कूटशब्द गलत है। दस्तावेज़ खोला नहीं जा सकता है।				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_READ_FILTER_CRYPT & ERRCODE_RES_MASK			0	hi	इस दस्तावेज़ में प्रयोग किया गोपन विधि समर्थित नही है। सिर्फ Microsoft ऑफिस 97/2000 सुसंगत कूटशब्द गोपन समर्थित है।				20200411 15:09:53
@@ -6233,7 +6233,7 @@ sw	source\ui\envelp\label.src	0	fixedtext	TP_LAB_LAB	TXT_TYPE			30	hi	प्र�
 sw	source\ui\envelp\label.src	0	fixedline	TP_LAB_LAB	FL_FORMAT			248	hi	प्रारूप				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	pushbutton	DLG_SYNC_BTN	BTN_SYNC			0	hi	लेबलों का तुल्यकालन				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	string	STR_DOC_TITLE				0	hi	लेबल				20200411 15:09:53
-sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	hi	[User]				20200411 15:09:53
+sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	hi	[उपयोक्ता]				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedtext	TP_VISITING_CARDS	FT_AUTO_TEXT_GROUP			109	hi	स्वतः पाठ - विभाग				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_VISITING_CARDS	FL_CONTENT			248	hi	सामग्री				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_PRIVATE_DATA	FL_DATA			248	hi	वैयक्तिक आँकड़ा				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	hi	 8 �
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	hi	 9 क्रमांकन स्तर				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	hi	10 क्रमांकन स्तर				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	hi	<कोई नहीं>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	hi	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	hi	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	hi	(अनुच्छेद शैली: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	hi	(पृष्ठ शैली: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	hi	[कोई नहीं]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	hi	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	hi	हाशिया व अंतरण				20200411 15:09:53
@@ -7010,7 +7010,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	hi	मु�
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	hi	स्थिति				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	hi	एशियाई रूपरेखा				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	hi	हाइपरलिंक				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	hi	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	hi	पृष्ठभूमि				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	hi	वर्ण				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	hi	मुद्रलिपि				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	hi	मुद्रलिपि				20200411 15:09:53
@@ -7818,7 +7818,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	hi	फ
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	hi	फ़ॉन्ट प्रभाव				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	hi	स्थिति				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	hi	एशियन रूपरेखा				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	hi	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	hi	पृष्ठभूमि				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	hi	वर्ण शैली				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	hi	हाशिया और अंतरण				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	hi	संरेखण				20200411 15:09:53
@@ -11844,7 +11844,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	hi	अस्वीकृत परिवर्तनों को दिखाएँ				20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	hi	-		न्यूनतम/अधिकतम करें		20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	hi	परिवर्तनों को दिखाएँ				20200411 15:09:53
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	hi	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20200411 15:09:53
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	hi	दस्तावेज़ जिसे आप निर्यात करने वाले हैं में एक या अधिक सुरक्षित मद हैं कूटशब्द के साथ जो कि निर्यात किया जा सकता है।  कृपया अपने दस्तावेज़ को निर्यात करने के लिए अपने कूटशब्द को फिर टाइप करें।				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	hi	दस्तावेज़ सुरक्षा				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	hi	स्थिति अज्ञात				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	hi	पुनः टाइप करें				20200411 15:09:53
@@ -13889,7 +13889,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/moreformcontrols	UIName			0	hi	अधिक नियंत्रण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formdesign	UIName			0	hi	प्रपत्र डिज़ायन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formatobjectbar	UIName			0	hi	प्रारूपण				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	hi	Insert				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	hi	घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertcellsbar	UIName			0	hi	कोष्ठ जोड़ें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	hi	मानक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	hi	ढूँढ़ें				20200411 15:09:53
@@ -13931,7 +13931,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	val
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	hi	घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertobjectbar	UIName			0	hi	वस्तु घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/oleobjectbar	UIName			0	hi	ओएलई वस्तु				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	hi	Optimize				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	hi	अनुकूलित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/previewobjectbar	UIName			0	hi	पृष्ठ पूर्वावलोकन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/drawtextobjectbar	UIName			0	hi	पाठ वस्तु				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	hi	मानक (दृश्यमान ढंग)				20200411 15:09:53
@@ -14443,15 +14443,15 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	hi	शीट का नाम बदलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	hi	अगला पृष्ठ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	hi	सामान्य दृश्य				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	hi	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	hi	सामान्य				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	hi	टिप्पणी दिखाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	hi	संख्या प्रारूप: दशमिक स्थान मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	hi	संख्या प्रारूप: दशमिक स्थान जोड़ें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatType	Label			0	hi	संख्या प्रारूप: प्रकार				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorHorizontal	Label			0	hi	क्षैतिज रूप से वस्तु पलटें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	hi	Flip Vertically				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	hi	लंबवत पलटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	Label			0	hi	पृष्ठ प्रारूप...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	hi	~Page...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	hi	पृष्ठ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PagebreakMode	Label			0	hi	पृष्ठ खण्डन पूर्वावलोकन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PreviousPage	Label			0	hi	पिछला पृष्ठ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Protect	Label			0	hi	शीट की सुरक्षा करें...				20200411 15:09:53
@@ -14469,7 +14469,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScalingFactor	Label			0	hi	मापन कारक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScenarioManager	Label			0	hi	परिदृश्य...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectArrayFormula	Label			0	hi	सरणी सूत्र चुनें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	hi	Select Column				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	hi	स्तंभ चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	Label			0	hi	आँकड़ा दायरा चुनें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	ContextLabel			0	hi	दायरा चुनें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectData	Label			0	hi	आँकड़ा क्षेत्र चुनें				20200411 15:09:53
@@ -14512,7 +14512,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SplitWindow	ContextLabel			0	hi	अलगाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StandardTextAttributes	Label			0	hi	मानक पाठ गुण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDataDialog	Label			0	hi	चार्ट आँकड़ा क्षेत्र सुधारें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	hi	Ch~art...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	hi	चार्ट...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusDocPos	Label			0	hi	दस्तावेज़ में स्थिति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusPageStyle	Label			0	hi	पृष्ठ प्रारूप				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusSelectionMode	Label			0	hi	चयन ढंग				20200411 15:09:53
@@ -14640,7 +14640,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	hi	मानक (दृश्यमान ढंग)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	hi	मीडिया प्लेबैक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	hi	रंग				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	hi	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	hi	टिप्पणियाँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/masterviewtoolbar	UIName			0	hi	मास्टर दृश्य				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	hi	अनुकूलित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	hi	ढूँढ़ें				20200411 15:09:53
@@ -14846,19 +14846,19 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActivateStyleApply	Label			0	hi	कोंबो बॉक्स में फोकस नियत करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActiveHelp	Label			0	hi	विस्तृत सुझाव				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDateField	Label			0	hi	तिथि क्षेत्र				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	hi	~New				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	hi	नया (~N)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddField	Label			0	hi	क्षेत्र जोड़ें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	hi	सारणी जोड़ें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	hi	निरीक्षण सक्रिय करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddressBookSource	Label			0	hi	पता पुस्तिका स्रोत...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	hi	Align Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	hi	तल संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignCenter	Label			0	hi	केन्द्रित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignHorizontalCenter	Label			0	hi	मध्य क्षैतिज संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignDown	Label			0	hi	तल				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	hi	Align Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	hi	बायाँ संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignMiddle	Label			0	hi	केंद्र				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	hi	Align Right				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	hi	Align Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	hi	दाहिना संरेखण				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	hi	शीर्ष संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignUp	Label			0	hi	ऊपर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Arc	Label			0	hi	चाप				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ArrowShapes	Label			0	hi	तीर रोकें				20200411 15:09:53
@@ -14899,11 +14899,11 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMemo	Label			0	hi	ऑटो पायलट: स्मृतिपत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMenu	Label			0	hi	सहायक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotPresentations	Label			0	hi	स्वतः पायलट: प्रस्तुति				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	hi	Sum				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	hi	योग				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AvailableToolbars	Label			0	hi	औज़ार पट्टी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundColor	Label			0	hi	पृष्ठभूमि रंग				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundPatternController	Label			0	hi	पृष्ठभूमि नमूना				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Backward	Label			0	hi	Send Back~ward				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Backward	Label			0	hi	पीछे भेजें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BasicBreak	Label			0	hi	मैक्रो रोकें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BasicIDEAppear	Label			0	hi	मैक्रो संपादित करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BasicShapes	Label			0	hi	मौलिक आकार				20200411 15:09:53
@@ -14958,9 +14958,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.rectangular-callout	Label			0	hi	आयताकार कॉलआउट				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-callout	Label			0	hi	गोल कॉलआउट				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-rectangular-callout	Label			0	hi	गोलाकार आयताकार कॉलआउट				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	hi	Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	hi	तल				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertCenter	Label			0	hi	Center (vertical)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	hi	Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	hi	ऊपर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CenterPara	Label			0	hi	केन्द्रित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToFullWidth	Label			0	hi	पूर्ण-चौड़ाई				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHalfWidth	Label			0	hi	आधी-चौड़ाई				20200411 15:09:53
@@ -14988,12 +14988,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	hi	वृत्त, नहीं भरा हुआ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	hi	इतिहास मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	hi	हटाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	hi	~Close				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	hi	Close Preview				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	hi	Close Window				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	hi	Font Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	hi	बन्द करें				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	hi	पूर्वावलोकन बंद करें				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	hi	विंडो बन्द करें				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	hi	मुद्रलिपि रंग				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	hi	रंग पट्टी				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	hi	~Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	hi	रंग				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	hi	कॉम्बो बॉक्स				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Combobox	Label			0	hi	कॉम्बो बॉक्स				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignBottom	Label			0	hi	नीचे				20200411 15:09:53
@@ -15035,7 +15035,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToScrollBar	Label			0	hi	स्क्रॉलपट्टी से बदलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToSpinButton	Label			0	hi	स्पिन बटन से बदलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToTime	Label			0	hi	समय क्षेत्र से बदलें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	hi	~Copy				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	hi	प्रतिलिपि (~C)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CountAll	Label			0	hi	अभिलेख				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Crop	Label			0	hi	तस्वीर को काटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrencyField	Label			0	hi	मुद्रा क्षेत्र				20200411 15:09:53
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	hi	मौजूदा भाषा				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	hi	वर्तमान क्रमांकन सूची प्रकार				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	hi	वर्तमान समय				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	hi	Cu~t				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	hi	काटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	hi	एक्सप्लोरर चालू/बंद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	hi	आँकड़ा स्रोत...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	hi	तिथि क्षेत्र				20200411 15:09:53
@@ -15055,12 +15055,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	hi	सभी टिप्पणियाँ मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAuthor	Label			0	hi	इस लेखक की सभी टिप्पणियाँ मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	Label			0	hi	स्तंभ मिटाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	hi	~Columns				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	hi	स्तंभ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteComment	Label			0	hi	टिप्प्णी मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteFrame	Label			0	hi	ढाँचा मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	hi	अभिलेख मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	Label			0	hi	पंक्ति मिटाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	hi	~Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	hi	पंक्ति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DesignerDialog	Label			0	hi	शैली व प्रारूपण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeColumns	Label			0	hi	स्तंभ समान रूप बाँटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeRows	Label			0	hi	पंक्ति समान रूप से बांटें				20200411 15:09:53
@@ -15079,7 +15079,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EnterGroup	Label			0	hi	समूह प्रविष्ट करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	Label			0	hi	स्तंभ चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	ContextLabel			0	hi	स्तंभ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	hi	Select Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	hi	पंक्तियाँ चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	ContextLabel			0	hi	पंक्ति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDialog	Label			0	hi	संवाद निर्यात करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDirectToPDF	Label			0	hi	सीधे बतौर पीडीएफ निर्यात करें				20200411 15:09:53
@@ -15189,7 +15189,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormatPaintbrush	Label			0	hi	पेंटब्रश प्रारूपित करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormatUngroup	Label			0	hi	विसमूहन (~U)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormattedField	Label			0	hi	प्रारुपित क्षेत्र				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Forward	Label			0	hi	Bring ~Forward				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Forward	Label			0	hi	सामने लाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FrameContent	Label			0	hi	सामग्री				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FrameLineColor	Label			0	hi	रेखा रंग (हाशिया का)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FrameName	Label			0	hi	नाम				20200411 15:09:53
@@ -15205,7 +15205,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	hi	पृष्ठ नीचे चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	hi	नीचे चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	hi	बाएँ जाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	hi	Page Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	hi	पृष्ठ की बाईं ओर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	hi	पृष्ठ बायाँ चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	hi	बायाँ चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	hi	दाहिने जाएँ				20200411 15:09:53
@@ -15250,12 +15250,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	hi	समूह (~G)...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GroupBox	Label			0	hi	समूह बॉक्स				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Groupbox	Label			0	hi	समूह बॉक्स				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	hi	Increase Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	hi	मुद्रलिपि बढ़ाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HFixedLine	Label			0	hi	क्षैतिज रेखा				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	hi	क्षैतिज स्क्रॉल पट्टी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	hi	हांगुल/हांजा वार्तालाप...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpChooseFile	Label			0	hi	मदद फ़ाइल चुनें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	hi	%PRODUCTNAME ~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	hi	%PRODUCTNAME मदद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpOnHelp	Label			0	hi	मदद पर मदद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpSupport	Label			0	hi	समर्थन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpTip	Label			0	hi	संकेत				20200411 15:09:53
@@ -15263,7 +15263,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelplinesMove	Label			0	hi	खिसकाने के समय सलाह देता है				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HideDetail	Label			0	hi	विवरण छुपाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HideSpellMark	Label			0	hi	त्रुटियाँ चिह्नित नहीं करें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Hyphenate	Label			0	hi	~Hyphenation...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Hyphenate	Label			0	hi	समासन...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HyperlinkDialog	Label			0	hi	हाइपरलिंक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImageControl	Label			0	hi	छवि नियंत्रण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImageMapDialog	Label			0	hi	चित्र नक्शा				20200411 15:09:53
@@ -15271,12 +15271,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	hi	संवाद आयात करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	hi	हाशिया बढ़ाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	hi	चल-चित्र और ध्वनि				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	hi	Comme~nt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	hi	~Author				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	hi	टिप्पणी				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	hi	लेखक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	hi	व्यापार कार्ड जोड़ें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	hi	स्तंभ खण्डन घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	ContextLabel			0	hi	स्तंभ खण्डन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnDialog	Label			0	hi	~Columns...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnDialog	Label			0	hi	स्तंभ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumns	Label			0	hi	स्तंभ घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumns	ContextLabel			0	hi	स्तंभ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertCtrl	Label			0	hi	घुसाएँ				20200411 15:09:53
@@ -15295,7 +15295,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLRM	Label			0	hi	बाएँ से दाहिने चिह्न				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLabels	Label			0	hi	लेबल घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertListbox	Label			0	hi	सूची बॉक्स				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	hi	~Formula...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	hi	सूत्र...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMode	Label			0	hi	घुसाएँ मोड				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNonBreakingSpace	Label			0	hi	गैर खंडित स्थान				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNumericField	Label			0	hi	संख्या क्षेत्र				20200411 15:09:53
@@ -15303,19 +15303,19 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectChart	Label			0	hi	चार्ट...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectFloatingFrame	Label			0	hi	Float~ing Frame...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectStarMath	Label			0	hi	सूत्र...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	hi	~Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	hi	पृष्ठ संख्या				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPatternField	Label			0	hi	प्रतिरूप क्षेत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPlugin	Label			0	hi	प्लग-इन...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPushbutton	Label			0	hi	बटन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRLM	Label			0	hi	दाहिने से बायाँ चिह्न				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRowDialog	Label			0	hi	~Rows...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRowDialog	Label			0	hi	पंक्ति...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRows	Label			0	hi	पंक्ति घुसाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRows	ContextLabel			0	hi	पंक्ति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSoftHyphen	Label			0	hi	वैकल्पिक योजकचिह्न				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSound	Label			0	hi	ध्वनि...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSpreadsheet	Label			0	hi	स्प्रेडशीट				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSymbol	Label			0	hi	विशेष वर्ण...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTable	Label			0	hi	~Table...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTable	Label			0	hi	सारणी...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTextFrame	Label			0	hi	पाठ ढाँचा जोड़ें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTimeField	Label			0	hi	समय				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTreeControl	Label			0	hi	तरू नियंत्रण				20200411 15:09:53
@@ -15335,7 +15335,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	hi	बायाँ संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	hi	वर्तमान लाइब्रेरी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	hi	रेखा				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	hi	Line Ends with Arrow				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	hi	तीर पर रेखा खत्म होती है				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineCap	Label			0	hi	रेखा टोपी शैली				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineDash	Label			0	hi	रेखा डैश/बिन्दु				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineEndStyle	Label			0	hi	तीर शैली				20200411 15:09:53
@@ -15358,30 +15358,30 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MatchGroup	Label			0	hi	कोष्ठक ढ़ूँढ़ें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MenuBarVisible	Label			0	hi	मेन्यू चालू/बंद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Merge	Label			0	hi	मिलाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	hi	Merge Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	hi	कोष्ठ मिलाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeDocuments	Label			0	hi	दस्तावेज़ मिलाएँ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifiedStatus	Label			0	hi	दस्तावेज़ संशोधित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifyFrame	Label			0	hi	ढाँचा गुण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModuleDialog	Label			0	hi	अनुखंड चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreControls	Label			0	hi	अधिक नियंत्रण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreDictionaries	Label			0	hi	अधिक शब्दकोश ऑनलाइन...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	hi	Name...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	hi	नाम...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	hi	संचरण पट्टी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	hi	संचरण पट्टी दृष्टिगोचर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	hi	संचरक				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	hi	New Document From Template				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	hi	नमूना से नया दस्तावेज़				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	hi	नया फ्रेमसेट				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	hi	नई प्रस्तुति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	hi	नया अभिलेख				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewWindow	Label			0	hi	नया विंडो (~N)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NextRecord	Label			0	hi	अगला अभिलेख				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	hi	Number Format: Currency				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	hi	संख्या प्रारूप: मुद्रा				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDate	Label			0	hi	Number Format: Date				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	hi	Number Format: Decimal				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	hi	Number Format: Percent				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	hi	Number Format: Exponential				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	hi	Number Format: Standard				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	hi	Number Format: Time				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	hi	संख्या प्रारूप: दशमलव				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	hi	संख्या प्रारूप: प्रतिशत				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	hi	संख्या प्रारूप: घातांकी				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	hi	संख्या प्रारूप: मानक				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	hi	संख्या प्रारूप: समय				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumericField	Label			0	hi	आंकिक क्षेत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignLeft	Label			0	hi	बायाँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignRight	Label			0	hi	दाहिना				20200411 15:09:53
@@ -15390,13 +15390,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectCatalog	Label			0	hi	वस्तु सूचीपत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	hi	कोई अग्रसारित करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	hi	वस्तु				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	hi	Description...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	hi	~Open...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	hi	विवरण...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	hi	खोलें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	hi	हाइपरलिंक खोलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	hi	डिज़ायन ढंग में खोलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	hi	स्मार्ट टैग मेन्यू खोलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	hi	संपादन...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	hi	Load URL				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	hi	यूआरएल भारित करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	hi	एक्सएमएल फ़िल्टर विन्यास...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	hi	अनुकूलित				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	hi	विकल्प पट्टी				20200411 15:09:53
@@ -15420,8 +15420,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	hi	बाएँ से दाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	hi	दाहिने से बाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	hi	अनुच्छेद...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	hi	~Paste				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	hi	Paste ~Special...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	hi	चिपकाएँ				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	hi	ख़ास ढंग से चिपकाएँ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	hi	प्रतिरूप क्षेत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	hi	दीर्घवृत्त पाइ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie_Unfilled	Label			0	hi	दीर्घवृत्त पाई, नहीं भरा हुआ				20200411 15:09:53
@@ -15431,14 +15431,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Polygon_Unfilled	Label			0	hi	बहुभुज				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrevRecord	Label			0	hi	पिछला अभिलेख				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Preview	Label			0	hi	पूर्वावलोकन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	hi	~Print...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	hi	छापें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintDefault	Label			0	hi	फ़ाइल की सीधी छपाई करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintPreview	Label			0	hi	पृष्ठ पूर्वावलोकन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	hi	P~rinter Settings...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	hi	मुद्रक विन्यास...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProgressBar	Label			0	hi	प्रगति पट्टी				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProtectTraceChangeMode	Label			0	hi	~Protect Records...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProtectTraceChangeMode	Label			0	hi	अभिलेख की सुरक्षा करें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pushbutton	Label			0	hi	पुश बटन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	hi	E~xit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	hi	बाहर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RadioButton	Label			0	hi	विकल्प बटन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Radiobutton	Label			0	hi	विकल्प बटन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	hi	पाठ -> अभिलेख				20200411 15:09:53
@@ -15462,17 +15462,17 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RenameObject	Label			0	hi	नाम...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repaint	Label			0	hi	फिर से बनाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	hi	दुहराएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	hi	Repeat Search				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	hi	खोज दुहाराएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ReplyComment	Label			0	hi	उत्तर टिप्पणी				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	hi	~Default Formatting				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	hi	तयशुदा प्रारूपण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RestoreEditingView	Label			0	hi	संपादन दृश्य पुनर्बहाल करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RightPara	Label			0	hi	दाहिना संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	hi	एशियाई ध्वन्यात्मक गाइड...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunBasic	Label			0	hi	बेसिक चलाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunMacro	Label			0	hi	मैक्रो चलाएँ...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	hi	~Save				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	hi	सहेजें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAll	Label			0	hi	सभी सहेजें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	hi	Save ~As...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	hi	सहेजें ऐसे...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsTemplate	Label			0	hi	सहेजें (~S)...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsUrl	Label			0	hi	दस्तावेज़ बतौर यूआरएल सहेजें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveBasicAs	Label			0	hi	बेसिक सहेजें				20200411 15:09:53
@@ -15489,20 +15489,20 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Select	Label			0	hi	सब चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectAll	Label			0	hi	सब चुनें (~A)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	hi	चुनें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	hi	Select Table				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	hi	~Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	hi	सारणी चुनें				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	hi	सारणी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	hi	चुनें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	hi	तयशुदा फैक्स भेजें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	hi	Document as ~E-mail...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	hi	दस्तावेज़ बतौर ई-मेल...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	hi	बतौर माइक्रोसॉफ़्ट प्रारूप ई-मेल करें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	hi	बतौर ओपनडाक्यूमेंट प्रारूप ई-मेल करें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	hi	बतौर पीडीएफ ई-मेल करें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	hi	पीछे भेजें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	Label			0	hi	लंगर पृष्ठ में				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	hi	To P~age				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	hi	पृष्ठ में				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	hi	किनारा				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	hi	तयशुदा प्रारूपण				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	hi	Propert~ies...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	hi	गुण...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	hi	पृष्ठभूमि पर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	hi	अग्रभूमि पर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	hi	छाया				20200411 15:09:53
@@ -15515,7 +15515,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	hi	मद ब्राउज़र चालू/बंद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	hi	विशेषता				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	hi	औज़ार पट्टी (~T)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	hi	Reduce Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	hi	मुद्रलिपि घटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Signature	Label			0	hi	डिजिटल हस्ताक्षर...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SimEditOptions	Label			0	hi	छवि विकल्प				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Size	Label			0	hi	आकार				20200411 15:09:53
@@ -15533,7 +15533,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpellingDialog	Label			0	hi	वर्तनी...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpinButton	Label			0	hi	स्पिन बटन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Spinbutton	Label			0	hi	स्पिन बटन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	hi	Split Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	hi	कोष्ठ अलगाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitHorizontal	Label			0	hi	ढाँचा क्षैतिज से अलगाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentHorizontal	Label			0	hi	फ्रेमसेट क्षैतिज से अलगाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentVertical	Label			0	hi	फ्रेमसेट लंबवत अलगाएँ				20200411 15:09:53
@@ -15566,9 +15566,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	hi	सूचीपत्र...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	hi	चयन से नयी शैली				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	hi	शैली अद्यतन करें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	hi	Subscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	hi	अधोलिपि				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	hi	घटाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	hi	Superscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	hi	उर्ध्वलिपि				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	hi	क्षैतिज प्रकार से पलटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	hi	लंबवत पलटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	hi	पाठ दस्तावेज़ विकल्प				20200411 15:09:53
@@ -15595,20 +15595,20 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SymbolShapes.sun	Label			0	hi	सूर्य				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TabDialog	Label			0	hi	संचालन क्रम...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDesign	Label			0	hi	सारणी डिज़ायन...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDialog	Label			0	hi	Ta~ble Properties...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	hi	So~rt...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDialog	Label			0	hi	सारणी गुण...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	hi	छांटें...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TaskPane	Label			0	hi	कार्य फलक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Sidebar	Label			0	hi	पार्श्वपट्टी				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TestMode	Label			0	hi	जाँच ढंग चालू/बंद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Text	Label			0	hi	पाठ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextAttributes	Label			0	hi	Te~xt...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextAttributes	Label			0	hi	पाठ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextFitToSize	Label			0	hi	ढाँचा में सटीक बैठायें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Text_Marquee	Label			0	hi	पाठ संजीवन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	hi	पाठ दिशा बायीं से दाहिनी ओर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	hi	पाठ दिशा ऊपर से नीचे तक				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	hi	~Thesaurus...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	hi	Time Field				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	hi	Change Anchor				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	hi	विश्वकोश...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	hi	समय क्षेत्र				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	hi	लंगर बदलें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	hi	खण्डन बिन्दु चालू/बंद				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	hi	खंडण बिन्दु सक्षम/अक्षम				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleControlFocus	Label			0	hi	नियंत्रण फोकस				20200411 15:09:53
@@ -15645,14 +15645,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	hi	जूम...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	hi	जूम 100%				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	hi	बड़ा करें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	hi	Zoom Out				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	hi	छोटा करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	hi	जूम आगे				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	hi	वस्तु जूम				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	hi	अनुकूलतम				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	hi	छोटा करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	hi	जूम पृष्ठ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	hi	जूम पृष्ठ चौड़ाई				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	hi	Zoom In				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	hi	बड़ा करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	hi	जूम पीछे				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	hi	जूम				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	hi	विस्तारक प्रबंधक...				20200411 15:09:53
@@ -15661,7 +15661,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	hi	लंगर				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	hi	व्यवस्थित करें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	hi	परिवर्तन				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	hi	~Edit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	hi	संपादन (~E)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	hi	क्षेत्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	hi	पलटें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	hi	वर्ण...				20200411 15:09:53
@@ -15670,13 +15670,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	hi	प्रारूपण चिह्न				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	hi	चित्र				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	hi	समूह (~G)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	hi	~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	hi	मदद (~H)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	hi	घुसाएँ (~I)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	hi	भाषा				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	hi	~Macros				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	hi	मैक्रो				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	hi	संरेखण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	hi	वस्तु (~O)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	hi	~File				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	hi	फ़ाइल (~F)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	hi	आकार				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	hi	स्कैन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	hi	भेजें				20200411 15:09:53
@@ -15686,10 +15686,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	hi	वर्तनी जाँच				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	hi	नमूना				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	hi	औज़ार पट्टी				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	hi	~Tools				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	hi	औज़ार (~T)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	hi	केस बदलें				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	hi	~View				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	hi	~Window				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	hi	दृश्य (~V)				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	hi	विंडो (~W)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	hi	घटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptChange	Label			0	hi	परिवर्तन स्वीकारें				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptTracedChange	Label			0	hi	परिवर्तन स्वीकारें				20200411 15:09:53
@@ -15729,7 +15729,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	hi	हाशिया मूल्य घटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	hi	एक स्तर नीचे				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	hi	उपबिंदु के साथ नीचे जाएँ				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	hi	Delete Row				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	hi	पंक्ति मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	hi	रेखा के अंत तक मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	hi	अनुच्छेद के अंत तक मिटाएँ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	hi	वाक्य के अंत तक मिटाएँ				20200411 15:09:53
@@ -16086,7 +16086,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dia	Label			0	hi	स्लाइड परिवर्तन				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaAuto	Label			0	hi	स्वतः संक्रमण				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaEffect	Label			0	hi	स्लाइड प्रभाव				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	hi	Sli~de Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	hi	स्लाइड छाँटक				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaSpeed	Label			0	hi	संक्रमण गति				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaTime	Label			0	hi	समय				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dismantle	Label			0	hi	अलगाएँ				20200411 15:09:53
@@ -18330,7 +18330,7 @@ basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIB				0	hi	क्�
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIBREF				0	hi	क्या आप लेखागार XX के संदर्भ को मिटाना चाहते हैं?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELMODULE				0	hi	क्या आप अनुखंड XX को मिटाना चाहते हैं?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_OBJNOTFOUND				0	hi	वस्तु या विधि नहीं मिली				20200411 15:09:53
-basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	hi	BASIC				20200411 15:09:53
+basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	hi	बेसिक				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_LINE				0	hi	रेखा				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_COLUMN				0	hi	स्तंभ				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_DOC				0	hi	दस्तावेज़				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	hi	नये पृ
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	hi	स्लाइड बनाएँ				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	hi	पृष्ठ प्रारूप सुधारें				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	hi	पृष्ठ हाशिया सुधारें				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	hi	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	hi	संपादन				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	hi	यह क्रिया क्रियाओं की सूची को मिटाता है जिसे \nवापस किया जा सकता है। दस्तावेज़ में बनाया परिवर्तन अब भी मान्य है,\nलेकिन वापस नहीं किया जा सकता है। क्या आप जारी रखना चाहते हैं और \nइस प्रकार नए स्लाइड डिजायन नियत करें?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	hi	इस चेतावनी को फ़िर से मत दिखाएँ				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	hi	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -18874,7 +18874,7 @@ sd	source\ui\app\strings.src	0	string	STR_INSERT_TABLE				175	hi	फ़ाइल
 sd	source\ui\app\strings.src	0	string	STR_INSERT_CHART				175	hi	चार्ट घुसाएँ				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_PICTURE				175	hi	तस्वीर घुसाएँ				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_MOVIE				175	hi	मूवि घुसाएँ				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	hi	Function Bar (viewing mode)				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	hi	प्रकार्य पट्टी (दृश्य ढंग)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_GRAPHIC_VIEWER_TOOLBOX				175	hi	प्रकार्य पट्टी (दृश्य ढंग)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_MEDIA_TOOLBOX				175	hi	मीडिया प्लेबैक				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_TABLE_TOOLBOX				175	hi	सारणी				20200411 15:09:53
@@ -18885,9 +18885,9 @@ sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_FORWARD_DRAW				175	hi	%PRODU
 sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_BACKWARD_DRAW				175	hi	%PRODUCTNAME Draw has searched to the beginning of the document. Do you want to continue at the end?				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes1				0	hi	आलेखी शैली				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes2				0	hi	प्रस्तुति शैली				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	hi	Applied Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	hi	Custom Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	hi	All Styles				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	hi	प्रयुक्त शैलियाँ				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	hi	पसंदीदा शैली				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	hi	सभी शैलियाँ				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	1			0	hi	All Styles				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	2			0	hi	Applied Styles				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	3			0	hi	Custom Styles				20200411 15:09:53
@@ -18906,8 +18906,8 @@ sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION_LAYOUT	SID_PRESENTATION_LA
 sd	source\ui\app\popup.src	0	menuitem	MN_DIA	SID_SLIDE_TRANSITIONS_PANEL	CMD_SID_SLIDE_TRANSITIONS_PANEL		0	hi	स्लाइड संक्रमण				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SHOW_SLIDE	SID_SHOW_SLIDE	CMD_SID_SHOW_SLIDE		0	hi	स्लाइड दिखाएँ (~S)				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_HIDE_SLIDE	SID_HIDE_SLIDE	CMD_SID_HIDE_SLIDE		0	hi	स्लाइड छुपाएँ				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	hi	~Group				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	hi	~Ungroup				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	hi	समूह (~G)				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	hi	विसमूहन (~U)				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_ENTER_GROUP_IMPRESS	SID_ENTER_GROUP	CMD_SID_ENTER_GROUP		0	hi	समूह का संपादन				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LEAVE_GROUP_IMPRESS	SID_LEAVE_GROUP	CMD_SID_LEAVE_GROUP		0	hi	समूह से निकलें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MNSUB_GROUP	MN_SUB_GROUP	HID_MN_SUB_GROUP		0	hi	समूह (~G)				20200411 15:09:53
@@ -18918,7 +18918,7 @@ sd	source\ui\app\popup.src	0	menuitem	MN_DIAMODE	SID_DIAMODE	CMD_SID_DIAMODE		0	
 sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION	SID_PRESENTATION	CMD_SID_PRESENTATION		0	hi	स्लाइड प्रदर्शन				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CAPTUREPOINT	SID_CAPTUREPOINT	CMD_SID_CAPTUREPOINT		0	hi	स्नैप बिन्दु/रेखा जोड़ें...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SET_SNAPITEM	SID_SET_SNAPITEM	CMD_SID_SET_SNAPITEM		0	hi	संपादन...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	hi	~Delete				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	hi	मिटाएँ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_MODIFY_PAGE	SID_MODIFYPAGE	CMD_SID_MODIFYPAGE		0	hi	स्लाइड रूपरेखा				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_FORMAT_PAGE	SID_PAGESETUP	CMD_SID_PAGESETUP		0	hi	पृष्ठ व्यवस्थापन...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_INSERT_SLIDE	SID_INSERTPAGE	CMD_SID_INSERTPAGE		0	hi	नया स्लाइड (~N)				20200411 15:09:53
@@ -18939,18 +18939,18 @@ sd	source\ui\app\popup.src	0	menuitem	MN_RENAME_PAGE	SID_RENAMEPAGE	CMD_SID_RENA
 sd	source\ui\app\popup.src	0	menuitem	MN_LINE	SID_ATTRIBUTES_LINE	CMD_SID_ATTRIBUTES_LINE		0	hi	रेखा...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_AREA	SID_ATTRIBUTES_AREA	CMD_SID_ATTRIBUTES_AREA		0	hi	क्षेत्र...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXTATTR	SID_TEXTATTR_DLG	CMD_SID_TEXTATTR_DLG		0	hi	पाठ...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	hi	~Connector...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	hi	योजक...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_NEW_ROUTING	SID_CONNECTION_NEW_ROUTING	CMD_SID_CONNECTION_NEW_ROUTING		0	hi	रॉटिंग पुनः नियत करें				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	hi	Dimen~sions...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	hi	आयाम...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TRANSFORM	SID_ATTR_TRANSFORM	CMD_SID_ATTR_TRANSFORM		0	hi	स्थिति और आकार...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	hi	Edit ~Points				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	hi	बिन्दु संपादित करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_TOP	CMD_SID_FRAME_TO_TOP		0	hi	सामने लाएँ				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	hi	Bring ~Forward				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	hi	Send Back~ward				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	hi	सामने लाएँ				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	hi	पीछे भेजें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_BOTTOM	CMD_SID_FRAME_TO_BOTTOM		0	hi	पीछे भेजें				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	hi	In Front of ~Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	hi	Be~hind Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	hi	~Reverse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	hi	वस्तु के सामने				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	hi	वस्तु के पीछे				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	hi	विपरीत				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION	SID_POSITION	CMD_SID_POSITION		0	hi	व्यवस्थित करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR	SID_CHAR_DLG	CMD_SID_CHAR_DLG		0	hi	वर्ण...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR_PARAGRAPH	SID_PARA_DLG	CMD_SID_PARA_DLG		0	hi	अनुच्छेद...				20200411 15:09:53
@@ -18969,19 +18969,19 @@ sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_LINESPACE_20	CMD_SID_ATTR_PARA_LINESPACE_20		0	hi	दोगुना				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR	DUMMY+1			0	hi	रेखा अंतरण				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BULLET	SID_CHARMAP	CMD_SID_CHARMAP		0	hi	विशेष वर्ण...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	hi	~Left				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	hi	~Right				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	hi	~Centered				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	hi	बायाँ				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	hi	दाहिना				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	hi	केन्द्रित				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_BLOCK	CMD_SID_ATTR_PARA_ADJUST_BLOCK		0	hi	समायोजित				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN	DUMMY+2			0	hi	संरेखण				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_LEFT	CMD_SID_OBJECT_ALIGN_LEFT		0	hi	बायाँ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_CENTER	CMD_SID_OBJECT_ALIGN_CENTER		0	hi	केन्द्रित				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_RIGHT	CMD_SID_OBJECT_ALIGN_RIGHT		0	hi	दाहिना				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	hi	~Top				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	hi	C~enter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	hi	~Bottom				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	hi	ऊपर				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	hi	केंद्र				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	hi	तल				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN	SID_OBJECT_ALIGN	CMD_SID_OBJECT_ALIGN		0	hi	संरेखण				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	hi	Close ~Object				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	hi	वस्तु बंद करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	hi	बिन्दु संपादित करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_MOVE	CMD_SID_BEZIER_MOVE		0	hi	बिन्दुओं को खिसकाएँ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_INSERT	CMD_SID_BEZIER_INSERT		0	hi	बिन्दुओं को घुसाएँ				20200411 15:09:53
@@ -19049,21 +19049,21 @@ sd	source\ui\app\popup.src	0	menuitem	MN_STYLEDT	SID_STYLE_EDIT	CMD_SID_STYLE_ED
 sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_HYPERLINK	SID_EDIT_HYPERLINK	CMD_SID_EDIT_HYPERLINK		0	hi	हाइपरलिंक...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POINT_EDITMODE	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	hi	बिंदु				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_GLUE_EDITMODE	SID_GLUE_EDITMODE	CMD_SID_GLUE_EDITMODE		0	hi	ग्लू बिन्दु				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	hi	~Insert				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	hi	~Modify				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	hi	घुसाएँ				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	hi	सुधारें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	hi	मिटाएँ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_RENAMELAYER	CMD_SID_RENAMELAYER		0	hi	नाम बदलें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE	DUMMY+7			0	hi	La~yer				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	hi	~Table...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	hi	~Merge				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	hi	~Split...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	hi	सारणी...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	hi	मिलाएँ				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	hi	अलगाएँ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_NONE	CMD_SID_TABLE_VERT_NONE		0	hi	ऊपर				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_CENTER	CMD_SID_TABLE_VERT_CENTER		0	hi	केंद्र				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_BOTTOM	CMD_SID_TABLE_VERT_BOTTOM		0	hi	तल				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+10			0	hi	~Cell				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	hi	Space ~Equally				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	hi	~Select				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	hi	~Insert...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	hi	समान रूप से अंतरण				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	hi	चुनें				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	hi	घुसाएँ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DELETE_ROW	CMD_SID_TABLE_DELETE_ROW		0	hi	मिटाएँ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+11			0	hi	~Row				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+12	SID_TABLE_DISTRIBUTE_COLUMNS	CMD_SID_TABLE_DISTRIBUTE_COLUMNS		0	hi	समान रूप से अंतरण				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	hi	स्तंभ				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	hi	परत घुसाएँ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	hi	परत सुधारें...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	hi	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	hi	स्तर मिटाएँ...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	hi	सभी स्लाइड में लागू करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	hi	चयनित स्लाइड पर लागू करें				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	hi	बड़ा पूर्वावलोकन दिखाएँ				20200411 15:09:53
@@ -19534,7 +19534,7 @@ sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0
 sd	source\ui\dlg\paragr.src	0	pushbutton	TAB_PARAGRAPH	1			50	hi	लौटें				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	tabdialog	TAB_PARAGRAPH				289	hi	अनुच्छेद				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_PAGE			0	hi	पृष्ठ				20200411 15:09:53
-sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	hi	Background				20200411 15:09:53
+sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	hi	पृष्ठभूमि				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pushbutton	TAB_PAGE	1			50	hi	लौटें				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	tabdialog	TAB_PAGE				289	hi	पृष्ठ व्यवस्थापन				20200411 15:09:53
 sd	source\ui\dlg\ins_paste.src	0	fixedline	DLG_INSERT_PASTE	FL_POSITION			80	hi	स्थिति				20200411 15:09:53
@@ -21148,7 +21148,7 @@ svtools	source\misc\imagemgr.src	0	string	STR_DESCRIPTION_EXTENSION				0	hi	%PRO
 svtools	source\misc\undo.src	0	string	STR_UNDO				0	hi	पूर्ववत: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REDO				0	hi	पुन: करें: 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REPEAT				0	hi	दोहराएँ: 				20200411 15:09:53
-svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	hi	[None]				20200411 15:09:53
+svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	hi	[कोई नहीं]				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_DONTKNOW			0	hi	अज्ञात				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_SYSTEM			0	hi	तयशुदा				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_AFRIKAANS			0	hi	अफ्रीकांस (दक्षिणी अफ्रीका)				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	hi	हाँ				20200
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	hi	नहीं				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	hi	फिर कोशिश करें				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	hi	मदद				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	hi	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	hi	अधिक				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	hi	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	hi	अनदेखा करें				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	hi	छोड़ें				20200411 15:09:53
@@ -22575,7 +22575,7 @@ vcl	source\src\helptext.src	0	string	SV_SHORTCUT_SPLITTER				0	hi	विंड�
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_SERVICENOTAVAILABLE				0	hi	घटक (%s) को भारित नहीं कर सका।\nकृपया व्यवस्थापन को मरम्मत विकल्प के साथ प्रारंभ कीजिए।				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTHINTAGAIN				0	hi	इस सूचना को फिर न दिखाएँ।				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTASKAGAIN				0	hi	इस प्रश्न को फिर न दिखाएँ।				20200411 15:09:53
-vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	hi	Do not show this warning again.				20200411 15:09:53
+vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	hi	इस चेतावनी को फिर न दिखाएँ।				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_WRONG_VERSION				0	hi	गलत संस्करण				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_BRIDGE_MSG				0	hi	%PRODUCTNAME %PRODUCTVERSION अभिगम्यता समर्थन करने के लिए एक जावा अभिगम्य ब्रीज 1.0.3 या बाद के संस्करण की आवश्यकता है।				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_OK_CANCEL_MSG				0	hi	बिना अभिगम्यता समर्थन के %PRODUCTNAME %PRODUCTVERSION को शुरू करने के लिए '%OK' पर क्लिक करें, या '%CANCEL' को %PRODUCTNAME %PRODUCTVERSION से निकास के लिए क्लिक करें।				20200411 15:09:53
@@ -36169,7 +36169,7 @@ helpcontent2	source\text\shared\guide\copy_drawfunctions.xhp	0	help	par_id315121
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	tit				0	hi	$[officename] को कॉन्फ़िगर करना				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	bm_id3152801				0	hi	\<bookmark_value\>configuring; $[officename]\</bookmark_value\>\<bookmark_value\>customizing; $[officename]\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	hd_id3152801				0	hi	\<variable id=\"configure_overview\"\>\<link href=\"text/shared/guide/configure_overview.xhp\" name=\"Configuring $[officename]\"\>Configuring $[officename]\</link\>\</variable\>				20200411 15:09:53
-helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	hi	You can customize your $[officename] to suit your needs.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3153345				0	hi	आप $[officename] को अपनी आवश्यकतानुसार मनपसंद बना सकते हैं.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3155421				0	hi	Use \<link href=\"text/shared/01/06140000.xhp\" name=\"Tools - Customize\"\>\<emph\>Tools - Customize\</emph\>\</link\> to open the \<emph\>Customize\</emph\> dialog to change toolbars, menus and other user interface items.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3145071				0	hi	You are free to change the items on the menu bar. You can delete items, add new ones, copy items from one menu to another, rename them, and so on.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\configure_overview.xhp	0	help	par_id3149811				0	hi	औजारपट्टियाँ आसानी से कॉन्फ़िगर की जा सकती हैं.				20200411 15:09:53
@@ -37970,7 +37970,7 @@ helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3153682				0	h
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153311				0	hi	कौन सी लाइनें प्रदर्शित हों यह निर्धारित करता है.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3147242				0	hi	ग्रिड पंक्तियाँ				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153088				0	hi	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_GRID\"\>Specifies whether to display grid lines between the cells.\</ahelp\>\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>For printing, choose \<emph\>Format - Page - \</emph\>\<link href=\"text/scalc/01/05070500.xhp\" name=\"Sheet\"\>\<emph\>Sheet\</emph\>\</link\> and mark the \<emph\>Grid\</emph\> check box.\</caseinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	hi	Color				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	hi	रंग				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3154286				0	hi	\<ahelp hid=\"SC_LISTBOX_RID_SCPAGE_CONTENT_LB_COLOR\"\>Specifies a color for the grid lines in the current document.\</ahelp\> To see the grid line color that was saved with the document, go to \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - Appearance\</emph\>, under \<emph\>Scheme\</emph\> find the entry \<emph\>Spreadsheet - Grid lines\</emph\> and set the color to "Automatic".				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3152349				0	hi	पृष्ठ ब्रेक				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3151245				0	hi	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_PAGEBREAKS\"\>Specifies whether to view the page breaks within a defined print area.\</ahelp\>				20200411 15:09:53
@@ -38770,7 +38770,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	h
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	hi	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	hi	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	hi	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	hi	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	hi	तालिका				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	hi	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	hi	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	hi	ड्राइंग तथा नियंत्रण				20200411 15:09:53
@@ -43840,7 +43840,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	hi	स�
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	hi	Displays the amount of time that the file has been open for editing since the file was created. The editing time is updated when you save the file.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	hi	उपयोक्ता डाटा लागू करें				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	hi	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Saves the user's full name with the file. You can edit the name by choosing \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - $[officename] - User Data\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	hi	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	hi	Delete				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	hi	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Resets the editing time to zero, the creation date to the current date and time, and the version number to 1. The modification and printing dates are also deleted.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	hi	टैम्प्लेट:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	hi	टैम्प्लेट प्रदर्शित करता है जो कि फ़ाइल तैयार करने में इस्तेमाल में आता है.				20200411 15:09:53
@@ -54713,7 +54713,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	hi	\<ah
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	hi	Syntax				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	hi	ISLEAPYEAR("Date")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	hi	\<emph\>Date\</emph\> specifies whether a given date falls within a leap year. The Date parameter must be a valid date according to the locale settings of %PRODUCTNAME.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	hi	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	hi	उदाहरण				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	hi	=ISLEAPYEAR(A1) returns 1, if A1 contains 1968-02-29, the valid date 29th of February 1968 in your locale setting.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	hi	You may also use =ISLEAPYEAR("1968-02-29") or =ISLEAPYEAR("2/29/68").				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	hi	Never use =ISLEAPYEAR(2/29/68), because this would first evaluate 2 divided by 29 divided by 68, and then calculate the ISLEAPYEAR function from this small number as a serial date number.				20200411 15:09:53
@@ -59754,7 +59754,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	hi	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	hi	 Returns the (trigonometric) cotangent of \<emph\>Number\</emph\>, the angle in radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	hi	To return the cotangent of an angle in degrees, use the RADIANS function.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	hi	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	hi	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	hi	उदाहरण				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	hi	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	hi	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	hi	\<bookmark_value\>COTH function\</bookmark_value\>				20200411 15:09:53
@@ -61273,7 +61273,7 @@ helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106AB				0	hi	स�
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106B0				0	hi	Allow only values or strings specified in a list. Strings and values can be mixed. Numbers evaluate to their value, so if you enter the number 1 in the list, the entry 100% is also valid.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3154756				0	hi	पाठ लम्बाई				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3147339				0	hi	प्रविष्टियाँ जिनकी लंबाई शर्त के अनुरूप है.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	hi	Allow empty cells				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	hi	रिक्त कक्ष स्वीकारें				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3153967				0	hi	\<ahelp hid=\"SC:TRISTATEBOX:TP_VALIDATION_VALUES:TSB_ALLOW_BLANKS\"\>In conjunction with \<emph\>Tools - Detective - Mark invalid Data\</emph\>, this defines that empty cells are shown as invalid data (disabled) or not (enabled).\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN10709				0	hi	चयन सूची दिखाएँ				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN1070D				0	hi	\<ahelp hid=\"sc:CheckBox:TP_VALIDATION_VALUES:CB_SHOWLIST\"\>Shows a list of all valid strings or values to select from. The list can also be opened by selecting the cell and pressing Ctrl+D (Mac: Command+D).\</ahelp\>				20200411 15:09:53
@@ -67791,7 +67791,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	hi	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	hi	\<ahelp hid=\".\"\>Select the address block layout that you want to use.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	hi	Suppress lines with just empty fields				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	hi	\<ahelp hid=\".\"\>Enable to leave empty lines out of the address.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	hi	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	hi	मोड				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	hi	\<ahelp hid=\".\"\>Opens the \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Select Address Block\</link\> dialog.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	hi	Match fields				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	hi	\<ahelp hid=\".\"\>Opens the \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Match Fields\</link\> dialog.\</ahelp\>				20200411 15:09:53
@@ -70308,8 +70308,8 @@ cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_EBAS_STG			
 cui	source\options\optfltr.src	0	fixedline	RID_OFAPAGE_MSFILTEROPT	GB_PPOINT			248	hi	Microsoft PowerPoint 97/2000/XP				20200411 15:09:53
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_CODE			236	hi	बेसिक कोड भारित करें				20200411 15:09:53
 cui	source\options\optfltr.src	0	checkbox	RID_OFAPAGE_MSFILTEROPT	CB_PBAS_STG			236	hi	मौलिक बेसिक कोड को सहेजें				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER1			248	hi	[L]				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	hi	[S]				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER1			248	hi	[I]				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			248	hi	[E]				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER1_EXPLANATION			248	hi	[L]: वस्तु को भारित करें और बदलें				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER2_EXPLANATION			248	hi	[S]: वस्तु रूपांतरित करें व सहेजें				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_MATH			248	hi	MathType to %PRODUCTNAME गणित या उल्टा				20200411 15:09:53
@@ -71836,7 +71836,7 @@ formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAM
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_VALUE			0	hi	#VALUE!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_REF			0	hi	#REF!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NAME			0	hi	#NAME?				20200411 15:09:53
-formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NUM			0	hi	#NUM!				20200411 15:09:53
+formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NUM			0	hi	#अंक!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NA			0	hi	#N/A				20200411 15:09:53
 dbaccess	source\ui\misc\WizardPages.src	0	string	STR_WIZ_COLUMN_SELECT_TITEL				0	hi	स्तंभ लागू करें				20200411 15:09:53
 dbaccess	source\ui\misc\WizardPages.src	0	string	STR_WIZ_TYPE_SELECT_TITEL				0	hi	प्रकार प्रारुपण				20200411 15:09:53

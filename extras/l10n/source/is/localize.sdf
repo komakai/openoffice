@@ -3169,7 +3169,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	is	3D				2018
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	is	Svartur 1				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	is	Svartur 2				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	is	Blár				20181231 09:50:43
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	is	Brown				20181231 09:50:43
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	is	Brúnn				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	is	Gjaldmiðill				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	is	Gjaldmiðill þrívídd				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	is	Gjaldmiðill grár				20181231 09:50:43
@@ -3473,7 +3473,7 @@ svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CALENDAR				0	is	
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_NAVIGATION				0	is	Uppbygging				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMMUNICATION				0	is	Samskipti				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_FINANCES				0	is	Fjármögnun				20181231 09:50:43
-svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	is	Computers				20181231 09:50:43
+svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	is	Tölvur				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CLIMA				0	is	Loftslag				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_EDUCATION				0	is	Skólar				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_TROUBLE				0	is	Vandamálalausnir				20181231 09:50:43
@@ -7007,7 +7007,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	is	Leturbr
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	is	Staðsetning				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	is	Asísk framsetning				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	is	Veftengill				20181231 09:50:43
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	is	Background				20181231 09:50:43
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	is	Bakgrunnur				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	is	Stafur				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	is	Leturgerð				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	is	Letur				20181231 09:50:43
@@ -7827,7 +7827,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	is	Let
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	is	Leturbrellur				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	is	Staðsetning				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	is	Asísk framsetning				20181231 09:50:43
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	is	Background				20181231 09:50:43
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	is	Bakgrunnur				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	is	Stafastíll				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	is	Inndráttur og bil				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	is	Jöfnun				20181231 09:50:43
@@ -8918,7 +8918,7 @@ sc	source\ui\src\textdlgs.src	0	tabdialog	RID_SCDLG_CHAR				289	is	Stafur				201
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_STD_PARAGRAPH			0	is	Inndráttur og bil				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_ALIGN_PARAGRAPH			0	is	Jöfnun				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_PARA_ASIAN			0	is	Asísk stafaframsetning				20181231 09:50:43
-sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0	is	Tab				20181231 09:50:43
+sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0	is	Dálklykill				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pushbutton	RID_SCDLG_PARAGRAPH	1			50	is	Til baka				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	tabdialog	RID_SCDLG_PARAGRAPH				289	is	Málsgrein				20181231 09:50:43
 sc	source\ui\src\namedlg.src	0	pushbutton	RID_SCDLG_NAMES	BTN_ADD			50	is	Bæt~a við				20181231 09:50:43
@@ -11844,7 +11844,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	is	Sýna hafnaða~r breytingar				20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	is	-		Minnka/Stækka		20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	is	Sýna breytingar				20181231 09:50:43
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	is	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20181231 09:50:43
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	is	Skjalið sem þú ert að fara að flytja út inniheldur eitt eða fleiri atriði með lykilorði sem ekki er hægt að flytja út.  Endurtaktu lykilorðið þitt til að geta flutt út skjalið.				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	is	Vernda skjal				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	is	Staða óþekkt				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	is	Slá inn aftur				20181231 09:50:43
@@ -13953,7 +13953,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	is	Draga úr inndrætti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	is	Niður um eitt stig				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	is	Niður um eitt stig með undirpunktum				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	is	Delete Row				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	is	Eyða röð				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	is	Eyða að enda línu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	is	Eyða til enda málsgreinar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	is	Eyða til enda setningar				20181231 09:50:43
@@ -14274,7 +14274,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBConvertToView	Label			0	is	Búa til sem sýn				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSAdvancedSettings	Label			0	is	Ítarlegar stillingar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSConnectionType	Label			0	is	Tengitegund...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	is	Properties...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	is	Eiginleikar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	is	Eyða				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDirectSQL	Label			0	is	SQL...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDisablePreview	Label			0	is	Engar				20181231 09:50:43
@@ -14329,7 +14329,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBUserAdmin	Label			0	is	Notendaumsjón...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewAliases	Label			0	is	Samheiti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewForms	Label			0	is	Eyðublöð				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	is	Functions				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	is	Bæta við				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewQueries	Label			0	is	Fyrirspurnir				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewReports	Label			0	is	Skýrslur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewTableNames	Label			0	is	Heiti töflu				20181231 09:50:43
@@ -14913,7 +14913,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SplitWindow	ContextLabel			0	is	~Kljúfa				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StandardTextAttributes	Label			0	is	Stöðluð eigindi texta				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDataDialog	Label			0	is	Breyta gagnasvæði grafs				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	is	Ch~art...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StarChartDialog	Label			0	is	Gr~af...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusDocPos	Label			0	is	Staðsetning í skjali				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusPageStyle	Label			0	is	Blaðsíðusnið				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:StatusSelectionMode	Label			0	is	Valhamur				20181231 09:50:43
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActivateStyleApply	Label			0	is	Setja fókus í fjölvalsreit				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ActiveHelp	Label			0	is	Í~tarlegar ábendingar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDateField	Label			0	is	Dagsetningareitur				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	is	~New				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddDirect	Label			0	is	~Nýtt				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddField	Label			0	is	Bæta við sviði...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	is	Bæta við töflu...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	is	Virkja vöktun				20181231 09:50:43
@@ -15186,9 +15186,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	is	Hringur, ófylltur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	is	Eyða sögu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	is	Fja~rlægja				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	is	~Close				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	is	~Loka				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	is	Close Preview				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	is	Close Window				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	is	Loka glugga				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	is	Litur á letri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	is	~Litaslá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	is	~Color				20181231 09:50:43
@@ -15233,7 +15233,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToScrollBar	Label			0	is	Skipta út fyrir skrunslá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToSpinButton	Label			0	is	Skipta út fyrir töluvalsreit				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ConvertToTime	Label			0	is	Skipta út fyrir tímareit				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	is	~Copy				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Copy	Label			0	is	~Afrita				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CountAll	Label			0	is	Færslur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Crop	Label			0	is	Skera mynd				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrencyField	Label			0	is	Gjaldmiðlareitur				20181231 09:50:43
@@ -15242,7 +15242,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	is	Núverandi tungumál				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	is	Current Numbering List Type				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	is	Klukkan er				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	is	Cu~t				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	is	~Klippa				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	is	Gagnabygging af/á				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	is	~Gagnagjafar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	is	Dagsetningareitur				20181231 09:50:43
@@ -15403,7 +15403,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	is	Velja síðu niður				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	is	Velja niður				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	is	Fjarlægja				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	is	Page Left				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	is	Síða til vinstri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	is	Velja vinstri síðu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	is	Velja til vinstri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	is	Færa til hægri				20181231 09:50:43
@@ -15453,7 +15453,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	is	Lárétt rennislá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	is	Hangul/Hanja umbreyting...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpChooseFile	Label			0	is	Veldu hjálparskrá				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	is	%PRODUCTNAME ~Help				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	is	%PRODUCTNAME ~Hjálp				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpOnHelp	Label			0	is	Hjálp um hjálpina				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpSupport	Label			0	is	~Stuðningur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpTip	Label			0	is	Á~bendingar				20181231 09:50:43
@@ -15469,7 +15469,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	is	Innflutningsgluggi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	is	Auka inndrátt				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	is	M~yndbönd og hljóð				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	is	Comme~nt				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	is	Athugase~md				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	is	~Author				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	is	Setja inn nafnspjöld				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	is	~Setja inn dálkskil				20181231 09:50:43
@@ -15493,7 +15493,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLRM	Label			0	is	~Vinstri-til-hægri merkingu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLabels	Label			0	is	Setja inn textamiða				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertListbox	Label			0	is	Listareitur				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	is	~Formula...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	is	~Formúla...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMode	Label			0	is	Innskotshamur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNonBreakingSpace	Label			0	is	Óskiptanlegt ~bil				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNumericField	Label			0	is	Tölureitur				20181231 09:50:43
@@ -15532,7 +15532,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeaveGroup	Label			0	is	~Hætta í hópi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	is	Vinstrijöfnun				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	is	Núverandi safn				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	is	Line				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	is	Lína				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	is	Line Ends with Arrow				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineCap	Label			0	is	Line Cap Style				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineDash	Label			0	is	Lína strik/punktur				20181231 09:50:43
@@ -15567,7 +15567,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	is	Leiðarstýrislá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	is	Sýna leiðarstýrislá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	is	~Leiðarstýring				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	is	New Document From Template				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	is	Nýtt skjal eftir sniðmáti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	is	Nýtt rammasett				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	is	Ný kynning				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	is	Ný færsla				20181231 09:50:43
@@ -15589,12 +15589,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	is	Áfram um einn				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	is	~Hlutur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	is	Description...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	is	~Open...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	is	~Opna...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	is	Opna veftengil				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	is	Opna í hönnunarstillingu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	is	Opna snjallmerkjavalmynd				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	is	~Breyta...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	is	Load URL				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	is	Hlaða inn slóð (URL)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	is	Stillingar ~XML síu...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	is	Optimize				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	is	~Valslá				20181231 09:50:43
@@ -15618,7 +15618,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	is	Vinstri-til-hægri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	is	Hægri-til-vinstri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	is	~Málsgrein...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	is	~Paste				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	is	~Líma				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	is	Paste ~Special...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	is	Mynsturreitur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	is	Sporbaugssneið				20181231 09:50:43
@@ -15629,14 +15629,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Polygon_Unfilled	Label			0	is	Marghyrningur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrevRecord	Label			0	is	Fyrri færsla				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Preview	Label			0	is	Forskoða				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	is	~Print...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Print	Label			0	is	~Prenta...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintDefault	Label			0	is	Prenta skrá beint				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrintPreview	Label			0	is	Prentsk~oðun				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	is	P~rinter Settings...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PrinterSetup	Label			0	is	Prentarastillin~gar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProgressBar	Label			0	is	Framvinduslá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProtectTraceChangeMode	Label			0	is	~Protect Records...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pushbutton	Label			0	is	Hnappur				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	is	E~xit				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	is	~Hætta				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RadioButton	Label			0	is	Gáthnappur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Radiobutton	Label			0	is	Gáthnappur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	is	Texti -> Færsla				20181231 09:50:43
@@ -15668,9 +15668,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	is	Asískar ~hljóðfræðileiðbeiningar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunBasic	Label			0	is	Keyra BASIC				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunMacro	Label			0	is	~Keyra fjölva...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	is	~Save				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	is	Vi~sta				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAll	Label			0	is	Vista ~allt				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	is	Save ~As...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	is	Vista ~sem...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsTemplate	Label			0	is	Vi~sta...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAsUrl	Label			0	is	Vista skjal sem slóð (URL)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveBasicAs	Label			0	is	Vista BASIC				20181231 09:50:43
@@ -15691,7 +15691,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	is	~Table				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	is	Velja				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	is	Senda sjálfgefið fax				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	is	Document as ~E-mail...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	is	Skjal í ~tölvupóst...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	is	Senda í tölvupósti sem ~Microsoft snið...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	is	Senda í tölvupósti sem ~OpenDocument snið...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	is	Senda í tölvupósti sem P~DF...				20181231 09:50:43
@@ -15700,7 +15700,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	is	To P~age				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	is	Jaðrar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	is	~Sjálfgefið snið				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	is	Propert~ies...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	is	~Eiginleikar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	is	Á bakgrunn				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	is	Í forgrunn				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	is	Skuggi				20181231 09:50:43
@@ -15711,7 +15711,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowFmExplorer	Label			0	is	Eyðublaðaleiðsögn...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowImeStatusWindow	Label			0	is	~Staða innsetningaraðferða				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	is	Atriðavafri af/á				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	is	Properties				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	is	Eiginleikar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	is	~Tækjaslár				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	is	Reduce Font				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Signature	Label			0	is	Stafrænar ~undirskriftir...				20181231 09:50:43
@@ -15764,9 +15764,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	is	~Táknasafn...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	is	Nýr stíll eftir þessu vali				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	is	Uppfæra stíl				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	is	Subscript				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	is	Lágletur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	is	D~raga frá				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	is	Superscript				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	is	Brjóstletur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	is	Spegla lágrétt				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	is	Flip Vertically				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	is	Valkostir textaskjals				20181231 09:50:43
@@ -15804,8 +15804,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Text_Marquee	Label			0	is	Textahreyfing				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	is	Texti stefnir frá vinstri til hægri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	is	Texti stefnir að ofan og niður				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	is	~Thesaurus...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	is	Time Field				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	is	~Samheitaorðasafn...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	is	Tímareitur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	is	Change Anchor				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	is	Rofstaður af/á				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	is	Rofstaður virkur/óvirkur				20181231 09:50:43
@@ -15843,14 +15843,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	is	~Aðdráttur...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	is	Aðdráttur 100%				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	is	~Þysja inn				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	is	Zoom Out				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	is	Renna frá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	is	Næsti aðdráttur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	is	Renna að hlut				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	is	Best				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	is	~Þysja út				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	is	Renna að síðu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	is	Renna að síðubreidd				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	is	Zoom In				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	is	Renna að				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	is	Síðasti aðdráttur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	is	Aðdráttur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	is	~Viðbótastjóri...				20181231 09:50:43
@@ -15859,7 +15859,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	is	Festipu~nktur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	is	~Raða				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	is	~Breytingar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	is	~Edit				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	is	~Breyta				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	is	~Svið				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	is	~Fletta				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	is	~Búa til...				20181231 09:50:43
@@ -15868,13 +15868,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	is	Sniðmerki				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	is	~Mynd				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	is	~Hópur				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	is	~Help				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	is	~Hjálp				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	is	Setja ~inn				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	is	Tungumál				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	is	~Macros				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	is	~Fjölvar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	is	~Jöfnun				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	is	~Hlutur				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	is	~File				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	is	~Skrá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	is	~Form				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	is	Leita				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	is	~Senda				20181231 09:50:43
@@ -15884,10 +15884,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	is	~Skoða stafsetningu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	is	Sniðs~krár				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	is	~Tækjaslár				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	is	~Tools				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	is	~Verkfæri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	is	~Breyta stafstöðu				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	is	~View				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	is	~Window				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	is	S~koða				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	is	~Gluggi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	is	D~raga frá				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/designobjectbar	UIName			0	is	Hanna				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/sqlobjectbar	UIName			0	is	SQL				20181231 09:50:43
@@ -16219,7 +16219,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	is	Sniðmát				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.12	Name			0	is	Texti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.13	Name			0	is	Rammi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.14	Name			0	is	Graphic				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.14	Name			0	is	Mynd				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.15	Name			0	is	Tafla				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.16	Name			0	is	Tölusetning				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.17	Name			0	is	Gögn				20181231 09:50:43
@@ -18800,7 +18800,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	is	~Dálkur				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	is	Setja ~inn lag...				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	is	Breyta ~lagi...				20181231 09:50:43
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	is	Delete ~Layer...				20181231 09:50:43
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	is	Eyða ~lagi...				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	is	Nota á ~allar skyggnur				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	is	Nota á ~valdar skyggnur				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	is	Sýna s~tóra forsýningu				20181231 09:50:43
@@ -18909,7 +18909,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	is	Snið nýju sí�
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	is	Búa til skyggnur				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	is	Breyta síðusniði				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	is	Breyta spássíðum				20181231 09:50:43
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	is	~Edit				20181231 09:50:43
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	is	Br~eyta				20181231 09:50:43
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	is	Þetta eyðir listanum yfir þær aðgerðir sem hægt er\nað afturkalla. Fyrri breytingar á skjalinu eru áfram í gildi,\nen verður ekki hægt að afturkalla. Viltu halda áfram og\nþannig úthluta nýju skyggnuhönnuninni?				20181231 09:50:43
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	is	E~kki sýna þessa aðvörun aftur				20181231 09:50:43
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	is	%PRODUCTNAME %PRODUCTVERSION				20181231 09:50:43
@@ -19202,15 +19202,15 @@ sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_PRE
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_GOTO	CM_FIRST_SLIDE			0	is	~Fyrsta skyggna				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_GOTO	CM_LAST_SLIDE			0	is	~Seinasta skyggna				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_GOTO			0	is	Fa~ra á skyggnu				20181231 09:50:43
-sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_PEN_MODE			0	is	Mouse pointer as ~Pen				20181231 09:50:43
+sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_PEN_MODE			0	is	Músarbendill sem ~penni				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_WIDTH_PEN	CM_WIDTH_PEN_VERY_THIN			0	is	~Mjög þunnt				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_WIDTH_PEN	CM_WIDTH_PEN_THIN			0	is	~Þunnt				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_WIDTH_PEN	CM_WIDTH_PEN_NORMAL			0	is	~Venjulegt				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_WIDTH_PEN	CM_WIDTH_PEN_THICK			0	is	~Þykkt				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_WIDTH_PEN	CM_WIDTH_PEN_VERY_THICK			0	is	~Very thick				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_WIDTH_PEN			0	is	~Pennabreidd				20181231 09:50:43
-sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_COLOR_PEN			0	is	~Change pen Color...				20181231 09:50:43
-sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_ERASE_ALLINK			0	is	~Erase all ink on Slide				20181231 09:50:43
+sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_COLOR_PEN			0	is	~Breyta lit penna...				20181231 09:50:43
+sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_ERASE_ALLINK			0	is	~Eyða öllum lit af skyggnu				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_SCREEN	CM_SCREEN_BLACK			0	is	S~vart				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU.CM_SCREEN	CM_SCREEN_WHITE			0	is	~Hvítur				20181231 09:50:43
 sd	source\ui\slideshow\slideshow.src	0	menuitem	RID_SLIDESHOW_CONTEXTMENU	CM_SCREEN			0	is	~Skjár				20181231 09:50:43
@@ -19243,7 +19243,7 @@ sd	source\ui\dlg\headerfooterdlg.src	0	pushbutton	RID_SD_TABPAGE_HEADERFOOTER	BT
 sd	source\ui\dlg\headerfooterdlg.src	0	string	RID_SD_TABPAGE_HEADERFOOTER	STR_PAGE_NUMBER			0	is	Númer síðu				20181231 09:50:43
 sd	source\ui\dlg\headerfooterdlg.src	0	string	RID_SD_TABPAGE_HEADERFOOTER	STR_INCLUDE_ON_PAGE			0	is	Með á síðu				20181231 09:50:43
 sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_PAGE			0	is	Síða				20181231 09:50:43
-sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	is	Background				20181231 09:50:43
+sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	is	Bakgrunnur				20181231 09:50:43
 sd	source\ui\dlg\dlgpage.src	0	pushbutton	TAB_PAGE	1			50	is	Til baka				20181231 09:50:43
 sd	source\ui\dlg\dlgpage.src	0	tabdialog	TAB_PAGE				289	is	Uppsetning síðu				20181231 09:50:43
 sd	source\ui\dlg\prntopts.src	0	fixedline	TP_PRINT_OPTIONS	GRP_PRINT			118	is	Innihald				20181231 09:50:43
@@ -19690,7 +19690,7 @@ sd	source\ui\animations\SlideTransitionPane.src	0	checkbox	DLG_SLIDE_TRANSITION_
 sd	source\ui\animations\SlideTransitionPane.src	0	fixedline	DLG_SLIDE_TRANSITION_PANE	FL_ADVANCE_SLIDE			1	is	Fara í næstu skyggnu				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_ON_MOUSE	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_ON_MOUSE		1	is	Við músarsmell				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_AUTO	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_AUTO		1	is	Sjálfvirkt eftir				20181231 09:50:43
-sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	is	 sec				20181231 09:50:43
+sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	is	sek				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_APPLY_TO_ALL	HID_SD_SLIDETRANSITIONPANE_PB_APPLY_TO_ALL		1	is	Nota á allar skyggnur				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_PLAY	HID_SD_SLIDETRANSITIONPANE_PB_PLAY		1	is	Spila				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_SLIDE_SHOW	HID_SD_SLIDETRANSITIONPANE_PB_SLIDE_SHOW		1	is	Skyggnusýning				20181231 09:50:43
@@ -19724,7 +19724,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	2			0	is	Með fyrri				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	3			0	is	Eftir fyrri				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_START_DELAY			0	is	Bið				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	is	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	is	sek				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_DURATION			0	is	Hraði				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_REPEAT			0	is	Endurtaka				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_DURATION	CBX_REWIND			0	is	Spóla til baka eftir spilun				20181231 09:50:43
@@ -19741,7 +19741,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	6			0	is	Eftir 4. stigs málsgreinum				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	7			0	is	Eftir 5. stigs málsgreinum				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_GROUP_AUTO			0	is	Sjálfvirkt eftir				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	is	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	is	sek				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_ANIMATE_FORM			0	is	Láta tengt form hreyfast				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_REVERSE			0	is	Í öfugri röð				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	tabpage	RID_TP_CUSTOMANIMATION_TEXT				0	is	Textahreyfing				20181231 09:50:43
@@ -20467,7 +20467,7 @@ extensions	source\dbpilots\listcombopages.src	0	string	RID_STR_COMBOWIZ_DBFIELD	
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	is	Athuga...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	is	Mistókst að athuga með uppfærslu.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	is	%PRODUCTNAME %PRODUCTVERSION er af nýjustu gerð.				20181231 09:50:43
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	is	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20181231 09:50:43
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	is	%PRODUCTNAME %NEXTVERSION er tiltæk.\n\nUppsett útgáfa hér %PRODUCTNAME %PRODUCTVERSION.\n\nAthugaðu: Áður en náð er í uppfærslu, gakktu úr skugga um að þú hafir nægilegar aðgangsheimildir til að setja hana upp.\nLykilorðs gæti verið krafist, venjulega lykilorð kerfisstjóra (administrator/root).				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	is	Athuga með uppfærslur				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	is	Niðurhal %PRODUCTNAME %NEXTVERSION fór í bið við...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	is	Niðurhal %PRODUCTNAME %NEXTVERSION stöðvaðist við				20181231 09:50:43
@@ -39018,7 +39018,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	i
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	is	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	is	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	is	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20181231 09:50:43
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	is	Tables				20181231 09:50:43
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	is	Töflur				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	is	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	is	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	is	Teikningar og stýringar				20181231 09:50:43
@@ -43083,7 +43083,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	is	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	is	\<ahelp hid=\".\"\>Opens a submenu to show and hide toolbars.\</ahelp\> A toolbar contains icons and options that let you quickly access $[officename] commands.				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	is	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Sérsníða\"\>Sérsníða\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	is	Opens a dialog where you can add, edit, and remove icons.				20181231 09:50:43
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	is	Reset				20181231 09:50:43
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	is	Frumstilla				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	is	\<ahelp hid=\".\"\>Choose \<emph\>View - Toolbars - Reset\</emph\> to reset the toolbars to their default context sensitive behavior. Now some toolbars will be shown automatically, dependent on the context.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	tit				0	is	Valkostir				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	bm_id4096499				0	is	\<bookmark_value\>numbering;options\</bookmark_value\>         \<bookmark_value\>bullet lists; formatting options\</bookmark_value\>         \<bookmark_value\>font sizes;bullets\</bookmark_value\>				20181231 09:50:43
@@ -58790,7 +58790,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	is	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	is	 Returns the (trigonometric) cotangent of \<emph\>Number\</emph\>, the angle in radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	is	To return the cotangent of an angle in degrees, use the RADIANS function.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	is	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	is	Examples:				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	is	Dæmi:				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	is	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	is	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	is	\<bookmark_value\>COTH fall\</bookmark_value\>				20181231 09:50:43
@@ -65335,7 +65335,7 @@ helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3156134				0	is	<S
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3155077				0	is	Dags breytingar				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3154330				0	is	<SDFIELD TYPE=DOCINFO SUBTYPE=CHANGE FORMAT=DATE SDNUM="1031;1031;NN DD MMM, YY">Má 23 feb, 98</SDFIELD>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	is	Neðanmálsgrein/aftanmálsgrein				20181231 09:50:43
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	is	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20181231 09:50:43
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	is	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Breyta neðanmálsgreinum\"\>Neðanmálsgrein/aftanmálsgrein\</link\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	is	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Edits the selected footnote or endnote anchor. Click in front of the footnote or endnote, and then choose this command.\</ahelp\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	is	To edit the text of a footnote or endnote, click in the footnote area at the bottom of the page, or at the end of the document.				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	is	To quickly jump to the footnote or endnote text, click the anchor for note in the document. You can also position the cursor in front of or behind the marker, and then press Ctrl+Shift+PgDn. To jump back to the anchor for the note, press PgUp.				20181231 09:50:43
@@ -70942,7 +70942,7 @@ cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_LOAD			16	is
 cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_SAVE			16	is	-		Save Hatches List		20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	tabpage	RID_SVXPAGE_HATCH		HID_AREA_HATCH		260	is	Strikamynstrun				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedline	RID_SVXPAGE_BITMAP	FL_PROP			248	is	Eiginleikar				20181231 09:50:43
-cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	is	Pattern Editor				20181231 09:50:43
+cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	is	Mynsturritill				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	control	RID_SVXPAGE_BITMAP	CTL_PIXEL			72	is	Pattern Editor				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_COLOR			85	is	~Litur forgrunns				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_BACKGROUND_COLOR			85	is	~Bakgrunnslitur				20181231 09:50:43
@@ -71905,7 +71905,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				1	is
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				1	is	Búðu til eyðublað með því að skilgreina uppruna gagnanna, svæði, og eiginleika svæða.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				1	is	Búðu til skýrslu með því að skilgreina uppruna gagnanna, svæði, og eiginleika svæða.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				1	is	Þessi leiðarvísir mun hjálpa þér í gegnum þau skref sem eru nauðsynleg til að búa til eyðublað.				20181231 09:50:43
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	is	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20181231 09:50:43
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	is	Búðu til fyrirspurn með því að skilgreina síur, inntakstöflur, gagnasvið,  og  eiginleika röðunar og flokkunar.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				1	is	Create a query by entering an SQL statement directly.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				1	is	Þessi leiðarvísir mun hjálpa þér í gegnum þau skref sem eru nauðsynleg til að búa til fyrirspurn.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				1	is	Búðu til töflu með því að skilgreina gagnasvæði og eiginleika, og einnig gagnategundir.				20181231 09:50:43

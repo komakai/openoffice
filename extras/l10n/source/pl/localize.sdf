@@ -19812,7 +19812,7 @@ sd	source\filter\html\pubdlg.src	0	fixedtext	DLG_PUBLISHING	PAGE2_URL_TXT			105	
 sd	source\filter\html\pubdlg.src	0	fixedtext	DLG_PUBLISHING	PAGE2_CGI_TXT			105	pl	URL dla skryptów perl				20200411 15:09:53
 sd	source\filter\html\pubdlg.src	0	fixedline	DLG_PUBLISHING	PAGE3_TITEL_1			124	pl	Zapisz grafiki				20200411 15:09:53
 sd	source\filter\html\pubdlg.src	0	radiobutton	DLG_PUBLISHING	PAGE3_PNG			116	pl	~PNG				20200411 15:09:53
-sd	source\filter\html\pubdlg.src	0	radiobutton	DLG_PUBLISHING	PAGE3_GIF			116	pl	~GIF				20200411 15:09:53
+sd	source\filter\html\pubdlg.src	0	radiobutton	DLG_PUBLISHING	PAGE3_GIF			116	pl	GIF - Graphics Interchange Format				20200411 15:09:53
 sd	source\filter\html\pubdlg.src	0	radiobutton	DLG_PUBLISHING	PAGE3_JPG			116	pl	JPG				20200411 15:09:53
 sd	source\filter\html\pubdlg.src	0	fixedtext	DLG_PUBLISHING	PAGE3_QUALITY_TXT			79	pl	Kompresja:				20200411 15:09:53
 sd	source\filter\html\pubdlg.src	0	fixedline	DLG_PUBLISHING	PAGE3_TITEL_2			128	pl	Rozdzielczość ekranu				20200411 15:09:53
@@ -22195,7 +22195,7 @@ avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_OPEN				0	pl	Otw�
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_INSERT				0	pl	Zatwierdź				20200411 15:09:53
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_PLAY				0	pl	Odtwórz				20200411 15:09:53
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_PAUSE				0	pl	Pauza				20200411 15:09:53
-avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_STOP				0	pl	Stop				20200411 15:09:53
+avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_STOP				0	pl	Zatrzymaj				20200411 15:09:53
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_ENDLESS				0	pl	Powtórz				20200411 15:09:53
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_MUTE				0	pl	Wycisz				20200411 15:09:53
 avmedia	source\framework\mediacontrol.src	0	string	AVMEDIA_STR_ZOOM				0	pl	Widok				20200411 15:09:53
@@ -60850,7 +60850,7 @@ helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3149871				0	pl	\<it
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3155752				0	pl	\<item type=\"input\"\>300\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3149052				0	pl	\<item type=\"input\"\>51\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3146097				0	pl	5				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3147296				0	pl	\<item type=\"input\"\>Daniel\</item\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3147296				0	pl	Daniel				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150393				0	pl	\<item type=\"input\"\>5\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3145236				0	pl	\<item type=\"input\"\>11\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150534				0	pl	\<item type=\"input\"\>1200\</item\>				20200411 15:09:53
@@ -60868,7 +60868,7 @@ helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3154844				0	pl	\<it
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3148435				0	pl	\<item type=\"input\"\>3\</item\>\<item type=\"input\"\>00\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3148882				0	pl	\<item type=\"input\"\>4\</item\>\<item type=\"input\"\>2\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3150140				0	pl	8				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3146137				0	pl	\<item type=\"input\"\>Greta\</item\>				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3146137				0	pl	Gosia				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3148739				0	pl	\<item type=\"input\"\>1\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3148583				0	pl	\<item type=\"input\"\>7\</item\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060101.xhp	0	help	par_id3154556				0	pl	\<item type=\"input\"\>200\</item\>				20200411 15:09:53
@@ -71841,7 +71841,7 @@ formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAM
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_BITXOR			0	pl	BITXOR				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_BITLSHIFT			0	pl	BITLSHIFT				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_BITRSHIFT			0	pl	BITRSHIFT				20200411 15:09:53
-formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NULL			0	pl	#NULL!				20200411 15:09:53
+formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_NULL			0	pl	#ZERO!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_DIVZERO			0	pl	#DZIEL/0!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_VALUE			0	pl	#ARG!				20200411 15:09:53
 formula	source\core\resource\core_resource.src	0	string	RID_STRLIST_FUNCTION_NAMES	SC_OPCODE_ERROR_REF			0	pl	#ADR!				20200411 15:09:53

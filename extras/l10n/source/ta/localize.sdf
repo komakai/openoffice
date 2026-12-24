@@ -189,12 +189,12 @@ reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	valu
 reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	value	.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.TextBoxBoundContent	DisplayName			0	ta	உரைப்பெட்டி பிணைப்பு உள்ளடக்கம்				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ta	நிலையான				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/Formatting	UIName			0	ta	வடிவமைக்கிறது				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	ta	Report Controls				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	ta	அறிக்கை கட்டுப்பாடுகள்				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	ta	பொருட்களை வரைகிறது				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	ta	ஒழங்கு				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionalignmentbar	UIName			0	ta	பிரிவுக்கு ஒழுங்குப்படுத்து				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionshrinkbar	UIName			0	ta	பகுதியில் சுருக்கு				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	ta	Object Resizing				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	ta	பொருள் மறுஅளவீடு				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ColumnHeaderFooter	Label			0	ta	நிரல் தலைப்பு/அடிக்குறிப்பு				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ConditionalFormatting	Label			0	ta	நிபந்தனை வடிவமைப்பு				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:DbSortingAndGrouping	Label			0	ta	வரிசைப்படுகிறது மற்றும் குழுவாகிறது				20200411 15:09:53
@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	ta	
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	ta	தேதி				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	ta	குறிப்பு				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	ta	பாங்குகளைச் சேர்க்க				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ta	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ta	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ta	(தேடுக)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ta	(மாற்றுக)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	ta	~Search for				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	ta	மாற்றுதல்				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	ta	தேடு				20200411 15:09:53
@@ -3170,7 +3170,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	ta	3D				2020
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	ta	கருப்பு 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	ta	கருப்பு 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	ta	நீலம்				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	ta	Brown				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	ta	பழுப்பு நிறம்				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	ta	நாணயம்				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	ta	நாணயம் 3D				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	ta	பழுப்பு நோட்டுக்கான குறியீடு				20200411 15:09:53
@@ -3548,7 +3548,7 @@ svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_NOIOSERVI
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ta	An error occurred while reading the form controls. The form layer has not been loaded.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_WRITE) & ERRCODE_RES_MASK			0	ta	An error occurred while writing the form controls. The form layer has not been saved.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_BULLETITEM_NOBULLET | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ta	குண்டு ஒன்றை வாசிக்கும்போது பிழை ஏற்பட்டது. எல்லா குண்டுகளும் ஏற்றப்படவில்லை.				20200411 15:09:53
-svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ta	All changes to the Basic Code are lost. The original VBA Macro Code is saved instead.				20200411 15:09:53
+svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ta	அனைத்து மாற்றங்களும் இழக்கப்பட்டது.மூல VBA பெரும நிரலை அதற்கு பதிலாகச் சேமிக்கப்பட்டது.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_VBASIC_STORAGE_EXIST & ERRCODE_RES_MASK			0	ta	The original VBA Basic Code contained in the document will not be saved.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_WRONGPASS & ERRCODE_RES_MASK			0	ta	The password is incorrect. The document cannot be opened.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_READ_FILTER_CRYPT & ERRCODE_RES_MASK			0	ta	The encryption method used in this document is not supported. Only Microsoft Office 97/2000 compatible password encryption is supported.				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	ta	 8. E
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	ta	 9. Ebene Nummerierung				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	ta	10. Ebene Nummerierung				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	ta	<none>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ta	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ta	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ta	(பத்தி தோற்றம்: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ta	(பக்க தோற்றம்: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	ta	[ஒன்றுமில்லை]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	ta	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	ta	உள்ளடக்கம் & இடைவெளி				20200411 15:09:53
@@ -7010,7 +7010,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	ta	எழ�
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	ta	இடம்				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	ta	ஆசிய அமைப்பு				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	ta	மீஇணைப்பு				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ta	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ta	பின்னணி				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	ta	எழுத்து				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	ta	எழுத்துரு				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	ta	எழுத்துரு				20200411 15:09:53
@@ -7818,7 +7818,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	ta	எ
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	ta	எழுத்துரு விளைவுகள்				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	ta	நிலை				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	ta	ஆசிய அமைப்பு				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ta	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ta	பின்னணி				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	ta	எழுத்து தோற்றம்				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	ta	உள்ளடக்கம் & இடைவெளி				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	ta	ஒழுங்கு				20200411 15:09:53
@@ -13837,7 +13837,7 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom3			0	ta	தனிபயன் 3				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom4			0	ta	தனிபயன் 4				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Notes			0	ta	குறிப்புகள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbRelationWindowState.xcu	0	value	..DbRelationWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ta	Standard				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbRelationWindowState.xcu	0	value	..DbRelationWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ta	வழக்கமான				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Adjust	Label			0	ta	எல்லாம் காட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeAlignment	Label			0	ta	ஒழுங்கு ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeDistance	Label			0	ta	இடைவெளி...				20200411 15:09:53
@@ -13868,19 +13868,19 @@ officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..Math
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/DeleteRecord	Label			0	ta	பதிவினை அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/InsertRecord	Label			0	ta	பதிவு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/Mapping	Label			0	ta	பத்தி ஒழுங்கு...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/autoFilter	Label			0	ta	AutoFilter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/autoFilter	Label			0	ta	தானே வடிகட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/query	Label			0	ta	தேடல் விசை				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	ta	Remove Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	ta	வடிகட்டியை அகற்று				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/sdbsource	Label			0	ta	தரவு மூலத்தைத் தேர்ந்தெடு...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	ta	Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	ta	அட்டவணை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/standardFilter	Label			0	ta	வடிகட்டி...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/designobjectbar	UIName			0	ta	Design				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/sqlobjectbar	UIName			0	ta	SQL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ta	Query Design				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graffilterbar	UIName			0	ta	வரைகலை வடிகட்டி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	ta	Picture				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	ta	படம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawobjectbar	UIName			0	ta	வரையும் பொருள் குணங்கள்.				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	ta	Page Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	ta	பக்க முன்பார்வை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/extrusionobjectbar	UIName			0	ta	3D அமைப்புகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formtextobjectbar	UIName			0	ta	உரைப்பெட்டி சீரமைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formsfilterbar	UIName			0	ta	படிவ வடிகட்டி				20200411 15:09:53
@@ -13889,17 +13889,17 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/moreformcontrols	UIName			0	ta	இன்னும் கட்டுப்பாடுகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formdesign	UIName			0	ta	படிவ வடிவம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formatobjectbar	UIName			0	ta	வடிவமைப்பு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	ta	Insert				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	ta	நுழை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertcellsbar	UIName			0	ta	Insert Cell				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ta	தரப்படுத்தப்பட்டது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	ta	கண்டுபிடி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	ta	உரை சீரமைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ta	கருவிகள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	ta	Full Screen				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	ta	முழுத்திரை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	ta	தரமானது(காணும் விதம்)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	ta	வரைதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	ta	ஊடக இயக்கம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	ta	Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	ta	நிறம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	ta	ஒழுங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	ta	அடிப்படை வடிவங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	ta	தொகுதி அம்புக்குறிகள்				20200411 15:09:53
@@ -13907,7 +13907,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/starshapes	UIName			0	ta	நட்சத்திரங்கள் மற்றும் கொடிகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/symbolshapes	UIName			0	ta	குறியீடு வடிவங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/calloutshapes	UIName			0	ta	Callouts				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkobjectbar	UIName			0	ta	Fontwork				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkobjectbar	UIName			0	ta	எழுத்துரு வேலை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkshapetype	UIName			0	ta	Fontwork Shape				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ta	தரப்படுத்தப்பட்டது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	ta	வடிவமைப்பு				20200411 15:09:53
@@ -13966,7 +13966,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-plus	Label			0	ta	கூட்டல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-random-bars	Label			0	ta	Random Bars				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-spiral-in	Label			0	ta	Spiral In				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	ta	Split				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	ta	பிரிப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-stretchy	Label			0	ta	Stretchy				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-diagonal-squares	Label			0	ta	Diagonal Squares				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-swivel	Label			0	ta	Swivel				20200411 15:09:53
@@ -14001,7 +14001,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fade-in-and-zoom	Label			0	ta	Fade in and Zoom				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-glide	Label			0	ta	Glide				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-expand	Label			0	ta	பெரிதாக்கிய				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	ta	Flip				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	ta	திருப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fold	Label			0	ta	Fold				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-fill-color	Label			0	ta	Change Fill Color				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-font	Label			0	ta	எழுத்துரு மாற்றம்				20200411 15:09:53
@@ -14111,8 +14111,8 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-left	Label			0	ta	Bounce Left				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-right	Label			0	ta	Bounce Right				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-curvy-left	Label			0	ta	Curvy Left				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	ta	Left				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	ta	Right				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	ta	இடது				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	ta	வலது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-left	Label			0	ta	Spiral Left				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-right	Label			0	ta	Spiral Right				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-sine-wave	Label			0	ta	Sine Wave				20200411 15:09:53
@@ -14225,7 +14225,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-left-up	Label			0	ta	Cover Left-Up				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-down	Label			0	ta	Cover Right-Down				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-up	Label			0	ta	Cover Right-Up				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	ta	Cut				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	ta	வெட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut-through-black	Label			0	ta	Cut Through Black				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.dissolve	Label			0	ta	Dissolve				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.fade-smoothly	Label			0	ta	Fade Smoothly				20200411 15:09:53
@@ -14358,7 +14358,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteCell	Label			0	ta	குடிலை நீக்கு...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	Label			0	ta	பத்தி குறுக்கிட்டை விலக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	ContextLabel			0	ta	பத்தி குறுக்கீடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	ta	Delete Comment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	ta	கருத்தை அழிக்கவும்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	Label			0	ta	முக்கிய அட்டவணையை அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	ContextLabel			0	ta	அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePrintArea	Label			0	ta	அச்சுப் பகுதியை விலக்கு				20200411 15:09:53
@@ -14443,15 +14443,15 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	ta	மறுபெயரிடு தாள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	ta	அடுத்த பக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	ta	இயல்பான பார்வை				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ta	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ta	இயல்பானது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	ta	கருத்தைக் காட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	ta	எண் வடிவமைப்பு: புள்ளியிடம் நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	ta	எண் வடிவமைப்பு: புள்ளியிடம் சேர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatType	Label			0	ta	எண் வடிவம்: விதம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorHorizontal	Label			0	ta	கிடைமட்டமாக பொருளை திருப்பவும்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	ta	Flip Vertically				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	ta	செங்குத்தாகத் திருப்பவும்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	Label			0	ta	பக்கத்தை வடிவமை...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	ta	~Page...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	ta	பக்கம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PagebreakMode	Label			0	ta	பக்கம் நிறுத்தம் முன் ஓட்டம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PreviousPage	Label			0	ta	முந்தைய பக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Protect	Label			0	ta	தாள்களைப் பாதுகாக்க...				20200411 15:09:53
@@ -14469,7 +14469,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScalingFactor	Label			0	ta	Scaling Factor				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScenarioManager	Label			0	ta	காட்சிகள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectArrayFormula	Label			0	ta	தேர்ந்தெடு வரிசை சமன்பாடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	ta	Select Column				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	ta	பத்தியைத் தேர்ந்தெடுத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	Label			0	ta	தரவு வீச்சைத் தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	ContextLabel			0	ta	வீச்சைத் தேர்ந்தெடு ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectData	Label			0	ta	தகவல்பரப்பைத் தேர்ந்தெடு				20200411 15:09:53
@@ -14601,7 +14601,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	ta	ஒழுங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/arrowsbar	UIName			0	ta	அம்புகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/choosemodebar	UIName			0	ta	முறை				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	ta	Presentation				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	ta	அளிக்கை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/connectorsbar	UIName			0	ta	இணைப்பி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	ta	முழுத்திரை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/ellipsesbar	UIName			0	ta	வட்டங்கள் மட்டும் நீள்வட்டங்கள்				20200411 15:09:53
@@ -14627,7 +14627,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optionsbar	UIName			0	ta	விருப்பங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/rectanglesbar	UIName			0	ta	நீள் சதுரங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	ta	நிலை				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	ta	Slide Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	ta	காட்சிவில்லையை வரிசைப்படுத்துபவர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewobjectbar	UIName			0	ta	சட்ட பார்வை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ta	தரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/textbar	UIName			0	ta	உரை				20200411 15:09:53
@@ -14640,7 +14640,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	ta	தரமானது(காணும் விதம்)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	ta	ஊடக இயக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	ta	நிறம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	ta	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	ta	உள்ளடக்கங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/masterviewtoolbar	UIName			0	ta	முதன்மை பார்வை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	ta	Optimize				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	ta	கண்டுபிடி				20200411 15:09:53
@@ -14695,12 +14695,12 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBConvertToView	Label			0	ta	Create as View				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSAdvancedSettings	Label			0	ta	Advanced Settings...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSConnectionType	Label			0	ta	Connection Type...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	ta	Properties...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	ta	Delete				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	ta	குணங்கள்...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	ta	அழித்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDirectSQL	Label			0	ta	எஸ்க்யூஎல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDisablePreview	Label			0	ta	எதுவும் இல்லை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDistinctValues	Label			0	ta	நிணைப்பு மதிப்புகள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	ta	Edit...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	ta	திருத்துதல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEditSqlView	Label			0	ta	Edit in SQL View...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormDelete	Label			0	ta	அழித்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormEdit	Label			0	ta	திருத்துதல்...				20200411 15:09:53
@@ -14709,7 +14709,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBIndexDesign	Label			0	ta	அட்டவணை வடிவம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBMigrateScripts	Label			0	ta	Migrate Macros ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFolder	Label			0	ta	அடைவு...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	ta	Form...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	ta	படிவம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilot	Label			0	ta	படிவ வழிகாட்டி...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilotWithPreSelection	Label			0	ta	படிவ வழிகாட்டி...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewQuery	Label			0	ta	வினா (வடிவமை பார்வை)...				20200411 15:09:53
@@ -14726,7 +14726,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryDelete	Label			0	ta	அழித்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryEdit	Label			0	ta	திருத்துதல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryOpen	Label			0	ta	Open Database Object...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	ta	Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	ta	முன்பார்வை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryRename	Label			0	ta	மறுபெயர்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRefreshTables	Label			0	ta	அட்டவணைகளை புதிப்பிக்கவும்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRelationDesign	Label			0	ta	உறவுமுறைகள்...				20200411 15:09:53
@@ -14735,7 +14735,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportEdit	Label			0	ta	திருத்துதல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportOpen	Label			0	ta	Open Database Object...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportRename	Label			0	ta	மறுபெயர்...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	ta	Select All				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	ta	அனைத்தும் தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportAsMail	Label			0	ta	மின்னஞ்சலாக அறிக்கையிடவும்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportToWriter	Label			0	ta	உரை ஆவணத்திற்கு அறிக்கையிடவும்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBShowDocInfoPreview	Label			0	ta	Document Information				20200411 15:09:53
@@ -14791,11 +14791,11 @@ officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.C
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress6	Title			0	ta	காட்சிவில்லை மாற்றம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress7	Title			0	ta	அட்டவணை வடிவமைப்பு...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.EmptyPanel	Title			0	ta	காலி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	ta	Alignment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	ta	ஒழுங்கமைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.CellAppearancePropertyPanel	Title			0	ta	குடில் தோற்றம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.NumberFormatPropertyPanel	Title			0	ta	எண் வடிவம்.				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ParaPropertyPanel	Title			0	ta	பத்தி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	ta	Wrap				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	ta	போர்த்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SwNavigatorPanel	Title			0	ta	வழிகாட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ScNavigatorPanel	Title			0	ta	வழிகாட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SdNavigatorPanel	Title			0	ta	வழிகாட்டி				20200411 15:09:53
@@ -14851,14 +14851,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	ta	பட்டியலை சேர்... 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	ta	கடிகாரத்தை செயல்படுத்து 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddressBookSource	Label			0	ta	முகவரி புத்தகம் மூலம்... 				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	ta	Align Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	ta	கீழே ஒழுங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignCenter	Label			0	ta	மத்தியில்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignHorizontalCenter	Label			0	ta	இடம்வலமாக பொருத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignDown	Label			0	ta	கீழ்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	ta	Align Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	ta	இடது ஒழுங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignMiddle	Label			0	ta	நடு 				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	ta	Align Right				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	ta	Align Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	ta	வலது ஒழுங்கு				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	ta	மேலே வரிசைப்படுத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignUp	Label			0	ta	மேல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Arc	Label			0	ta	கோணம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ArrowShapes	Label			0	ta	Block Arrows				20200411 15:09:53
@@ -14899,7 +14899,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMemo	Label			0	ta	AutoPilot: மெமோ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMenu	Label			0	ta	வழிகாட்டிகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotPresentations	Label			0	ta	தானாகவே துவங்கும்: வழங்கல்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	ta	Sum				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	ta	கூட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AvailableToolbars	Label			0	ta	கருவிப்பட்டைகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundColor	Label			0	ta	பின்னணி வண்ணம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundPatternController	Label			0	ta	பின்னணி சித்திரம்				20200411 15:09:53
@@ -14958,9 +14958,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.rectangular-callout	Label			0	ta	Rectangular Callout				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-callout	Label			0	ta	Round Callout				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-rectangular-callout	Label			0	ta	Rounded Rectangular Callout				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	ta	Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	ta	கீழ்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertCenter	Label			0	ta	Center (vertical)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	ta	Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	ta	மேல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CenterPara	Label			0	ta	மையம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToFullWidth	Label			0	ta	முழு-அகலம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHalfWidth	Label			0	ta	பாதி அகலம்				20200411 15:09:53
@@ -14988,12 +14988,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	ta	நிரப்பாத வட்டம				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	ta	வரலாற்றை அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	ta	நீக்குதல்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	ta	~Close				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	ta	Close Preview				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	ta	Close Window				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	ta	Font Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	ta	முடிவு				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	ta	முன்காட்சியை மூடுதல்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	ta	சாளரத்தை மூடுதல்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	ta	எழுத்துரு நிறம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	ta	வண்ணப்பட்டி 				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	ta	~Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	ta	நிறம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	ta	Combo Box				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Combobox	Label			0	ta	Combo Box				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignBottom	Label			0	ta	கீழ்				20200411 15:09:53
@@ -15003,7 +15003,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignLeft	Label			0	ta	இடது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignRight	Label			0	ta	வலது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignTop	Label			0	ta	மேல்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	ta	Center				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	ta	மையம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalDefault	Label			0	ta	முன்னிருப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonTaskBarVisible	Label			0	ta	காட்சி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CompareDocuments	Label			0	ta	ஆவணங்களை ஒப்பிடு...				20200411 15:09:53
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	ta	நடப்பு மொழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	ta	நடப்பு எண்ணிக்கை பட்டியல் விதம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	ta	நடப்பு நேரம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	ta	Cu~t				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	ta	வெட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	ta	எக்ஸ்ப்லோரர் இயக்கு/நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	ta	தகவல் மூலங்கள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	ta	தேதி புலம்				20200411 15:09:53
@@ -15052,15 +15052,15 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultBullet	Label			0	ta	குண்டுகள் இயக்கு/நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultNumbering	Label			0	ta	Numbering On/Off				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Delete	Label			0	ta	உள்ளடக்கங்களை அழி...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	ta	Delete All Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	ta	எல்லா கருத்துகளையும் அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAuthor	Label			0	ta	இந்த ஆசிரியரின் எல்லா குறிப்புகளையும் அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	Label			0	ta	நெடுவரிசைகளை நீக்கு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	ta	~Columns				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	ta	பத்திகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteComment	Label			0	ta	கருத்தை நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteFrame	Label			0	ta	சட்டத்தை நீக்கு 				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	ta	Delete Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	ta	ஆவண நீக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	Label			0	ta	வரிகளை நீக்கு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	ta	~Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	ta	வரிசைகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DesignerDialog	Label			0	ta	பாணிகளும் படிவங்களும்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeColumns	Label			0	ta	பத்திகளை சமமாக வினியோகி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeRows	Label			0	ta	வரிசைகளைச் சமமாகப் வினியோகி				20200411 15:09:53
@@ -15079,7 +15079,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EnterGroup	Label			0	ta	குழுவை உள்ளிடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	Label			0	ta	நிரலை தேர்ந்தெடுத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	ContextLabel			0	ta	நிரல்கள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	ta	Select Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	ta	வரிகளைத் தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	ContextLabel			0	ta	வரிசைகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDialog	Label			0	ta	உரையாடலை ஏற்றுமதிசெய்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDirectToPDF	Label			0	ta	PDF ஆகநேரடியான ஏற்றுமதி				20200411 15:09:53
@@ -15105,7 +15105,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillStyle	Label			0	ta	பரப்பு பாணி/நிரப்பிய 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillFloatTransparence	Label			0	ta	சரிவாக ஒளிவின்மையை நிரப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillTransparence	Label			0	ta	ஒளிவின்மையை நிறப்பு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FilterCrit	Label			0	ta	Standard Filter...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FilterCrit	Label			0	ta	தர வடிகட்டி...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FindText	Label			0	ta	உரையைக் கண்டுபிடி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FirstRecord	Label			0	ta	முதல் பதிவேடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Flash	Label			0	ta	பளிச்சிடு				20200411 15:09:53
@@ -15179,7 +15179,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormDesignTools	Label			0	ta	படிவு வடிவமைப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilter	Label			0	ta	படிவம் சார்ந்த அலங்காரங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExecute	Label			0	ta	அலங்காரத்தைத் பயன்படுத்து				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	ta	Close				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	ta	மூடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterNavigator	Label			0	ta	அலங்கார ஊடாடல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFiltered	Label			0	ta	 வடிகட்டியை பயன்படுத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormProperties	Label			0	ta	படிவம் 				20200411 15:09:53
@@ -15205,7 +15205,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	ta	கீழ்ப்பக்கத்தை தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	ta	Select Down				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	ta	இடம் நகர்த்து				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	ta	Page Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	ta	இடது பக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	ta	இடதுபக்கத்தை தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	ta	இடதுபக்கம் தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	ta	வலம் நகர்த்து				20200411 15:09:53
@@ -15243,14 +15243,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSmooth	Label			0	ta	மிருது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSobel	Label			0	ta	கார்கோட்டு சித்திரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSolarize	Label			0	ta	சூரிய ஒளியாக்கம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	ta	Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	ta	வடிகட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grid	Label			0	ta	பட்டியல் கட்டுப்பாடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridUse	Label			0	ta	கட்டத்திற்க்கு இணை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridVisible	Label			0	ta	கட்டத்தை் காட்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	ta	குழு...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GroupBox	Label			0	ta	குழுப்பெட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Groupbox	Label			0	ta	குழு பெட்டி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	ta	Increase Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	ta	எழுத்தைப் பெரிதாக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HFixedLine	Label			0	ta	படுக்கைக்கோடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	ta	இடம்வல உருளைப்பட்டை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	ta	ஹங்குல்/ஹன்ஜா மாற்றுதல்...				20200411 15:09:53
@@ -15271,7 +15271,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	ta	Export Dialog				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	ta	இடைவெளியை அதிகரி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	ta	திரைப்படம் மற்றும் ஒலி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	ta	Comme~nt				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	ta	கருத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	ta	ஆசிரியர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	ta	அடையாள அட்டையை சொருகி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	ta	Insert ~Column Break				20200411 15:09:53
@@ -15303,7 +15303,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectChart	Label			0	ta	வரைபடம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectFloatingFrame	Label			0	ta	Float~ing Frame...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectStarMath	Label			0	ta	சமன்பாடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	ta	~Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	ta	பக்க எண்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPatternField	Label			0	ta	Pattern Field				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPlugin	Label			0	ta	சொருகு சாதனம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPushbutton	Label			0	ta	பட்டன்				20200411 15:09:53
@@ -15335,7 +15335,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	ta	இடது ஒழங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	ta	நடைமுறை நூலகம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	ta	கோடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	ta	Line Ends with Arrow				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	ta	கோடு அம்புக்குறியோடு முடிகிறது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineCap	Label			0	ta	வரி காப் பாணி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineDash	Label			0	ta	வெட்டுப்பட்ட கோடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineEndStyle	Label			0	ta	அம்பு வகை				20200411 15:09:53
@@ -15358,30 +15358,30 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MatchGroup	Label			0	ta	அடைப்புக்குறியை கண்டுபிடி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MenuBarVisible	Label			0	ta	நிகழ்ச்சி நிரல் பட்டியல் இயக்கிய/உடைய				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Merge	Label			0	ta	இணை				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	ta	Merge Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	ta	குடில்களை இணை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeDocuments	Label			0	ta	ஆவணங்களை ஒன்றாகச் சேர்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifiedStatus	Label			0	ta	திருத்திய ஆவணம் 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifyFrame	Label			0	ta	சட்ட பண்புகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModuleDialog	Label			0	ta	பகுதியைத் தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreControls	Label			0	ta	கூடுதல் கட்டுப்பாடுகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreDictionaries	Label			0	ta	More Dictionaries Online...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	ta	Name...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	ta	பெயர்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	ta	ஊடாடுதல்/வழி செலுத்து Bar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	ta	தெரியும் வழிசெலுத்தல் பட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	ta	வழிகாட்டி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	ta	New Document From Template				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	ta	முன் வடிவிலிருந்து புதிய ஆவணம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	ta	புதிய சட்டத்தொகுப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	ta	New Presentation				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	ta	புதிய ரக பதிவேடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewWindow	Label			0	ta	புதிய சாளரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NextRecord	Label			0	ta	புதிய ரக பதிவேடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	ta	Number Format: Currency				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	ta	எண் வடிவம்: நாணயம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDate	Label			0	ta	Number Format: Date				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	ta	Number Format: Decimal				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	ta	Number Format: Percent				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	ta	Number Format: Exponential				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	ta	Number Format: Standard				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	ta	Number Format: Time				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	ta	எண் வடிவம்: தசாம்சம்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	ta	எண் வடிவம்: சதவீதம்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	ta	எண் வடிவம்: எக்ஸ்பொனென்சியல்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	ta	எண் வடிவம்: தரமானது				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	ta	எண் வடிவம்: நேரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumericField	Label			0	ta	எண் புலம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignLeft	Label			0	ta	இடது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignRight	Label			0	ta	வலது				20200411 15:09:53
@@ -15390,18 +15390,18 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectCatalog	Label			0	ta	பொருள் பட்டியல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	ta	ஒருப்படி முன்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	ta	பொருள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	ta	Description...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	ta	விவரம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	ta	திற....				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	ta	மீட்டெடுப்பை திற				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	ta	வடிவ பாங்கில் திற				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	ta	Open Smart Tag Menu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	ta	திருத்துதல்...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	ta	Load URL				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	ta	URL ஐ சேர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	ta	XML வடிகட்டி அமைப்புகள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	ta	உகப்பாக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	ta	தேர்வுகள் பட்டி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionsTreeDialog	Label			0	ta	தேர்வுகள்...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	ta	Sort...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	ta	அடுக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Organizer	Label			0	ta	அமை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineBullet	Label			0	ta	குண்டுகளும் எண்களும்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineCollapse	Label			0	ta	சிறுகுறிப்புகளை மாற்று				20200411 15:09:53
@@ -15418,10 +15418,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	Label			0	ta	பக்க அமைப்புகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	ContextLabel			0	ta	பக்கம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	ta	இடமிருந்து வலம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	ta	Right-To-Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	ta	வலமிருந்து இடது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	ta	பத்தி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	ta	ஒட்டு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	ta	Paste ~Special...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	ta	சிறப்பு ஒட்டுதல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	ta	Pattern Field				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	ta	நீள்வட்டத் துண்டு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie_Unfilled	Label			0	ta	நீள்வட்ட துண்டம், நிரப்பாத 				20200411 15:09:53
@@ -15444,7 +15444,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	ta	உரை --> பதிவேடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSave	Label			0	ta	பதிவேட்டை சேமி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSearch	Label			0	ta	பதிவேட்டை தேடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	ta	Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	ta	பதிவேடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecTotal	Label			0	ta	பதிவேடுகளின் எண்ணிக்கை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecUndo	Label			0	ta	செயல்நீக்கு: தரவு உள்ளீடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecentFileList	Label			0	ta	சமீபத்திய ஆவணங்கள்				20200411 15:09:53
@@ -15454,7 +15454,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Rounded_Unfilled	Label			0	ta	வட்டமான நீள்சதுரம் , நிரப்பாத 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Unfilled	Label			0	ta	செவ்வகம் ,நிரப்பாத				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Redo	Label			0	ta	திரும்பப் பெற முடியாது				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	ta	Refresh				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	ta	புதுப்பி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RefreshFormControl	Label			0	ta	Refresh Control				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Reload	Label			0	ta	மறுபடி உள்வாங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RemoveFilter	Label			0	ta	Remove Filter				20200411 15:09:53
@@ -15462,9 +15462,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RenameObject	Label			0	ta	பெயர்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repaint	Label			0	ta	மறுபடி வரை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	ta	திரும்பச் செய்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	ta	Repeat Search				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	ta	மீண்டும் தேடவும்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ReplyComment	Label			0	ta	கருத்துரைக்கு பதிலளி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	ta	~Default Formatting				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	ta	முன்னிருப்பு வடிவமைப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RestoreEditingView	Label			0	ta	Restore Editing View				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RightPara	Label			0	ta	வலது ஒழுங்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	ta	ஆசிய ஃபொனடிக் கையேடு...				20200411 15:09:53
@@ -15488,9 +15488,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SearchDialog	Label			0	ta	தேடு & மாற்று				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Select	Label			0	ta	அனைத்தையும் ~தெரிவுசெய்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectAll	Label			0	ta	அனைத்தையும் ~தெரிவுசெய்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	ta	Select				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	ta	Select Table				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	ta	~Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	ta	தேர்ந்தெடுத்தல்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	ta	அட்டவணையை தேர்வு செய்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	ta	அட்டவணை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	ta	தேர்ந்தெடுத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	ta	பாக்ஸ் வடிவாக்கி அனுப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	ta	ஆவணத்தை மின்னஞ்சலாக...				20200411 15:09:53
@@ -15499,10 +15499,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	ta	மின்னஞ்சலை PDF ஆக மாற்றவும்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	ta	பின்பக்கம் அனுப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	Label			0	ta	நங்கூரம்: பக்கத்துடன்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	ta	To P~age				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	ta	பக்கத்துடன்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	ta	எல்லைகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	ta	முன்னிருப்பு வடிவமைப்பு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	ta	Propert~ies...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	ta	பண்புகள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	ta	பின்னனிக்கு 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	ta	முன்னனிக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	ta	நிழல்				20200411 15:09:53
@@ -15515,7 +15515,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	ta	உலாவி இயக்கு/நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	ta	பண்புகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	ta	கருவிப்பட்டைகள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	ta	Reduce Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	ta	எழுத்தை சிறிதாக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Signature	Label			0	ta	மின் கையொப்பங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SimEditOptions	Label			0	ta	படத்தேர்வுகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Size	Label			0	ta	அளவு				20200411 15:09:53
@@ -15533,7 +15533,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpellingDialog	Label			0	ta	எழுத்துக்கூட்டு...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpinButton	Label			0	ta	Spin Button				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Spinbutton	Label			0	ta	Spin Button				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	ta	Split Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	ta	குடில்களைப் பிரி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitHorizontal	Label			0	ta	சட்டத்தை இடம்வலமாகப் பிரி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentHorizontal	Label			0	ta	சட்டத்தொகுப்புகளை இடம்வலமாக பிரி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentVertical	Label			0	ta	சட்டத்தொகுப்புகளை உயரவாகில் பிரி				20200411 15:09:53
@@ -15566,9 +15566,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	ta	விபரப்பட்டியல்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	ta	புதிய பாணியிலிருந்து தேர்ந்தெடுப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	ta	பாணியை புதுப்பி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	ta	Subscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	ta	கீழ் எழுத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	ta	கழி				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	ta	Superscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	ta	மேல்எழுத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	ta	இடம்வலமாக திருப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	ta	நெடுக்காக மாற்று				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	ta	உரை ஆவணத் தேர்வுகள்				20200411 15:09:53
@@ -15596,7 +15596,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TabDialog	Label			0	ta	செயல்படுத்தும் வரிசை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDesign	Label			0	ta	அட்டவணை வடிவமைப்பு...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDialog	Label			0	ta	அட்டவணைப் பண்புகள்...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	ta	So~rt...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	ta	வரிசைப்படுத்து...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TaskPane	Label			0	ta	Task Pane				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Sidebar	Label			0	ta	பக்கப்பட்டை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TestMode	Label			0	ta	Test Mode On/Off				20200411 15:09:53
@@ -15607,8 +15607,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	ta	உரை இடமிருந்து வலமாக				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	ta	உரை மேலிருந்து கீழாக				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	ta	சொற்களஞ்சியம்...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	ta	Time Field				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	ta	Change Anchor				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	ta	நேர புலம்				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	ta	நங்கூரத்தை மாற்று				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	ta	நிறுத்தம் இடம் ஆக்கு/நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	ta	Breakpoint Enabled/Disabled				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleControlFocus	Label			0	ta	தெளிவைக் கட்டுப்பாடு				20200411 15:09:53
@@ -15645,14 +15645,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	ta	உரு அளவு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	ta	பெரிதாக்கு 100%				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	ta	நெருங்கிப்பார்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	ta	Zoom Out				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	ta	சிறிதாக்குதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	ta	அடுத்து நகர்த்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	ta	பொருள் பெரிதாக்கிய				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	ta	உகப்பான				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	ta	விலகிப் பார்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	ta	பக்கத்தை கிட்டே பார்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	ta	பக்க அகலத்தை கிட்டே பார்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	ta	Zoom In				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	ta	பெரிதாக்குதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	ta	முன்னிருந்த கிட்டப்பார்வை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	ta	பெரிதாக்குதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	ta	விரிவு மேலாளர்...				20200411 15:09:53
@@ -15661,7 +15661,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	ta	நங்கூரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	ta	ஒழுங்குப்படுத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	ta	மாற்றங்கள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	ta	~Edit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	ta	~திருத்துதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	ta	புலங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	ta	திருப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	ta	எழுத்து...				20200411 15:09:53
@@ -15670,13 +15670,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	ta	Formatting Mark				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	ta	படம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	ta	குழு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	ta	~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	ta	~உதவி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	ta	~நுழைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	ta	மொழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	ta	மாக்ரோக்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	ta	ஒழுங்கமைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	ta	பொருள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	ta	~File				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	ta	~கோப்பு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	ta	வடிவங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	ta	வருடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	ta	அனுப்புதல்				20200411 15:09:53
@@ -15686,10 +15686,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	ta	சொல் திருத்தி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	ta	மாதிரிஉருக்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	ta	கருவிப்பட்டைகள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	ta	~Tools				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	ta	~கருவிகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	ta	Change Case				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	ta	~View				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	ta	~Window				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	ta	~பார்வை				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	ta	~சாளரம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	ta	கழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptChange	Label			0	ta	மாற்றங்களை ஏற்றுக்கொள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptTracedChange	Label			0	ta	மாற்றங்களை ஏற்றுக்கொள்				20200411 15:09:53
@@ -15729,7 +15729,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	ta	உள்தள்ளல் மதிப்பை குறை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	ta	தரம் இறக்கி நிலை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	ta	Demote One Level With Subpoints				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	ta	Delete Row				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	ta	வரிசை அழி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	ta	வரியின் முடிவிலிருந்து நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	ta	பத்தியின் முடிவிலிருந்து நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	ta	வாக்கியத்தின் முடிவிலிருந்து நீக்கு				20200411 15:09:53
@@ -15753,7 +15753,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExpandGlossary	Label			0	ta	தீர்மானித்த உரை உள்ளீட்டை இயக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FieldDialog	Label			0	ta	புலங்கள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fieldnames	Label			0	ta	வயல்களின் பெயர்கள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	ta	Fields				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	ta	புலங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FootnoteDialog	Label			0	ta	அடிக்குறிப்புகள் /கடைசிக்குறிப்புகள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatColumns	Label			0	ta	நெடு~வரிகள்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatDropcap	Label			0	ta	முதல் எழுத்தை பெரிதாக்கு				20200411 15:09:53
@@ -15799,7 +15799,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextSentenceSel	Label			0	ta	அடுத்த வாக்கியம் வரை தேர்ந்தெடு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextTableFormula	Label			0	ta	அடுத்த அட்டவணை சூத்திரத்திற்குச் செல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextWrongTableFormula	Label			0	ta	அடுத்த பிழையான அட்டவணை சூத்திரத்திற்குச் செல்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	ta	To Page				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	ta	பக்கத்திற்க்காக				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevIndexMark	Label			0	ta	முந்தைய அட்டவணை குறிப்பிடுக்குச் செல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevInputField	Label			0	ta	முந்தைய உள்ளிடு புலம் வரை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevObject	Label			0	ta	முந்தைய பொருளுக்கு				20200411 15:09:53
@@ -15808,7 +15808,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevTableFormula	Label			0	ta	முந்தைய அட்டவணை சூத்திரத்திற்குச் செல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevWrongTableFormula	Label			0	ta	முந்தைய பிழையான அட்டவணை சூத்திரத்திற்குச் செல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Graphic	Label			0	ta	சித்திரங்கள் இயக்கு/நீக்கு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	ta	Picture...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	ta	படம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	ContextLabel			0	ta	Pict~ure...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HScroll	Label			0	ta	இடம்வலமாக நகர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HeadingRowsRepeat	Label			0	ta	தலைப்பு வரிசைகள் திரும்ப வரும்				20200411 15:09:53
@@ -15894,7 +15894,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageColumnType	Label			0	ta	பக்கப்பத்தி விதம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDown	Label			0	ta	அடுத்த பக்கம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDownSel	Label			0	ta	அடுத்த பக்கம் தேர்ந்தெடு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	ta	Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	ta	பக்க எண்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleApply	Label			0	ta	பக்க பாணியை அமை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleName	Label			0	ta	பக்க பாணி				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageUp	Label			0	ta	முந்தைய பக்கம்				20200411 15:09:53
@@ -15940,7 +15940,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetMultiSelection	Label			0	ta	பலதேர்வை இயக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalColumnWidth	Label			0	ta	உகப்பான உயர வடிவம் அகலம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalRowHeight	Label			0	ta	உகப்பான வரி உயரம்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	ta	Row Height...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	ta	வரி உயரம்...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShadowCursor	Label			0	ta	நேரடியான சுட்டிக்காட்டி இயக்கு/நீக்கு				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShiftBackspace	Label			0	ta	Backspace				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowBookview	Label			0	ta	Book Preview				20200411 15:09:53
@@ -15950,7 +15950,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTwoPages	Label			0	ta	பக்கம் முன் ஓட்டம்: இருபக்கங்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SortDialog	Label			0	ta	வரிசைப்படுத்து...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SplitTable	Label			0	ta	அட்டவணையை பிரி 				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	ta	AutoCorrect				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	ta	தானே திருத்து				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfDocumentSel	Label			0	ta	Select to Document Begin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfLineSel	Label			0	ta	ஆரம்ப வரிக்கு தேர்ந்தெடு 				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfParaSel	Label			0	ta	பத்தி ஆரம்பத்துக்கு தேர்ந்தெடு 				20200411 15:09:53
@@ -16171,7 +16171,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NormalMultiPaneGUI	Label			0	ta	இயல்பானது				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMasterPage	Label			0	ta	குறிப்புகள் தலைவர்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMode	Label			0	ta	குறிப்புப் பக்கங்கள்				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	ta	Arrange				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	ta	ஒழுங்கமை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Objects3DToolbox	Label			0	ta	முப்பரிமாண பொருள்கள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutlineMode	Label			0	ta	~Outline				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutputQualityBlackWhite	Label			0	ta	கருப்பு மற்றும் வெள்ளை				20200411 15:09:53
@@ -16480,7 +16480,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.8	Name			0	ta	நகர்த்துதல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.9	Name			0	ta	நுழைத்தல்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.10	Name			0	ta	வடிவமைப்பு				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	ta	Templates				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	ta	முன் வடிவுகள்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.12	Name			0	ta	உரை				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.13	Name			0	ta	சட்டம்				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.14	Name			0	ta	சித்திரம்				20200411 15:09:53
@@ -17463,7 +17463,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	ta	பயனர
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	ta	இணைய புதுப்பித்தல்				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	ta	பதிவு				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	ta	இவ்வழிகாட்டி உரிம ஒப்பத்தம், %OLD_VERSION இலிருந்து பயனர் தரவை இடமாற்றுவதல், %PRODUCTNAME பதிவு ஆகியன ஊடாக வழிநடத்திச் செல்லும்.\n\n'அடுத்து' சொடுக்கி தொடரவும்.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ta	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ta	இவ்வழிகாட்டி %PRODUCTNAME பதிவின் ஊடாக வழிநடத்திச் செல்லும்.\n\n'அடுத்து' சொடுக்கி தொடரவும்.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	ta	முந்தது (~F)				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	ta	உலகில் மிகத் துரிதமாக வளர்ந்து வரும் பண்பு சமூகத்தை ஆதரித்து அதற்குப் பங்களிக்கும் வாய்ப்பு உங்களுக்கு இப்போது வாய்த்துள்ளது.\n\nமக்கற் சந்தையில் %PRODUCTNAME குறிப்பிடத்தக்க ஆதவைப் பெற்றுள்ளதென நாங்கள் நிருபிப்பதற்கு நீங்கள் பதிவு செய்வதன்வழி உதலாம்.\n\nபதிவுசெய்தல் தன்னார்வ அடிப்படையிலானது; கண்டிப்பில்லாதது.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	ta	உலாவியைத் தொடக்குவதில் பிழை.\n%PRODUCTNAME ஐயும் உலாவியின் அமைவுகளையும் சரிபாருங்கள்.				20200411 15:09:53
@@ -18885,9 +18885,9 @@ sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_FORWARD_DRAW				175	ta	%PRODU
 sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_BACKWARD_DRAW				175	ta	%PRODUCTNAME Draw has searched to the beginning of the document. Do you want to continue at the end?				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes1				0	ta	வரைகலை தோற்றங்கள்				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes2				0	ta	Presentation Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	ta	Applied Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	ta	Custom Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	ta	All Styles				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	ta	பயன்படுத்தப்பட்ட விதங்கள்				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	ta	வழக்கமான விதங்கள்				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	ta	எல்லா விதங்கள்				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	1			0	ta	எல்லா விதங்கள்				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	2			0	ta	பயன்படுத்தப்பட்ட விதங்கள்				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	3			0	ta	வழக்கமான விதங்கள்				20200411 15:09:53
@@ -18918,7 +18918,7 @@ sd	source\ui\app\popup.src	0	menuitem	MN_DIAMODE	SID_DIAMODE	CMD_SID_DIAMODE		0	
 sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION	SID_PRESENTATION	CMD_SID_PRESENTATION		0	ta	படக்காட்சி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CAPTUREPOINT	SID_CAPTUREPOINT	CMD_SID_CAPTUREPOINT		0	ta	இழுக்கும் புள்ளி/கோடுயை சொருகு				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SET_SNAPITEM	SID_SET_SNAPITEM	CMD_SID_SET_SNAPITEM		0	ta	திருத்து...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	ta	~Delete				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	ta	அழி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_MODIFY_PAGE	SID_MODIFYPAGE	CMD_SID_MODIFYPAGE		0	ta	Slide ~Layout				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_FORMAT_PAGE	SID_PAGESETUP	CMD_SID_PAGESETUP		0	ta	~பக்க அமைத்தல்... 				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_INSERT_SLIDE	SID_INSERTPAGE	CMD_SID_INSERTPAGE		0	ta	~New Slide				20200411 15:09:53
@@ -18969,17 +18969,17 @@ sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_LINESPACE_20	CMD_SID_ATTR_PARA_LINESPACE_20		0	ta	இரட்டி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR	DUMMY+1			0	ta	வரி இடைவெளி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BULLET	SID_CHARMAP	CMD_SID_CHARMAP		0	ta	சிறப்பு எழத்து...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	ta	~Left				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	ta	~Right				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	ta	இடது				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	ta	வலது				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	ta	~Centered				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_BLOCK	CMD_SID_ATTR_PARA_ADJUST_BLOCK		0	ta	வரிசீரமைக்கப்பட்ட				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN	DUMMY+2			0	ta	A~lignment				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_LEFT	CMD_SID_OBJECT_ALIGN_LEFT		0	ta	இடது				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_CENTER	CMD_SID_OBJECT_ALIGN_CENTER		0	ta	~Centered				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_RIGHT	CMD_SID_OBJECT_ALIGN_RIGHT		0	ta	வலது				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	ta	~Top				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	ta	C~enter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	ta	~Bottom				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	ta	மேல்				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	ta	நடு 				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	ta	கீழ்				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN	SID_OBJECT_ALIGN	CMD_SID_OBJECT_ALIGN		0	ta	Al~ignment				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	ta	Close ~Object				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	ta	Edit ~Points				20200411 15:09:53
@@ -19049,21 +19049,21 @@ sd	source\ui\app\popup.src	0	menuitem	MN_STYLEDT	SID_STYLE_EDIT	CMD_SID_STYLE_ED
 sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_HYPERLINK	SID_EDIT_HYPERLINK	CMD_SID_EDIT_HYPERLINK		0	ta	மீதொகுப்பு...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POINT_EDITMODE	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	ta	புள்ளிகள்				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_GLUE_EDITMODE	SID_GLUE_EDITMODE	CMD_SID_GLUE_EDITMODE		0	ta	ஒட்டும் புள்ளிகள்				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ta	~Insert				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ta	~Modify				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ta	நுழை				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ta	மாற்று				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ta	நீக்கு				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_RENAMELAYER	CMD_SID_RENAMELAYER		0	ta	மறுபெயரிடு				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE	DUMMY+7			0	ta	La~yer				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	ta	~Table...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	ta	~Merge				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	ta	~Split...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	ta	அட்டவணை (~T)...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	ta	ஒன்றாக்கு (~M)				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	ta	பிரி (~S)...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_NONE	CMD_SID_TABLE_VERT_NONE		0	ta	மேல்				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_CENTER	CMD_SID_TABLE_VERT_CENTER		0	ta	நடு 				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_BOTTOM	CMD_SID_TABLE_VERT_BOTTOM		0	ta	கீழ்				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+10			0	ta	~Cell				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	ta	Space ~Equally				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	ta	~Select				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	ta	~Insert...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	ta	சமமாக இடைவெளியிடு				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	ta	தேர்வு				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	ta	நுழை...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DELETE_ROW	CMD_SID_TABLE_DELETE_ROW		0	ta	அழி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+11			0	ta	~Row				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+12	SID_TABLE_DISTRIBUTE_COLUMNS	CMD_SID_TABLE_DISTRIBUTE_COLUMNS		0	ta	சமமாக இடைவெளியிடு				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	ta	நிரல்				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ta	அடுக்கை சே~ர்க்க...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ta	அடுக்கை மா~ற்றுக...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ta	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ta	அடுக்கு அழி				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	ta	~Apply to All Slides				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	ta	Apply to ~Selected Slides				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	ta	Show ~Large Preview				20200411 15:09:53
@@ -19534,7 +19534,7 @@ sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0
 sd	source\ui\dlg\paragr.src	0	pushbutton	TAB_PARAGRAPH	1			50	ta	Return				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	tabdialog	TAB_PARAGRAPH				289	ta	பத்தி				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_PAGE			0	ta	பக்கம்				20200411 15:09:53
-sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	ta	Background				20200411 15:09:53
+sd	source\ui\dlg\dlgpage.src	0	pageitem	TAB_PAGE.1	RID_SVXPAGE_AREA			0	ta	பின்னணி				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	pushbutton	TAB_PAGE	1			50	ta	Return				20200411 15:09:53
 sd	source\ui\dlg\dlgpage.src	0	tabdialog	TAB_PAGE				289	ta	பக்க அமைப்பு				20200411 15:09:53
 sd	source\ui\dlg\ins_paste.src	0	fixedline	DLG_INSERT_PASTE	FL_POSITION			80	ta	Position				20200411 15:09:53
@@ -21993,7 +21993,7 @@ filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_IMPORT_EXPORT		
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_EXPORT_ONLY				0	ta	வடிப்பியை ஏற்றுமதிசெய்				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_WARN_DELETE				0	ta	XML வடிப்பி '%s'ஐக்  அழிக்க விரும்புகிறீர்களா? இச்செயலை நீக்கவியலாது.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_FILTER_NAME_EXISTS				0	ta	'%s' என்ற பெயருள்ள XML வடிப்பி ஏற்கெனவே உள்ளது. வேறு ஒரு பெயரை உள்ளிடவும்.				20200411 15:09:53
-filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ta	The name for the user interface '%s1' is already used by the XML filter '%s2'. Please enter a different name.				20200411 15:09:53
+filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ta	'%s1' பயனர் இடைமுகப்பின்  பெயர் ஏற்கனவே XML வடிப்பி '%s2'ஆல் பயன்படுத்தப்படுகின்றது. வேறு ஒரு பெயரை உள்ளிடவும்.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_DTD_NOT_FOUND				0	ta	இந்த DTD ஐக் காணவில்லை. சரியான பாதையை உள்ளிடு.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_EXPORT_XSLT_NOT_FOUND				0	ta	ஏற்றுமதி செய்வதற்கான XSLT யைக் காணவில்லை. சரியான பாதையை உள்ளிடு.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_IMPORT_XSLT_NOT_FOUND				0	ta	இறக்குமதிக்கான XSLT யைக் காணவில்லை. சரியான பாதையை உள்ளிடு.				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	ta	~ஆம்				2020
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	ta	~இல்லை				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	ta	~மறுமுறை முயற்சி செய்க				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	ta	~உதவி				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ta	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	ta	இன்னும்				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	ta	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	ta	~ஒதுக்கு				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	ta	~நிறுத்திவிடு				20200411 15:09:53
@@ -22575,7 +22575,7 @@ vcl	source\src\helptext.src	0	string	SV_SHORTCUT_SPLITTER				0	ta	சாளர �
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_SERVICENOTAVAILABLE				0	ta	(%s) என்ற பகுதியை ஏற்ற இயலவில்லை.\nபழுதுபார்க்கும் தேர்வுடன் நிறுவலைத் தொடங்கு.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTHINTAGAIN				0	ta	இத்தகவலை மீண்டும் காட்டாதே.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTASKAGAIN				0	ta	இக்கேள்வியை மீண்டும் காட்டாதே.				20200411 15:09:53
-vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ta	Do not show this warning again.				20200411 15:09:53
+vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ta	எச்சரிக்கையை மீண்டும் காட்டாதே				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_WRONG_VERSION				0	ta	தவறான பதிப்பு				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_BRIDGE_MSG				0	ta	%PRODUCTNAME %PRODUCTVERSIONக்கு ஜாவா அனுமதி பாதை 1.0.3 அல்லது அடுத்த பதிப்பு தேவை.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_OK_CANCEL_MSG				0	ta	%PRODUCTNAME %PRODUCTVERSION ஐ அணுகல் ஆதரவில்லாமல் தொடங்க  '%OK' பொத்தானை சொடுக்கு, அல்லது '%CANCEL'ஐச் சொடுக்கி %PRODUCTNAME %PRODUCTVERSION லிருந்து வெளியேறு.				20200411 15:09:53
@@ -70531,7 +70531,7 @@ cui	source\tabpages\backgrnd.src	0	radiobutton	RID_SVXPAGE_BACKGROUND	BTN_TILE		
 cui	source\tabpages\backgrnd.src	0	fixedline	RID_SVXPAGE_BACKGROUND	FL_GRAPH_TRANS			153	ta	ஒளிபுகுதல்				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	checkbox	RID_SVXPAGE_BACKGROUND	BTN_PREVIEW			141	ta	முன்~காட்சி				20200411 15:09:53
 cui	source\tabpages\backgrnd.src	0	string	RID_SVXPAGE_BACKGROUND	STR_BROWSE			141	ta	வரைவியலை தேடுக				20200411 15:09:53
-cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	ta	Background				20200411 15:09:53
+cui	source\tabpages\backgrnd.src	0	tabpage	RID_SVXPAGE_BACKGROUND		HID_BACKGROUND		260	ta	பின்னணி				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_LEFTINDENT			120	ta	உரைக்கு முன்				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_RIGHTINDENT			120	ta	உரைக்குப் பின் 				20200411 15:09:53
 cui	source\tabpages\paragrph.src	0	fixedtext	RID_SVXPAGE_STD_PARAGRAPH	FT_FLINEINDENT			120	ta	முதல் கோடு (~F)				20200411 15:09:53
@@ -71037,7 +71037,7 @@ cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_LOAD			16	ta
 cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_SAVE			16	ta	-		ஹட்சஸ் பட்டியலை சேமி		20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	tabpage	RID_SVXPAGE_HATCH		HID_AREA_HATCH		260	ta	Hatching				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedline	RID_SVXPAGE_BITMAP	FL_PROP			248	ta	தன்மைகள்				20200411 15:09:53
-cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	ta	Pattern Editor				20200411 15:09:53
+cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	ta	பாணியைத் திருத்துபவர்				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	control	RID_SVXPAGE_BITMAP	CTL_PIXEL			72	ta	Pattern Editor				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_COLOR			85	ta	முன்னணி நிறம் (~F)				20200411 15:09:53
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_BACKGROUND_COLOR			85	ta	பின்னணி நிறம் (~B)				20200411 15:09:53
@@ -71920,7 +71920,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	ta
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	ta	தகவல் மூலம், கட்டுப்படுத்திகள், கட்டுப்படுத்திகளின் பண்புகள் ஆகியவற்றைக் குறிப்பிட்டு ஒரு படிவத்தை உருவாக்கு.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	ta	தகவல் மூலம், கட்டுப்படுத்திகள், கட்டுப்படுத்திகளின் பண்புகள் ஆகியவற்றைக் குறிப்பிட்டு ஒரு அறிக்கையை உருவாக்கு.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	ta	ஒரு படிவத்தை உருவாக்கத் தேவையான படிகளுடன் வழிகாட்டி உங்களைக் கொண்டுசெல்லும்.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ta	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ta	வடிகட்டிகள், உள்ளீடு அட்டவணைகள், புலப்பெயர்கள், ஆகியவற்றையும் வரிசைபடுத்துவதற்கும் குழுவாக்கலுக்குமான பண்புகளையும் குறிப்பிட்டு ஒரு கேள்வியை உருவாக்கவும்				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	ta	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	ta	ஒரு கேள்வியை உருவாக்கத் தேவையாக படிகளுடன் வழிகாட்டி உங்களைக் கொண்டுசெல்லும்.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	ta	புலப் பெயர்கள் பண்புகள் ஆகியவற்றோடு தரவு வகைகளையும் குறிப்பிட்டு, ஒரு அட்டவணையை உருவாக்கவும்.				20200411 15:09:53
@@ -71943,7 +71943,7 @@ dbaccess	source\ui\app\app.src	0	string	STR_FRM_LABEL				0	ta	படிவத்
 dbaccess	source\ui\app\app.src	0	string	STR_RPT_LABEL				0	ta	அறிக்கையின் பெயர் (~R)				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_FOLDER_LABEL				0	ta	கோப்புறையின் பெயர் (~o)				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS				0	ta	பதிக்கப்பட்ட மேக்ரோக்களுடைய படிவங்களையும் அறிக்கைகளையும் ஆவணம் கொண்டுள்ளது.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ta	Macros should be embedded into the database document itself.\n\nYou can continue to use your document as before, however, you are encouraged to migrate your macros. The menu item 'Tools - Migrate Macros...' will assist you with this.\n\nNote that you won't be able to embed macros into the database document itself until this migration is done.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ta	மேக்ரோகள் தரவுத்தள ஆவணத்திலேயே பதிக்கப்படல் வேண்டும்.\n\nஉங்கள் ஆவணத்தை முன்பைப் போலவே நீங்கள் தொடர்ந்து பயன்படுத்தலாம், ஆனால் உங்கள் மேக்ரோக்களை இடம்பெயர்ப்பது நல்லது. 'கருவிகள் / மேக்ரோக்களை இடம்பெயர் ...' பட்டியல் உருப்படி இதற்கு உதவும்.\n\nஇவ்விடம்பெயர்ப்பு நிகழும் வரை ரேக்ரோக்களை உங்களால் தரவுத்தள ஆவணத்தில் பதிக்க இயலாது என்பதைக் கவனத்தில் கொள்ளவும்.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_EMBEDDED_DATABASE				0	ta	பதிக்கப்பட்ட தரவுத்தளம்				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_NO_DIFF_CAT				0	ta	பல விதங்களைத் தேர்ந்தெடுக்கமுடியாது				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_UNSUPPORTED_OBJECT_TYPE				0	ta	ஆதரவில்லாத பொருள் காணப்படுகிறது ($type$)				20200411 15:09:53
@@ -72241,10 +72241,10 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	pushbutton	TAB_PAGE_USERADMIN	PB_DELETEUS
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	TAB_PAGE_USERADMIN	FL_TABLE_GRANTS			0	ta	தேர்ந்தெடுக்கப்பட்ட  பயனருக்கான அணுகு உரிமைகள்				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	querybox	QUERY_USERADMIN_DELETE_USER				0	ta	நீங்கள் பயனரை அழிக்க விரும்புகிறீர்களா?				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	ta	தரவுத்தளம் பயனர் நிர்வாகத்தை ஆதரிக்கவில்லை.				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ta	User "$name$: $"				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ta	பயனர்"$name$:  $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	ta	பழைய கடவுச்சொல் (~a)				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	ta	கடவுச்சொல் (~P)				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ta	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ta	கடவுச்சொல்லை  உறுதிசெய் (~C)				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	ta	கடவுச்சொல்லை மாற்று				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	ta	கடவுச்சொல் பொருந்தவில்லை. கடவுச்சொல்லை மறுபடியும் உள்ளிவும்.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	ta	ஒரு தரவு மூலத்தைத் தேர்ந்தெடு:				20200411 15:09:53

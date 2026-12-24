@@ -189,12 +189,12 @@ reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	valu
 reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	value	.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.TextBoxBoundContent	DisplayName			0	sv	Innehåll omgärdat av textruta				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	sv	Standard				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/Formatting	UIName			0	sv	Formatering				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	sv	Report Controls				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	sv	Rapportkontroller				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	sv	Ritobjekt				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	sv	Justera				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionalignmentbar	UIName			0	sv	Justera vid avsnitt				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionshrinkbar	UIName			0	sv	Förminska vid avsnitt				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	sv	Object Resizing				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	sv	Storleksändring av objekt				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ColumnHeaderFooter	Label			0	sv	Kolumnhuvud/Kolumnfot				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ConditionalFormatting	Label			0	sv	Villkorsformatering ...				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:DbSortingAndGrouping	Label			0	sv	Sortering och gruppering				20200411 15:09:53
@@ -2373,7 +2373,7 @@ svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_BIBLIOGRAPHY			!defined _GLOBLMN_HR
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_PLUGINS_ACTIVE			!defined _GLOBLMN_HRC	0	sv	P~lug-in				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_IMAP			!defined _GLOBLMN_HRC	0	sv	Bildkarta				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_OBJECT			!defined _GLOBLMN_HRC	0	sv	~Objekt				20200411 15:09:53
-svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_ATTR_ZOOM			!defined _GLOBLMN_HRC	0	sv	~Zoom...				20200411 15:09:53
+svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_ATTR_ZOOM			!defined _GLOBLMN_HRC	0	sv	~Skala…				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEFUNCTIONBAR			!defined _GLOBLMN_HRC	0	sv	~Funktionsfält				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEOBJECTBAR			!defined _GLOBLMN_HRC	0	sv	~Objektfält				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEINETBAR			!defined _GLOBLMN_HRC	0	sv	Internetfält				20200411 15:09:53
@@ -3170,7 +3170,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	sv	3D				2020
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	sv	Svart 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	sv	Svart 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	sv	Blått				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	sv	Brown				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	sv	Brun				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	sv	Valuta				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	sv	Valuta 3D				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	sv	Valuta grått				20200411 15:09:53
@@ -3331,7 +3331,7 @@ svx	source\dialog\rubydialog.src	0	fixedtext	RID_SVXDLG_RUBY	FT_PREVIEW			195	sv
 svx	source\dialog\rubydialog.src	0	okbutton	RID_SVXDLG_RUBY	PB_APPLY			50	sv	~Använd				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	pushbutton	RID_SVXDLG_RUBY	PB_CLOSE			50	sv	Stä~ng				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	modelessdialog	RID_SVXDLG_RUBY		HID_RUBY_DIALOG		227	sv	Guiden Asiatisk fonetik				20200411 15:09:53
-svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	sv	[All]				20200411 15:09:53
+svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	sv	[Alla]				20200411 15:09:53
 svx	source\src\app.src	0	errorbox	RID_ERRBOX_MODULENOTINSTALLED				0	sv	Det gick inte att utföra den här åtgärden. %PRODUCTNAME-programmodulen som behövs till det är inte installerad.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_ERROR			0	sv	Fel				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_WARNING			0	sv	Varning				20200411 15:09:53
@@ -13870,17 +13870,17 @@ officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	valu
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/Mapping	Label			0	sv	~Kolumn-arrangemang...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/autoFilter	Label			0	sv	AutoFilter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/query	Label			0	sv	Sökord				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	sv	Remove Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	sv	Ta bort filter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/sdbsource	Label			0	sv	~Välj datakälla...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	sv	Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	sv	Tabell				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/standardFilter	Label			0	sv	~Filtrera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/designobjectbar	UIName			0	sv	Design				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/sqlobjectbar	UIName			0	sv	SQL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	sv	Sökningsutkast				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graffilterbar	UIName			0	sv	Grafikfilter				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	sv	Picture				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	sv	Bild				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawobjectbar	UIName			0	sv	Egenskaper för ritobjekt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	sv	Page Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	sv	Förhandsgranskning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/extrusionobjectbar	UIName			0	sv	3D-inställningar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formtextobjectbar	UIName			0	sv	Textruteformatering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formsfilterbar	UIName			0	sv	Formulärfilter				20200411 15:09:53
@@ -13889,17 +13889,17 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/moreformcontrols	UIName			0	sv	Fler kontroller				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formdesign	UIName			0	sv	Formulärutkast				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formatobjectbar	UIName			0	sv	Formatering				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	sv	Insert				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	sv	Infoga				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertcellsbar	UIName			0	sv	Infoga celler				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	sv	Standard				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	sv	Sök				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	sv	Textformatering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	sv	Verktyg				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	sv	Full Screen				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	sv	Helskärm				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	sv	Standard (visningsläge)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	sv	Teckning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	sv	Medieuppspelning				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	sv	Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	sv	Färg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	sv	Justera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	sv	Grundformer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	sv	Blockpilar				20200411 15:09:53
@@ -13931,7 +13931,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	val
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	sv	Infoga				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertobjectbar	UIName			0	sv	Infoga objekt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/oleobjectbar	UIName			0	sv	OLE-objekt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	sv	Optimize				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	sv	Optimera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/previewobjectbar	UIName			0	sv	Förhandsgranskning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/drawtextobjectbar	UIName			0	sv	Textobjekt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	sv	Standard (visningsläge)				20200411 15:09:53
@@ -13966,7 +13966,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-plus	Label			0	sv	Plus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-random-bars	Label			0	sv	Linjer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-spiral-in	Label			0	sv	Spiral in				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	sv	Split				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	sv	Dela				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-stretchy	Label			0	sv	Tänjbar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-diagonal-squares	Label			0	sv	Diagonala fyrkanter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-swivel	Label			0	sv	Virvel				20200411 15:09:53
@@ -14001,7 +14001,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fade-in-and-zoom	Label			0	sv	Tona in och zooma				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-glide	Label			0	sv	Glida				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-expand	Label			0	sv	Utöka				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	sv	Flip				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	sv	Spegelvänd				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fold	Label			0	sv	Vik				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-fill-color	Label			0	sv	Ändra fyllningsfärg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-font	Label			0	sv	Ändra teckensnitt				20200411 15:09:53
@@ -14111,8 +14111,8 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-left	Label			0	sv	Studsa vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-right	Label			0	sv	Studsa höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-curvy-left	Label			0	sv	Kurva åt vänster				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	sv	Left				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	sv	Right				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	sv	Vänster				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	sv	Höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-left	Label			0	sv	Spiral åt vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-right	Label			0	sv	Spiral åt höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-sine-wave	Label			0	sv	Sinusbåge				20200411 15:09:53
@@ -14225,7 +14225,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-left-up	Label			0	sv	Täck upp åt vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-down	Label			0	sv	Täck ned åt höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-up	Label			0	sv	Täck upp åt höger				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	sv	Cut				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	sv	Klipp ut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut-through-black	Label			0	sv	Klipp i svart				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.dissolve	Label			0	sv	Lös upp				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.fade-smoothly	Label			0	sv	Tona ut mjukt				20200411 15:09:53
@@ -14358,7 +14358,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteCell	Label			0	sv	Radera c~eller...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	Label			0	sv	~Ta bort kolumnbrytning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	ContextLabel			0	sv	~Kolumnbrytning				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	sv	Delete Comment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	sv	Ta bort kommentar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	Label			0	sv	~Radera pivå-tabell				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	ContextLabel			0	sv	~Ta bort				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePrintArea	Label			0	sv	~Ta bort utskriftsområde				20200411 15:09:53
@@ -14443,15 +14443,15 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	sv	Byt namn på ark				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	sv	Nästa sida				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	sv	~Normal-vy				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	sv	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	sv	~Normalt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	sv	Visa kommentar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	sv	Talformat: radera decimal				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	sv	Talformat: lägg till decimal				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatType	Label			0	sv	Talformat-typ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorHorizontal	Label			0	sv	Spegelvänd objekt horisontellt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	sv	Flip Vertically				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	sv	Spegelvänd vertikalt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	Label			0	sv	Formatera ~sida...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	sv	~Page...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	sv	~Sida...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PagebreakMode	Label			0	sv	~Sidbrytnings-förhandsvisning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PreviousPage	Label			0	sv	Föregående sida				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Protect	Label			0	sv	Skydda ~ark...				20200411 15:09:53
@@ -14469,7 +14469,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScalingFactor	Label			0	sv	Skalningsfaktor				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScenarioManager	Label			0	sv	Sc~enarion...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectArrayFormula	Label			0	sv	Välj matrisformel				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	sv	Select Column				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	sv	Välj kolumn				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	Label			0	sv	Välj data~område...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	ContextLabel			0	sv	Välj ~område...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectData	Label			0	sv	Välj dataområde				20200411 15:09:53
@@ -14627,7 +14627,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optionsbar	UIName			0	sv	Alternativ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/rectanglesbar	UIName			0	sv	Rektanglar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	sv	Position				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	sv	Slide Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	sv	Diabildssorterare				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewobjectbar	UIName			0	sv	Bildvy				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	sv	Standard				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/textbar	UIName			0	sv	Text				20200411 15:09:53
@@ -14640,7 +14640,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	sv	Standard (visningsläge)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	sv	Medieuppspelning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	sv	Färg				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	sv	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	sv	Kommentarer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/masterviewtoolbar	UIName			0	sv	Bakgrundsvy				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	sv	Optimera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	sv	Sök				20200411 15:09:53
@@ -14695,12 +14695,12 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBConvertToView	Label			0	sv	Skapa som vy				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSAdvancedSettings	Label			0	sv	Avancerade inställningar...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSConnectionType	Label			0	sv	Anslutningstyp…				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	sv	Properties...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	sv	Delete				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	sv	Egenskaper…				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	sv	Radera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDirectSQL	Label			0	sv	SQL...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDisablePreview	Label			0	sv	Ingen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDistinctValues	Label			0	sv	Distinkta värden				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	sv	Edit...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	sv	Redigera…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEditSqlView	Label			0	sv	Redigera i SQL-vy...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormDelete	Label			0	sv	Radera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormEdit	Label			0	sv	Redigera…				20200411 15:09:53
@@ -14709,7 +14709,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBIndexDesign	Label			0	sv	~Index-utformning...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBMigrateScripts	Label			0	sv	Migrera Makron...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFolder	Label			0	sv	Mapp...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	sv	Form...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	sv	Formulär...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilot	Label			0	sv	Formulärguiden…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilotWithPreSelection	Label			0	sv	Formulärguiden…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewQuery	Label			0	sv	Sökning (designvy)...				20200411 15:09:53
@@ -14726,7 +14726,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryDelete	Label			0	sv	Radera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryEdit	Label			0	sv	Redigera…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryOpen	Label			0	sv	Öppna databasobjekt...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	sv	Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	sv	Förhandsgranskning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryRename	Label			0	sv	Byt namn…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRefreshTables	Label			0	sv	Uppdatera tabeller				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRelationDesign	Label			0	sv	Relationer...				20200411 15:09:53
@@ -14735,7 +14735,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportEdit	Label			0	sv	Redigera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportOpen	Label			0	sv	Öppna databasobjekt...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportRename	Label			0	sv	Byt namn...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	sv	Select All				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	sv	Markera alla				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportAsMail	Label			0	sv	Rapport som e-post...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportToWriter	Label			0	sv	Rapport till textdokument...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBShowDocInfoPreview	Label			0	sv	Dokumentinformation				20200411 15:09:53
@@ -14791,11 +14791,11 @@ officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.C
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress6	Title			0	sv	Bildsväxling				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress7	Title			0	sv	Tabellutkast				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.EmptyPanel	Title			0	sv	Tom				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	sv	Alignment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	sv	Justering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.CellAppearancePropertyPanel	Title			0	sv	Cellutseende				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.NumberFormatPropertyPanel	Title			0	sv	Talformat…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ParaPropertyPanel	Title			0	sv	Stycke				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	sv	Wrap				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	sv	Textanpassning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SwNavigatorPanel	Title			0	sv	Navigator				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ScNavigatorPanel	Title			0	sv	Navigator				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SdNavigatorPanel	Title			0	sv	Navigator				20200411 15:09:53
@@ -14851,14 +14851,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	sv	Lägg till tabell...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	sv	Bevakare på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddressBookSource	Label			0	sv	~Adressbokskälla...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	sv	Align Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	sv	Justera underkant				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignCenter	Label			0	sv	~Centrerat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignHorizontalCenter	Label			0	sv	Justering centrerat horisontellt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignDown	Label			0	sv	~Underst				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	sv	Align Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	sv	Vänsterjustera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignMiddle	Label			0	sv	~Mitten				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	sv	Align Right				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	sv	Align Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	sv	Högerjustera				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	sv	Justera mot överkant				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignUp	Label			0	sv	~Överst				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Arc	Label			0	sv	Ellipsbåge				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ArrowShapes	Label			0	sv	Blockpilar				20200411 15:09:53
@@ -14899,7 +14899,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMemo	Label			0	sv	AutoPilot: PM				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMenu	Label			0	sv	~Guider				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotPresentations	Label			0	sv	Guide: Presentation				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	sv	Sum				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	sv	Summa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AvailableToolbars	Label			0	sv	Verk~tygsrader				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundColor	Label			0	sv	Bakgrundsfärg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundPatternController	Label			0	sv	Bakgrundsmönster				20200411 15:09:53
@@ -14958,9 +14958,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.rectangular-callout	Label			0	sv	Rektangulär				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-callout	Label			0	sv	Rund				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-rectangular-callout	Label			0	sv	Rundad rektangulär				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	sv	Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	sv	Underst				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertCenter	Label			0	sv	Centrerad (vertikal)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	sv	Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	sv	Överst				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CenterPara	Label			0	sv	Centrerat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToFullWidth	Label			0	sv	N~ormal bredd				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHalfWidth	Label			0	sv	~Halv bredd				20200411 15:09:53
@@ -14988,12 +14988,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	sv	Cirkel, ofylld				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	sv	Radera historik				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	sv	~Ta bort				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	sv	~Close				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	sv	Close Preview				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	sv	Close Window				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	sv	Font Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	sv	~Stäng				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	sv	Stäng förhandsgranskning				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	sv	Stäng fönster				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	sv	Teckenfärg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	sv	~Färgfältet				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	sv	~Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	sv	~Färg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	sv	Kombinationsfält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Combobox	Label			0	sv	Kombinationsfält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignBottom	Label			0	sv	Nere				20200411 15:09:53
@@ -15003,7 +15003,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignLeft	Label			0	sv	Vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignRight	Label			0	sv	Höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignTop	Label			0	sv	Uppe				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	sv	Center				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	sv	Centrera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalDefault	Label			0	sv	Standard				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonTaskBarVisible	Label			0	sv	Presentation				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CompareDocuments	Label			0	sv	~Jämför dokument...				20200411 15:09:53
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	sv	Aktuellt språk				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	sv	Aktuellt numrering list Typ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	sv	Aktuellt klockslag				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	sv	Cu~t				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	sv	~Klipp ut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	sv	Explorer på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	sv	~Datakällor...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	sv	Datumfält				20200411 15:09:53
@@ -15052,15 +15052,15 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultBullet	Label			0	sv	Punktuppställning på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultNumbering	Label			0	sv	Numrering på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Delete	Label			0	sv	~Radera innehåll...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	sv	Delete All Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	sv	~Ta bort alla kommentarer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAuthor	Label			0	sv	Ta bort alla kommentarer från den här författaren				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	Label			0	sv	Radera kolumner				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	sv	~Columns				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	sv	~Kolumner				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteComment	Label			0	sv	Ta bort kommentar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteFrame	Label			0	sv	Radera ram				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	sv	Delete Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	sv	Radera datapost				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	Label			0	sv	Radera rader				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	sv	~Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	sv	~Rader				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DesignerDialog	Label			0	sv	~Stilar och formatering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeColumns	Label			0	sv	~Fördela kolumner jämnt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeRows	Label			0	sv	Fördela rader jämnt  				20200411 15:09:53
@@ -15079,7 +15079,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EnterGroup	Label			0	sv	~Gå in i gruppering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	Label			0	sv	Välj kolumn				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	ContextLabel			0	sv	~Kolumner				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	sv	Select Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	sv	Markera rader				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	ContextLabel			0	sv	~Rader				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDialog	Label			0	sv	Exportera dialogruta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDirectToPDF	Label			0	sv	Exportera som PDF direkt				20200411 15:09:53
@@ -15179,7 +15179,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormDesignTools	Label			0	sv	Formulärutkast				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilter	Label			0	sv	Formulärbaserat filter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExecute	Label			0	sv	Använd formulärbaserat filter				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	sv	Close				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	sv	Stäng				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterNavigator	Label			0	sv	Filternavigation				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFiltered	Label			0	sv	Använd filter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormProperties	Label			0	sv	Form~ulär...				20200411 15:09:53
@@ -15205,7 +15205,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	sv	Markera sida nedåt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	sv	Markera till raden under				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	sv	Till vänster				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	sv	Page Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	sv	En sida åt vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	sv	Markera sida åt vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	sv	Markera åt vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	sv	Till höger				20200411 15:09:53
@@ -15250,7 +15250,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	sv	~Gruppera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GroupBox	Label			0	sv	Grupperingsram				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Groupbox	Label			0	sv	Grupperingsram				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	sv	Increase Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	sv	Förstora tecken				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HFixedLine	Label			0	sv	Horisontell linje				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	sv	Horisontell rullningslist				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	sv	Hangul/Hanja-konvertering...				20200411 15:09:53
@@ -15271,7 +15271,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	sv	Importera dialogruta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	sv	Öka indrag				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	sv	~Film och ljud				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	sv	Comme~nt				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	sv	Komment~ar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	sv	Förf~attare				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	sv	Infoga visitkort				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	sv	In~foga kolumnbrytning				20200411 15:09:53
@@ -15303,7 +15303,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectChart	Label			0	sv	~Diagram...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectFloatingFrame	Label			0	sv	Float~ing Frame...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectStarMath	Label			0	sv	~Formel...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	sv	~Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	sv	~Sidnummer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPatternField	Label			0	sv	Maskerat fält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPlugin	Label			0	sv	~Plug-in...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPushbutton	Label			0	sv	Kommandoknapp				20200411 15:09:53
@@ -15335,7 +15335,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	sv	Placera till vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	sv	Aktuellt bibiliotek				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	sv	Linje				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	sv	Line Ends with Arrow				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	sv	Linje med pilslut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineCap	Label			0	sv	Linje-ände stil				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineDash	Label			0	sv	Punktlinjer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineEndStyle	Label			0	sv	Linjeslutsstil				20200411 15:09:53
@@ -15348,7 +15348,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LoadBasic	Label			0	sv	Infoga BASIC-källtext				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LoadConfiguration	Label			0	sv	Ladda konfiguration				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroBarVisible	Label			0	sv	Makrolist på/av				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroDialog	Label			0	sv	%PRODUCTNAME ~Basic...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroDialog	Label			0	sv	%PRODUCTNAME ~grundläggande...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroOrganizer	Label			0	sv	%PRODUCTNAME Basic Macro Organizer...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroOrganizer?TabId:short=1	Label			0	sv	Ordna ~dialogrutor...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MacroRecorder	Label			0	sv	Spela in makro				20200411 15:09:53
@@ -15358,30 +15358,30 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MatchGroup	Label			0	sv	Sök parentes				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MenuBarVisible	Label			0	sv	Meny på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Merge	Label			0	sv	~Sammanfoga				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	sv	Merge Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	sv	Sammanfoga celler				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeDocuments	Label			0	sv	Sammanfoga ~dokument...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifiedStatus	Label			0	sv	Dokument ändrat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifyFrame	Label			0	sv	Ramegenskaper				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModuleDialog	Label			0	sv	Välj modul				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreControls	Label			0	sv	Fler kontroller				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreDictionaries	Label			0	sv	Fler ordlistor online...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	sv	Name...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	sv	Namn...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	sv	Navigationsrad				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	sv	Navigationslist på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	sv	Na~vigatör				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	sv	New Document From Template				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	sv	Nytt dokument från mall				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	sv	Nytt FrameSet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	sv	Ny presentation				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	sv	Ny datapost				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewWindow	Label			0	sv	~Nytt fönster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NextRecord	Label			0	sv	Nästa datapost				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	sv	Number Format: Currency				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	sv	Talformat: Valuta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDate	Label			0	sv	Number Format: Date				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	sv	Number Format: Decimal				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	sv	Number Format: Percent				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	sv	Number Format: Exponential				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	sv	Number Format: Standard				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	sv	Number Format: Time				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	sv	Talformat: Decimal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	sv	Talformat: Procent				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	sv	Talformat: Exponentiellt				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	sv	Talformat: Standard				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	sv	Talformat: Tid				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumericField	Label			0	sv	Numeriskt fält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignLeft	Label			0	sv	~Vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignRight	Label			0	sv	Höge~r				20200411 15:09:53
@@ -15390,18 +15390,18 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectCatalog	Label			0	sv	Objektkatalog				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	sv	Framåt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	sv	~Objekt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	sv	Description...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	sv	Beskrivning...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	sv	~Öppna...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	sv	Öppna hyperlänk				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	sv	Öppna i utkastläge				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	sv	Öppna Smarta etikettmenyn				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	sv	~Redigera...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	sv	Load URL				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	sv	Ladda URL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	sv	~XML-filterinställningar...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	sv	Optimera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	sv	~Alternativfält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionsTreeDialog	Label			0	sv	~Alternativ...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	sv	Sort...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	sv	Sortera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Organizer	Label			0	sv	~Organisera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineBullet	Label			0	sv	~Listpunkter och numrering...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineCollapse	Label			0	sv	Dölj understycken				20200411 15:09:53
@@ -15418,10 +15418,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	Label			0	sv	Sidinställningar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	ContextLabel			0	sv	~Sida...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	sv	Vänster-till-höger				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	sv	Right-To-Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	sv	Höger till vänster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	sv	~Stycke...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	sv	~Klistra in				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	sv	Paste ~Special...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	sv	Klistra in ~special...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	sv	Maskerat fält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	sv	Ellipssektor				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie_Unfilled	Label			0	sv	Ellipssektor, ofylld				20200411 15:09:53
@@ -15444,7 +15444,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	sv	Textpost				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSave	Label			0	sv	Spara datapost				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSearch	Label			0	sv	Sök datapost...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	sv	Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	sv	Datapost				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecTotal	Label			0	sv	Antal dataposter				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecUndo	Label			0	sv	Ångra: inmatning av data				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecentFileList	Label			0	sv	Senaste dok~umenten				20200411 15:09:53
@@ -15454,7 +15454,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Rounded_Unfilled	Label			0	sv	Avrundad rektangel, ofylld				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Unfilled	Label			0	sv	Rektangel, ofylld				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Redo	Label			0	sv	Det går inte att återställa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	sv	Refresh				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	sv	Uppdatera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RefreshFormControl	Label			0	sv	Uppdateringskontroll				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Reload	Label			0	sv	Ladda på nytt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RemoveFilter	Label			0	sv	Ta bort filter				20200411 15:09:53
@@ -15462,9 +15462,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RenameObject	Label			0	sv	Namn...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repaint	Label			0	sv	Rita om				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	sv	~Repetera				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	sv	Repeat Search				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	sv	Upprepa sökning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ReplyComment	Label			0	sv	Svara kommentar				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	sv	~Default Formatting				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	sv	~Standardformatering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RestoreEditingView	Label			0	sv	Återställ redigeringsvy				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RightPara	Label			0	sv	Placera till höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	sv	~Asiatisk fonetikguide...				20200411 15:09:53
@@ -15488,9 +15488,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SearchDialog	Label			0	sv	~Sök och ersätt...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Select	Label			0	sv	Markera ~allt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectAll	Label			0	sv	Markera ~allt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	sv	Select				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	sv	Select Table				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	sv	~Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	sv	Urval				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	sv	Markera tabell				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	sv	~Tabell				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	sv	Urval				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	sv	Skicka standardfax				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	sv	Dokument som ~e-post...				20200411 15:09:53
@@ -15499,10 +15499,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	sv	E-posta som P~DF...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	sv	~Längst bak				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	Label			0	sv	Förankra till sid~a				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	sv	To P~age				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	sv	Till ~sidan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	sv	Kantlinjer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	sv	~Standardformatering				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	sv	Propert~ies...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	sv	~Egenskaper...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	sv	I bakgrunden				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	sv	I förgrunden				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	sv	Skugga				20200411 15:09:53
@@ -15515,7 +15515,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	sv	ItemBrowser på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	sv	Egenskaper				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	sv	Verk~tygsfält				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	sv	Reduce Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	sv	Förminska tecken				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Signature	Label			0	sv	~Digitala signaturer...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SimEditOptions	Label			0	sv	Bildalternativ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Size	Label			0	sv	Storlek				20200411 15:09:53
@@ -15533,7 +15533,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpellingDialog	Label			0	sv	~Rättstavning...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpinButton	Label			0	sv	Rotationsknapp				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Spinbutton	Label			0	sv	Rotationsknapp				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	sv	Split Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	sv	Dela celler				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitHorizontal	Label			0	sv	Dela ram horisontellt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentHorizontal	Label			0	sv	Dela FrameSet horisontellt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentVertical	Label			0	sv	Dela FrameSet vertikalt				20200411 15:09:53
@@ -15566,10 +15566,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	sv	~Katalog...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	sv	Ny formatmall från markering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	sv	Uppdatera formatmall				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	sv	Subscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	sv	Nedsänkt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	sv	~Subtrahera				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	sv	Superscript				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	sv	Flip Horizontally				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	sv	Upphöjd				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	sv	Spegelvänd horisontellt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	sv	Spegelvänd vertikalt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	sv	Textdokumentalternativ				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwitchControlDesignMode	Label			0	sv	Designläge på/av				20200411 15:09:53
@@ -15596,7 +15596,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TabDialog	Label			0	sv	Ordningsföljd för aktivering...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDesign	Label			0	sv	Tabellutkast…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDialog	Label			0	sv	Ta~bellegenskaper...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	sv	So~rt...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	sv	~Sortera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TaskPane	Label			0	sv	Task Pane				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Sidebar	Label			0	sv	Sidofält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TestMode	Label			0	sv	Testläge på/av				20200411 15:09:53
@@ -15607,8 +15607,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	sv	Textriktning från vänster till höger				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	sv	Textriktning uppifrån och ned				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	sv	~Synonymordbok...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	sv	Time Field				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	sv	Change Anchor				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	sv	Tidsfält				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	sv	Byt förankring				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	sv	Brytpunkt på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	sv	Brytpunkt aktiverad/deaktiverad				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleControlFocus	Label			0	sv	Kontrollfältfokus				20200411 15:09:53
@@ -15645,14 +15645,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	sv	~Zooma...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	sv	Zoom 100%				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	sv	Först~ora				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	sv	Zoom Out				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	sv	~Zooma ut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	sv	Nästa bild				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	sv	Objektzoom				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	sv	Optimal				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	sv	För~minska				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	sv	Hela sidan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	sv	Sidbredd				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	sv	Zoom In				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	sv	Zooma in				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	sv	Förra bilden				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	sv	Skala				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	sv	~Tilläggshanteraren...				20200411 15:09:53
@@ -15661,7 +15661,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	sv	~Ankare				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	sv	Place~ra				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	sv	~Ändringar				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	sv	~Edit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	sv	R~edigera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	sv	Fältkomma~ndo				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	sv	~Spegelvänd				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	sv	~Tecken...				20200411 15:09:53
@@ -15670,13 +15670,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	sv	Formateringsmarkör				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	sv	~Bildobjekt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	sv	~Gruppera				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	sv	~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	sv	~Hjälp				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	sv	~Infoga				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	sv	~Språk				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	sv	~Makron				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	sv	~Justering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	sv	~Objekt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	sv	~File				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	sv	~Arkiv				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	sv	~Former				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	sv	Skanna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	sv	Ski~cka				20200411 15:09:53
@@ -15686,10 +15686,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	sv	~Rättstavning				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	sv	~Dokumentmall				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	sv	Verk~tygsrader				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	sv	~Tools				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	sv	~Verktyg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	sv	~Ändra skiftläge				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	sv	~View				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	sv	~Window				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	sv	Vi~sa				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	sv	~Fönster				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	sv	~Subtrahera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptChange	Label			0	sv	Godkänn ändring				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptTracedChange	Label			0	sv	Godkänn ändring				20200411 15:09:53
@@ -15729,7 +15729,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	sv	Minska indrag med enhet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	sv	En nivå nedåt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	sv	Nedåt en nivå med understycken				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	sv	Delete Row				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	sv	Radera rad				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	sv	Radera till radslut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	sv	Radera till slutet av stycket				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	sv	Radera till slutet av mening				20200411 15:09:53
@@ -15753,7 +15753,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExpandGlossary	Label			0	sv	Utför AutoText-post				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FieldDialog	Label			0	sv	~Fältkommando...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fieldnames	Label			0	sv	~Fältnamn				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	sv	Fields				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	sv	Fält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FootnoteDialog	Label			0	sv	~Fotnoter/slutnoter...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatColumns	Label			0	sv	Ko~lumner...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatDropcap	Label			0	sv	Anfanger				20200411 15:09:53
@@ -15799,7 +15799,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextSentenceSel	Label			0	sv	Markera till nästa mening				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextTableFormula	Label			0	sv	Till nästa tabellformel				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextWrongTableFormula	Label			0	sv	Till nästa felaktiga tabellformel				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	sv	To Page				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	sv	Till sidan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevIndexMark	Label			0	sv	Till föregående indexmarkering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevInputField	Label			0	sv	Till föregående inmatningsfält				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevObject	Label			0	sv	Till föregående objekt				20200411 15:09:53
@@ -15808,7 +15808,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevTableFormula	Label			0	sv	Till föregående tabellformel				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevWrongTableFormula	Label			0	sv	Till föregående felaktiga tabellformel				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Graphic	Label			0	sv	Grafik på/av				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	sv	Picture...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	sv	Bild...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	ContextLabel			0	sv	~Bild…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HScroll	Label			0	sv	Rulla horisontellt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HeadingRowsRepeat	Label			0	sv	Upprepa rubrikrader				20200411 15:09:53
@@ -15894,7 +15894,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageColumnType	Label			0	sv	Sidokolumntyp				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDown	Label			0	sv	Nästa sida				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDownSel	Label			0	sv	Markera till nästa sida				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	sv	Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	sv	Sidnummer				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleApply	Label			0	sv	Tilldela sidformatmall				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleName	Label			0	sv	Sidformatmall				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageUp	Label			0	sv	Föregående sida				20200411 15:09:53
@@ -15940,7 +15940,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetMultiSelection	Label			0	sv	Multimarkering på				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalColumnWidth	Label			0	sv	Optimal kolumnbredd				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalRowHeight	Label			0	sv	Optimal radhöjd				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	sv	Row Height...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	sv	~Radhöjd…				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShadowCursor	Label			0	sv	Direktmarkör på/av				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShiftBackspace	Label			0	sv	Backsteg (ovanför returtangenten)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowBookview	Label			0	sv	Förhandsgranskning av bok				20200411 15:09:53
@@ -15950,7 +15950,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTwoPages	Label			0	sv	Förhandsgranskning: två sidor				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SortDialog	Label			0	sv	Sortera...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SplitTable	Label			0	sv	Dela tabell				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	sv	AutoCorrect				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	sv	AutoRätta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfDocumentSel	Label			0	sv	Markera till början av dokument				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfLineSel	Label			0	sv	Markera till början av rad				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfParaSel	Label			0	sv	Markera till början av stycke				20200411 15:09:53
@@ -16086,7 +16086,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dia	Label			0	sv	Diabildsväxling				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaAuto	Label			0	sv	Automatisk växling				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaEffect	Label			0	sv	Diaeffekt				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	sv	Sli~de Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	sv	Bil~dsortering				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaSpeed	Label			0	sv	Hastighet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaTime	Label			0	sv	Tid				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dismantle	Label			0	sv	Upphäv kombination				20200411 15:09:53
@@ -16171,7 +16171,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NormalMultiPaneGUI	Label			0	sv	~Normalt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMasterPage	Label			0	sv	~Anteckningsförlaga				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMode	Label			0	sv	~Anteckningssida				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	sv	Arrange				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	sv	Ordna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Objects3DToolbox	Label			0	sv	3D-objekt				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutlineMode	Label			0	sv	~Disposition				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutputQualityBlackWhite	Label			0	sv	~Svart och vitt				20200411 15:09:53
@@ -16480,7 +16480,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.8	Name			0	sv	Navigera				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.9	Name			0	sv	Infoga				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.10	Name			0	sv	Format				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	sv	Templates				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	sv	Mallar				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.12	Name			0	sv	Text				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.13	Name			0	sv	Ram				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.14	Name			0	sv	Grafik				20200411 15:09:53
@@ -17463,7 +17463,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	sv	Användarnam
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	sv	Online-uppdatering				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	sv	Registrering				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	sv	Den här guiden hjälper dig genom licensavtalet, att överföra användardata från %OLD_VERSION och att registrera %PRODUCTNAME.\n\nFortsätt genom att klicka på Nästa.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	sv	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	sv	Den här guiden hjälper dig att registrera %PRODUCTNAME.\n\nFortsätt genom att klicka på Nästa.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	sv	~Slutför				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	sv	Du har möjlighet att stödja ett av världens snabbast växande nätverk för programvara med öppen källkod.\n\nHjälp oss att visa att %PRODUCTNAME redan har vunnit betydande marknadsandelar genom att registrera produkten.\n\nRegistreringen är frivillig och utan förpliktelser.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	sv	Det uppstod ett fel när webbläsaren skulle startas.\nKontrollera inställningarna i %PRODUCTNAME och webbläsaren.				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	sv	De nya sidornas 
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	sv	Skapa sidor				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	sv	Ändra sidformat				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	sv	Ändra sidmarginaler				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	sv	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	sv	~Redigera				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	sv	Den här åtgärden raderar listan med arbetssteg som\ngår att ångra. Ändringar som har\ngjorts hittills i dokumentet finns kvar men går\ninte att ångra längre. Vill du fortsätta och\ndärmed tilldela den nya sidformatmallen?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	sv	Visa inte den här ~varningen igen				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	sv	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -18874,7 +18874,7 @@ sd	source\ui\app\strings.src	0	string	STR_INSERT_TABLE				175	sv	Infoga tabell		
 sd	source\ui\app\strings.src	0	string	STR_INSERT_CHART				175	sv	Infoga diagram				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_PICTURE				175	sv	Infoga bild				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_MOVIE				175	sv	Infoga film				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	sv	Function Bar (viewing mode)				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	sv	Funktionslist (visningsläge)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_GRAPHIC_VIEWER_TOOLBOX				175	sv	Funktionslist (visningsläge)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_MEDIA_TOOLBOX				175	sv	Medieuppspelning				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_TABLE_TOOLBOX				175	sv	Tabell				20200411 15:09:53
@@ -18885,9 +18885,9 @@ sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_FORWARD_DRAW				175	sv	%PRODU
 sd	source\ui\app\strings.src	0	string	STR_SAR_WRAP_BACKWARD_DRAW				175	sv	%PRODUCTNAME Draw har sökt till början av dokumentet. Vill du fortsätta sökningen i slutet?				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes1				0	sv	Grafikformat				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	#define	SfxStyleFamiliesRes2				0	sv	Presentationsformat				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	sv	Applied Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	sv	Custom Styles				20200411 15:09:53
-sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	sv	All Styles				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USED				0	sv	Tillämpade stilar				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_USERDEF				0	sv	Anpassade stilar				20200411 15:09:53
+sd	source\ui\app\res_bmp.src	0	string	STR_STYLE_FILTER_ALL				0	sv	Alla stilar				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	1			0	sv	Alla stilar				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	2			0	sv	Tillämpade stilar				20200411 15:09:53
 sd	source\ui\app\res_bmp.src	0	filterlist	DLG_STYLE_DESIGNER.RID_GRAPHICSTYLEFAMILY	3			0	sv	Anpassade stilar				20200411 15:09:53
@@ -18906,8 +18906,8 @@ sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION_LAYOUT	SID_PRESENTATION_LA
 sd	source\ui\app\popup.src	0	menuitem	MN_DIA	SID_SLIDE_TRANSITIONS_PANEL	CMD_SID_SLIDE_TRANSITIONS_PANEL		0	sv	~Bildväxling				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SHOW_SLIDE	SID_SHOW_SLIDE	CMD_SID_SHOW_SLIDE		0	sv	~Visa bild				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_HIDE_SLIDE	SID_HIDE_SLIDE	CMD_SID_HIDE_SLIDE		0	sv	~Dölj bild				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	sv	~Group				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	sv	~Ungroup				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	sv	~Gruppera				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	sv	Upphäv				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_ENTER_GROUP_IMPRESS	SID_ENTER_GROUP	CMD_SID_ENTER_GROUP		0	sv	Gå ~in i				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LEAVE_GROUP_IMPRESS	SID_LEAVE_GROUP	CMD_SID_LEAVE_GROUP		0	sv	~Lämna				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MNSUB_GROUP	MN_SUB_GROUP	HID_MN_SUB_GROUP		0	sv	~Gruppera				20200411 15:09:53
@@ -18918,7 +18918,7 @@ sd	source\ui\app\popup.src	0	menuitem	MN_DIAMODE	SID_DIAMODE	CMD_SID_DIAMODE		0	
 sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION	SID_PRESENTATION	CMD_SID_PRESENTATION		0	sv	~Bildskärmspresentation				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CAPTUREPOINT	SID_CAPTUREPOINT	CMD_SID_CAPTUREPOINT		0	sv	Infog~a stödpunkt/-linje...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SET_SNAPITEM	SID_SET_SNAPITEM	CMD_SID_SET_SNAPITEM		0	sv	~Redigera...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	sv	~Delete				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	sv	~Radera				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_MODIFY_PAGE	SID_MODIFYPAGE	CMD_SID_MODIFYPAGE		0	sv	~Bildlayout				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_FORMAT_PAGE	SID_PAGESETUP	CMD_SID_PAGESETUP		0	sv	Ställ ~in sida...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_INSERT_SLIDE	SID_INSERTPAGE	CMD_SID_INSERTPAGE		0	sv	~Ny bild				20200411 15:09:53
@@ -18939,18 +18939,18 @@ sd	source\ui\app\popup.src	0	menuitem	MN_RENAME_PAGE	SID_RENAMEPAGE	CMD_SID_RENA
 sd	source\ui\app\popup.src	0	menuitem	MN_LINE	SID_ATTRIBUTES_LINE	CMD_SID_ATTRIBUTES_LINE		0	sv	~Linje...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_AREA	SID_ATTRIBUTES_AREA	CMD_SID_ATTRIBUTES_AREA		0	sv	O~mråde...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXTATTR	SID_TEXTATTR_DLG	CMD_SID_TEXTATTR_DLG		0	sv	Te~xt...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	sv	~Connector...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	sv	Förbindelse...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_NEW_ROUTING	SID_CONNECTION_NEW_ROUTING	CMD_SID_CONNECTION_NEW_ROUTING		0	sv	~Återställ routing				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	sv	Dimen~sions...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	sv	Dimensionering...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TRANSFORM	SID_ATTR_TRANSFORM	CMD_SID_ATTR_TRANSFORM		0	sv	P~osition och storlek...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sv	Edit ~Points				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sv	Redigera ~punkter				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_TOP	CMD_SID_FRAME_TO_TOP		0	sv	Längst ~fram				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	sv	Bring ~Forward				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	sv	Send Back~ward				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	sv	Längre fra~m				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	sv	Längre ba~k				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_BOTTOM	CMD_SID_FRAME_TO_BOTTOM		0	sv	Längst b~ak				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	sv	In Front of ~Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	sv	Be~hind Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	sv	~Reverse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	sv	Framf~ör objektet				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	sv	Bak~om objektet				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	sv	B~yt				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION	SID_POSITION	CMD_SID_POSITION		0	sv	Pla~cera				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR	SID_CHAR_DLG	CMD_SID_CHAR_DLG		0	sv	Te~cken...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR_PARAGRAPH	SID_PARA_DLG	CMD_SID_PARA_DLG		0	sv	St~ycke...				20200411 15:09:53
@@ -18969,19 +18969,19 @@ sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_LINESPACE_20	CMD_SID_ATTR_PARA_LINESPACE_20		0	sv	~Dubbelt radavstånd				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR	DUMMY+1			0	sv	~Radavstånd				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BULLET	SID_CHARMAP	CMD_SID_CHARMAP		0	sv	~Specialtecken...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	sv	~Left				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	sv	~Right				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	sv	~Centered				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	sv	~Vänster				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	sv	~Höger				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	sv	~Centrerad				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_BLOCK	CMD_SID_ATTR_PARA_ADJUST_BLOCK		0	sv	~Marginaljusterad				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN	DUMMY+2			0	sv	~Justering				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_LEFT	CMD_SID_OBJECT_ALIGN_LEFT		0	sv	~Vänster				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_CENTER	CMD_SID_OBJECT_ALIGN_CENTER		0	sv	~Centrerad				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_RIGHT	CMD_SID_OBJECT_ALIGN_RIGHT		0	sv	~Höger				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	sv	~Top				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	sv	C~enter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	sv	~Bottom				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	sv	~Överst				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	sv	~Mitten				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	sv	~Underst				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN	SID_OBJECT_ALIGN	CMD_SID_OBJECT_ALIGN		0	sv	~Justering				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	sv	Close ~Object				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	sv	Slut obje~kt				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sv	Redigera ~punkter				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_MOVE	CMD_SID_BEZIER_MOVE		0	sv	~Flytta punkter				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_INSERT	CMD_SID_BEZIER_INSERT		0	sv	Infoga punkt~er				20200411 15:09:53
@@ -19049,21 +19049,21 @@ sd	source\ui\app\popup.src	0	menuitem	MN_STYLEDT	SID_STYLE_EDIT	CMD_SID_STYLE_ED
 sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_HYPERLINK	SID_EDIT_HYPERLINK	CMD_SID_EDIT_HYPERLINK		0	sv	H~yperlänk...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POINT_EDITMODE	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	sv	~Punkter				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_GLUE_EDITMODE	SID_GLUE_EDITMODE	CMD_SID_GLUE_EDITMODE		0	sv	Fästpunkter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sv	~Insert				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sv	~Modify				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sv	~Infoga				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sv	Ä~ndra				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sv	Radera				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_RENAMELAYER	CMD_SID_RENAMELAYER		0	sv	B~yt namn				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE	DUMMY+7			0	sv	La~yer				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	sv	~Table...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	sv	~Merge				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	sv	~Split...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	sv	Tabell...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	sv	Sammanfoga				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	sv	~Dela...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_NONE	CMD_SID_TABLE_VERT_NONE		0	sv	~Överst				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_CENTER	CMD_SID_TABLE_VERT_CENTER		0	sv	~Mitten				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_BOTTOM	CMD_SID_TABLE_VERT_BOTTOM		0	sv	~Underst				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+10			0	sv	~Cell				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	sv	Space ~Equally				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	sv	~Select				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	sv	~Insert...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	sv	Fördela ~jämnt				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	sv	~Markera				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	sv	~Infoga...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DELETE_ROW	CMD_SID_TABLE_DELETE_ROW		0	sv	~Radera				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+11			0	sv	~Row				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+12	SID_TABLE_DISTRIBUTE_COLUMNS	CMD_SID_TABLE_DISTRIBUTE_COLUMNS		0	sv	Fördela ~jämnt				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	sv	Kolu~mn				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	sv	~Infoga nivå...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	sv	~Ändra nivå...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sv	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	sv	Radera ~nivå...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	sv	Använd i alla bilder				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	sv	Använd i valda bilder				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	sv	Visa stor förhandsgranskning				20200411 15:09:53
@@ -22141,7 +22141,7 @@ filter	source\config\fragments\filters\StarImpress_5_0_Vorlage_ui.xcu	0	value	St
 filter	source\config\fragments\filters\MS_PowerPoint_97_Vorlage_ui.xcu	0	value	MS PowerPoint 97 Vorlage	UIName			0	sv	Microsoft PowerPoint 97/2000/XP-mall				20200411 15:09:53
 filter	source\config\fragments\filters\calc8_template_ui.xcu	0	value	calc8_template	UIName			0	sv	ODF-kalkylbladsmall				20200411 15:09:53
 filter	source\config\fragments\filters\UOF_spreadsheet_ui.xcu	0	value	UOF spreadsheet	UIName			0	sv	Unified Office Format kalkylblad				20200411 15:09:53
-filter	source\config\fragments\filters\MS_Word_2007_XML_ui.xcu	0	value	MS Word 2007 XML	UIName			0	sv	Microsoft Word 2007 XML				20200411 15:09:53
+filter	source\config\fragments\filters\MS_Word_2007_XML_ui.xcu	0	value	MS Word 2007 XML	UIName			0	sv	{0>Microsoft Word 2007 XML<}0{>Microsoft Word 2007 XML<0}				20200411 15:09:53
 filter	source\config\fragments\filters\StarDraw_3_0_Vorlage_ui.xcu	0	value	StarDraw 3.0 Vorlage	UIName			0	sv	StarDraw 3.0-mall				20200411 15:09:53
 filter	source\config\fragments\filters\StarOffice_XML__Writer__ui.xcu	0	value	StarOffice XML (Writer)	UIName			0	sv	%oooxmlformatname% %oooxmlformatversion% textdokument				20200411 15:09:53
 filter	source\config\fragments\filters\math8_ui.xcu	0	value	math8	UIName			0	sv	OpenDocument-formel				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	sv	~Ja				20200411 15
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	sv	~Nej				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	sv	~Upprepa				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	sv	~Hjälp				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	sv	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	sv	~Fler				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	sv	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	sv	~Ignorera				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	sv	~Avbryt				20200411 15:09:53
@@ -29473,7 +29473,7 @@ helpcontent2	source\text\sbasic\shared\03070100.xhp	0	help	par_id3156443				0	sv
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	tit				0	sv	Basic-redigeringsfönstret				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	bm_id3148647				0	sv	\<bookmark_value\>spara; Basic-kod\</bookmark_value\>\<bookmark_value\>ladda; Basic-kod\</bookmark_value\>\<bookmark_value\>Basic-redigerare\</bookmark_value\>\<bookmark_value\>navigera; i Basic-projekt\</bookmark_value\>\<bookmark_value\>långa programkodsrader; i Basic-redigerare\</bookmark_value\>\<bookmark_value\>textrader; i Basic-redigerare\</bookmark_value\>\<bookmark_value\>fortsättning; långa programkodsrader i redigerare\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	hd_id3147264				0	sv	\<link href=\"text/sbasic/shared/01030200.xhp\" name=\"Basic-redigeringsfönstret\"\>Basic-redigeringsfönstret\</link\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	sv	The Basic Editor provides the standard editing functions you are familiar with when working in a text document. It supports the functions of the \<emph\>Edit\</emph\> menu (Cut, Delete, Paste), the ability to select text with the Shift key, as well as cursor positioning functions (for example, moving from word to word with \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> and the arrow keys).				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3145069				0	sv	I Basic-redigeringsfönstret finns flera av de redigeringsverktyg som du använder när du arbetar med ett textdokument. Du kan till exempel använda funktionerna på \<emph\>Redigera\</emph\>-menyn (Klipp ut, Klistra in, Ta bort), markera text med Skift-tangenten eller använda snabbkommandon för att flytta markören (du kan till exempel gå från ord till ord genom att använda \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> och piltangenterna).				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3154686				0	sv	Du kan dela upp långa rader på flera rader genom att infoga ett blanksteg och använda understrykningstecknet (_) som de två sista tecknen på raden. Detta tecken kopplar ihop raden med nästföljande rad till en sammanhängande programkodsrad. (Om "Option Compatible" används i samma Basic-modul, är radfortsättningsfunktionen giltig även för kommenterade rader.)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id3151042				0	sv	Om du klickar på ikonen \<emph\>Kör BASIC\</emph\> på raden \<emph\>Makro\</emph\> startas programkörningen på första raden i Basic-redigeringsfönstret. I programmet körs den första subrutinen eller funktionen och därefter avslutas körningen av programmet. Subrutinen "Main" har inte företräde vid programkörning.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01030200.xhp	0	help	par_id59816				0	sv	Infoga Basic-kod mellan linjer Sub Main och End Sub som visas när du öppnar IDE. Alternativt kan du radera alla linjer och sedan ange din egen Basic-kod.				20200411 15:09:53
@@ -31897,7 +31897,7 @@ helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	sv	Form
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156117	10			0	sv	\<ahelp hid=\"SID_FM_NEW_FORM\"\>Skapar ett nytt formulär i det aktuella dokumentet. \</ahelp\> Om du vill skapa ett \<link href=\"text/shared/02/01170203.xhp\" name=\"subform\"\>underordnat formulär\</link\> lägger du till det nya formuläret under ett överordnat formulär.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3155342				0	sv	Dold kontroll				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3158430				0	sv	\<ahelp hid=\"SID_FM_NEW_HIDDEN\"\>Skapar en dold kontroll i det valda formuläret (som inte visas på skärmen). En dold kontroll har till uppgift att inkludera data som överförs ihop med formuläret.\</ahelp\> Den innehåller ytterligare information eller förklarande text som du kan ange när du skapar formuläret via \<link href=\"text/shared/02/01170101.xhp\" name=\"Special Properties\"\>Speciella egenskaper\</link\> för kontrollen. Välj posten för den dolda kontrollen i \<emph\>Formulärnavigator\</emph\> och välj kommandot \<emph\>Egenskaper\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	sv	You can copy controls in the document through the clipboard (shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C for copying and \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V for inserting). You can copy hidden controls in the \<emph\>Form Navigator\</emph\> by using drag-and-drop while keeping the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> key pressed.				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	sv	Du kan kopiera kontroller i dokumentet via Urklipp (kortkommandona är \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C för att kopiera och \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V för att klistra in). Du kan kopiera dolda kontroller i fönstret \<emph\>Formulär-Navigator\</emph\> genom att använda dra-och-släpp och samtidigt hålla ned \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>-tangenten.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3145068				0	sv	Du kan kopiera kontroller genom att dra och släppa kontrollerna i samma dokument eller mellan två dokument. Öppna ett annat formulärdokument och dra den dolda kontrollen från fönstret \<emph\>Formulärnavigator\</emph\> till fönstret \<emph\>Formulärnavigator\</emph\> i måldokumentet. Klicka på en synlig kontroll direkt i dokumentet, håll musen stilla tills en kopia av kontrollen läggs till i urklippet för dra-och-släpp, och dra kopian till det andra dokumentet. Om du vill skapa en kopia i samma dokument trycker du på \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando \</caseinline\>\<defaultinline\>Ctrl \</defaultinline\>\</switchinline\>när du drar.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3152812				0	sv	Radera				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3154938				0	sv	\<ahelp hid=\"SID_FM_DELETE\"\>Tar bort den markerade posten.\</ahelp\> Detta gör att du kan ta bort såväl enskilda formulärkomponenter som hela formulär med en enda musklickning.				20200411 15:09:53
@@ -33451,7 +33451,7 @@ helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3145154				0	sv	DDE
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154820				0	sv	Du kan skapa en DDE-länk med följande procedur: Markera celler från en $[officename] Calc-tabell, kopiera dem till urklipp, växla till en annan tabell och välj \<emph\>Redigera - Klistra in innehåll\</emph\>. Du kan infoga innehållet som en DDE-länk genom att välja alternativet \<emph\>DDE-länk\</emph\>. När du aktiverar en länk läses det infogade cellområdet från sin ursprungliga fil.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3150439				0	sv	Direkta och indirekta formateringar				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3159254				0	sv	När du formaterar ett dokument utan att använda formatmallar kallas det "direktformatering". Det innebär att du ändrar text eller andra objekt som ramar eller tabeller direkt genom att tillämpa olika attribut. Formateringen gäller endast det markerade området och alla ändringar måste göras separat. Formatmallar däremot tillämpas inte direkt på texten. De definieras först i fönstret Formatmallar och formatering och kan sedan användas. En fördel med detta är att när du ändrar en formatmall ändras alla delar i dokumentet som använder formatmallen ifråga samtidigt.				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	sv	You can remove direct formatting from your document by selecting the entire text with the shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A and then choosing \<emph\>Format - Default Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	sv	Du kan ta bort direktformatering från dokumentet genom att markera hela texten med snabbkommandot \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando \</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A och sedan välja \<emph\>Format - Standardformatering\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	bm_id3155132				0	sv	\<bookmark_value\>Fönster; förankringsdefinition\</bookmark_value\>\<bookmark_value\>Förankra; fönster\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3155132				0	sv	Förankra				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154638				0	sv	\<variable id=\"andock1\"\>Vissa fönster i $[officename], till exempel fönstret Formatmallar och formatering och Navigator, är "förankringsbara" fönster. Du kan flytta de här fönstren, ändra storlek på dem eller förankra dem vid en kant. På varje kant kan du förankra flera fönster ovanpå eller bredvid varandra. Sedan kan du flytta inramningslinjerna och ändra fönstrens relativa proportioner.\</variable\>				20200411 15:09:53
@@ -37282,7 +37282,7 @@ helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3147230			
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3125864				0	sv	Du kan infoga en eller flera poster i den aktuella tabellen i ett kalkylblad genom att markera raderna i datakällvyn och sedan dra och släppa dem i kalkylbladet. Data infogas där du släpper upp musknappen.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3149766				0	sv	Infoga kontrollfält i ett textformulär				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3155132				0	sv	När du skapar ett textformulär som är länkat till en databas kan du generera kontroller genom att använda dra-och-släpp i datakällvyn.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	sv	When you drag a database column into the text document, you insert a field. If you hold down Shift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> while dragging, a text field is inserted, grouped with an appropriate label field. The text field already contains all the database information that you need for the form.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	sv	När du drar en databaskolumn till textdokumentet infogas ett fält. Om du håller ned Skift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Kommando\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> medan du drar, infogas ett textfält som grupperas med lämpligt etikettfält. Textfältet innehåller redan all databasinformation som du behöver för formuläret.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	tit				0	sv	Registrera en adressbok				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	bm_id3152823				0	sv	\<bookmark_value\>Datakällor; registrera adressböcker\</bookmark_value\>\<bookmark_value\>Adressböcker; registrera\</bookmark_value\>\<bookmark_value\>Registrera systemadressbok\</bookmark_value\>\<bookmark_value\>Registrera; adressböcker\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	hd_id3154228				0	sv	\<variable id=\"data_addressbook\"\>\<link href=\"text/shared/guide/data_addressbook.xhp\" name=\"Registrera adressbok\"\>Registrera adressbok\</link\>\</variable\>				20200411 15:09:53
@@ -37972,7 +37972,7 @@ helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3153682				0	s
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153311				0	sv	Anger vilka linjer som visas.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3147242				0	sv	Rasterlinjer				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153088				0	sv	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_GRID\"\>Anger om gitterlinjer ska visas mellan cellerna.\</ahelp\>\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>Om du vill att de ska skrivas ut väljer du \<emph\>Format – Sida – \</emph\>\<link href=\"text/scalc/01/05070500.xhp\" name=\"Tabell\"\>\<emph\>Tabell\</emph\>\</link\> och markerar kryssrutan \<emph\>Gitter\</emph\>.\</caseinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	sv	Color				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	sv	Färg				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3154286				0	sv	\<ahelp hid=\"SC_LISTBOX_RID_SCPAGE_CONTENT_LB_COLOR\"\>Anger en färg för gitterlinjerna i det aktuella dokumentet.\</ahelp\> Om du vill använda de färger som sparades med dokumentet väljer du \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME – Inställningar\</caseinline\>\<defaultinline\>Verktyg – Alternativ\</defaultinline\>\</switchinline\> – %PRODUCTNAME – Visning\</emph\>. Under \<emph\>Schema\</emph\> letar du rätt på inställningen \<emph\>Kalkylblad – Gitterlinjer\</emph\> och anger färgen till "Automatiskt".				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3152349				0	sv	Sidbrytningar				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3151245				0	sv	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_PAGEBREAKS\"\>Anger om sidbrytningar i ett definierat utskriftsområde ska visas.\</ahelp\>				20200411 15:09:53
@@ -38772,7 +38772,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	s
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	sv	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Anger om grafik och objekt ska visas på skärmen.\</ahelp\>\</variable\> Om de här elementen döljs visas tomma ramar som platshållare.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	sv	Du kan också kontrollera hur grafik visas med hjälp av ikonen \<link href=\"text/swriter/02/18120000.xhp\" name=\"Grafik\"\>\<emph\>Grafik på/av\</emph\>\</link\>. Om ett textdokument är öppet visas den här ikonen på verktygsraden \<emph\>Verktyg\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	sv	Om alternativet \<emph\>Grafik och objekt\</emph\> inte är markerat så laddas ingen grafik från Internet. Grafiska objekt som befinner sig i en tabell och saknar storleksangivelse kan orsaka visningsproblem om en webbsida använder äldre HTML-standard.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	sv	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	sv	Tabeller				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	sv	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Visar de tabeller som finns i dokumentet.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	sv	\<ahelp hid=\".uno:TableBoundaries\"\>Om du vill visa tabellbegränsningarna högerklickar du på en tabell och väljer \<emph\>Tabellbegränsningar\</emph\> eller väljer \<emph\>Tabell - Dölj raster\</emph\> i ett Writer dokument.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	sv	Teckningar och kontrollfält				20200411 15:09:53
@@ -43842,7 +43842,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	sv	Redi
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	sv	Visar hur lång tid som filen sammanlagt har varit öppen för redigering sedan den skapades. Redigeringstiden uppdateras när du sparar filen.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	sv	Använd användardata				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	sv	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Sparar användarens fullständiga namn med filen. Du kan redigera namnet genom att välja \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME – Inställningar\</caseinline\>\<defaultinline\>Verktyg – Alternativ\</defaultinline\>\</switchinline\> – $[officename] – Användardata\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	sv	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	sv	Radera				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	sv	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Återställer redigeringstiden till noll, skapelsedatum till aktuellt datum och klockslag, och versionsnumret till 1. Datum för ändringar och utskrift raderas också.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	sv	Mall:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	sv	Visar den dokumentmall som användes för att skapa filen.				20200411 15:09:53
@@ -44634,7 +44634,7 @@ helpcontent2	source\text\shared\01\05010000.xhp	0	help	bm_id3157959				0	sv	\<bo
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	hd_id3153391				0	sv	\<link href=\"text/shared/01/05010000.xhp\" name=\"Standardformatering\"\>Standardformatering\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3145829				0	sv	\<ahelp hid=\".uno:StandardTextAttributes\"\>Tar bort direktformatering och formatering efter teckenformat från markeringen.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3147261				0	sv	\<switchinline select=\"appl\"\>\<caseinline select=\"CHART\"\>\</caseinline\>\<defaultinline\>Direktformatering är formatering som du tilldelar utan att använda formatmall, t.ex. om du väljer fetstil genom att klicka på ikonen \<emph\>Fet\</emph\>.\</defaultinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	sv	To stop applying a direct format, such as underlining, while you type new text at the end of a line, press the right arrow key.				20200411 15:09:53
+helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	sv	Om du vill sluta använda ett direktformat, till exempel understrykning, medan du skriver ny text trycker du på högerpilen. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3146797	4			0	sv	Du kan ändra alla hyperlänkar i den markerade texten till normal text igen genom att välja \<emph\>Format - Standardformatering.\</emph\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	tit				0	sv	Stil				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	bm_id3147366				0	sv	\<bookmark_value\>Text; teckenformatmallar\</bookmark_value\>\<bookmark_value\>Teckensnitt; formatmallar\</bookmark_value\>				20200411 15:09:53
@@ -48026,7 +48026,7 @@ helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147470				0	sv	\<im
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3145129				0	sv	Division				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151319				0	sv	\<image id=\"Graphic5\" src=\"starmath/res/un21213.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_\"\>Ikon\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147527				0	sv	Logiskt ICKE				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	sv	No symbol.				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	sv	Ingen symbol.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3150729				0	sv	Snedstreck / i cirkel				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id1206701				0	sv	Ingen symbol.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151227				0	sv	Liten multiplikationssymbol i cirkel				20200411 15:09:53
@@ -51283,9 +51283,9 @@ helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3150650				0	s
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3149354				0	sv	Gå till nästa sida eller nästa animationseffekt				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3148728				0	sv	\<item type=\"keycode\"\>Blanksteg\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153035				0	sv	Gå till nästa sida utan att använda objektanimationer				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	sv	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	sv	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Alternativ\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PgDn\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3154558				0	sv	Gå tillbaka till föregående sida				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	sv	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	sv	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Alternativ\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PgUp\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153003				0	sv	Gå till en viss sida				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3154501				0	sv	Skriv bildens sidnummer och tryck på \<item type=\"keycode\"\>Retur\</item\>.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3150337				0	sv	Bildsortering				20200411 15:09:53
@@ -52780,7 +52780,7 @@ helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3149020				0	sv	\<va
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3154256				0	sv	\<variable id=\"exdsd\"\>Välj \<emph\>Verktyg - Skydda dokument - Dokument...\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3147363				0	sv	\<variable id=\"zellinhalte\"\>Välj \<emph\>Verktyg - Cellinnehåll\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3146919				0	sv	Välj \<emph\>Verktyg - Cellinnehåll - Räkna om\</emph\>				20200411 15:09:53
-helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3149257				0	sv	F9				20200411 15:09:53
+helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3149257				0	sv	Tangenten F9				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3150941				0	sv	\<variable id=\"exatmb\"\>Välj \<emph\>Verktyg - Cellinnehåll - Automatisk beräkning\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3151276				0	sv	\<variable id=\"autoeingabe\"\>Välj \<emph\>Verktyg - Cellinnehåll - AutoInmatning\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	tit				0	sv	Visa-menyn				20200411 15:09:53
@@ -52858,7 +52858,7 @@ helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3148701				0	sv	\<va
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3153815				0	sv	\<variable id=\"dngda\"\>Välj \<emph\>Data - Grupp och disposition - Dölj information\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3159223				0	sv	\<variable id=\"dngde\"\>Välj \<emph\>Data - Grupp och disposition - Visa information\</emph\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3146870				0	sv	Välj \<emph\>Data - Grupp och disposition - Grupp\</emph\>				20200411 15:09:53
-helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3144507				0	sv	F12				20200411 15:09:53
+helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3144507				0	sv	Tangenten F12				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3144772				0	sv	På \<emph\>Verktygslisten\</emph\> , klicka				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3149438				0	sv	\<image id=\"img_id3153287\" src=\"res/commandimagelist/sc_group.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3153287\"\>Symbol\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3150214				0	sv	Gruppera				20200411 15:09:53
@@ -54304,7 +54304,7 @@ helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	tit				0	sv	Flytta
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	bm_id3155686				0	sv	\<bookmark_value\>dra och släpp; flytta celler\</bookmark_value\>\<bookmark_value\>celler; flytta med dra och släpp\</bookmark_value\>\<bookmark_value\>kolumner;flytta med dra och släpp  \</bookmark_value\>\<bookmark_value\>flytta; celler med dra och släpp\</bookmark_value\>\<bookmark_value\>infoga; celler, med dra och släpp\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	hd_id986358				0	sv	\<variable id=\"move_dragdrop\"\>\<link href=\"text/scalc/guide/move_dragdrop.xhp\"\>Flytta celler med dra och släpp\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id2760093				0	sv	När du drar och släpper markerade celler i ett Calc-ark ersätter cellerna normalt de befintliga cellerna i det område där du släpper de markerade cellerna. Det här är det normala \<emph\>överskrivningsläget\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	sv	When you hold down the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> key while releasing the mouse button, you enter the \<emph\>insert mode\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	sv	Om du håller ned \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Alternativet\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>-tangenten samtidigt som du släpper upp musknappen kommer du till \<emph\>infogningsläget\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id79653				0	sv	I infogningsläget flyttas de befintliga cellerna i målområdet (där du släpper dem) åt höger eller till nederkanten, och de släppta cellerna infogas i det nu tomma området utan att något annat ersätts. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id8676717				0	sv	Den omgivande rutan kring de flyttade cellerna ser annorlunda ut i infogningsläget. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id3968932				0	sv	I överskrivningsläget visas alla fyra kanterna runt det markerade området. I infogningsläget visas endast den vänstra kanten när målcellerna flyttas åt höger. Endast den övre kanten visas när målcellerna flyttas nedåt. 				20200411 15:09:53
@@ -54715,7 +54715,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	sv	\<ah
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	sv	\<emph\>Syntax\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	sv	ÄRSKOTTÅR("Datum")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	sv	\<emph\>Datum\</emph\> anger om ett visst datum ligger i ett skottår. Parametern Datum måste ha ett giltigt datum i enlighet med de lokala inställningarna för %PRODUCTNAME.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	sv	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	sv	\<emph\>Exempel\</emph\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	sv	=ÄRSKOTTÅR(A1) returnerar 1, om A1 innehåller 1968-02-29, det giltiga datumet 29 februari 1968 i den lokala språkinställningen.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	sv	Du kan också använda =ÄRSKOTTÅR("1968-02-29") ELLER =ÄRSKOTTÅR ("2/29/68").				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	sv	Använd aldrig =ÄRSKOTTÅR(1968-02-29), eftersom detta först skulle beräkna 2 delat med 29 delat med 68. Beräkna sedan ÄRSKOTTÅR-funktionen från det här numret som ett seriellt datumtal.				20200411 15:09:53
@@ -59617,7 +59617,7 @@ helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3150468K				0	sv	EXK
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3155819K				0	sv	\<emph\>Value1; Value2 ...Value30\</emph\> are added modulo 2. TRUE is returned if the result of this addition is 1;FALSE is returned if the result of this addition is 0.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	hd_id3153228K				0	sv	Exempel:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3155371K				0	sv	\<item type=\"input\"\>=XOR(12<11;13>22;10)\</item\> returns TRUE since this converts to (1+0+10) mod 2 = 0				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3158412K				0	sv	\<item type=\"input\"\>=XOR(FALSE;TRUE)\</item\> returns TRUE.				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060105.xhp	0	help	par_id3158412K				0	sv	            \<item type=\"input\"\>= EXKLUSIVT.ELLER(FALSKT;SANT)\</item\> returnerar SANT.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	tit				0	sv	Matematiska funktioner				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3147124				0	sv	\<bookmark_value\>matematiska funktioner\</bookmark_value\>\<bookmark_value\>Funktionsguiden; matematiska\</bookmark_value\>\<bookmark_value\>funktioner; matematiska funktioner\</bookmark_value\>\<bookmark_value\>trigonometriska funktioner\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3147124				0	sv	Matematiska funktioner				20200411 15:09:53
@@ -64608,7 +64608,7 @@ helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155879
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155895				0	sv	I det här exemplet är konfigurationen av den villkorliga texten en process i två steg: Först skapar du en variabel och sedan skapar du villkoret.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	hd_id3153175				0	sv	Så här definierar du en villkorlig variabel				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3153185	62			0	sv	I exemplets första del definieras en variabel för villkorssatsen.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	sv	Choose \<item type=\"menuitem\"\>Insert - Fields - Other\</item\>, and then click the \<item type=\"menuitem\"\>Variables\</item\> tab.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	sv	Välj \<item type=\"menuitem\"\>Infoga - Fältkommandon - Andra\</item\> och klicka sedan på fliken \<item type=\"menuitem\"\>Variabler\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147759				0	sv	Click "Set variable" in the \<item type=\"menuitem\"\>Type\</item\> list.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147784				0	sv	Skriv variabelns namn i rutan \<item type=\"menuitem\"\>Namn\</item\>, t.ex. \<item type=\"literal\"\>Temporärt bokmärke\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147810				0	sv	Click "Text" in the \<item type=\"menuitem\"\>Format\</item\> list.				20200411 15:09:53
@@ -67517,7 +67517,7 @@ helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3154502				0	sv	Kom
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3150020				0	sv	Minsta storlek				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	par_id3145241				0	sv	\<ahelp hid=\"OFFMGR:METRICFIELD:RID_OFADLG_PRCNT_SET:ED_RIGHT_MARGIN\"\>Ange minimilängden för att enradiga stycken ska kombineras, uttryckt som en procentuell andel av sidbredden.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	sv	Fotnot/slutnot				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	sv	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	sv	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Redigera  fotnoter\"\>Fotnot/slutnot\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	sv	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Redigerar förankringsplatsen för den markerade slutnoten eller fotnoten. Klicka framför eller bakom noten, och välj det här kommandot.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	sv	Om du vill ändra texten i en fotnot eller slutnot klickar du i fotnotsområdet längst ned på sidan, eller i slutet av dokumentet.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	sv	Om du snabbt vill gå till en fotnots- eller slutnotstext klickar du på noten i dokumentet. Du kan också ställa markören framför eller bakom noten och trycka Ctrl+Skift+PgDn. Om du vill gå tillbaka till noten i dokumentet trycker du på PgUp.				20200411 15:09:53
@@ -67793,7 +67793,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	sv	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	sv	\<ahelp hid=\".\"\>Markera den layout för adressblock som du vill använda.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	sv	Ignorera rader med bara tomma fält				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	sv	\<ahelp hid=\".\"\>Aktivera om du inte vill ha med tomma rader i adressen.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	sv	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	sv	Mer				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	sv	\<ahelp hid=\".\"\>Öppnar dialogrutan \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Välj adressblock\</link\>.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	sv	Matcha fält				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	sv	\<ahelp hid=\".\"\>Öppnar dialogrutan \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Matcha fält\</link\>.\</ahelp\>				20200411 15:09:53
@@ -72246,7 +72246,7 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	s
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	sv	Användare "$name$: $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	sv	Gammalt lös~enord				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	sv	Lö~senord				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	sv	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	sv	~Bekräfta lösenord				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	sv	Ändra lösenord				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	sv	De båda lösenorden stämmer inte överens, mata in lösenordet igen.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	sv	Välj en datakälla:				20200411 15:09:53

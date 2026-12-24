@@ -189,12 +189,12 @@ reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	valu
 reportbuilder	registry\data\org\openoffice\Office\ExtendedColorScheme.xcu	0	value	.ExtendedColorScheme.EntryNames.SunReportBuilder.Entries.TextBoxBoundContent	DisplayName			0	fi	Tekstikehykseen sidottu sisältö				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	fi	Oletus				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/Formatting	UIName			0	fi	Muotoilu				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	fi	Report Controls				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/reportcontrols	UIName			0	fi	Raportin ohjausobjektit				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	fi	Piirros-objektit				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	fi	Tasaus				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionalignmentbar	UIName			0	fi	Tasaa osaan				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/sectionshrinkbar	UIName			0	fi	Kutista osassa				20200411 15:09:53
-reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	fi	Object Resizing				20200411 15:09:53
+reportbuilder	registry\data\org\openoffice\Office\UI\DbReportWindowState.xcu	0	value	.DbReportWindowState.UIElements.States.private:resource/toolbar/resizebar	UIName			0	fi	Objektin koon muuttaminen				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ColumnHeaderFooter	Label			0	fi	Palstan ylä/alatunniste				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:ConditionalFormatting	Label			0	fi	Ehdollinen muotoilu...				20200411 15:09:53
 reportbuilder	registry\data\org\openoffice\Office\UI\ReportCommands.xcu	0	value	..ReportCommands.UserInterface.Commands..uno:DbSortingAndGrouping	Label			0	fi	Lajittelu ja ryhmittely				20200411 15:09:53
@@ -3170,7 +3170,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	fi	Kolmiulott
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	fi	Musta 1				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	fi	Musta 2				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	fi	Sininen				20200411 15:09:53
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	fi	Brown				20200411 15:09:53
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	fi	Ruskea				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	fi	Valuutta				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	fi	Valuutta kolmiulotteisena				20200411 15:09:53
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	fi	Valuutta harmaana				20200411 15:09:53
@@ -4811,7 +4811,7 @@ svx	source\sidebar\text\TextPropertyPanel.src	0	pushbutton	RID_POPUPPANEL_TEXTPA
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_WITHOUT			0	fi	(ilman)				20200411 15:09:53
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_SINGLE			0	fi	Yksinkertainen				20200411 15:09:53
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_DOUBLE			0	fi	Kaksinkertainen				20200411 15:09:53
-svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_BOLD			0	fi	Bold				20200411 15:09:53
+svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_BOLD			0	fi	Lihavointi				20200411 15:09:53
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_DOT			0	fi	Pisteet				20200411 15:09:53
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_DOT_BOLD			0	fi	Pisteet (lihavoitu)				20200411 15:09:53
 svx	source\sidebar\text\TextPropertyPanel.src	0	string	RID_POPUPPANEL_TEXTPAGE_UNDERLINE	STR_DASH			0	fi	Katkoviiva				20200411 15:09:53
@@ -5136,7 +5136,7 @@ sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_OUTL_DOWN				0	fi	Seuraava 
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_SEL_DOWN				0	fi	Seuraava valinta				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_FTN_DOWN				0	fi	Seuraava alaviite				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_MARK_DOWN				0	fi	Seuraava muistutus				20200411 15:09:53
-sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_POSTIT_DOWN				0	fi	Next comment				20200411 15:09:53
+sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_POSTIT_DOWN				0	fi	Next Note				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_SRCH_REP_DOWN				0	fi	Jatka hakua eteenpäin				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_INDEX_ENTRY_DOWN				0	fi	Seuraava hakemistomerkintä				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_TBL_UP				0	fi	Edellinen taulukko				20200411 15:09:53
@@ -5152,7 +5152,7 @@ sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_OUTL_UP				0	fi	Edellinen o
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_SEL_UP				0	fi	Edellinen valinta				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_FTN_UP				0	fi	Edellinen alaviite				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_MARK_UP				0	fi	Edellinen muistutus				20200411 15:09:53
-sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_POSTIT_UP				0	fi	Previous comment				20200411 15:09:53
+sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_POSTIT_UP				0	fi	Previous Note				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_SRCH_REP_UP				0	fi	Jatka hakua taaksepäin				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_INDEX_ENTRY_UP				0	fi	Edellinen hakemistomerkintä				20200411 15:09:53
 sw	source\ui\ribbar\workctrl.src	0	string	STR_IMGBTN_TBLFML_UP				0	fi	Edellinen taulukon kaava				20200411 15:09:53
@@ -13837,7 +13837,7 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom3			0	fi	Muokattu 3				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom4			0	fi	Muokattu 4				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Notes			0	fi	Huomautukset				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbRelationWindowState.xcu	0	value	..DbRelationWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	fi	Standard				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbRelationWindowState.xcu	0	value	..DbRelationWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	fi	Oletus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Adjust	Label			0	fi	Näytä ~kaikki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeAlignment	Label			0	fi	Ta~saus...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeDistance	Label			0	fi	~Välistys...				20200411 15:09:53
@@ -13868,19 +13868,19 @@ officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..Math
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/DeleteRecord	Label			0	fi	Poista ti~etue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/InsertRecord	Label			0	fi	~Tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/Mapping	Label			0	fi	~Sarakejärjestys...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/autoFilter	Label			0	fi	AutoFilter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/autoFilter	Label			0	fi	Automaattinen suodatus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/query	Label			0	fi	Etsittävä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	fi	Remove Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/removeFilter	Label			0	fi	Poista suodatin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/sdbsource	Label			0	fi	~Valitse tietolähde...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	fi	Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/source	Label			0	fi	Taulu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\BibliographyCommands.xcu	0	value	..BibliographyCommands.UserInterface.Commands..uno:Bib/standardFilter	Label			0	fi	~Suodatin...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/designobjectbar	UIName			0	fi	Suunnittelu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/sqlobjectbar	UIName			0	fi	SQL				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	fi	Kysely				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graffilterbar	UIName			0	fi	Kuvien suodatin				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	fi	Picture				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/graphicobjectbar	UIName			0	fi	Kuva				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawobjectbar	UIName			0	fi	Piirroksen ominaisuudet				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	fi	Page Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/previewbar	UIName			0	fi	Esikatselu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/extrusionobjectbar	UIName			0	fi	3D-asetukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formtextobjectbar	UIName			0	fi	Tekstilohkon muotoilu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formsfilterbar	UIName			0	fi	Lomakesuodatin				20200411 15:09:53
@@ -13889,17 +13889,17 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/moreformcontrols	UIName			0	fi	Enemmän ohjausobjekteja				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formdesign	UIName			0	fi	Lomakkeen rakenne				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/formatobjectbar	UIName			0	fi	Muotoilu				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	fi	Insert				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	fi	Lisää				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/insertcellsbar	UIName			0	fi	Lisää solu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	fi	Oletus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	fi	Etsi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	fi	Tekstin muotoilu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	fi	Työkalut				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	fi	Full Screen				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	fi	Kokonäyttötila				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	fi	Vakio (katselunäkymä)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	fi	Piirros				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	fi	Mediasoitin				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	fi	Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	fi	Väri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	fi	Tasaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	fi	Peruskuviot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	fi	Nuolikuviot				20200411 15:09:53
@@ -13931,7 +13931,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	val
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertbar	UIName			0	fi	Lisää				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/insertobjectbar	UIName			0	fi	Lisää objekti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/oleobjectbar	UIName			0	fi	OLE-objekti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	fi	Optimize				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	fi	Optimoi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/previewobjectbar	UIName			0	fi	Esikatselu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/drawtextobjectbar	UIName			0	fi	Tekstiobjekti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	fi	Vakio (katselunäkymä)				20200411 15:09:53
@@ -13966,7 +13966,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-plus	Label			0	fi	Plussan muodossa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-random-bars	Label			0	fi	Satunnaiset lohkot kerrallaan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-spiral-in	Label			0	fi	Kiertyen sisään				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	fi	Split				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-split	Label			0	fi	Jaa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-stretchy	Label			0	fi	Venyttäen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-diagonal-squares	Label			0	fi	Neliöinä lävistäjän suuntaisesti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-swivel	Label			0	fi	Kieppuen				20200411 15:09:53
@@ -14001,7 +14001,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fade-in-and-zoom	Label			0	fi	Häipyen ja zoomaten				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-glide	Label			0	fi	Liitäen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-expand	Label			0	fi	Laajentuen				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	fi	Flip				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-flip	Label			0	fi	Käännä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-entrance-fold	Label			0	fi	Laskostuen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-fill-color	Label			0	fi	Täyttöväriä vaihtaen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-emphasis-font	Label			0	fi	Fonttia vaihtaen				20200411 15:09:53
@@ -14111,8 +14111,8 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-left	Label			0	fi	Kimmahda vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-bounce-right	Label			0	fi	Kimmahda oikealle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-curvy-left	Label			0	fi	Kaarre vasemmalle				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	fi	Left				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	fi	Right				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-left	Label			0	fi	Vasen				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-right	Label			0	fi	Oikea				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-left	Label			0	fi	Kiertyen vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-spiral-right	Label			0	fi	Kiertyen oikealle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Effects.ooo-motionpath-sine-wave	Label			0	fi	Siniaalto				20200411 15:09:53
@@ -14225,7 +14225,7 @@ officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.U
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-left-up	Label			0	fi	Peitä vasemmalle ylös				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-down	Label			0	fi	Peitä oikealle alas				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cover-right-up	Label			0	fi	Peitä oikealle ylös				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	fi	Cut				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut	Label			0	fi	Leikkaa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.cut-through-black	Label			0	fi	Leikkaa mustan kautta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.dissolve	Label			0	fi	Sulaten				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Effects.xcu	0	value	..Effects.UserInterface.Transitions.fade-smoothly	Label			0	fi	Häivytä sulavasti				20200411 15:09:53
@@ -14358,7 +14358,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteCell	Label			0	fi	Pois~ta solut...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	Label			0	fi	Poista ~sarakevaihto				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteColumnbreak	ContextLabel			0	fi	~Sarakevaihto				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	fi	Delete Comment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeleteNote	Label			0	fi	Poista huomautus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	Label			0	fi	~Poista tietojen ohjaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePivotTable	ContextLabel			0	fi	~Poista				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DeletePrintArea	Label			0	fi	~Poista tulostusalue				20200411 15:09:53
@@ -14443,15 +14443,15 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	fi	Nimeä taulukko uudelleen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	fi	Seuraava sivu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	fi	~Normaali näkymä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	fi	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	fi	~Normaali				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	fi	Näytä huomautus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	fi	Lukumuoto: Poista desimaali				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	fi	Lukumuoto: Lisää desimaaleja				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatType	Label			0	fi	Lukumuoto				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorHorizontal	Label			0	fi	Käännä objekti vaakasuunnassa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	fi	Flip Vertically				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ObjectMirrorVertical	Label			0	fi	Käännä pystysuunnassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	Label			0	fi	Muotoile ~sivu...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	fi	~Page...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PageFormatDialog	ContextLabel			0	fi	~Sivu...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PagebreakMode	Label			0	fi	~Sivunvaihtojen esikatselu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:PreviousPage	Label			0	fi	Edellinen sivu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Protect	Label			0	fi	Suojaa ~taulukko...				20200411 15:09:53
@@ -14469,7 +14469,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScalingFactor	Label			0	fi	Skaalauskerroin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:ScenarioManager	Label			0	fi	Ske~naariot...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectArrayFormula	Label			0	fi	Valitse matriisikaava				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	fi	Select Column				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectColumn	Label			0	fi	Valitse sarake				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	Label			0	fi	Valitse tietojen ~alue...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectDB	ContextLabel			0	fi	Valitse ~alue...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:SelectData	Label			0	fi	Valitse tietoalue				20200411 15:09:53
@@ -14601,7 +14601,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	fi	Tasaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/arrowsbar	UIName			0	fi	Nuolet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/choosemodebar	UIName			0	fi	Tila				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	fi	Presentation				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	fi	Esitys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/connectorsbar	UIName			0	fi	Yhdysviivat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	fi	Kokonäyttötila				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/ellipsesbar	UIName			0	fi	Ympyrät ja soikiot				20200411 15:09:53
@@ -14627,7 +14627,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optionsbar	UIName			0	fi	Asetukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/rectanglesbar	UIName			0	fi	Suorakulmio				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	fi	Sijainti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	fi	Slide Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	fi	Diojen järjestelijä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewobjectbar	UIName			0	fi	Dialajittelunäkymä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	fi	Oletus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/textbar	UIName			0	fi	Teksti				20200411 15:09:53
@@ -14640,7 +14640,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	fi	Vakio (katselunäkymä)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	fi	Mediasoitin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	fi	Väri				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	fi	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commentsbar	UIName			0	fi	Huomautukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/masterviewtoolbar	UIName			0	fi	Pohjan näyttö				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optimizetablebar	UIName			0	fi	Optimoi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	fi	Etsi				20200411 15:09:53
@@ -14695,12 +14695,12 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBConvertToView	Label			0	fi	Luo näkymänä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSAdvancedSettings	Label			0	fi	Lisäasetukset...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSConnectionType	Label			0	fi	Yhteystyyppi...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	fi	Properties...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	fi	Delete				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDSProperties	Label			0	fi	Ominaisuudet...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDelete	Label			0	fi	Poista				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDirectSQL	Label			0	fi	SQL...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDisablePreview	Label			0	fi	Ei mitään				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBDistinctValues	Label			0	fi	Erityisarvot				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	fi	Edit...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEdit	Label			0	fi	Muokkaa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBEditSqlView	Label			0	fi	Muokkaa SQL-näkymässä...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormDelete	Label			0	fi	Poista				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBFormEdit	Label			0	fi	Muokkaa...				20200411 15:09:53
@@ -14709,7 +14709,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBIndexDesign	Label			0	fi	~Indeksin rakenne...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBMigrateScripts	Label			0	fi	Siirrä makrot ...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFolder	Label			0	fi	Kansio...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	fi	Form...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewForm	Label			0	fi	Lomake...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilot	Label			0	fi	Ohjattu lomakkeen luominen...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewFormAutoPilotWithPreSelection	Label			0	fi	Ohjattu lomakkeen luominen...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBNewQuery	Label			0	fi	Kysely (suunnittelunäkymä)...				20200411 15:09:53
@@ -14726,7 +14726,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryDelete	Label			0	fi	Poista				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryEdit	Label			0	fi	Muokkaa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryOpen	Label			0	fi	Avaa tietokanta objekti...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	fi	Preview				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryPreview	Label			0	fi	Esikatselu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBQueryRename	Label			0	fi	Nimeä uudelleen...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRefreshTables	Label			0	fi	Päivitä taulut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBRelationDesign	Label			0	fi	Suhteet...				20200411 15:09:53
@@ -14735,7 +14735,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportEdit	Label			0	fi	Muokkaa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportOpen	Label			0	fi	Avaa tietokanta objekti...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBReportRename	Label			0	fi	Nimeä uudelleen...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	fi	Select All				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSelectAll	Label			0	fi	Valitse kaikki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportAsMail	Label			0	fi	Raportti sähköpostina...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBSendReportToWriter	Label			0	fi	Raportti tekstiasiakirjaksi...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBShowDocInfoPreview	Label			0	fi	Asiakirjan tiedot				20200411 15:09:53
@@ -14791,11 +14791,11 @@ officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.C
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress6	Title			0	fi	Dian vaihtuminen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.Impress7	Title			0	fi	Taulukon suunnittelu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.EmptyPanel	Title			0	fi	Tyhjä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	fi	Alignment				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.AlignmentPropertyPanel	Title			0	fi	Tasaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.CellAppearancePropertyPanel	Title			0	fi	Solun ulkoasu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.NumberFormatPropertyPanel	Title			0	fi	Lukumuoto...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ParaPropertyPanel	Title			0	fi	Kappale				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	fi	Wrap				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.WrapPropertyPanel	Title			0	fi	Rivitä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SwNavigatorPanel	Title			0	fi	Rakenneselain				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.ScNavigatorPanel	Title			0	fi	Rakenneselain				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\Sidebar.xcu	0	value	..Sidebar.Content.PanelList.SdNavigatorPanel	Title			0	fi	Rakenneselain				20200411 15:09:53
@@ -14851,14 +14851,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddTable	Label			0	fi	Lisää taulu...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddWatch	Label			0	fi	Ota seuranta käyttöön				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AddressBookSource	Label			0	fi	~Osoitekirjan lähde...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	fi	Align Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignBottom	Label			0	fi	Tasaa alareuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignCenter	Label			0	fi	~Keskitetty				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignHorizontalCenter	Label			0	fi	Keskitä vaakatasossa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignDown	Label			0	fi	~Alareuna				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	fi	Align Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignLeft	Label			0	fi	Tasaa vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignMiddle	Label			0	fi	K~eskitä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	fi	Align Right				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	fi	Align Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignRight	Label			0	fi	Tasaa oikealle				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignTop	Label			0	fi	Tasaa yläreuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AlignUp	Label			0	fi	~Yläreuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Arc	Label			0	fi	Kaari				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ArrowShapes	Label			0	fi	Nuolikuviot				20200411 15:09:53
@@ -14899,7 +14899,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMemo	Label			0	fi	Ohjattu toiminto: Muistio				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotMenu	Label			0	fi	~Ohjatut toiminnot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoPilotPresentations	Label			0	fi	Ohjattu toiminto: Esitys				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	fi	Sum				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AutoSum	Label			0	fi	Summa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:AvailableToolbars	Label			0	fi	~Työkalurivit				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundColor	Label			0	fi	Taustaväri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:BackgroundPatternController	Label			0	fi	Taustakuvio				20200411 15:09:53
@@ -14958,9 +14958,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.rectangular-callout	Label			0	fi	Suorakulmainen puhekupla				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-callout	Label			0	fi	Pyöreä puhekupla				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CalloutShapes.round-rectangular-callout	Label			0	fi	Pyöreäkulmainen puhekupla				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	fi	Bottom				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertBottom	Label			0	fi	Alareuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertCenter	Label			0	fi	Keskitä (pysty)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	fi	Top				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CellVertTop	Label			0	fi	Yläreuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CenterPara	Label			0	fi	Keskitetty				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToFullWidth	Label			0	fi	Täysleveys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHalfWidth	Label			0	fi	P~uolileveys				20200411 15:09:53
@@ -14988,12 +14988,12 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	fi	Ympyrä, täyttämätön				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	fi	Poista historiatiedot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	fi	~Poista				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	fi	~Close				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	fi	Close Preview				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	fi	Close Window				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	fi	Font Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	fi	~Sulje				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	fi	Sulje esikatselu				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	fi	Sulje ikkuna				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	fi	Fontin väri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	fi	~Väripaletti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	fi	~Color				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	fi	V~äri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	fi	Yhdistelmäruutu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Combobox	Label			0	fi	Yhdistelmäruutu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignBottom	Label			0	fi	Alareuna				20200411 15:09:53
@@ -15003,7 +15003,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignLeft	Label			0	fi	Vasen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignRight	Label			0	fi	Oikea				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignTop	Label			0	fi	Yläreuna				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	fi	Center				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	fi	Keskellä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalDefault	Label			0	fi	Oletus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonTaskBarVisible	Label			0	fi	~Esitys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CompareDocuments	Label			0	fi	Ver~taa asiakirjaa...				20200411 15:09:53
@@ -15044,7 +15044,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentLanguage	Label			0	fi	Nykyinen kieli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentNumListType	Label			0	fi	Käsiteltävä numeroitu luetelmatyyppi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CurrentTime	Label			0	fi	Nykyinen aika				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	fi	Cu~t				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Cut	Label			0	fi	~Leikkaa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DSBrowserExplorer	Label			0	fi	Tietolähdepuu käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DatasourceAdministration	Label			0	fi	Tieto~lähteet...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DateField	Label			0	fi	Päivämääräkenttä				20200411 15:09:53
@@ -15052,15 +15052,15 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultBullet	Label			0	fi	Luetelmamerkit käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DefaultNumbering	Label			0	fi	Numerointi käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Delete	Label			0	fi	~Poista sisältö...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	fi	Delete All Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAllNotes	Label			0	fi	Poista kaikki huomautukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteAuthor	Label			0	fi	Poista tämän käyttäjän huomautukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	Label			0	fi	Poista sarakkeet				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	fi	~Columns				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	fi	~Sarakkeita				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteComment	Label			0	fi	Poista huomautus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteFrame	Label			0	fi	Poista kehys				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	fi	Delete Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	fi	Poista tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	Label			0	fi	Poista rivit				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	fi	~Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	fi	~Rivejä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DesignerDialog	Label			0	fi	Tyy~lit ja muotoilu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeColumns	Label			0	fi	~Jaa sarakkeet tasaisesti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DistributeRows	Label			0	fi	Jaa rivit tasaisesti				20200411 15:09:53
@@ -15079,7 +15079,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EnterGroup	Label			0	fi	~Siirry ryhmään				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	Label			0	fi	Valitse sarake				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireColumn	ContextLabel			0	fi	~Sarakkeita				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	fi	Select Rows				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	Label			0	fi	Valitse rivit				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:EntireRow	ContextLabel			0	fi	~Rivejä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDialog	Label			0	fi	Vienti-ikkuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ExportDirectToPDF	Label			0	fi	Vie heti PDF:änä				20200411 15:09:53
@@ -15105,7 +15105,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillStyle	Label			0	fi	Alueen tyyli / täyttö				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillFloatTransparence	Label			0	fi	Liukuvärjäyksen läpinäkyvyys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FillTransparence	Label			0	fi	Täytön läpinäkyvyys				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FilterCrit	Label			0	fi	Standard Filter...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FilterCrit	Label			0	fi	Oletussuodatin...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FindText	Label			0	fi	Etsi tekstiä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FirstRecord	Label			0	fi	Ensimmäinen tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Flash	Label			0	fi	Flash				20200411 15:09:53
@@ -15179,7 +15179,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormDesignTools	Label			0	fi	Lomakkeen rakenne				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilter	Label			0	fi	Lomakesuodattimet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExecute	Label			0	fi	Käytä suodatinta				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	fi	Close				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterExit	Label			0	fi	Sulje				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFilterNavigator	Label			0	fi	Suodattimen haku				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormFiltered	Label			0	fi	Käytä suodatinta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FormProperties	Label			0	fi	~Lomake...				20200411 15:09:53
@@ -15205,7 +15205,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlockSel	Label			0	fi	Valitse sivu alas				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownSel	Label			0	fi	Valitse alaspäin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeft	Label			0	fi	Siirrä vasemmalle				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	fi	Page Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlock	Label			0	fi	Sivun vasen reuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftBlockSel	Label			0	fi	Valitse sivu vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoLeftSel	Label			0	fi	Valitse vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoRight	Label			0	fi	Siirrä oikealle				20200411 15:09:53
@@ -15243,14 +15243,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSmooth	Label			0	fi	Tasoita				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSobel	Label			0	fi	Ääriviivaluonnos				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSolarize	Label			0	fi	Solarisaatio				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	fi	Filter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	fi	Suodatus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grid	Label			0	fi	Taulukon ohjausobjekti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridUse	Label			0	fi	Kohdista ruudukkoon				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridVisible	Label			0	fi	Näytä ~ruudukko				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	fi	~Ryhmä...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GroupBox	Label			0	fi	Ryhmäruutu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Groupbox	Label			0	fi	Ryhmäruutu				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	fi	Increase Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	fi	Suurenna kirjasinta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HFixedLine	Label			0	fi	Vaakaviiva				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	fi	Vaakavierityspalkki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	fi	Hangul/Hanja-muunnos...				20200411 15:09:53
@@ -15271,7 +15271,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ImportDialog	Label			0	fi	Tuonti-ikkuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IncrementIndent	Label			0	fi	Lisää sisennystä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAVMedia	Label			0	fi	~Video tai ääni...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	fi	Comme~nt				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAnnotation	Label			0	fi	H~uomautus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertAuthorField	Label			0	fi	~Tekijä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertBusinessCard	Label			0	fi	Lisää käyntikortit				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertColumnBreak	Label			0	fi	Lisää ~sarakevaihto				20200411 15:09:53
@@ -15303,7 +15303,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectChart	Label			0	fi	K~aavio...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectFloatingFrame	Label			0	fi	~Irrallinen kehys...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectStarMath	Label			0	fi	~Kaava				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	fi	~Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPageNumberField	Label			0	fi	~Sivunumero				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPatternField	Label			0	fi	Rajoitettu kenttä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPlugin	Label			0	fi	~Lisäosa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertPushbutton	Label			0	fi	Painike				20200411 15:09:53
@@ -15335,7 +15335,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	fi	Tasaa vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	fi	Nykyinen kirjasto				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	fi	Viiva				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	fi	Line Ends with Arrow				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineArrowEnd	Label			0	fi	Viiva, lopussa nuoli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineCap	Label			0	fi	Viivan pään tyyli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineDash	Label			0	fi	Katkoviiva				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LineEndStyle	Label			0	fi	Nuolen tyyli				20200411 15:09:53
@@ -15358,30 +15358,30 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MatchGroup	Label			0	fi	Etsi kaarisulkeet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MenuBarVisible	Label			0	fi	Valikko käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Merge	Label			0	fi	Y~hdistä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	fi	Merge Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeCells	Label			0	fi	Yhdistä solut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MergeDocuments	Label			0	fi	~Yhdistä asiakirja...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifiedStatus	Label			0	fi	Asiakirjaa muokattu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModifyFrame	Label			0	fi	Kehyksen ominaisuudet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ModuleDialog	Label			0	fi	Valitse moduuli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreControls	Label			0	fi	Enemmän ohjausobjekteja				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:MoreDictionaries	Label			0	fi	Enemmän sanastoja verkosta...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	fi	Name...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NameGroup	Label			0	fi	Nimi...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBar	Label			0	fi	Siirtymistyökalurivi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NavigationBarVisible	Label			0	fi	Siirtymistyökalurivi näkyvissä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Navigator	Label			0	fi	Rakenne~selain				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	fi	New Document From Template				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewDoc	Label			0	fi	Uusi asiakirja mallista				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewFrameSet	Label			0	fi	Uusi kehysasettelu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewPresentation	Label			0	fi	Uusi esitys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewRecord	Label			0	fi	Uusi tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NewWindow	Label			0	fi	~Uusi ikkuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NextRecord	Label			0	fi	Seuraava tietue				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	fi	Number Format: Currency				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatCurrency	Label			0	fi	Lukumuoto: valuutta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDate	Label			0	fi	Lukumuoto: päivämäärä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	fi	Number Format: Decimal				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	fi	Number Format: Percent				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	fi	Number Format: Exponential				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	fi	Number Format: Standard				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	fi	Number Format: Time				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatDecimal	Label			0	fi	Lukumuoto: desimaali				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatPercent	Label			0	fi	Lukumuoto: prosentti				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatScientific	Label			0	fi	Lukumuoto: eksponentiaalinen				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatStandard	Label			0	fi	Lukumuoto: vakio				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumberFormatTime	Label			0	fi	Lukumuoto: aika				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:NumericField	Label			0	fi	Numeerinen kenttä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignLeft	Label			0	fi	~Vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectAlignRight	Label			0	fi	~Oikealle				20200411 15:09:53
@@ -15390,18 +15390,18 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectCatalog	Label			0	fi	Objektiluettelo				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	fi	Yksi eteenpäin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	fi	Ob~jekti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	fi	Description...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	fi	Kuvaus...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	fi	~Avaa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	fi	Avaa hyperlinkki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	fi	Avaa suunnittelutilassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	fi	Avaa toimintotunnistevalikko				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	fi	M~uokkaa...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	fi	Load URL				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	fi	Lataa URL-osoite				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	fi	~XML-suodattimien asetukset...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	fi	Optimoi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	fi	Asetus~rivi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionsTreeDialog	Label			0	fi	~Asetukset...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	fi	Sort...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	fi	Lajittele...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Organizer	Label			0	fi	Järj~estä...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineBullet	Label			0	fi	~Luetelmat...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineCollapse	Label			0	fi	Piilota alakohdat				20200411 15:09:53
@@ -15418,10 +15418,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	Label			0	fi	Sivun asetukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PageDialog	ContextLabel			0	fi	~Sivu...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaLeftToRight	Label			0	fi	Vasemmalta oikealle				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	fi	Right-To-Left				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParaRightToLeft	Label			0	fi	Oikealta vasemmalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ParagraphDialog	Label			0	fi	~Kappale...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Paste	Label			0	fi	Lii~tä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	fi	Paste ~Special...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PasteSpecial	Label			0	fi	Liitä ~määräten...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:PatternField	Label			0	fi	Rajoitettu kenttä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie	Label			0	fi	Soikion lohko				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pie_Unfilled	Label			0	fi	Soikiokaavio, täyttämätön				20200411 15:09:53
@@ -15444,7 +15444,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	fi	Teksti -> Tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSave	Label			0	fi	Tallenna tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSearch	Label			0	fi	Etsi tietue...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	fi	Record				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	fi	Tietue				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecTotal	Label			0	fi	Tietueiden kokonaismäärä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecUndo	Label			0	fi	Kumoa: tietomerkintä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecentFileList	Label			0	fi	Viimeisimmät asia~kirjat				20200411 15:09:53
@@ -15454,7 +15454,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Rounded_Unfilled	Label			0	fi	Pyöristetty suorakulmio, täyttämätön				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Unfilled	Label			0	fi	Suorakulmio, täyttämätön				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Redo	Label			0	fi	Ei voi palauttaa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	fi	Refresh				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	fi	Päivitä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RefreshFormControl	Label			0	fi	Päivitä ohjausobjekti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Reload	Label			0	fi	Lataa uudelleen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RemoveFilter	Label			0	fi	Poista suodatin				20200411 15:09:53
@@ -15462,9 +15462,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RenameObject	Label			0	fi	Nimi...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repaint	Label			0	fi	Piirrä uudelleen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	fi	~Kertaa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	fi	Repeat Search				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	fi	Kertaa haku				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ReplyComment	Label			0	fi	Vastaa huomautukseen				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	fi	~Default Formatting				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	fi	~Oletusmuotoilu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RestoreEditingView	Label			0	fi	Palauta muokkausnäkymä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RightPara	Label			0	fi	Tasaa oikealle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	fi	Aas~ialaiset ääntämisohjeet...				20200411 15:09:53
@@ -15488,9 +15488,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SearchDialog	Label			0	fi	~Etsi ja korvaa...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Select	Label			0	fi	~Valitse kaikki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectAll	Label			0	fi	~Valitse kaikki				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	fi	Select				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	fi	Select Table				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	fi	~Table				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectMode	Label			0	fi	Valitse				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	Label			0	fi	Valitse taulukko				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectTable	ContextLabel			0	fi	~Taulukko				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SelectObject	Label			0	fi	Valitse				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendFax	Label			0	fi	Lähetä oletusfaksi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	fi	Asiakirja s~ähköpostina...				20200411 15:09:53
@@ -15499,10 +15499,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	fi	Sähköposti PD~F:änä...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	fi	Vie ~taakse				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	Label			0	fi	Ankkuri sivu~lle				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	fi	To P~age				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	fi	Sivu~lle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	fi	Reunat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	fi	~Oletusmuotoilu				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	fi	Propert~ies...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	fi	Ominaisuu~det...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	fi	Taustalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	fi	Edustalle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	fi	Varjo				20200411 15:09:53
@@ -15515,7 +15515,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	fi	Nimikeselain käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	fi	Ominaisuudet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	fi	~Työkalurivit				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	fi	Reduce Font				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shrink	Label			0	fi	Pienennä kirjasinta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Signature	Label			0	fi	~Digitaaliset allekirjoitukset...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SimEditOptions	Label			0	fi	Kuvan asetukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Size	Label			0	fi	Koko				20200411 15:09:53
@@ -15533,7 +15533,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpellingDialog	Label			0	fi	~Oikoluku...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SpinButton	Label			0	fi	Askelluspainike				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Spinbutton	Label			0	fi	Askelluspainike				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	fi	Split Cells				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitCell	Label			0	fi	Jaa solut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitHorizontal	Label			0	fi	Jaa kehys vaakasuunnassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentHorizontal	Label			0	fi	Jaa kehysasettelu vaakasuunnassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SplitParentVertical	Label			0	fi	Jaa kehysasettelu pystysuunnassa				20200411 15:09:53
@@ -15566,10 +15566,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	fi	~Symbolikirjasto...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	fi	Uusi tyyli valinnasta				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	fi	Päivitä tyyli				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	fi	Subscript				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	fi	Alaindeksi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Subtract	Label			0	fi	~Vähennä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	fi	Superscript				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	fi	Flip Horizontally				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SuperScript	Label			0	fi	Yläindeksi				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipHorizontal	Label			0	fi	Käännä vaakasuunnassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FlipVertical	Label			0	fi	Käännä pystysuunnassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwEditOptions	Label			0	fi	Tekstiasiakirjan asetukset				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SwitchControlDesignMode	Label			0	fi	Suunnittelutila käytössä / poissa käytöstä				20200411 15:09:53
@@ -15596,7 +15596,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TabDialog	Label			0	fi	Sarkainjärjestys...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDesign	Label			0	fi	Taulukon muotoilu...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableDialog	Label			0	fi	~Taulukon ominaisuudet...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	fi	So~rt...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TableSort	Label			0	fi	L~ajittele...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TaskPane	Label			0	fi	Task Pane				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Sidebar	Label			0	fi	Sivupalkki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TestMode	Label			0	fi	Testitila käytössä / poissa käytöstä				20200411 15:09:53
@@ -15607,8 +15607,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	fi	Tekstin suunta vasemmalta oikealle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	fi	Tekstin suunta ylhäältä alas				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	fi	~Synonyymisanasto...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	fi	Time Field				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	fi	Change Anchor				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	fi	Aikakenttä				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	fi	Muuta ankkuri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	fi	Keskeytyspiste käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	fi	Keskeytyspiste sallittu / estetty				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleControlFocus	Label			0	fi	Ohjausobjektin kohdistus				20200411 15:09:53
@@ -15645,14 +15645,14 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	fi	~Zoomaus...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	fi	Zoomaa 100%				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	fi	~Lähennä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	fi	Zoom Out				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	fi	Loitonna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	fi	Seuraava zoomaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	fi	Zoomaa objektiin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	fi	Optimaalinen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	fi	L~oitonna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	fi	Zoomaa sivu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	fi	Zoomaa sivun leveys				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	fi	Zoom In				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	fi	Lähennä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	fi	Edellinen zoomaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	fi	Zoomaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	fi	~Lisäosien hallinta...				20200411 15:09:53
@@ -15661,7 +15661,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	fi	Ank~kuri				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	fi	Järj~estä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	fi	M~uutokset				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	fi	~Edit				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	fi	~Muokkaa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	fi	Ken~tät				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	fi	~Käännä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	fi	~Merkki...				20200411 15:09:53
@@ -15670,13 +15670,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormattingMarkMenu	Label			0	fi	Muotoilumerkki				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GraphicMenu	Label			0	fi	~Kuva				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:GroupMenu	Label			0	fi	~Ryhmittele				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	fi	~Help				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:HelpMenu	Label			0	fi	~Ohje				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:InsertMenu	Label			0	fi	~Lisää				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:LanguageMenu	Label			0	fi	Kieli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:MacrosMenu	Label			0	fi	~Makrot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectAlign	Label			0	fi	~Tasaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ObjectMenu	Label			0	fi	~Objekti				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	fi	~File				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PickList	Label			0	fi	~Tiedosto				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:PolyFormen	Label			0	fi	M~uoto-operaatiot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Scan	Label			0	fi	Skannaa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SendToMenu	Label			0	fi	Lä~hetä				20200411 15:09:53
@@ -15686,10 +15686,10 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	fi	~Oikoluku				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	fi	M~allit				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	fi	~Työkalurivit				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	fi	~Tools				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	fi	T~yökalut				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	fi	~Vaihda kirjainkokoa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	fi	~View				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	fi	~Window				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	fi	~Näytä				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	fi	~Ikkuna				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Substract	Label			0	fi	~Vähennä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptChange	Label			0	fi	Hyväksy muutos				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AcceptTracedChange	Label			0	fi	Hyväksy muutos				20200411 15:09:53
@@ -15729,7 +15729,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	fi	Vähennä sisennysarvoa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	fi	Vähennä tasoa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	fi	Alenna tasoa alakohtineen				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	fi	Delete Row				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	fi	Poista rivi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	fi	Poista rivin loppuun				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	fi	Poista kappaleen loppuun				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	fi	Poista virkkeen loppuun				20200411 15:09:53
@@ -15753,7 +15753,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExpandGlossary	Label			0	fi	Suorita automaattinen tekstimerkintä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FieldDialog	Label			0	fi	~Kenttä...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fieldnames	Label			0	fi	~Kenttien nimet				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	fi	Fields				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	fi	Kentät				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FootnoteDialog	Label			0	fi	~Ala- ja loppuviitteet...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatColumns	Label			0	fi	~Palstat...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatDropcap	Label			0	fi	Anfangit				20200411 15:09:53
@@ -15799,7 +15799,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextSentenceSel	Label			0	fi	Valitse seuraavaan lauseeseen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextTableFormula	Label			0	fi	Siirry seuraavaan kaavaan taulukossa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextWrongTableFormula	Label			0	fi	Siirry seuraavaan virheelliseen kaavaan taulukossa				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	fi	To Page				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	fi	Sivulle				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevIndexMark	Label			0	fi	Siirry edelliseen hakemistomerkkiin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevInputField	Label			0	fi	Edelliseen syöttökenttään				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevObject	Label			0	fi	Edelliseen objektiin				20200411 15:09:53
@@ -15808,7 +15808,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevTableFormula	Label			0	fi	Siirry edelliseen taulukon kaavaan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevWrongTableFormula	Label			0	fi	Siirry edelliseen virheelliseen taulukon kaavaan				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Graphic	Label			0	fi	Grafiikka käytössä / poissa käytöstä				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	fi	Picture...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	fi	Kuva...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	ContextLabel			0	fi	Ku~va...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HScroll	Label			0	fi	Vieritä vaakasuorassa				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HeadingRowsRepeat	Label			0	fi	Toista otsikkorivit				20200411 15:09:53
@@ -15894,7 +15894,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageColumnType	Label			0	fi	Palstatyyppi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDown	Label			0	fi	Seuraava sivu				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDownSel	Label			0	fi	Valitse seuraavaan sivuun				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	fi	Page Number				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageOffsetDialog	Label			0	fi	Sivunumero				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleApply	Label			0	fi	Käytä sivun tyyliä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageStyleName	Label			0	fi	Sivun tyyli				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageUp	Label			0	fi	Edellinen sivu				20200411 15:09:53
@@ -15940,7 +15940,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetMultiSelection	Label			0	fi	Monivalinta käytössä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalColumnWidth	Label			0	fi	Optimaalinen sarakeleveys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalRowHeight	Label			0	fi	Optimaalinen rivikorkeus				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	fi	Row Height...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	fi	Rivikorkeus...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShadowCursor	Label			0	fi	Suora kohdistin käytössä / poissa käytöstä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShiftBackspace	Label			0	fi	Askelpalautin				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowBookview	Label			0	fi	Esikatselu kirjana				20200411 15:09:53
@@ -15950,7 +15950,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTwoPages	Label			0	fi	Esikatselu: kaksi sivua				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SortDialog	Label			0	fi	L~ajittele...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SplitTable	Label			0	fi	Jaa taulukko				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	fi	AutoCorrect				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	fi	Automaattinen korjaus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfDocumentSel	Label			0	fi	Valitse asiakirjan alkuun				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfLineSel	Label			0	fi	Valitse rivin alkuun				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfParaSel	Label			0	fi	Valitse kappaleen alkuun				20200411 15:09:53
@@ -16086,7 +16086,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dia	Label			0	fi	Dian siirtymä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaAuto	Label			0	fi	Automaattinen siirtymä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaEffect	Label			0	fi	Diatehosteet				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	fi	Sli~de Sorter				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaMode	Label			0	fi	Diojen ~järjestelijä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaSpeed	Label			0	fi	Vaihtumisnopeus				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:DiaTime	Label			0	fi	Aika				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Dismantle	Label			0	fi	~Jaa				20200411 15:09:53
@@ -16171,7 +16171,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NormalMultiPaneGUI	Label			0	fi	~Normaali				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMasterPage	Label			0	fi	~Muistiinpanopohja				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:NotesMode	Label			0	fi	Muistiin~panosivu				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	fi	Arrange				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ObjectPosition	Label			0	fi	Järjestä				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Objects3DToolbox	Label			0	fi	3D-kappaleet				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutlineMode	Label			0	fi	~Jäsennys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:OutputQualityBlackWhite	Label			0	fi	~Mustavalkoinen				20200411 15:09:53
@@ -16480,7 +16480,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.8	Name			0	fi	Siirry				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.9	Name			0	fi	Lisää				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.10	Name			0	fi	Muotoilu				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	fi	Templates				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.11	Name			0	fi	Mallit				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.12	Name			0	fi	Teksti				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.13	Name			0	fi	Kehys				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.14	Name			0	fi	Grafiikka				20200411 15:09:53
@@ -17785,7 +17785,7 @@ framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_SELECTION			
 framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_PARAGRAPH				0	fi	Aseta kappaleen kieli				20200411 15:09:53
 framework	source\classes\resource.src	0	string	STR_SET_LANGUAGE_FOR_ALL_TEXT				0	fi	Aseta koko tekstin kieli				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOME			0	fi	Tervetuloa				20200411 15:09:53
-framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOMEPRODUCT			0	fi	%PRODUCTNAME				20200411 15:09:53
+framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_WELCOMEPRODUCT			0	fi	%PRODUCTNAMEen				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_CREATE			0	fi	Luo uusi asiakirja				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_TEMPLATE			0	fi	~Mallit...				20200411 15:09:53
 framework	source\services\fwk_services.src	0	string	DLG_BACKING	STR_BACKING_FILE			0	fi	~Avaa...				20200411 15:09:53
@@ -18686,7 +18686,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	fi	Uusien sivujen m
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	fi	Luo diat				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	fi	Muuta sivun muotoilua				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	fi	Muuta sivun reunoja				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	fi	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	fi	~Muokkaa				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	fi	Tämä toiminto poistaa toimintojen kumousmuistin.\nAsiakirjaan tehdyt edelliset muutokset ovat yhä voimassa,\nmutta niitä ei voi kumota. Haluatko jatkaa ja\nmäärittää uuden diarakenteen?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	fi	~Älä näytä varoitusta uudestaan				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	fi	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -18874,7 +18874,7 @@ sd	source\ui\app\strings.src	0	string	STR_INSERT_TABLE				175	fi	Lisää taulukk
 sd	source\ui\app\strings.src	0	string	STR_INSERT_CHART				175	fi	Lisää kaavio				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_PICTURE				175	fi	Lisää kuva				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_INSERT_MOVIE				175	fi	Lisää video				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	fi	Function Bar (viewing mode)				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	RID_DRAW_VIEWER_TOOLBOX				175	fi	Toimintorivi				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_GRAPHIC_VIEWER_TOOLBOX				175	fi	Toimintorivi				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_MEDIA_TOOLBOX				175	fi	Median toisto				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	RID_DRAW_TABLE_TOOLBOX				175	fi	Taulukko				20200411 15:09:53
@@ -18906,8 +18906,8 @@ sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION_LAYOUT	SID_PRESENTATION_LA
 sd	source\ui\app\popup.src	0	menuitem	MN_DIA	SID_SLIDE_TRANSITIONS_PANEL	CMD_SID_SLIDE_TRANSITIONS_PANEL		0	fi	Dian ~vaihtuminen				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SHOW_SLIDE	SID_SHOW_SLIDE	CMD_SID_SHOW_SLIDE		0	fi	~Näytä dia				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_HIDE_SLIDE	SID_HIDE_SLIDE	CMD_SID_HIDE_SLIDE		0	fi	P~iilota dia				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	fi	~Group				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	fi	~Ungroup				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_GROUP_IMPRESS	SID_GROUP	CMD_SID_GROUP		0	fi	~Ryhmittele				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_UNGROUP_IMPRESS	SID_UNGROUP	CMD_SID_UNGROUP		0	fi	~Pura ryhmitys				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_ENTER_GROUP_IMPRESS	SID_ENTER_GROUP	CMD_SID_ENTER_GROUP		0	fi	~Muokkaa ryhmää				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LEAVE_GROUP_IMPRESS	SID_LEAVE_GROUP	CMD_SID_LEAVE_GROUP		0	fi	Poistu ~ryhmästä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MNSUB_GROUP	MN_SUB_GROUP	HID_MN_SUB_GROUP		0	fi	~Ryhmittele				20200411 15:09:53
@@ -18918,7 +18918,7 @@ sd	source\ui\app\popup.src	0	menuitem	MN_DIAMODE	SID_DIAMODE	CMD_SID_DIAMODE		0	
 sd	source\ui\app\popup.src	0	menuitem	MN_PRESENTATION	SID_PRESENTATION	CMD_SID_PRESENTATION		0	fi	Aloita ~diaesitys				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CAPTUREPOINT	SID_CAPTUREPOINT	CMD_SID_CAPTUREPOINT		0	fi	~Lisää kohdistuspiste tai -viiva...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_SET_SNAPITEM	SID_SET_SNAPITEM	CMD_SID_SET_SNAPITEM		0	fi	~Muokkaa...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	fi	~Delete				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_DELETE_SNAPITEM	SID_DELETE_SNAPITEM	CMD_SID_DELETE_SNAPITEM		0	fi	~Poista				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_MODIFY_PAGE	SID_MODIFYPAGE	CMD_SID_MODIFYPAGE		0	fi	Dian ~asettelu				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_FORMAT_PAGE	SID_PAGESETUP	CMD_SID_PAGESETUP		0	fi	~Sivun asetukset...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_INSERT_SLIDE	SID_INSERTPAGE	CMD_SID_INSERTPAGE		0	fi	~Uusi dia				20200411 15:09:53
@@ -18939,18 +18939,18 @@ sd	source\ui\app\popup.src	0	menuitem	MN_RENAME_PAGE	SID_RENAMEPAGE	CMD_SID_RENA
 sd	source\ui\app\popup.src	0	menuitem	MN_LINE	SID_ATTRIBUTES_LINE	CMD_SID_ATTRIBUTES_LINE		0	fi	~Viiva...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_AREA	SID_ATTRIBUTES_AREA	CMD_SID_ATTRIBUTES_AREA		0	fi	A~lue...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXTATTR	SID_TEXTATTR_DLG	CMD_SID_TEXTATTR_DLG		0	fi	~Teksti...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	fi	~Connector...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CONNECTION	SID_CONNECTION_DLG	CMD_SID_CONNECTION_DLG		0	fi	~Yhdysviiva...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_NEW_ROUTING	SID_CONNECTION_NEW_ROUTING	CMD_SID_CONNECTION_NEW_ROUTING		0	fi	Palauta ~viivojen reititys				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	fi	Dimen~sions...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_MEASURE	SID_MEASURE_DLG	CMD_SID_MEASURE_DLG		0	fi	Mit~at...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TRANSFORM	SID_ATTR_TRANSFORM	CMD_SID_ATTR_TRANSFORM		0	fi	Sijainti ja ko~ko...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	fi	Edit ~Points				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_POINTS	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	fi	Muokkaa ~pisteitä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_TOP	CMD_SID_FRAME_TO_TOP		0	fi	Tuo ~eteen				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	fi	Bring ~Forward				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	fi	Send Back~ward				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREFRONT	CMD_SID_MOREFRONT		0	fi	Siirrä ~eteenpäin				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_MOREBACK	CMD_SID_MOREBACK		0	fi	Siirrä taakse~päin				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_FRAME_TO_BOTTOM	CMD_SID_FRAME_TO_BOTTOM		0	fi	Vie ~taakse				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	fi	In Front of ~Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	fi	Be~hind Object				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	fi	~Reverse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEFORE_OBJ	CMD_SID_BEFORE_OBJ		0	fi	~Objektin eteen				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_BEHIND_OBJ	CMD_SID_BEHIND_OBJ		0	fi	O~bjektin taakse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_POSITION.SID_POSITION	SID_REVERSE_ORDER	CMD_SID_REVERSE_ORDER		0	fi	~Käänteiseen järjestykseen				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POSITION	SID_POSITION	CMD_SID_POSITION		0	fi	Jär~jestä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR	SID_CHAR_DLG	CMD_SID_CHAR_DLG		0	fi	~Merkki...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_CHAR_PARAGRAPH	SID_PARA_DLG	CMD_SID_PARA_DLG		0	fi	~Kappale...				20200411 15:09:53
@@ -18969,19 +18969,19 @@ sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR.DUMMY+1	SID_ATTR_PARA_LINESPACE_20	CMD_SID_ATTR_PARA_LINESPACE_20		0	fi	Rivi~väli 2				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LINESPACING_ATTR	DUMMY+1			0	fi	~Riviväli				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BULLET	SID_CHARMAP	CMD_SID_CHARMAP		0	fi	Merkk~i...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	fi	~Left				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	fi	~Right				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	fi	~Centered				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_LEFT	CMD_SID_ATTR_PARA_ADJUST_LEFT		0	fi	~Vasen				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_RIGHT	CMD_SID_ATTR_PARA_ADJUST_RIGHT		0	fi	~Oikea				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_CENTER	CMD_SID_ATTR_PARA_ADJUST_CENTER		0	fi	~Keskitetty				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN.DUMMY+2	SID_ATTR_PARA_ADJUST_BLOCK	CMD_SID_ATTR_PARA_ADJUST_BLOCK		0	fi	Tasattu				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_TEXT_ALIGN	DUMMY+2			0	fi	~Tasaus				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_LEFT	CMD_SID_OBJECT_ALIGN_LEFT		0	fi	~Vasen				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_CENTER	CMD_SID_OBJECT_ALIGN_CENTER		0	fi	~Keskitetty				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_RIGHT	CMD_SID_OBJECT_ALIGN_RIGHT		0	fi	~Oikea				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	fi	~Top				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	fi	C~enter				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	fi	~Bottom				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_UP	CMD_SID_OBJECT_ALIGN_UP		0	fi	~Yläreuna				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_MIDDLE	CMD_SID_OBJECT_ALIGN_MIDDLE		0	fi	K~eskitä				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN.SID_OBJECT_ALIGN	SID_OBJECT_ALIGN_DOWN	CMD_SID_OBJECT_ALIGN_DOWN		0	fi	~Alareuna				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_OBJECT_ALIGN	SID_OBJECT_ALIGN	CMD_SID_OBJECT_ALIGN		0	fi	~Tasaus				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	fi	Close ~Object				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_CLOSE_OBJECT	SID_OBJECT_CLOSE	CMD_SID_OBJECT_CLOSE		0	fi	Sulje ~objekti				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	fi	Muokkaa ~pisteitä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_MOVE	CMD_SID_BEZIER_MOVE		0	fi	~Siirrä pisteitä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_BEZIER	SID_BEZIER_INSERT	CMD_SID_BEZIER_INSERT		0	fi	Lisää ~pisteitä				20200411 15:09:53
@@ -19049,21 +19049,21 @@ sd	source\ui\app\popup.src	0	menuitem	MN_STYLEDT	SID_STYLE_EDIT	CMD_SID_STYLE_ED
 sd	source\ui\app\popup.src	0	menuitem	MN_EDIT_HYPERLINK	SID_EDIT_HYPERLINK	CMD_SID_EDIT_HYPERLINK		0	fi	H~yperlinkki...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_POINT_EDITMODE	SID_BEZIER_EDIT	CMD_SID_BEZIER_EDIT		0	fi	~Pisteet				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_GLUE_EDITMODE	SID_GLUE_EDITMODE	CMD_SID_GLUE_EDITMODE		0	fi	~Liimapisteet				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	fi	~Insert				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	fi	~Modify				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	fi	~Lisää				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	fi	Muut~a				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	fi	Poista				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE.DUMMY+7	SID_RENAMELAYER	CMD_SID_RENAMELAYER		0	fi	~Nimeä uudelleen				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	MN_LAYER_EDITMODE	DUMMY+7			0	fi	La~yer				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	fi	~Table...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	fi	~Merge				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	fi	~Split...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	SID_FORMAT_TABLE_DLG	CMD_SID_FORMAT_TABLE_DLG		0	fi	~Taulukko...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_MERGE_CELLS	CMD_SID_TABLE_MERGE_CELLS		0	fi	~Yhdistä				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_SPLIT_CELLS	CMD_SID_TABLE_SPLIT_CELLS		0	fi	~Jaa...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_NONE	CMD_SID_TABLE_VERT_NONE		0	fi	~Yläreuna				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_CENTER	CMD_SID_TABLE_VERT_CENTER		0	fi	K~eskitä				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+10	SID_TABLE_VERT_BOTTOM	CMD_SID_TABLE_VERT_BOTTOM		0	fi	~Alareuna				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+10			0	fi	~Cell				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	fi	Space ~Equally				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	fi	~Select				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	fi	~Insert...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DISTRIBUTE_ROWS	CMD_SID_TABLE_DISTRIBUTE_ROWS		0	fi	~Samat korkeudet				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_SELECT_ROW	CMD_SID_TABLE_SELECT_ROW		0	fi	~Valitse				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_INSERT_ROW_DLG	CMD_SID_TABLE_INSERT_ROW_DLG		0	fi	~Lisää				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+11	SID_TABLE_DELETE_ROW	CMD_SID_TABLE_DELETE_ROW		0	fi	~Poista				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP	DUMMY+11			0	fi	~Row				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLE_POPUP.DUMMY+12	SID_TABLE_DISTRIBUTE_COLUMNS	CMD_SID_TABLE_DISTRIBUTE_COLUMNS		0	fi	~Samat korkeudet				20200411 15:09:53
@@ -19107,7 +19107,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	fi	Sara~ke				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	fi	~Lisää kerros...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	fi	~Muuta kerroksen asetuksia...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	fi	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	fi	Poista ~Kerros...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	fi	~Käytä kaikkiin dioihin				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	fi	Käytä ~valittuihin dioihin				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	fi	Näytä ~isot esikatselukuvat				20200411 15:09:53
@@ -22528,7 +22528,7 @@ vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_YES				0	fi	K~yllä				2020041
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_NO				0	fi	~Ei				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_RETRY				0	fi	~Yritä uudelleen				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_HELP				0	fi	~Ohje				20200411 15:09:53
-vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	fi	~More				20200411 15:09:53
+vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_MORE				0	fi	~Enemmän				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_LESS				0	fi	~Less				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_IGNORE				0	fi	Oh~ita				20200411 15:09:53
 vcl	source\src\btntext.src	0	string	SV_BUTTONTEXT_ABORT				0	fi	~Peruuta				20200411 15:09:53
@@ -31897,7 +31897,7 @@ helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3149763				0	fi	Loma
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3156117	10			0	fi	\<ahelp hid=\"SID_FM_NEW_FORM\"\>Luodaan uusi lomake asiakirjaan. \</ahelp\> Jotta luotaisiin \<link href=\"text/shared/02/01170203.xhp\" name=\"Alilomake\"\>alilomake\</link\>, uusi lomake lisätään halutun päälomakkeen alle.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3155342				0	fi	Piilotettu ohjausobjekti				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3158430				0	fi	\<ahelp hid=\"SID_FM_NEW_HIDDEN\"\>Luodaan valittuun lomakkeeseen piilotettu ohjausobjekti, jota ei esitetä näytöllä . Piilotettua ohjausobjektia käytetään lomakkeen kanssa siirrettävien tietojen mukaan saamiseen.\</ahelp\> se sisältää lisätietoja tai selittävän tekstin, joka voidaan määrittää, kun lomake luodaan ohjausobjektin \<link href=\"text/shared/02/01170101.xhp\" name=\"Erityisominaisuudet\"\>erityisominaisuuksia\</link\> käyttäen. Valitaan ensin piilotettu ohjausobjekti \<emph\>lomakeselaimesta\</emph\> ja sitten \<emph\>Ominaisuudet\</emph\>-komento.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	fi	You can copy controls in the document through the clipboard (shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C for copying and \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V for inserting). You can copy hidden controls in the \<emph\>Form Navigator\</emph\> by using drag-and-drop while keeping the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> key pressed.				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3159147				0	fi	Ohjausobjektit voi kopioida leikepöydän kautta (pikanäppäimet \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+C kopiointiin ja \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+V lisäämiseen). Piilotettuja ohjausobjekteja voi kopioida \<emph\>lomakeselaimessa\</emph\> käyttämällä vedä ja pudota -toimintoa samalla kun pitää \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> -näppäintä painettuna.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3145068				0	fi	Vedä ja pudota -toiminnolla kopioidaan ohjausobjekteja saman asiakirjan sisällä tai asiakirjojen välillä. Avataan toinen lomakeasiakirja ja vedetään piilotettu ohjausobjekti \<emph\>lomakeselaimesta\</emph\> kohdeasiakirjan \<emph\>lomakeselaimeen\</emph\>. Napsautetaan näkyvää ohjausobjektia suoraan asiakirjassa, pidetään hiirtä hetki paikoillaan, niin että ohjausobjektin kopio tulee lisätyksi leikepöydälle, sitten vedetään ja pudotetaan toiseen. Jos halutaan kopioida samaan asiakirjaan, painetaan \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>-näppäintä vedettäessä.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	hd_id3152812				0	fi	Poista				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170600.xhp	0	help	par_id3154938				0	fi	\<ahelp hid=\"SID_FM_DELETE\"\>Poistetaan valittu rivi.\</ahelp\> Toiminta mahdollistaa yksittäisten lomakekomponenttien ja kokonaisten lomakkeiden poistamisen yhdellä hiiren napsautuksella.				20200411 15:09:53
@@ -33451,7 +33451,7 @@ helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3145154				0	fi	Lyh
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154820				0	fi	DDE-linkki luodaan seuraavasti: valitaan solut Calc-laskentataulukosta, kopioidaan ne leikepöydälle ja valitaan toinen laskentataulukko ja avataan \<emph\>Muokkaa - Liitä määräten\</emph\> -valintaikkuna. Valitaan \<emph\>Linkkinä\</emph\>-vaihtoehto, jotta sisältö lisättäisiin DDE-linkkinä. Kun linkki aktivoivaan, lisätty solualue luetaan alkuperäisestä tiedostosta.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3150439				0	fi	Muotoilu suoraan ja tyylien kera				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3159254				0	fi	Kun asiakirjaa muotoillaan tyylejä käyttämättä, sitä kutsutaan "suoraksi" muotoiluksi. Tällä tarkoitetaan erilaisten määreiden asettamista suoraan tekstille tai muille objekteille, kuten kehyksille ja taulukoille. Muotoilu kohdistuu vain valitulle alueelle ja myöhemmät muutokset pitää tehdä erikseen. Tyylejä ei sen sijaan käytetä tekstiin suoraan, vaan ne määritellään Tyylit ja muotoilu -ikkunasta ja käytetään sitten. Eräs etu tästä on, että muutettaessa tyyliä, kaikki ne asiakirjan osat, joihin tätä tyyliä käytettiin, muuttuvat samalla kertaa.				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	fi	You can remove direct formatting from your document by selecting the entire text with the shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A and then choosing \<emph\>Format - Default Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	fi	Suora muotoilu voidaan poistaa asiakirjasta valitsemalla koko teksti pikanäppäimellä \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A ja sitten valitsemalla \<emph\>Muotoilu - Oletusmuotoilu\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	bm_id3155132				0	fi	\<bookmark_value\>ikkunat; telakointimääritelmä\</bookmark_value\>\<bookmark_value\>telakointi; määritelmä\</bookmark_value\>\<bookmark_value\>windows; docking definition\</bookmark_value\>\<bookmark_value\>docking; definition\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3155132				0	fi	Ikkunoiden kiinnittäminen				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154638				0	fi	\<variable id=\"andock1\"\>Eräät $[officename]-ohjelmiston ikkunat, esimerkiksi Tyylit ja muotoilu -ikkuna ja rakenneselain, ovat kiinnittyviä eli "telakoituvia" ikkunoita. Näitä ikkunoita voi siirtää, niiden kokoa voi muuttaa tai ne voidaan kiinnittää reunaan. Kuhunkin reunaan voi telakoida useita ikkunoita, joko päällekkäin tai sivuittain toisiinsa nähden; kun reunaviivoja siirretään, ikkunoiden suhteita muutetaan samalla. \</variable\>				20200411 15:09:53
@@ -37282,7 +37282,7 @@ helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3147230			
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3125864				0	fi	Käsiteltävään laskentataulukkoon voidaan lisätä yksi tai useampia tietueita valitsemalla rivit tietolähteen näkymässä ja vetämällä ja pudottamalla rivit laskentataulukkoon. Aineisto lisätään osoittimen kohdalle, kun hiiren painike vapautetaan.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	hd_id3149766				0	fi	Ohjausobjektien lisääminen tekstilomakkeeseen				20200411 15:09:53
 helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3155132				0	fi	Kun luodaan tietokantaan linkitetty tekstilomake, ohjausobjektit voidaan tuottaa vetämällä ja pudottamalla tietolähteen näkymästä.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	fi	When you drag a database column into the text document, you insert a field. If you hold down Shift+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\> while dragging, a text field is inserted, grouped with an appropriate label field. The text field already contains all the database information that you need for the form.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\dragdrop_beamer.xhp	0	help	par_id3149562				0	fi	Kun tietokannan sarake vedetään tekstiasiakirjaan, lisätyksi tulee yksi kenttä. Jos vedettäessä pidetään painettuna Vaihto+\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Komento\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>, lisätyksi tulee tekstikenttä sopivan selitekentän kera. Tekstikentässä on jo kaikki lomakkeen tarvitsema tietokantainformaatio.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	tit				0	fi	Osoitekirjan rekisteröinti				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	bm_id3152823				0	fi	\<bookmark_value\>tietolähteet; osoitekirjojen rekisteröinti\</bookmark_value\>\<bookmark_value\>osoitekirjat; rekisteröinti\</bookmark_value\>\<bookmark_value\>järjestelmän osoitekirjan rekisteröinti\</bookmark_value\>\<bookmark_value\>rekisteröinti; osoitekirjat\</bookmark_value\>\<bookmark_value\>data sources; registering address books\</bookmark_value\>\<bookmark_value\>address books; registering\</bookmark_value\>\<bookmark_value\>system address book registration\</bookmark_value\>\<bookmark_value\>registering; address books\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\data_addressbook.xhp	0	help	hd_id3154228				0	fi	\<variable id=\"data_addressbook\"\>\<link href=\"text/shared/guide/data_addressbook.xhp\" name=\"Osoitekirjan rekisteröinti\"\>Osoitekirjan rekisteröinti\</link\>\</variable\>				20200411 15:09:53
@@ -37972,7 +37972,7 @@ helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3153682				0	f
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153311				0	fi	Määritetään erilaisten apuviivojen näkyvyyttä.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3147242				0	fi	Ruudukko				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153088				0	fi	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_GRID\"\>Merkitsemällä ruutu saadaan solut muodostamaan näytölle tutun ruudukon. \</ahelp\>\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>Tulostamiseen valitaan \<emph\>Muotoilu - Sivu - \</emph\>\<link href=\"text/scalc/01/05070500.xhp\" name=\"Sheet\"\>\<emph\>Taulukko\</emph\>\</link\> ja merkitään \<emph\>Ruudukko\</emph\>-valintaruutu.\</caseinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	fi	Color				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	fi	Väri				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3154286				0	fi	\<ahelp hid=\"SC_LISTBOX_RID_SCPAGE_CONTENT_LB_COLOR\"\>Määritetään käsiteltävän asiakirjan ruudukon väri, jos asetukset sallivat.\</ahelp\> Lisää ruudukon värin määrityksiä löytyy \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Asetukset\</caseinline\>\<defaultinline\>Työkalut - Asetukset\</defaultinline\>\</switchinline\> - %PRODUCTNAME- Ulkonäkö\</emph\> -lehden \<emph\>Mukautetut värit\</emph\> -kohdasta. Suoritetaan \<emph\>Laskentataulukko - Ruudukko\</emph\> ja valitaan väriksi"Automaattinen", niin Calcin asetukset ovat voimassa.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3152349				0	fi	Sivunvaihdot				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3151245				0	fi	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_PAGEBREAKS\"\>Määritetään, näkyykö sivunvaihtoviivat tulostusalueella.\</ahelp\>				20200411 15:09:53
@@ -38772,7 +38772,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	f
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	fi	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Merkinnällä määrätään, että näytöllä esitetään kuvat ja objektit.\</ahelp\>\</variable\> Jos nämä osatekijät piilotetaan, tyhjät kehykset näytetään paikkamerkkeinä.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	fi	Kuvien näyttämistä voidaan säätää myös \<link href=\"text/swriter/02/18120000.xhp\" name=\"Grafiikka\"\>\<emph\>Grafiikka käytössä / poissa käytöstä\</emph\>\</link\> -kuvakkeella. Jos asiakirja on auki, tämä kuvake näkyy \<emph\>Työkalut\</emph\>-palkissa.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	fi	Jos \<emph\>Grafiikat ja objektit \</emph\>-vaihtoehtoa ei ole valittu, kuvia ei ladata Internetistä. Kuvat, jotka sijaitsevat taulukoissa ja ovat vailla kokonsa ilmaisimia, voivat tuottaa näyttöongelmia, kun vanhempaa HTML-normia käytetään selatulla sivulla.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	fi	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	fi	Taulukot				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	fi	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Merkinnällä määrätään, että taulukot näkyvät asiakirjassa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	fi	\<ahelp hid=\".uno:TableBoundaries\"\>Taulukon reunojen esittämiseksi napsautetaan kakkospainikkeella taulukkoa ja valitaan \<emph\>Taulukon reunat\</emph\> tai valitaan \<emph\>Taulukko - Taulukon rajat\</emph\> Writer-asiakirjassa.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	fi	Piirrokset ja ohjausobjektit				20200411 15:09:53
@@ -42588,7 +42588,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	fi	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	fi	\<ahelp hid=\".\"\>Valikkoriviltä avataan alavalikko, josta työkalupalkit saadaan esille tai piiloon.\</ahelp\> Työkalurivillä on kuvakepainikkeita ja valitsimia, joista $[officename]-komennot ovat sujuvasti saatavilla.				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	fi	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Muokkaa työkaluriviä\"\>Muokkaa työkaluriviä\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	fi	Avataan valintaikkuna, jossa voidaan lisätä, muokata ja poistaa kuvakkeita.				20200411 15:09:53
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	fi	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	fi	Palauta				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	fi	\<ahelp hid=\".\"\>Valitse \<emph\>Näytä - Työkalurivit - Palauta\</emph\> työkalupalkkien palauttamiseksi niiden sisällön mukaiseen oletustilaan. Nyt jotkut työkalupalkit näkyvät sisällön ohjaamina.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	tit				0	fi	Yläreuna				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	hd_id3154765				0	fi	\<link href=\"text/shared/01/05100500.xhp\" name=\"Yläreuna\"\>Yläreuna\</link\>				20200411 15:09:53
@@ -44634,7 +44634,7 @@ helpcontent2	source\text\shared\01\05010000.xhp	0	help	bm_id3157959				0	fi	\<bo
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	hd_id3153391				0	fi	\<link href=\"text/shared/01/05010000.xhp\" name=\"Oletusmuotoilu\"\>Oletusmuotoilu\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3145829				0	fi	\<ahelp hid=\".uno:StandardTextAttributes\"\>Valinnasta poistetaan suora muotoilu ja merkkityylien muotoilu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3147261				0	fi	\<switchinline select=\"appl\"\>\<caseinline select=\"CHART\"\>\</caseinline\>\<defaultinline\>Suora muotoilu on muotoilua, joka tehdään ilman tyylien käyttöä, kuten lihavoinnin asettaminen napsauttaen \<emph\>Lihavointi\</emph\>-kuvaketta.\</defaultinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	fi	To stop applying a direct format, such as underlining, while you type new text at the end of a line, press the right arrow key.				20200411 15:09:53
+helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	fi	Suoran muotoilun, kuten alleviivauksen käyttämiseksi uutta tekstiä kirjoitettaessa, painetaan Oikea nuoli-näppäintä. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3146797	4			0	fi	Valitsemalla \<emph\>Muotoilu - Oletusmuotoilu\</emph\> saadaan valitun tekstin hyperlinkit muutettua tavalliseksi tekstiksi.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	tit				0	fi	Tyyli				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	bm_id3147366				0	fi	\<bookmark_value\>teksti; fonttityylit\</bookmark_value\>\<bookmark_value\>fontit; tyylit\</bookmark_value\>\<bookmark_value\>text; font styles\</bookmark_value\>\<bookmark_value\>fonts; styles\</bookmark_value\>				20200411 15:09:53
@@ -48026,7 +48026,7 @@ helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147470				0	fi	\<im
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3145129				0	fi	Jakolasku				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151319				0	fi	\<image id=\"Graphic5\" src=\"starmath/res/un21213.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_\"\>Kuvake\</alt\>\</image\>				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147527				0	fi	Boolen EI				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	fi	No symbol.				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	fi	Ei symbolia.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3150729				0	fi	Ympyröity kauttaviiva				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id1206701				0	fi	Ei symbolia.				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151227				0	fi	Ympyröity piste (kertomerkki)				20200411 15:09:53
@@ -51283,9 +51283,9 @@ helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3150650				0	f
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3149354				0	fi	Etene seuraavaan diaan tai seuraavaan animoituun tehosteeseen				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3148728				0	fi	\<item type=\"keycode\"\>Välilyönti\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153035				0	fi	Etene seuraavaan diaan animoituja tehosteita esittämättä				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	fi	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3155263				0	fi	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Optio\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageDown\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3154558				0	fi	Siirry edelliseen diaan				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	fi	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3145590				0	fi	\<item type=\"keycode\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Optio\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>+PageUp\</item\>				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3153003				0	fi	Siirry määrättyyn diaan				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	par_id3154501				0	fi	Kirjoita dian sivunumero ja paina \<item type=\"keycode\"\>Enter\</item\>.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\keyboard.xhp	0	help	hd_id3150337				0	fi	Diojen lajittelu				20200411 15:09:53
@@ -54304,7 +54304,7 @@ helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	tit				0	fi	Soluje
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	bm_id3155686				0	fi	\<bookmark_value\>vedä ja pudota; solujen siirtäminen\</bookmark_value\>\<bookmark_value\>solut; siirtäminen vetäen ja pudottaen \</bookmark_value\>\<bookmark_value\>sarakkeet;siirtäminen vetäen ja pudottaen\</bookmark_value\>\<bookmark_value\>siirtäminen;solut, vetäen ja pudottaen\</bookmark_value\>\<bookmark_value\>lisääminen;solut, vetäen ja pudottaen\</bookmark_value\>\<bookmark_value\>drag and drop; moving cells\</bookmark_value\>\<bookmark_value\>cells; moving by drag and drop \</bookmark_value\>\<bookmark_value\>columns;moving by drag and drop\</bookmark_value\>\<bookmark_value\>moving;cells by drag and drop\</bookmark_value\>\<bookmark_value\>inserting;cells, by drag and drop\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	hd_id986358				0	fi	\<variable id=\"move_dragdrop\"\>\<link href=\"text/scalc/guide/move_dragdrop.xhp\"\>Solujen siirto vetäen ja pudottaen\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id2760093				0	fi	Kun Calcin taulukon soluvalinta vedetään ja pudotetaan, solut normaalisti ylikirjoittavat alle jäävät solut. Tämä on tavallinen \<emph\>ylikirjoitustila\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	fi	When you hold down the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> key while releasing the mouse button, you enter the \<emph\>insert mode\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	fi	Kun \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Optio\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\>-näppäintä pidetään pohjassa hiiren painiketta vapautettaessa, siirrytään \<emph\>lisäystilaan\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id79653				0	fi	Lisäystilassa pudotuksen alle jäävät solut väistyvät oikealle tai alas ja pudotettavat solut lisätään tyhjenneelle alueelle ilman ylikirjoitusta. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id8676717				0	fi	Ympäröivä kehys näyttää erilaiselta siirrettäessä soluja lisäystilassa.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id3968932				0	fi	Ylikirjoitustilassa nähtävissä on valitun alueen ympärillä kaikki neljä reunaa. Lisäystilassa näkyvissä on vain vasen reuna, kun kohdesolut siirretään oikealle. Vain yläreuna on näkyvissä, kun kohdesolut siirretään alas. 				20200411 15:09:53
@@ -54715,7 +54715,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	fi	\<ah
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	fi	Syntaksi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	fi	ISLEAPYEAR("päivämäärä")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	fi	\<emph\>Päivämäärä\</emph\> ratkaisee, osuuko päivämäärä karkausvuoteen. Päivämäärä-parametrin pitää olla %PRODUCTNAMEn maa-asetusten mukaisesti kelvollinen päivämäärä.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	fi	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	fi	Esimerkki				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	fi	=ISLEAPYEAR(A1) antaa tuloksen 1, jos A1 on 1968-02-29, 29. helmikuuta 1968 kelvollisesti muotoiltuna maa-asetusten mukaisesti.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	fi	Voidaan käyttää myös kaavaa =ISLEAPYEAR("1968-02-29") tai =ISLEAPYEAR("29/2/68").				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	fi	Koskaan ei käytetä tapaa =ISLEAPYEAR(2/29/68), koska tämä tulkitaan ensin 2 jaettuna 29:llä jaettuna 68 ja sen jälkeen ISLEAPYEAR-funktio laskee arvon käyttäen paljon pienempää lukua päivämäärän sarjanumerona kuin oli tarkoitus.				20200411 15:09:53
@@ -59756,7 +59756,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	fi	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	fi	Tulokseksi saadaan (trigonometrinen) kotangentti \<emph\>luvusta\</emph\>, joka edustaa radiaaneissa ilmoitettua kulmaa.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	fi	Jotta saataisiin asteissa olevan kulman kotangentti, käytetään RADIANS-funktiota.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	fi	Kulman kotangentti vastaa 1 jaettuna saman kulman tangentilla.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	fi	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	fi	Esimerkkejä:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	fi	\<item type=\"input\"\>=COT(PI()/4)\</item\> antaa tuloksen 1, joka on luvun PI/4 (radiaaneina) kotangentti.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	fi	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> antaa tuloksen 1, joka on kotangentti 45 asteesta.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	fi	\<bookmark_value\>COTH-funktio\</bookmark_value\>				20200411 15:09:53
@@ -64608,7 +64608,7 @@ helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155879
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155895				0	fi	Ehdollisen tekstin muodostaminen on tässä esimerkissä kaksiosainen tehtävä. Asiakirjaan luodaan edelle muuttuja ja sen jälkeen ehto.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	hd_id3153175				0	fi	Ehdollisen muuttujan määrittäminen				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3153185	62			0	fi	Esimerkin ensimmäisessä osassa määritetään ehtolauseen muuttuja. 				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	fi	Choose \<item type=\"menuitem\"\>Insert - Fields - Other\</item\>, and then click the \<item type=\"menuitem\"\>Variables\</item\> tab.				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	fi	Valitse \<item type=\"menuitem\"\>Lisää - Kentät - Muu\</item\> ja siirry \<item type=\"menuitem\"\>Muuttujat\</item\>-välilehdelle.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147759				0	fi	Click "Set variable" in the \<item type=\"menuitem\"\>Type\</item\> list.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147784				0	fi	Kirjoita muuttujan nimi \<item type=\"menuitem\"\>Nimi\</item\>-ruutuun, esimerkiksi \<item type=\"literal\"\>Muistutus\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147810				0	fi	Click "Text" in the \<item type=\"menuitem\"\>Format\</item\> list.				20200411 15:09:53
@@ -67517,7 +67517,7 @@ helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3154502				0	fi	Yhd
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3150020				0	fi	Vähimmäiskoko				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	par_id3145241				0	fi	\<ahelp hid=\"OFFMGR:METRICFIELD:RID_OFADLG_PRCNT_SET:ED_RIGHT_MARGIN\"\>Annetaan yhdistämisen vähimmäispituus prosentteina sivun leveydestä yksirivisille kappaleille.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	fi	Ala- tai loppuviite				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	fi	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	fi	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Ala- ja loppuviite\"\>Ala- ja loppuviite\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	fi	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Muokataan valittua alaviite- tai loppuviitemerkintään. Napsautetaan ala- tai loppuviitteen merkin edessä ja valitaan sitten tämä komento.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	fi	Ala- tai loppuviitteen tekstin muokkaamiseksi napsautetaan alaviitealueella sivun alareunassa tai asiakirjan lopussa.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	fi	Ala- tai loppuviitteen tekstiin pääsee siirtymään sujuvasti napsauttamalla viitteen merkintään asiakirjassa. Kohdistimen voi myös asettaa merkin eteen tai jälkeen ja sitten painaa Ctrl+Vaihto+PgDn. Viitteen merkintään hypätään takaisin painamalla PgUp.				20200411 15:09:53
@@ -67793,7 +67793,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	fi	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	fi	\<ahelp hid=\".\"\>Valitaan käytettävä osoitelohkon asettelu.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	fi	Älä näytä rivejä joilla vain tyhjiä kenttiä				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	fi	\<ahelp hid=\".\"\>Merkintä sallii tyhjien rivien jättämisen pois osoitteista.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	fi	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	fi	Enemmän				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	fi	\<ahelp hid=\".\"\>Avataan \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Valitse osoitelohko\</link\> -valintaikkuna.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	fi	Vastaavat kentät				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	fi	\<ahelp hid=\".\"\>Avataan \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Vastaavat kentät\</link\> -valintaikkuna.\</ahelp\>				20200411 15:09:53
@@ -72161,7 +72161,7 @@ dbaccess	source\ui\dlg\sqlmessage.src	0	fixedtext	DLG_SQLEXCEPTIONCHAIN	FT_ERROR
 dbaccess	source\ui\dlg\sqlmessage.src	0	fixedtext	DLG_SQLEXCEPTIONCHAIN	FT_DESCRIPTION			125	fi	~Kuvaus:				20200411 15:09:53
 dbaccess	source\ui\dlg\sqlmessage.src	0	string	DLG_SQLEXCEPTIONCHAIN	STR_EXCEPTION_STATUS			50	fi	SQL-tila				20200411 15:09:53
 dbaccess	source\ui\dlg\sqlmessage.src	0	string	DLG_SQLEXCEPTIONCHAIN	STR_EXCEPTION_ERRORCODE			50	fi	Virhekoodi				20200411 15:09:53
-dbaccess	source\ui\dlg\sqlmessage.src	0	modaldialog	DLG_SQLEXCEPTIONCHAIN				240	fi	%PRODUCTNAME Base				20200411 15:09:53
+dbaccess	source\ui\dlg\sqlmessage.src	0	modaldialog	DLG_SQLEXCEPTIONCHAIN				240	fi	%PRODUCTNAME - Tietokanta				20200411 15:09:53
 dbaccess	source\ui\dlg\sqlmessage.src	0	string	STR_EXPLAN_STRINGCONVERSION_ERROR				240	fi	Yleinen syy tälle virheelle on tietokannassa käytetylle kielelle soveltumaton merkistöasetus. Tarkista asetus valitsemalla Muokkaa - Tietokanta - Ominaisuudet.				20200411 15:09:53
 dbaccess	source\ui\dlg\sqlmessage.src	0	string	STR_EXCEPTION_ERROR				240	fi	Virhe				20200411 15:09:53
 dbaccess	source\ui\dlg\sqlmessage.src	0	string	STR_EXCEPTION_WARNING				240	fi	Varoitus				20200411 15:09:53
@@ -72725,7 +72725,7 @@ dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_SAVED_COPY_TO
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_MOVED_LIBRARY				0	fi	siirrettiin $type$-kirjasto '$old$' nimelle '$new$'				20200411 15:09:53
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_LIBRARY_TYPE_AND_NAME				0	fi	$type$-kirjasto '$library$'				20200411 15:09:53
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_MIGRATING_LIBS				0	fi	kirjastoja muunnetaan ...				20200411 15:09:53
-dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_OOO_BASIC				0	fi	%PRODUCTNAME Basic				20200411 15:09:53
+dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_OOO_BASIC				0	fi	%PRODUCTNAME% Basic				20200411 15:09:53
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_JAVA_SCRIPT				0	fi	JavaScript				20200411 15:09:53
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_BEAN_SHELL				0	fi	BeanShell				20200411 15:09:53
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_JAVA				0	fi	Java				20200411 15:09:53

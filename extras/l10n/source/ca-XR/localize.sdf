@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	ca-
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	ca-XR	Data				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	ca-XR	Comentari				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	ca-XR	Incloure ~estils				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ca-XR	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ca-XR	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ca-XR	(Buscar)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ca-XR	(Reemplaçar)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	ca-XR	Buscar				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	ca-XR	Reemplaçar ~per				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	ca-XR	~Buscar				20200411 15:09:53
@@ -6985,8 +6985,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	ca-XR	8u
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	ca-XR	9e nivell de numeració				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	ca-XR	10m nivell de numeració				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	ca-XR	<cap>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ca-XR	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ca-XR	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ca-XR	(Estil de pàrraf:				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ca-XR	(Estil de pàgina:				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	ca-XR	[Cap]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	ca-XR	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	ca-XR	Sangries i espais				20200411 15:09:53
@@ -17463,7 +17463,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	ca-XR	Nom d'usu
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	ca-XR	Actualisació en llínia				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	ca-XR	Registre				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	ca-XR	Este assistent li guia per l'acort de llicència, la transferència de senyes d'usuari de %OLD_VERSION i el registre %PRODUCTNAME.\n\nPulse 'Següent' per a continuar.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ca-XR	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ca-XR	L'assistent li guia pel procés de registre de %PRODUCTNAME.\n\nPulse 'Següent' per a continuar.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	ca-XR	~Finalisar				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	ca-XR	Ara té l'oportunitat de recolzar i contribuir al ràpit creiximent de la comunitat del còdic obert en el món.\n\nAjuden's a provar que %PRODUCTNAME té una significativa cota de mercat registrant-se.\n\nEl registre és voluntari i no implica cap d'obligació.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	ca-XR	Ha ocorregut un erro a l'iniciar el navegador web.\nPer favor comprove la configuració de %PRODUCTNAME i el navegador web.				20200411 15:09:53
@@ -43840,7 +43840,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	ca-XR	 
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	ca-XR	Displays the amount of time that the file has been open for editing since the file was created. The editing time is updated when you save the file.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	ca-XR	Apply User Data				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	ca-XR	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Saves the user's full name with the file. You can edit the name by choosing \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - $[officename] - User Data\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	ca-XR	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	ca-XR	Delete				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	ca-XR	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Resets the editing time to zero, the creation date to the current date and time, and the version number to 1. The modification and printing dates are also deleted.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	ca-XR	Template:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	ca-XR	Displays the template that was used to create the file.				20200411 15:09:53
@@ -61273,7 +61273,7 @@ helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106AB				0	ca-XR	Li
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN106B0				0	ca-XR	Allow only values or strings specified in a list. Strings and values can be mixed. Numbers evaluate to their value, so if you enter the number 1 in the list, the entry 100% is also valid.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3154756				0	ca-XR	Text length				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3147339				0	ca-XR	Entries whose length corresponds to the condition.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	ca-XR	Allow empty cells				20200411 15:09:53
+helpcontent2	source\text\scalc\01\12120100.xhp	0	help	hd_id3154704				0	ca-XR	Allow blank cells				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_id3153967				0	ca-XR	\<ahelp hid=\"SC:TRISTATEBOX:TP_VALIDATION_VALUES:TSB_ALLOW_BLANKS\"\>In conjunction with \<emph\>Tools - Detective - Mark invalid Data\</emph\>, this defines that empty cells are shown as invalid data (disabled) or not (enabled).\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN10709				0	ca-XR	Show selection list				20200411 15:09:53
 helpcontent2	source\text\scalc\01\12120100.xhp	0	help	par_idN1070D				0	ca-XR	\<ahelp hid=\"sc:CheckBox:TP_VALIDATION_VALUES:CB_SHOWLIST\"\>Shows a list of all valid strings or values to select from. The list can also be opened by selecting the cell and pressing Ctrl+D (Mac: Command+D).\</ahelp\>				20200411 15:09:53

@@ -3335,7 +3335,7 @@ svx	source\dialog\rubydialog.src	0	fixedtext	RID_SVXDLG_RUBY	FT_PREVIEW			195	hy
 svx	source\dialog\rubydialog.src	0	okbutton	RID_SVXDLG_RUBY	PB_APPLY			50	hy	~Կիրառել				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	pushbutton	RID_SVXDLG_RUBY	PB_CLOSE			50	hy	~Փակել				20200411 15:09:53
 svx	source\dialog\rubydialog.src	0	modelessdialog	RID_SVXDLG_RUBY		HID_RUBY_DIALOG		227	hy	Ասիական հնչյունային ուղեցույց				20200411 15:09:53
-svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	hy	[All]				20200411 15:09:53
+svx	source\dialog\language.src	0	string	RID_SVXSTR_LANGUAGE_ALL				0	hy	[Բոլորը]				20200411 15:09:53
 svx	source\src\app.src	0	errorbox	RID_ERRBOX_MODULENOTINSTALLED				0	hy	Միջամտությունը չի կարող կատարվել: Այս գործողության համար անհրաժեշտ %PRODUCTNAME ծրագրի մոդուլը, որը ներկայումս տեղադրված չէ:				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_ERROR			0	hy	Սխալ				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRCTX	ERRCTX_WARNING			0	hy	Զգուշացում				20200411 15:09:53
@@ -5964,7 +5964,7 @@ sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_FRM_STD	CB_FOLLOWTEXTFLOW			0	hy	�
 sw	source\ui\frmdlg\frmpage.src	0	fixedline	TP_FRM_STD	FL_POSITION			248	hy	Դիրք				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedline	TP_GRF_EXT	FL_CONNECT			248	hy	Կապ				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_GRF_EXT	FT_CONNECT			80	hy	~Նիշքի անուն				20200411 15:09:53
-sw	source\ui\frmdlg\frmpage.src	0	edit	TP_GRF_EXT	ED_CONNECT			200	hy	[None]				20200411 15:09:53
+sw	source\ui\frmdlg\frmpage.src	0	edit	TP_GRF_EXT	ED_CONNECT			200	hy	[Ոչինչ]				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	pushbutton	TP_GRF_EXT	PB_BROWSE			12	hy	~...				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_GRF_EXT	CB_VERT			48	hy	~Ուղղահայաց				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	checkbox	TP_GRF_EXT	CB_HOR			70	hy	Հորի~զոնական				20200411 15:09:53
@@ -6239,7 +6239,7 @@ sw	source\ui\envelp\label.src	0	fixedtext	TP_LAB_LAB	TXT_TYPE			30	hy	~Տեսա�
 sw	source\ui\envelp\label.src	0	fixedline	TP_LAB_LAB	FL_FORMAT			248	hy	Ձևաչափ				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	pushbutton	DLG_SYNC_BTN	BTN_SYNC			0	hy	Համաժամանակացրեք  պիտակները				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	string	STR_DOC_TITLE				0	hy	Պիտակներ				20200411 15:09:53
-sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	hy	[User]				20200411 15:09:53
+sw	source\ui\envelp\label.src	0	string	STR_CUSTOM				0	hy	[Օգտվող]				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedtext	TP_VISITING_CARDS	FT_AUTO_TEXT_GROUP			109	hy	Ինքնատեքստ - բաժին				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_VISITING_CARDS	FL_CONTENT			248	hy	Բովանդակություն				20200411 15:09:53
 sw	source\ui\envelp\label.src	0	fixedline	TP_PRIVATE_DATA	FL_DATA			248	hy	Անձնական տվյալներ				20200411 15:09:53
@@ -6823,7 +6823,7 @@ sw	source\ui\index\cnttab.src	0	itemlist	TP_TOX_SELECT.RES_SRCTYPES.1	5			0	hy	�
 sw	source\ui\index\cnttab.src	0	fixedline	TP_TOX_SELECT	FL_FROMOBJ			248	hy	Ստեղծեք հետևյալ օբյեկտներից				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	checkbox	TP_TOX_SELECT	CB_SEQUENCE			100	hy	~Մուտքերի քանակը				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedtext	TP_TOX_SELECT	FT_BRACKET			60	hy	~Փակագծեր				20200411 15:09:53
-sw	source\ui\index\cnttab.src	0	string	ST_NO_BRACKET				260	hy	[none]				20200411 15:09:53
+sw	source\ui\index\cnttab.src	0	string	ST_NO_BRACKET				260	hy	[ոչինչ]				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedline	FL_AUTHORITY				248	hy	Մուտքերի չափանշում				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	string	ST_AUTOMARK_TYPE				248	hy	Ընտրության նիշքը այբբենական ցուցիչի համար (*.sdi)				20200411 15:09:53
 sw	source\ui\index\cnttab.src	0	fixedline	FL_SORTOPTIONS				248	hy	Տեսակավորել				20200411 15:09:53
@@ -6993,7 +6993,7 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	hy	10-ր
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	hy	<ոչ մեկը>				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	hy	 (Պարբերության ոճը: 				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	hy	 (Էջի ոճը: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	hy	[None]				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	hy	[Ոչ մեկը]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	hy	Էջի թվերը հնարավոր չէ կիրառել ընթացիկ էջի վրա: Զույգ թվերը կարող են օգտագործվել ձախ էջերում, իսկ կենտ թվերը աջ էջերում:				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	hy	Պարբերություններ և բացատներ				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_ALIGN			0	hy	Հավասարեցում				20200411 15:09:53
@@ -7071,7 +7071,7 @@ sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	4			0	hy	
 sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	5			0	hy	Ներքին լուսանցք				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	fixedtext	TP_REDLINE_OPT	FT_LC_COL			70	hy	~Գույն				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_AUTHOR			70	hy	Հեղինակի կողմից				20200411 15:09:53
-sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	hy	[None]				20200411 15:09:53
+sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	hy	[Ոչինչ]				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedline	TP_MAILCONFIG	FL_IDENTITY			248	hy	Օգտագործիր տեղեկատվությունը				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_DISPLAYNAME			74	hy	~Քո անունը				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_ADDRESS			74	hy	~Էլ․ փոստի հասցե				20200411 15:09:53
@@ -7647,7 +7647,7 @@ sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_INDEX				0	hy	Ցո
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_POSTIT				0	hy	Մեկնաբանություն				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_DRAWOBJECT				0	hy	Նկարեք օբյեկտ				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_DEFINE_NUMBERFORMAT				0	hy	Լրացուցիչ ձևաչափեր․․․				20200411 15:09:53
-sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	hy	[System]				20200411 15:09:53
+sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	hy	[Համակարգ]				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_SPELL_WARN				0	hy	Միջակտիվ ուղղագրության ստուգիչն արդեն ակտիվ է\nմեկ այլ փաստաթղթում				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_HYPH_WARN				0	hy	Միջակտիվ տողադարձումն արդեն ակտիվ է\nմեկ այլ փաստաթղթում				20200411 15:09:53
 sw	source\ui\utlui\utlui.src	0	string	STR_SPELL_TITLE				0	hy	Ուղղագրության ստուգիչ				20200411 15:09:53
@@ -12663,7 +12663,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.countryorregion	Name			0	hy	CountryOrRegion				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.countryorregion	ShortName			0	hy	CountryReg				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.phonenumber	Name			0	hy	PhoneNumber				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.phonenumber	ShortName			0	hy	PhoneNo				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.phonenumber	ShortName			0	hy	Հեռախոսի#				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.faxnumber	Name			0	hy	Ֆաքս համար				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.faxnumber	ShortName			0	hy	FaxNo				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.paymentterms	Name			0	hy	PaymentTerms				20200411 15:09:53
@@ -21154,7 +21154,7 @@ svtools	source\misc\imagemgr.src	0	string	STR_DESCRIPTION_EXTENSION				0	hy	%PRO
 svtools	source\misc\undo.src	0	string	STR_UNDO				0	hy	Հետ բեր։ 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REDO				0	hy	Նորից կա~տարիր։ 				20200411 15:09:53
 svtools	source\misc\undo.src	0	string	STR_REPEAT				0	hy	~Կրկնել։ 				20200411 15:09:53
-svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	hy	[None]				20200411 15:09:53
+svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_NONE			0	hy	[Ոչ մեկը]				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_DONTKNOW			0	hy	Անհայտ				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_SYSTEM			0	hy	Լռակյաց				20200411 15:09:53
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_AFRIKAANS			0	hy	Աֆրիկաներեն (Հարավային Աֆրիկա)				20200411 15:09:53
@@ -72546,7 +72546,7 @@ dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_SEPARATORCONTROLGR
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	AUTO_SEPARATORCONTROLGROUP(AUTO_Y,AUTOPAGE_X)	FT_AUTODECIMALSEPARATOR			0	hy	Տասական բաժանարար				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	fixedtext	FT_AUTOTHOUSANDSSEPARATOR				0	hy	Հազարականի բաժանարար				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	checkbox	CB_AUTOHEADER		HID_DSADMIN_TEXT_HEADER		150	hy	~Տեքստը պարունակում է սյունակային վերնագրեր				20200411 15:09:53
-dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOTEXT_FIELD_SEP_NONE				150	hy	{None}				20200411 15:09:53
+dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOTEXT_FIELD_SEP_NONE				150	hy	{Ոչ մեկը}				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTOFIELDSEPARATORLIST				150	hy	;\t59\t,\t44\t:\t58\t{Tab}\t9\t{Space}\t32				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTODELIMITER_MISSING				150	hy	#1 պետք է լինի տեղադրված։				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls_tmpl.hrc	0	string	STR_AUTODELIMITER_MUST_DIFFER				150	hy	#1 և #2 պետք է տարբեր լինեն։				20200411 15:09:53

@@ -3169,7 +3169,7 @@ svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_3D				0	id	3D				2018
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK1				0	id	Hitam 1				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLACK2				0	id	Hitam 2				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BLUE				0	id	Biru				20181231 09:50:43
-svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	id	Brown				20181231 09:50:43
+svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_BROWN				0	id	Coklat				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY				0	id	Kurs				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_3D				0	id	Kurs 3D				20181231 09:50:43
 svx	source\dialog\sdstring.src	0	string	RID_SVXSTR_TBLAFMT_CURRENCY_GRAY				0	id	Kurs Abu-abu				20181231 09:50:43
@@ -3473,7 +3473,7 @@ svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CALENDAR				0	id	
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_NAVIGATION				0	id	Navigasi				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMMUNICATION				0	id	Komunikasi				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_FINANCES				0	id	Keuangan				20181231 09:50:43
-svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	id	Computers				20181231 09:50:43
+svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_COMPUTER				0	id	Komputer				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_CLIMA				0	id	Iklim				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_EDUCATION				0	id	Sekolah & Universitas				20181231 09:50:43
 svx	source\gallery2\galtheme.src	0	string	RID_GALLERYSTR_THEME_TROUBLE				0	id	Menyelesaikan Masalah				20181231 09:50:43
@@ -7007,7 +7007,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	id	Efek Fo
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	id	Posisi				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	id	Tata Letak Asia				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	id	Taut-Luar				20181231 09:50:43
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	id	Background				20181231 09:50:43
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	id	Latar Belakang				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	id	Karakter				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	id	Fonta				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	id	Fonta				20181231 09:50:43
@@ -7826,7 +7826,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	id	Fon
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	id	Efek Fonta				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	id	Posisi				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	id	Tata Letak Asia				20181231 09:50:43
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	id	Background				20181231 09:50:43
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	id	Latar Belakang				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	id	Gaya Karakter				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	id	Indentasi & Jarak				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	id	Perataan				20181231 09:50:43
@@ -11843,7 +11843,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	id	Tampilkan pe~rubahan yang ditolak				20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	id	-		Minimalkan/Maksimalkan		20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	id	Tampilkan Perubahan				20181231 09:50:43
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	id	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20181231 09:50:43
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	id	Dokumen yang hendak Anda ekspor memiliki satu atau lebih bagian yang dilindungi.  Ketikkan sandi Anda untuk bisa mengekspor dokumen tersebut.				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	id	Proteksi dokumen				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	id	Status tidak diketahui				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	id	Ketik Ulang				20181231 09:50:43
@@ -12119,7 +12119,7 @@ chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_LINE				0	id	Gari
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_BORDER				0	id	Bingkai				20181231 09:50:43
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_AREA				0	id	Wilayah				20181231 09:50:43
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_TRANSPARENCY				0	id	Transparansi				20181231 09:50:43
-chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_FONT				0	id	Font				20181231 09:50:43
+chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_FONT				0	id	Fonta				20181231 09:50:43
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_FONT_EFFECTS				0	id	Efek Font				20181231 09:50:43
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_NUMBERS				0	id	Angka				20181231 09:50:43
 chart2	source\controller\dialogs\Strings.src	0	string	STR_PAGE_POSITION				0	id	Posisi				20181231 09:50:43
@@ -12368,7 +12368,7 @@ chart2	source\controller\dialogs\dlg_ShapeParagraph.src	0	pageitem	DLG_SHAPE_PAR
 chart2	source\controller\dialogs\dlg_ShapeParagraph.src	0	tabdialog	DLG_SHAPE_PARAGRAPH				289	id	Paragraf				20181231 09:50:43
 chart2	source\controller\dialogs\tp_Wizard_TitlesAndObjects.src	0	fixedtext	TP_WIZARD_TITLEANDOBJECTS	FT_TITLEDESCRIPTION			0	id	Pengaturan judul, legenda, dan kisi-kisi				20181231 09:50:43
 chart2	source\controller\dialogs\tp_Wizard_TitlesAndObjects.src	0	fixedline	TP_WIZARD_TITLEANDOBJECTS	FL_GRIDS			0	id	Tampilkan kisi-kisi				20181231 09:50:43
-chart2	source\controller\dialogs\dlg_ShapeFont.src	0	pageitem	DLG_SHAPE_FONT.1	RID_SVXPAGE_CHAR_NAME			0	id	Font				20181231 09:50:43
+chart2	source\controller\dialogs\dlg_ShapeFont.src	0	pageitem	DLG_SHAPE_FONT.1	RID_SVXPAGE_CHAR_NAME			0	id	Fonta				20181231 09:50:43
 chart2	source\controller\dialogs\dlg_ShapeFont.src	0	pageitem	DLG_SHAPE_FONT.1	RID_SVXPAGE_CHAR_EFFECTS			0	id	Efek Font				20181231 09:50:43
 chart2	source\controller\dialogs\dlg_ShapeFont.src	0	pageitem	DLG_SHAPE_FONT.1	RID_SVXPAGE_CHAR_POSITION			0	id	Posisi Font				20181231 09:50:43
 chart2	source\controller\dialogs\dlg_ShapeFont.src	0	tabdialog	DLG_SHAPE_FONT				289	id	Karakter				20181231 09:50:43
@@ -13612,8 +13612,8 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	LastName			0	id	Nama Belakang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	DisplayName			0	id	Nama yang Ditampilkan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	NickName			0	id	Nama panggilan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	PrimaryEmail			0	id	E-mail				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	SecondEmail			0	id	E-mail (2)				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	PrimaryEmail			0	id	Surel				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	SecondEmail			0	id	Surel (2)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	PreferMailFormat			0	id	Format Surat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	WorkPhone			0	id	Telepon (Kantor)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomePhone			0	id	Telepon (Rumah)				20181231 09:50:43
@@ -13926,8 +13926,8 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AlignVerticalCharCenter	Label			0	id	Rata ke Tengah Vertikal Karakter				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AlignVerticalRowCenter	Label			0	id	Rata Tengah Vertikal Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AuthoritiesEntryDialog	Label			0	id	Entri ~Bibliografi...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AutoFormatApply	Label			0	id	Appl~y				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AutoFormatRedlineApply	Label			0	id	Apply and Edit ~Changes				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AutoFormatApply	Label			0	id	Terapk~an				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:AutoFormatRedlineApply	Label			0	id	Terapkan dan Sunting Peruba~han				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:BackColor	Label			0	id	Penyorotan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:BackgroundDialog	Label			0	id	Latar belakang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:BorderDialog	Label			0	id	Bingkai				20181231 09:50:43
@@ -13944,15 +13944,15 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:CommentChangeTracking	Label			0	id	~Komentar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ContinueNumbering	Label			0	id	Lanjutkan penomoran sebelumnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ControlCodes	Label			0	id	Karakter ~Noncetak				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTableText	Label			0	id	Te~xt <-> Table...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTableToText	Label			0	id	T~able to Text...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTextToTable	Label			0	id	~Text to Table...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTableText	Label			0	id	Teks <-> Tabel...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTableToText	Label			0	id	T~abel ke Teks...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ConvertTextToTable	Label			0	id	~Teks ke Tabel...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:CopyHyperlinkLocation	Label			0	id	Salin Lokasi Taut				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:CreateAbstract	Label			0	id	Create A~utoAbstract...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:CreateAbstract	Label			0	id	Buat ~Abstrak Otomatis...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementIndentValue	Label			0	id	Penurunan Nilai Indentasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementLevel	Label			0	id	Turun Satu Tingkat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DecrementSubLevels	Label			0	id	Turun Satu Tingkat Beserta Subpoin				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	id	Delete Row				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelLine	Label			0	id	Hapus Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfLine	Label			0	id	Hapus Hingga Akhir Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfPara	Label			0	id	Hapus Hingga Akhir Paragraf				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToEndOfSentence	Label			0	id	Hapus Hingga Akhir Kalimat				20181231 09:50:43
@@ -13961,27 +13961,27 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToStartOfPara	Label			0	id	Hapus Hingga Awal Paragraf				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToStartOfSentence	Label			0	id	Hapus Hingga Awal Kalimat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DelToStartOfWord	Label			0	id	Hapus Hingga Awal Kata				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DeleteTable	Label			0	id	~Table				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:DeleteTable	Label			0	id	~Tabel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditCurIndex	Label			0	id	Sunting indeks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditFootnote	Label			0	id	Catatan Kaki/Akhir~...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditGlossary	Label			0	id	AutoTe~xt...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditRegion	Label			0	id	~Sections...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditGlossary	Label			0	id	Te~ksOtomatis...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EditRegion	Label			0	id	~Seksi...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EndOfDocumentSel	Label			0	id	Pilih ke Akhir Dokumen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EndOfLineSel	Label			0	id	Pilih ke Akhir Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EndOfParaSel	Label			0	id	Pilih ke Akhir Paragraf				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EntireCell	Label			0	id	C~ells				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:EntireCell	Label			0	id	S~el				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Escape	Label			0	id	Batal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExecHyperlinks	Label			0	id	Taut-Luar Aktif				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExecuteMacroField	Label			0	id	Jalankan Ruas Makro				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ExpandGlossary	Label			0	id	Jalankan Entri TeksOtomatis				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FieldDialog	Label			0	id	Rua~s...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fieldnames	Label			0	id	~Field Names				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	id	Fields				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FootnoteDialog	Label			0	id	~Footnotes/Endnotes...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fieldnames	Label			0	id	Na~ma Ruas				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Fields	Label			0	id	Ruas				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FootnoteDialog	Label			0	id	Catatan Kaki/Akhir...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatColumns	Label			0	id	Ko~lom...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FormatDropcap	Label			0	id	Huruf Awal Paragraf				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FrameDialog	Label			0	id	Properti Bingkai				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FrameDialog	ContextLabel			0	id	Fra~me/Object...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:FrameDialog	ContextLabel			0	id	Bi~ngkai/Objek...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GoToAnchor	Label			0	id	Set Kursor ke Jangkar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GoToEnd	Label			0	id	Ke Akhir Tabel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GoToEndOfColumn	Label			0	id	Ke Akhir Kolom				20181231 09:50:43
@@ -14022,7 +14022,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextSentenceSel	Label			0	id	Pilih ke Kalimat Selanjutnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextTableFormula	Label			0	id	Go To Next Table Formula				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoNextWrongTableFormula	Label			0	id	Go To Next Faulty Table Formula				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	id	To Page				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPage	Label			0	id	Ke Halaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevIndexMark	Label			0	id	Ke Tanda Indeks Sebelumnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevInputField	Label			0	id	Ke Ruas Masukan Sebelumnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevObject	Label			0	id	Ke Objek Sebelumnya				20181231 09:50:43
@@ -14031,50 +14031,50 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevTableFormula	Label			0	id	Go To Previous Table Formula				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GotoPrevWrongTableFormula	Label			0	id	Go To Previous Faulty Table Formula				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Graphic	Label			0	id	Grafik Aktif/Tidak				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	id	Picture...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	Label			0	id	Gambar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:GraphicDialog	ContextLabel			0	id	Gam~bar...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HScroll	Label			0	id	Gulung Horisontal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:HeadingRowsRepeat	Label			0	id	Ulang tajuk baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IncrementIndentValue	Label			0	id	Penaikan Nilai Indentasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IncrementLevel	Label			0	id	Naik Satu Tingkat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IncrementSubLevels	Label			0	id	Naik Satu Tingkat Beserta Subpoin				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IndexEntryDialog	Label			0	id	Index Entr~y...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IndexEntryDialog	Label			0	id	Entr~i Indeks...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:IndexMarkToIndex	Label			0	id	Indekskan Tanda pada Indeks				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertAuthoritiesEntry	Label			0	id	~Bibliography Entry...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertBookmark	Label			0	id	Bookmar~k...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertBreak	Label			0	id	Manual ~Break...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertAuthoritiesEntry	Label			0	id	Entri ~Bibliografi...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertBookmark	Label			0	id	Penanda Bu~ku...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertBreak	Label			0	id	Pemutus ~Manual...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertCaptionDialog	Label			0	id	Kapsi...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertDateField	Label			0	id	~Date				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertDateField	Label			0	id	~Tanggal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertEndnote	Label			0	id	Sisip Langsung Catatan Akhir				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertEnvelope	Label			0	id	En~velope...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertField	Label			0	id	~Other...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertEnvelope	Label			0	id	Am~plop...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertField	Label			0	id	~Lainnya...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFieldCtrl	Label			0	id	Sisip Ruas				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFooter	Label			0	id	Sisip Kaki				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFootnote	Label			0	id	Insert Footnote Directly				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFootnoteDialog	Label			0	id	Footnote/Endnote~...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFootnoteDialog	Label			0	id	Catatan Kaki/Akhir				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFormula	Label			0	id	~Rumus				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFrame	Label			0	id	Fra~me...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFrame	Label			0	id	Bin~gkai...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFrameInteract	Label			0	id	Sisip Bingkai Secara Manual				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertFrameInteractNoColumns	Label			0	id	Sisip bingkai satu-kolom secara manual				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertGraphicRuler	Label			0	id	Hori~zontal Ruler...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertGraphicRuler	Label			0	id	Garis Hori~sontal...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertHeader	Label			0	id	Sisip Tajuk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertHyperlinkDlg	Label			0	id	Sisip Taut-Luar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertIndexesEntry	Label			0	id	~Entry...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertIndexesEntry	Label			0	id	~Entri...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertLinebreak	Label			0	id	Sisip Pemutus Baris Manual				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertMultiIndex	Label			0	id	~Indexes and Tables...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertMultiIndex	Label			0	id	~Indeks dan Tabel...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertNeutralParagraph	Label			0	id	Sisip Entri Tanpa Nomor				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertObjCtrl	Label			0	id	Sisip Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertObjectDialog	Label			0	id	Sisip Objek Lainnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPageCountField	Label			0	id	Jumlah Ha~laman				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPageFooter	Label			0	id	Foote~r				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPageHeader	Label			0	id	He~ader				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPageFooter	Label			0	id	Kak~i				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPageHeader	Label			0	id	T~ajuk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPagebreak	Label			0	id	Sisip Pemutus Halaman Manual				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertPara	Label			0	id	Sisip Paragraf				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertReferenceField	Label			0	id	Referensi Silang...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertScript	Label			0	id	S~cript...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertSection	Label			0	id	~Section...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertScript	Label			0	id	S~krip...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertSection	Label			0	id	~Seksi...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertTitleField	Label			0	id	~Judul				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertTopicField	Label			0	id	~Subject				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:InsertTopicField	Label			0	id	~Subjek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:JumpDownThisLevel	Label			0	id	Ke Paragraf Selanjutnya di Tingkat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:JumpToEndOfDoc	Label			0	id	Langsung ke Akhir Dokumen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:JumpToFooter	Label			0	id	Ke Kaki				20181231 09:50:43
@@ -14096,10 +14096,10 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LineDownSel	Label			0	id	Pilih Bawah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LineNumberingDialog	Label			0	id	L~ine Numbering...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LineUpSel	Label			0	id	Pilih ke Atas Baris				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LinkDialog	Label			0	id	Lin~ks...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LinkDialog	Label			0	id	~Taut...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:LoadStyles	Label			0	id	Muat Gaya...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MailMergeWizard	Label			0	id	Mail Merge Wi~zard...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Marks	Label			0	id	Fie~ld Shadings				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MailMergeWizard	Label			0	id	Wahana Pandu Surat ~Massal...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Marks	Label			0	id	Ge~lapkan Warna Ruas				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MergeDialog	Label			0	id	Surat ~Massal...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MergeTable	Label			0	id	Gabung Tabel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MirrorGraphicOnEvenPages	Label			0	id	Lipat Grafik pada Halaman Genap				20181231 09:50:43
@@ -14108,11 +14108,11 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MoveDownSubItems	Label			0	id	Turun Beserta Subpoin				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MoveUp	Label			0	id	Naik				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:MoveUpSubItems	Label			0	id	Naik Beserta Subpoin				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NewGlobalDoc	Label			0	id	Create Master ~Document				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NewHtmlDoc	Label			0	id	Create ~HTML Document				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NewGlobalDoc	Label			0	id	Buat ~Dokumen Induk				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NewHtmlDoc	Label			0	id	Buat Dokumen ~HTML				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NumberOrNoNumber	Label			0	id	Penomoran Aktif/Tidak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:NumberingStart	Label			0	id	Mulai Ulang Penomoran				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:OnlineAutoFormat	Label			0	id	~While Typing				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:OnlineAutoFormat	Label			0	id	~Sembari Mengetik				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageColumnDialog	Label			0	id	Kolom Halaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageColumnType	Label			0	id	Page Column Type				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageDown	Label			0	id	Halaman Selanjutnya				20181231 09:50:43
@@ -14124,7 +14124,7 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PageUpSel	Label			0	id	Pilih ke Halaman Sebelumnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PasteUnformatted	Label			0	id	Tempel Teks Tak Berformat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PreviewZoom	Label			0	id	Zum Pratinjau				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PrintLayout	Label			0	id	~Print Layout				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PrintLayout	Label			0	id	Tata Letak ~Cetak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:PrintPagePreView	Label			0	id	Cetak dokumen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:Protect	Label			0	id	Amankan Sel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:RefreshView	Label			0	id	Kembalikan Tampilan				20181231 09:50:43
@@ -14143,37 +14143,37 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectTextMode	Label			0	id	Pilih Teks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectWord	Label			0	id	Pilih Kata				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectionMode	Label			0	id	Modus Seleksi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectionModeBlock	Label			0	id	~Block Area				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectionModeBlock	Label			0	id	Area ~Blok				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SelectionModeDefault	Label			0	id	~Standar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendAbstractToStarImpress	Label			0	id	AutoAbst~ract to Presentation...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	id	E-mail as ~Microsoft Word...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	id	E-mail as ~OpenDocument Text...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendOutlineToClipboard	Label			0	id	Outline to ~Clipboard				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendOutlineToStarImpress	Label			0	id	Outline to ~Presentation				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendAbstractToStarImpress	Label			0	id	Abst~rak Otomatis ke Presentasi...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	id	Surel sebagai ~Microsoft Word...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	id	Surel sebagai ~OpenDocument Text...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendOutlineToClipboard	Label			0	id	~Kerangka Dokumen ke Papan Klip				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SendOutlineToStarImpress	Label			0	id	Kerangka Dokumen ke ~Presentasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorAtChar	Label			0	id	Tambatkan ke Karakter				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorAtChar	ContextLabel			0	id	To ~Character				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorAtChar	ContextLabel			0	id	Ke ~Karakter				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToChar	Label			0	id	Tambat sebagai Karakter				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToChar	ContextLabel			0	id	As C~haracter				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToChar	ContextLabel			0	id	Sebagai K~arakter				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToFrame	Label			0	id	Tambat ke Bingkai				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToFrame	ContextLabel			0	id	To ~Frame				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToFrame	ContextLabel			0	id	Ke ~Bingkai				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToPara	Label			0	id	Tambat ke Paragraf				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToPara	ContextLabel			0	id	To ~Paragraph				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetAnchorToPara	ContextLabel			0	id	Ke ~Paragraf				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetColumnWidth	Label			0	id	Lebar ~Kolom...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetExtSelection	Label			0	id	Seleksi Tambahan Aktif				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetMultiSelection	Label			0	id	Multiseleksi Aktif				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalColumnWidth	Label			0	id	Lebar Kolom Optimal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetOptimalRowHeight	Label			0	id	Tinggi Baris Optimal				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	id	Row Height...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SetRowHeight	Label			0	id	Tinggi Baris...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShadowCursor	Label			0	id	Kursor Langsung Aktif/Tidak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShiftBackspace	Label			0	id	Menghapus Mundur				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowBookview	Label			0	id	Pratinjau Buku				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowHiddenParagraphs	Label			0	id	~Hidden Paragraphs				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowHiddenParagraphs	Label			0	id	Paragraf Tersembun~yi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowMultiplePages	Label			0	id	Pratinjau Halaman: Banyak Halaman				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTrackedChanges	Label			0	id	~Show				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTrackedChanges	Label			0	id	Bari~s				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ShowTwoPages	Label			0	id	Pratinjau Halaman: Dua Halaman				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SortDialog	Label			0	id	So~rt...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SortDialog	Label			0	id	U~rut...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:SplitTable	Label			0	id	Belah Tabel				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	id	AutoCorrect				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartAutoCorrect	Label			0	id	KoreksiOtomatis				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfDocumentSel	Label			0	id	Pilih ke Awal Dokumen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfLineSel	Label			0	id	Pilih ke Awal Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:StartOfParaSel	Label			0	id	Pilih ke Awal Paragraf				20181231 09:50:43
@@ -14186,48 +14186,48 @@ officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..Wr
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TableNumberFormatDialog	Label			0	id	Format Angka...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TableNumberRecognition	Label			0	id	Pengenalan Angka				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TextWrap	Label			0	id	Pembengkokan Teks...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TextWrap	ContextLabel			0	id	~Edit...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TextWrap	ContextLabel			0	id	Sun~ting...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ToggleObjectLayer	Label			0	id	Ganti Posisi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TrackChanges	Label			0	id	~Record				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:TrackChanges	Label			0	id	~Rekam				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UnhainFrames	Label			0	id	Putus Tautan Bingkai				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UnsetCellsReadOnly	Label			0	id	Sel tidak diamankan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAll	Label			0	id	~Update All				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAllIndexes	Label			0	id	~All Indexes and Tables				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAllLinks	Label			0	id	~Links				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateCharts	Label			0	id	All ~Charts				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateCurIndex	Label			0	id	Current ~Index				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAll	Label			0	id	Perbahar~ui Semua				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAllIndexes	Label			0	id	Semu~a Indeks dan Tabel				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateAllLinks	Label			0	id	~Taut				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateCharts	Label			0	id	Semua Ba~gan				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateCurIndex	Label			0	id	~Indeks Sekarang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateFields	Label			0	id	~Ruas				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:UpdateInputFields	Label			0	id	Perbaharui Ruas Masukan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:VRuler	Label			0	id	Penggaris Vertikal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:VScroll	Label			0	id	Batang Penggulung Vertikal				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ViewBounds	Label			0	id	Te~xt Boundaries				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:ViewBounds	Label			0	id	Batas Te~ks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WordCountDialog	Label			0	id	~Word Count				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WordLeftSel	Label			0	id	Pilih ke Awal Kata				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WordRightSel	Label			0	id	Pilih ke Kanan Kata				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapAnchorOnly	Label			0	id	Bengkokkan Paragraf Pertama				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapAnchorOnly	ContextLabel			0	id	~First Paragraph				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapAnchorOnly	ContextLabel			0	id	Paragra~f Pertama				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapContour	Label			0	id	Pembengkokan Kontur Aktif				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapContour	ContextLabel			0	id	~Contour				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapIdeal	Label			0	id	~Optimal Page Wrap				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapContour	ContextLabel			0	id	~Kontur				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapIdeal	Label			0	id	Pembengkokan Halaman ~Optimal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapLeft	Label			0	id	Bengkok Kiri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapOff	Label			0	id	Pembengkokan Nonaktif				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapOn	Label			0	id	~Page Wrap				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapOn	Label			0	id	Pemben~gkokan Halaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapRight	Label			0	id	Bengkok Kanan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapThrough	Label			0	id	~Wrap Through				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapThroughTransparent	Label			0	id	In ~Background				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapThrough	Label			0	id	~Tembus				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Commands..uno:WrapThroughTransparent	Label			0	id	Di Latar ~Belakang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:AutoFormatMenu	Label			0	id	Kor~eksiOtomatis				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:IndexesMenu	Label			0	id	Inde~xes and Tables				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:IndexesMenu	Label			0	id	Inde~ks dan Tabel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:PageSettingDialog	Label			0	id	Page Settings - Paper format				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:SelectionModeMenu	Label			0	id	Modus Seleksi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:StylesMenu	Label			0	id	Ga~ya				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableAutoFitMenu	Label			0	id	A~utofit				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableAutoFitMenu	Label			0	id	Ses~uaiOtomatis				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableConvertMenu	Label			0	id	~Konversi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableDeleteMenu	Label			0	id	~Delete				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableInsertMenu	Label			0	id	~Insert				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableDeleteMenu	Label			0	id	~Hapus				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableInsertMenu	Label			0	id	S~isip				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableMenu	Label			0	id	T~abel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:TableSelectMenu	Label			0	id	~Pilih				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:UpdateMenu	Label			0	id	Perbahar~ui				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:WrapMenu	Label			0	id	~Wrap				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\WriterCommands.xcu	0	value	..WriterCommands.UserInterface.Popups..uno:WrapMenu	Label			0	id	~Pembengkokan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterGlobalWindowState.xcu	0	value	..WriterGlobalWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	id	Standar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterGlobalWindowState.xcu	0	value	..WriterGlobalWindowState.UIElements.States.private:resource/toolbar/findbar	UIName			0	id	Cari				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\WriterGlobalWindowState.xcu	0	value	..WriterGlobalWindowState.UIElements.States.private:resource/toolbar/textobjectbar	UIName			0	id	Pemformatan				20181231 09:50:43
@@ -15163,7 +15163,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHalfWidth	Label			0	id	~Setengah lebar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToHiragana	Label			0	id	~Hiragana				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToKatakana	Label			0	id	~Katakana				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToLower	Label			0	id	~lowercase				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToLower	Label			0	id	Huruf Keci~l				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToSentenceCase	Label			0	id	~Sentence case				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToTitleCase	Label			0	id	~Capitalize Every Word				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ChangeCaseToToggleCase	Label			0	id	~tOGGLE cASE				20181231 09:50:43
@@ -15185,11 +15185,11 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Circle_Unfilled	Label			0	id	Lingkaran, Tanpa Isi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearHistory	Label			0	id	Hapus Histori				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClearOutline	Label			0	id	~Buang				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	id	~Close				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseDoc	Label			0	id	~Tutup				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ClosePreview	Label			0	id	Tutup Pratinjau				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CloseWin	Label			0	id	Tutup Jendela				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Color	Label			0	id	Warna Font				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	id	~Color Bar				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorControl	Label			0	id	Baris ~Warna				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ColorSettings	Label			0	id	~Color				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ComboBox	Label			0	id	Kotak Kombo				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Combobox	Label			0	id	Kotak Kombo				20181231 09:50:43
@@ -15200,7 +15200,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignLeft	Label			0	id	Kiri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignRight	Label			0	id	Kanan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignTop	Label			0	id	Atas				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	id	Center				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalCenter	Label			0	id	Tengah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonAlignVerticalDefault	Label			0	id	Baku				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CommonTaskBarVisible	Label			0	id	~Presentasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:CompareDocuments	Label			0	id	Ba~ndingkan Dokumen...				20181231 09:50:43
@@ -15255,7 +15255,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteColumns	ContextLabel			0	id	~Columns				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteComment	Label			0	id	Hapus Komentar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteFrame	Label			0	id	Hapus Bingkai				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	id	Delete Record				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRecord	Label			0	id	Hapus Rekaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	Label			0	id	Hapus Baris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DeleteRows	ContextLabel			0	id	~Rows				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:DesignerDialog	Label			0	id	Ga~ya dan Pemformatan				20181231 09:50:43
@@ -15394,8 +15394,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Freeline	Label			0	id	Garis Bebas, Berisi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Freeline_Unfilled	Label			0	id	Garis Bebas				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FullScreen	Label			0	id	Layar Pen~uh				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FunctionBarVisible	Label			0	id	~Function Bar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Gallery	Label			0	id	~Gallery				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:FunctionBarVisible	Label			0	id	Baris ~Fungsi				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Gallery	Label			0	id	~Galeri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GetColorTable	Label			0	id	Palet Warna				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDown	Label			0	id	Turun				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GoDownBlock	Label			0	id	Halaman Bawah				20181231 09:50:43
@@ -15440,11 +15440,11 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSmooth	Label			0	id	Halus				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSobel	Label			0	id	Sketsa Arang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterSolarize	Label			0	id	Solarisasi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	id	Filter				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GraphicFilterToolbox	Label			0	id	Penyaring				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grid	Label			0	id	Kontrol Tabel				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridUse	Label			0	id	Kancing ke Kisi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridVisible	Label			0	id	~Display Grid				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	id	~Group...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GridVisible	Label			0	id	Tampi~lkan Kisi				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Group	Label			0	id	Ke~lompok...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:GroupBox	Label			0	id	Kotak Kelompok				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Groupbox	Label			0	id	Kotak Kelompok				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Grow	Label			0	id	Perbesar Font				20181231 09:50:43
@@ -15452,11 +15452,11 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HScrollbar	Label			0	id	Batang Penggulung Horisontal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HangulHanjaConversion	Label			0	id	Konversi Hangul/Hanja...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpChooseFile	Label			0	id	Pilih Berkas Bantuan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	id	%PRODUCTNAME ~Help				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpIndex	Label			0	id	~Bantuan %PRODUCTNAME				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpOnHelp	Label			0	id	Bantuan pada Bantuan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpSupport	Label			0	id	~Support				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpSupport	Label			0	id	~Dukungan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelpTip	Label			0	id	~Tips				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelperDialog	Label			0	id	Help ~Agent				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelperDialog	Label			0	id	~Agen Bantuan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HelplinesMove	Label			0	id	Pandu Saat Berpindah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HideDetail	Label			0	id	~Sembunyikan Detil				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:HideSpellMark	Label			0	id	Jangan Tandai Kesalahan				20181231 09:50:43
@@ -15484,19 +15484,19 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertFileControl	Label			0	id	Seleksi Berkas				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertFixedText	Label			0	id	Ruas label				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertFormattedField	Label			0	id	Ruas Berformat				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertGraphic	Label			0	id	~From File...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertGraphic	Label			0	id	Dari Be~rkas...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertHardHyphen	Label			0	id	Non-br~eaking hyphen				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertHyperlink	Label			0	id	~Hyperlink Bar				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertHyperlink	Label			0	id	Baris Taut~-Luar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertImage	Label			0	id	Sisip dari Penyunting Gambar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertImageControl	Label			0	id	Kontrol Gambar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLRM	Label			0	id	~Left-to-right mark				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertLabels	Label			0	id	Sisip Label				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertListbox	Label			0	id	Kotak Daftar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	id	~Formula...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMath	Label			0	id	Ru~mus...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertMode	Label			0	id	Modus Sisip				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNonBreakingSpace	Label			0	id	~Non-breaking space				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertNumericField	Label			0	id	Ruas Numerik				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObject	Label			0	id	~OLE Object...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObject	Label			0	id	Objek ~OLE...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectChart	Label			0	id	~Bagan...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectFloatingFrame	Label			0	id	Float~ing Frame...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertObjectStarMath	Label			0	id	Rumus				20181231 09:50:43
@@ -15510,8 +15510,8 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertRows	ContextLabel			0	id	Ba~ris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSoftHyphen	Label			0	id	Tanda hubung ~opsional				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSound	Label			0	id	~Suara...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSpreadsheet	Label			0	id	Sp~readsheet				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSymbol	Label			0	id	S~pecial Character...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSpreadsheet	Label			0	id	Lembar Ke~rja				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSymbol	Label			0	id	Karak~ter Khusus...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTable	Label			0	id	~Table...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTextFrame	Label			0	id	Sisip Bingkai Teks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTimeField	Label			0	id	Wak~tu				20181231 09:50:43
@@ -15520,7 +15520,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertZWNBSP	Label			0	id	No-width no ~break				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertZWSP	Label			0	id	No-~width optional break				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InternetDialog	Label			0	id	Opsi Internet				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Intersect	Label			0	id	I~ntersect				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Intersect	Label			0	id	Irisa~n				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:IsLoading	Label			0	id	Muat Dokumen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Italic	Label			0	id	Miring				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:JustifyPara	Label			0	id	Rata Kiri Kanan				20181231 09:50:43
@@ -15528,7 +15528,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LanguageStatus	Label			0	id	Status Bahasa				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LastRecord	Label			0	id	Rekaman Terakhir				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LaunchStarImage	Label			0	id	Memulai Penyunting Gambar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeaveGroup	Label			0	id	E~xit group				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeaveGroup	Label			0	id	Keluar Ke~lompok				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LeftPara	Label			0	id	Rata Kiri				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:LibSelector	Label			0	id	Pustaka Saat Ini				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Line	Label			0	id	Garis				20181231 09:50:43
@@ -15586,21 +15586,21 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectBarVisible	Label			0	id	~Baris Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectCatalog	Label			0	id	Katalog Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectForwardOne	Label			0	id	Maju Selangkah				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	id	Ob~ject				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectMenue	Label			0	id	Ob~jek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ObjectTitleDescription	Label			0	id	Keterangan...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	id	~Open...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Open	Label			0	id	Buka~...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenHyperlinkOnCursor	Label			0	id	Buka Taut-Luar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenReadOnly	Label			0	id	Buka di Modus Desain				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenSmartTagMenuOnCursor	Label			0	id	Buka Menu Tag Pintar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	id	~Edit...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenTemplate	Label			0	id	Sun~ting...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenUrl	Label			0	id	Muat URL				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	id	~XML Filter Settings...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OpenXMLFilterSettings	Label			0	id	Pengaturan Penyaring ~XML...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptimizeTable	Label			0	id	Optimalkan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	id	Optio~n Bar				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionsTreeDialog	Label			0	id	~Options...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	id	Sort...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Organizer	Label			0	id	~Organize...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineBullet	Label			0	id	~Bullets and Numbering...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionBarVisible	Label			0	id	Baris O~psi				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OptionsTreeDialog	Label			0	id	~Opsi...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OrderCrit	Label			0	id	Urutkan...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Organizer	Label			0	id	Kel~ola...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineBullet	Label			0	id	~Bulatan dan Penomoran...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineCollapse	Label			0	id	Sembunyikan Subpoin				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineCollapseAll	Label			0	id	Tingkat Pertama				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:OutlineDown	Label			0	id	Turun				20181231 09:50:43
@@ -15635,38 +15635,38 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProgressBar	Label			0	id	Batang Proses				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ProtectTraceChangeMode	Label			0	id	~Amankan Rekaman...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Pushbutton	Label			0	id	Tombol Tekan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	id	E~xit				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Quit	Label			0	id	Kelu~ar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RadioButton	Label			0	id	Tombol Opsi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Radiobutton	Label			0	id	Tombol Opsi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecFromText	Label			0	id	Teks -> Rekaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSave	Label			0	id	Simpan Rekaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecSearch	Label			0	id	Cari Rekaman...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	id	Record				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecText	Label			0	id	Rekam				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecTotal	Label			0	id	Jumlah Total Rekaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecUndo	Label			0	id	Batal: Entri data				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecentFileList	Label			0	id	Recent Doc~uments				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecheckDocument	Label			0	id	~Recheck Document...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecentFileList	Label			0	id	Dok~umen Baru-baru Ini				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RecheckDocument	Label			0	id	Cek Ulang Doku~men...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect	Label			0	id	Persegi Panjang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Rounded	Label			0	id	Persegi Panjang, Membulat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Rounded_Unfilled	Label			0	id	Persegi Panjang Membulat, Tanpa Isi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Rect_Unfilled	Label			0	id	Persegi Panjang, Tanpa Isi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Redo	Label			0	id	Tak Dapat Dikembalikan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	id	Refresh				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Refresh	Label			0	id	Segarkan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RefreshFormControl	Label			0	id	Segarkan Pohon				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Reload	Label			0	id	Muat ulang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RemoveFilter	Label			0	id	Buang Penyaring				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RemoveFilterSort	Label			0	id	Buang Penyaring/Urutan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RenameObject	Label			0	id	Nama...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repaint	Label			0	id	Gambar Ulang				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	id	~Repeat				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Repeat	Label			0	id	~Ulang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RepeatSearch	Label			0	id	Ulangi Pencarian				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ReplyComment	Label			0	id	Balas Komentar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ResetAttributes	Label			0	id	~Default Formatting				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RestoreEditingView	Label			0	id	Kembalikan Tampilan Sunting				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RightPara	Label			0	id	Rata Kanan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	id	As~ian phonetic guide...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RubyDialog	Label			0	id	Panduan fonetik As~ia...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunBasic	Label			0	id	Jalankan BASIC				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunMacro	Label			0	id	R~un Macro...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:RunMacro	Label			0	id	~Jalankan Makro...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Save	Label			0	id	~Simpan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAll	Label			0	id	Simpan Semua				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SaveAs	Label			0	id	Simpan Seb~agai...				20181231 09:50:43
@@ -15693,22 +15693,22 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMail	Label			0	id	Dokumen sebagai Sur~el...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsMS	Label			0	id	E-mail as ~Microsoft Format...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsOOo	Label			0	id	E-mail as ~OpenDocument Format...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	id	E-mail as P~DF...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	id	~Send to Back				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendMailDocAsPDF	Label			0	id	Surel sebagai P~DF...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SendToBack	Label			0	id	~Kirim ke Belakang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	Label			0	id	Anchor To P~age				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetAnchorToPage	ContextLabel			0	id	To P~age				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetBorderStyle	Label			0	id	Bingkai				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDefault	Label			0	id	Pemformatan Ba~ku				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	id	Propert~ies...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetDocumentProperties	Label			0	id	Propert~i...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToBackground	Label			0	id	Ke Latar Belakang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SetObjectToForeground	Label			0	id	Ke Latar Depan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Shadowed	Label			0	id	Bayangan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowAnnotations	Label			0	id	Kome~ntar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowBrowser	Label			0	id	Properti Tampilan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowDataNavigator	Label			0	id	Navigator Data...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowDetail	Label			0	id	~Show Details				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowDetail	Label			0	id	Tampi~lkan Detail				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowFmExplorer	Label			0	id	Navigator Formulir...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowImeStatusWindow	Label			0	id	Input M~ethod Status				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowImeStatusWindow	Label			0	id	Status M~etode Masukan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowItemBrowser	Label			0	id	Penelusur Item Aktif/Tidak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowPropBrowser	Label			0	id	Properti				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ShowToolbar	Label			0	id	Baris Ala~t				20181231 09:50:43
@@ -15760,7 +15760,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StopRecording	Label			0	id	Henti Merekam				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Strikeout	Label			0	id	Coret Garis				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleApply	Label			0	id	Terapkan Gaya				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	id	~Catalog...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleCatalog	Label			0	id	~Katalog...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleNewByExample	Label			0	id	Gaya Baru dari Seleksi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:StyleUpdateByExample	Label			0	id	Perbaharui Gaya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:SubScript	Label			0	id	Subskrip				20181231 09:50:43
@@ -15803,13 +15803,13 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Text_Marquee	Label			0	id	Animasi Teks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionLeftToRight	Label			0	id	Arah teks dari kiri ke kanan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TextdirectionTopToBottom	Label			0	id	Arah teks dari atas ke bawah				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	id	~Thesaurus...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	id	Time Field				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ThesaurusDialog	Label			0	id	~Tesaurus...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TimeField	Label			0	id	Ruas Waktu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleAnchorType	Label			0	id	Ubah Jangkar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPoint	Label			0	id	Titik Putus Aktif/Tidak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleBreakPointEnabled	Label			0	id	Titik Putus Ada/Tidak				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleControlFocus	Label			0	id	Fokus Kontrol				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleObjectBezierMode	Label			0	id	Poi~nts				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleObjectBezierMode	Label			0	id	Titi~k				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToggleObjectRotateMode	Label			0	id	Puta~r				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToolBarVisible	Label			0	id	~Baris Alat Utama				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ToolsMacroEdit	Label			0	id	Sunting Makro				20181231 09:50:43
@@ -15818,7 +15818,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TransformRotationX	Label			0	id	Perputaran Pivot Titik X				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TransformRotationY	Label			0	id	Perputaran Pivot Titik X				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TwainSelect	Label			0	id	Pilih ~Sumber...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TwainTransfer	Label			0	id	~Request...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:TwainTransfer	Label			0	id	Langsung ~Pindai...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:URLButton	Label			0	id	Tombol URL				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Underline	Label			0	id	Garis bawah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:UnderlineDouble	Label			0	id	Garis Bawah Ganda 				20181231 09:50:43
@@ -15839,28 +15839,28 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Window3D	Label			0	id	Efek ~3D				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:XLineColor	Label			0	id	Warna Garis				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:XLineStyle	Label			0	id	Gaya Garis				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	id	~Zoom...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom	Label			0	id	~Zum...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:Zoom100Percent	Label			0	id	Perbesar 100%				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomIn	Label			0	id	Perbe~sar Tampilan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	id	Zoom Out				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomMinus	Label			0	id	Perkecil Tampilan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomNext	Label			0	id	Zum Selanjutnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomObjects	Label			0	id	Zum Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOptimal	Label			0	id	Optimal				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomOut	Label			0	id	Perkecil Ta~mpilan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPage	Label			0	id	Zum Halaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPageWidth	Label			0	id	Zum Lebar Halaman				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	id	Zoom In				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPlus	Label			0	id	Perbesar Tampilan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomPrevious	Label			0	id	Zum Sebelumnya				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:ZoomToolBox	Label			0	id	Zum				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	id	~Extension Manager...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.service:com.sun.star.deployment.ui.PackageManagerDialog	Label			0	id	Manajer ~Ekstensi...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands.vnd.sun.star.findbar:FocusToFindbar	Label			0	id	Fokus pada FindBar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:Addons	Label			0	id	Pengaya				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	id	A~nchor				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:AnchorMenu	Label			0	id	Ja~ngkar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ArrangeMenu	Label			0	id	Sus~un				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	id	Chan~ges				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ChangesMenu	Label			0	id	P~erubahan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:EditMenu	Label			0	id	~Sunting				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FieldMenu	Label			0	id	Rua~s				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	id	~Flip				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FlipMenu	Label			0	id	~Lipat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontDialog	Label			0	id	C~haracter...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FontEffectsDialog	Label			0	id	Efek Font Karakter...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:FormatMenu	Label			0	id	F~ormat				20181231 09:50:43
@@ -15882,9 +15882,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SetLanguageSelectionMenu	Label			0	id	Untuk Seleksi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:SpellingMenu	Label			0	id	~Periksa Ejaan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TemplateMenu	Label			0	id	Pale~t				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	id	~Toolbars				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolbarsMenu	Label			0	id	Baris Ala~t				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ToolsMenu	Label			0	id	~Alat				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	id	~Change Case				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:TransliterateMenu	Label			0	id	Ganti Ka~pitalisasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:ViewMenu	Label			0	id	~Tampilan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Popups..uno:WindowList	Label			0	id	~Jendela				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DbQueryWindowState.xcu	0	value	..DbQueryWindowState.UIElements.States.private:resource/toolbar/designobjectbar	UIName			0	id	Desain				20181231 09:50:43
@@ -16016,7 +16016,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	id	Perataan				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/arrowsbar	UIName			0	id	Panah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/choosemodebar	UIName			0	id	Modus				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	id	Presentation				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/commontaskbar	UIName			0	id	Presentasi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/connectorsbar	UIName			0	id	Konektor				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	id	Layar Penuh				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/ellipsesbar	UIName			0	id	Lingkaran dan Oval				20181231 09:50:43
@@ -16042,7 +16042,7 @@ officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/optionsbar	UIName			0	id	Opsi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/rectanglesbar	UIName			0	id	Persegi Panjang				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/positionbar	UIName			0	id	Posisi				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	id	Slide Sorter				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewtoolbar	UIName			0	id	Penyusun Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/slideviewobjectbar	UIName			0	id	Tampilan Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	id	Standar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\ImpressWindowState.xcu	0	value	..ImpressWindowState.UIElements.States.private:resource/toolbar/textbar	UIName			0	id	Teks				20181231 09:50:43
@@ -16229,9 +16229,9 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	.
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.23	Name			0	id	Ubah				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.24	Name			0	id	Menggambar				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\GenericCategories.xcu	0	value	..GenericCategories.Commands.Categories.25	Name			0	id	Kontrol				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Adjust	Label			0	id	Sho~w All				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeAlignment	Label			0	id	A~lignment...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeDistance	Label			0	id	~Spacing...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Adjust	Label			0	id	Tampilkan ~Semua				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeAlignment	Label			0	id	Pera~taan...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeDistance	Label			0	id	~Jarak...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeFont	Label			0	id	Gaya Tulisan (~F)...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeFontSize	Label			0	id	~Ukuran Tulisan...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Draw	Label			0	id	~Perbaharui				20181231 09:50:43
@@ -16251,7 +16251,7 @@ officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..Math
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:SymbolCatalogue	Label			0	id	~Katalog...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Symbols	Label			0	id	Simbol				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:TextStatus	Label			0	id	Status Teks				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Textmode	Label			0	id	~Text Mode				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Textmode	Label			0	id	Modus ~Teks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ToolBox	Label			0	id	Elemen				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:View100	Label			0	id	Perbesar 100%				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:View200	Label			0	id	Perbesar 200%				20181231 09:50:43
@@ -16373,18 +16373,18 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Hyphenation	Label			0	id	~Pemenggalan kata				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ImportFromFile	Label			0	id	~Berkas...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertDateAndTime	Label			0	id	Tanggal dan ~Waktu...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertDateFieldFix	Label			0	id	~Date (fixed)				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertDateFieldVar	Label			0	id	Dat~e (variable)				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertFileField	Label			0	id	~File Name				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertLayer	Label			0	id	~Layer...				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertDateFieldFix	Label			0	id	~Tanggal (tetap)				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertDateFieldVar	Label			0	id	Tanggal (variab~el)				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertFileField	Label			0	id	~Nama Berkas				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertLayer	Label			0	id	~Lapisan...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertMasterPage	Label			0	id	Induk Baru				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPage	Label			0	id	Slid~e				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPage	Label			0	id	~Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPageField	Label			0	id	Nomor Halama~n				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPageNumber	Label			0	id	P~age Number...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPageQuick	Label			0	id	Sisip Langsung Salindia				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPagesField	Label			0	id	Page ~Count				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertTimeFieldFix	Label			0	id	~Time (fixed)				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertTimeFieldVar	Label			0	id	T~ime (variable)				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertPagesField	Label			0	id	Jumlah Ha~laman				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertTimeFieldFix	Label			0	id	Wak~tu (tetap)				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertTimeFieldVar	Label			0	id	Waktu (var~iabel)				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InsertToolbox	Label			0	id	Sisip				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InteractiveGradient	Label			0	id	Gradien				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:InteractiveTransparence	Label			0	id	Transparansi				20181231 09:50:43
@@ -16405,7 +16405,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterLayouts	Label			0	id	~Elemen Induk...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterLayoutsHandouts	Label			0	id	Tata Letak Induk Kliping...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterLayoutsNotes	Label			0	id	Tata Letak Induk Catatan...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterPage	Label			0	id	~Master				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterPage	Label			0	id	~Induk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureAttributes	Label			0	id	Dimen~si...				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureLine	Label			0	id	Garis Dimensi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Mirror	Label			0	id	Lipat				20181231 09:50:43
@@ -16462,31 +16462,31 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ShowRuler	Label			0	id	Pengga~ris				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ShowSlide	Label			0	id	~Tampilkan Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SlideChangeWindow	Label			0	id	Transisi Salindia...				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SlideMasterPage	Label			0	id	~Slide Master				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SlideMasterPage	Label			0	id	~Salindia Induk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SlideSorterMultiPaneGUI	Label			0	id	Sli~de Sorter				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SnapBorder	Label			0	id	Kancing ke Margin Halaman				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SnapFrame	Label			0	id	Kancing ke Bingkai Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SnapPoints	Label			0	id	Kancing ke Titik Objek				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SolidCreate	Label			0	id	Ubah Objek dengan Atribut				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Sphere	Label			0	id	Bola				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SummaryPage	Label			0	id	Su~mmary Slide				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:SummaryPage	Label			0	id	Ringkasa~n Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:TextDraft	Label			0	id	Pewakil Teks				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:TextFitToSizeTool	Label			0	id	Teks Sesuai Bingkai				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:TextToolbox	Label			0	id	Teks				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:TitleMasterPage	Label			0	id	~Title Slide Master				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:TitleMasterPage	Label			0	id	~Judul Salindia Induk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Torus	Label			0	id	Torus				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:VerticalTextFitToSizeTool	Label			0	id	Teks Sesuai Vertikal ke Bingkai				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ZoomPanning	Label			0	id	Geser				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:convert_to_contour	Label			0	id	To C~ontour				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:ConvertMenu	Label			0	id	~Convert				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:DisplayQualityMenu	Label			0	id	~Color/Grayscale				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:convert_to_contour	Label			0	id	Ke K~ontur				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:ConvertMenu	Label			0	id	~Konversi				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:DisplayQualityMenu	Label			0	id	~Warna/Skala Abu-abu				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:GridMenu	Label			0	id	K~isi				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:LayerMenu	Label			0	id	La~pisan				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:MasterLayoutsMenu	Label			0	id	Master Lay~outs				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:MasterLayoutsMenu	Label			0	id	Tata ~Letak Induk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:MasterPageMenu	Label			0	id	~Induk				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:MirrorMenu	Label			0	id	~Lipat				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:ModifyMenu	Label			0	id	~Ubah				20181231 09:50:43
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:PreviewDisplayQualityMenu	Label			0	id	Pre~view Mode				20181231 09:50:43
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:PreviewDisplayQualityMenu	Label			0	id	Modus Pra~tinjau				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:SendMenu	Label			0	id	~Kirim				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:SlideShowMenu	Label			0	id	Tampilkan ~Salindia				20181231 09:50:43
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Popups..uno:SnapLinesMenu	Label			0	id	~Panduan				20181231 09:50:43
@@ -18798,7 +18798,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	id	Kolo~m				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	id	Sisip Lapisan				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	id	Ubah Lapisan				20181231 09:50:43
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	id	Delete ~Layer...				20181231 09:50:43
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	id	Hapus Lapisan...				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	id	Ter~apkan untuk Semua Salindia				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	id	Terapkan untuk ~Salindia yang Dipilih				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	id	Lihat Pratinja~u Besar				20181231 09:50:43
@@ -18907,7 +18907,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	id	Format halaman b
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	id	Buat salindia				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	id	Ubah format halaman				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	id	Ubah marjin halaman				20181231 09:50:43
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	id	~Edit				20181231 09:50:43
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	id	~Sunting				20181231 09:50:43
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	id	Tindakan ini akan menghapus senarai aksi yang\ndapat dibatalkan (undo). Perubahan yang telah ada\npada dokumen tetap sah. Apakah Anda ingin terus\ndan menggunakan desain salindia yang baru?				20181231 09:50:43
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	id	Jangan tampilkan lagi peringatan ini				20181231 09:50:43
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	id	%PRODUCTNAME %PRODUCTVERSION				20181231 09:50:43
@@ -19688,7 +19688,7 @@ sd	source\ui\animations\SlideTransitionPane.src	0	checkbox	DLG_SLIDE_TRANSITION_
 sd	source\ui\animations\SlideTransitionPane.src	0	fixedline	DLG_SLIDE_TRANSITION_PANE	FL_ADVANCE_SLIDE			1	id	Salindia lanjutan				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_ON_MOUSE	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_ON_MOUSE		1	id	Saat tetikus diklik				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_AUTO	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_AUTO		1	id	Otomatis setelah				20181231 09:50:43
-sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	id	 sec				20181231 09:50:43
+sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	id	detik				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_APPLY_TO_ALL	HID_SD_SLIDETRANSITIONPANE_PB_APPLY_TO_ALL		1	id	Terapkan pada Seluruh Salindia				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_PLAY	HID_SD_SLIDETRANSITIONPANE_PB_PLAY		1	id	Putar				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_SLIDE_SHOW	HID_SD_SLIDETRANSITIONPANE_PB_SLIDE_SHOW		1	id	Pertunjukan Salindia				20181231 09:50:43
@@ -19722,7 +19722,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	2			0	id	Bersama sebelumnya				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	3			0	id	Sesudah sebelumnya				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_START_DELAY			0	id	Tunda				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	id	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	id	detik				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_DURATION			0	id	Kecepatan				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_REPEAT			0	id	Ulang				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_DURATION	CBX_REWIND			0	id	Putar lagi setelah selesai				20181231 09:50:43
@@ -19739,7 +19739,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	6			0	id	Pada paragraf tingkat 4				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	7			0	id	Pada paragraf tingkat 5				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_GROUP_AUTO			0	id	Otomatis setelah				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	id	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	id	detik				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_ANIMATE_FORM			0	id	Jalankan animasi bangun bentuk yang dilampirkan				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_REVERSE			0	id	Dalam urutan terbalik				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	tabpage	RID_TP_CUSTOMANIMATION_TEXT				0	id	Animasi Teks				20181231 09:50:43
@@ -19890,7 +19890,7 @@ extensions	source\preload\preload.src	0	checkbox	RID_TP_LICENSE	CB_ACCEPT			0	id
 extensions	source\preload\preload.src	0	string	RID_TP_LICENSE	LICENCE_ACCEPT			0	id	Terim~a				20181231 09:50:43
 extensions	source\preload\preload.src	0	string	RID_TP_LICENSE	LICENCE_NOTACCEPT			0	id	Tolak				20181231 09:50:43
 extensions	source\preload\preload.src	0	tabpage	RID_TP_LICENSE				0	id	Persetujuan Lisensi				20181231 09:50:43
-extensions	source\propctrlr\fontdialog.src	0	pageitem	RID_TABDLG_FONTDIALOG.1	TABPAGE_CHARACTERS			0	id	Font				20181231 09:50:43
+extensions	source\propctrlr\fontdialog.src	0	pageitem	RID_TABDLG_FONTDIALOG.1	TABPAGE_CHARACTERS			0	id	Fonta				20181231 09:50:43
 extensions	source\propctrlr\fontdialog.src	0	pageitem	RID_TABDLG_FONTDIALOG.1	TABPAGE_CHARACTERS_EXT			0	id	Efek Font				20181231 09:50:43
 extensions	source\propctrlr\fontdialog.src	0	tabdialog	RID_TABDLG_FONTDIALOG				0	id	Karakter				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_STR_EDITMASK				0	id	Sunting mask				20181231 09:50:43
@@ -19925,7 +19925,7 @@ extensions	source\propctrlr\formres.src	0	string	RID_RSC_ENUM_VERTICAL_ALIGN	1		
 extensions	source\propctrlr\formres.src	0	string	RID_RSC_ENUM_VERTICAL_ALIGN	2			0	id	Tengah				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_RSC_ENUM_VERTICAL_ALIGN	3			0	id	Bawah				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_STR_IMAGEPOSITION				0	id	Perataan grafik				20181231 09:50:43
-extensions	source\propctrlr\formres.src	0	string	RID_STR_FONT				0	id	Font				20181231 09:50:43
+extensions	source\propctrlr\formres.src	0	string	RID_STR_FONT				0	id	Fonta				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_STR_BACKGROUNDCOLOR				0	id	Warna latar belakang				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_STR_BORDER				0	id	Bingkai				20181231 09:50:43
 extensions	source\propctrlr\formres.src	0	string	RID_STR_ICONSIZE				0	id	Ukuran ikon				20181231 09:50:43
@@ -20465,7 +20465,7 @@ extensions	source\dbpilots\listcombopages.src	0	string	RID_STR_COMBOWIZ_DBFIELD	
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	id	Memeriksa...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	id	Gagal memeriksa pembaharuan.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	id	%PRODUCTNAME %PRODUCTVERSION sudah dalam kondisi terbaru.				20181231 09:50:43
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	id	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20181231 09:50:43
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	id	%PRODUCTNAME %NEXTVERSION telah tersedia.\n\nVersi yang terpasang adalah %PRODUCTNAME %PRODUCTVERSION.\n\nCatatan: Sebelum mengunduh pembaharuan versi, pastikan bahwa Anda memiliki hak yang cukup untuk memasangnya di sistem.\nSandi administrator atau root mungkin diperlukan.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	id	Memeriksa Pembaharuan				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	id	Mengunduh %PRODUCTNAME %NEXTVERSION tertahan pada...				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	id	Mengunduh %PRODUCTNAME %NEXTVERSION berhenti pada				20181231 09:50:43
@@ -21322,7 +21322,7 @@ svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_GUARANI_PARAGUAY			0	id	Guarani, Paraguay				20181231 09:50:43
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_BODO_INDIA			0	id	Bodo				20181231 09:50:43
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_DOGRI_INDIA			0	id	Dogri				20181231 09:50:43
-svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_MAITHILI_INDIA			0	id	Maithili				20181231 09:50:43
+svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_MAITHILI_INDIA			0	id	Mathili				20181231 09:50:43
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_SANTALI_INDIA			0	id	Santali				20181231 09:50:43
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_USER_TETUN_TIMOR_LESTE			0	id	Tetun (Timor-Leste)				20181231 09:50:43
 svtools	source\misc\langtab.src	0	pairedlist	STR_ARR_SVT_LANGUAGE_TABLE	LANGUAGE_TURKMEN			0	id	Turkmenistan				20181231 09:50:43
@@ -22026,7 +22026,7 @@ filter	source\t602\t602filter.src	0	string	T602FILTER_STR_OK_BUTTON				0	id	Oke	
 filter	source\flash\impswfdialog.src	0	fixedtext	DLG_OPTIONS	FI_DESCR			81	id	1: kualitas min.\n100: kualitas maks.				20181231 09:50:43
 filter	source\flash\impswfdialog.src	0	modaldialog	DLG_OPTIONS				200	id	Opsi Macromedia Flash (SWF)				20181231 09:50:43
 filter	source\config\fragments\internalgraphicfilters\ppm_Export.xcu	0	value	ppm_Export	UIName			0	id	PPM - Pixelmap Portabel				20181231 09:50:43
-filter	source\config\fragments\internalgraphicfilters\svg_Export.xcu	0	value	svg_Export	UIName			0	id	SVG - Scalable Vector Graphics				20181231 09:50:43
+filter	source\config\fragments\internalgraphicfilters\svg_Export.xcu	0	value	svg_Export	UIName			0	id	SVG - Grafik Vektor Berskala				20181231 09:50:43
 filter	source\config\fragments\internalgraphicfilters\pct_Import.xcu	0	value	pct_Import	UIName			0	id	PCT - Mac Pict				20181231 09:50:43
 filter	source\config\fragments\internalgraphicfilters\emf_Export.xcu	0	value	emf_Export	UIName			0	id	EMF - Berkas Meta Dipertingkat				20181231 09:50:43
 filter	source\config\fragments\internalgraphicfilters\sgv_Import.xcu	0	value	sgv_Import	UIName			0	id	SGV - StarDraw 2.0				20181231 09:50:43
@@ -39016,7 +39016,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	i
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	id	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	id	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	id	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20181231 09:50:43
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	id	Tables				20181231 09:50:43
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	id	Tabel				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	id	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	id	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	id	Drawings and controls				20181231 09:50:43
@@ -58788,7 +58788,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	id	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	id	 Returns the (trigonometric) cotangent of \<emph\>Number\</emph\>, the angle in radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	id	To return the cotangent of an angle in degrees, use the RADIANS function.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	id	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	id	Examples:				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	id	Contoh:				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	id	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	id	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	id	\<bookmark_value\>fungsi COTH\</bookmark_value\>				20181231 09:50:43
@@ -65333,7 +65333,7 @@ helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3156134				0	id	<S
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3155077				0	id	Tanggal modifikasi				20181231 09:50:43
 helpcontent2	source\text\swriter\01\04090007.xhp	0	help	par_id3154330				0	id	<SDruas TYPE=DOCINFO SUBTYPE=CREATE FORMAT=DATE SDNUM="1031;1031;QQ YY">1. Kuarter 98</SDruas>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	id	Footnote/Endnote				20181231 09:50:43
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	id	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20181231 09:50:43
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	id	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Sunting  Catatan Kaki\"\>Sunting Catatan Kaki\</link\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	id	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Menyunting jangkar catatan akhir atau catatan kaki yang disorot. Klik di depan atau di belakan catatan akhir atau catatan kaki, lalu pilih perintah ini.\</ahelp\>\</variable\>				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	id	Untuk menyunting catatan kaki atau catatan akhir, klik area catatan kaki di akhir halaman atau di akhir dokumen.				20181231 09:50:43
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	id	Untuk melompat dengan cepat ke teks catatan kaki atau akhir, klik jangkar untuk catatan itu pada dokumen.Anda dapat juga memposisikan kursor di depan atau di belakan marker, lalu menekan Ctrl+Shift+PgDn. Untuk melompat balik ke jangkar catatan, tekan PgUp.				20181231 09:50:43
@@ -68988,7 +68988,7 @@ cui	source\dialogs\about.src	0	pageitem	RID_CUI_README_DLG.RID_CUI_README_TBCTL	
 cui	source\dialogs\about.src	0	modaldialog	RID_CUI_README_DLG				0	id	Readme, Lisensi dan Pemberitahuan				20181231 09:50:43
 cui	source\dialogs\tbxform.src	0	fixedtext	RID_SVX_DLG_INPUTRECORDNO	1			70	id	ke rekaman				20181231 09:50:43
 cui	source\dialogs\tbxform.src	0	modaldialog	RID_SVX_DLG_INPUTRECORDNO				130	id	Nomor Rekaman				20181231 09:50:43
-cui	source\dialogs\srchxtra.src	0	pageitem	RID_SVXDLG_SEARCHFORMAT.1	RID_SVXPAGE_CHAR_NAME			0	id	Font				20181231 09:50:43
+cui	source\dialogs\srchxtra.src	0	pageitem	RID_SVXDLG_SEARCHFORMAT.1	RID_SVXPAGE_CHAR_NAME			0	id	Huruf				20181231 09:50:43
 cui	source\dialogs\srchxtra.src	0	pageitem	RID_SVXDLG_SEARCHFORMAT.1	RID_SVXPAGE_CHAR_EFFECTS			0	id	Efek Font				20181231 09:50:43
 cui	source\dialogs\srchxtra.src	0	pageitem	RID_SVXDLG_SEARCHFORMAT.1	RID_SVXPAGE_CHAR_POSITION			0	id	Posisi				20181231 09:50:43
 cui	source\dialogs\srchxtra.src	0	pageitem	RID_SVXDLG_SEARCHFORMAT.1	RID_SVXPAGE_CHAR_TWOLINES			0	id	Tataletak Asia				20181231 09:50:43
@@ -69132,7 +69132,7 @@ cui	source\dialogs\hangulhanjadlg.src	0	pushbutton	RID_SVX_MDLG_HANGULHANJA_EDIT
 cui	source\dialogs\hangulhanjadlg.src	0	pushbutton	RID_SVX_MDLG_HANGULHANJA_EDIT	PB_HHE_DELETE			0	id	Hapus				20181231 09:50:43
 cui	source\dialogs\hangulhanjadlg.src	0	cancelbutton	RID_SVX_MDLG_HANGULHANJA_EDIT	PB_HHE_CLOSE			0	id	Tutup				20181231 09:50:43
 cui	source\dialogs\hangulhanjadlg.src	0	modaldialog	RID_SVX_MDLG_HANGULHANJA_EDIT		HID_HANGULHANJA_EDIT_DLG		0	id	Edit Kamus Ubahan				20181231 09:50:43
-cui	source\dialogs\sdrcelldlg.src	0	pageitem	RID_SVX_FORMAT_CELLS_DLG.1	RID_SVXPAGE_CHAR_NAME			0	id	Font				20181231 09:50:43
+cui	source\dialogs\sdrcelldlg.src	0	pageitem	RID_SVX_FORMAT_CELLS_DLG.1	RID_SVXPAGE_CHAR_NAME			0	id	Huruf				20181231 09:50:43
 cui	source\dialogs\sdrcelldlg.src	0	pageitem	RID_SVX_FORMAT_CELLS_DLG.1	RID_SVXPAGE_CHAR_EFFECTS			0	id	Efek Font				20181231 09:50:43
 cui	source\dialogs\sdrcelldlg.src	0	pageitem	RID_SVX_FORMAT_CELLS_DLG.1	RID_SVXPAGE_BORDER			0	id	Bingkai				20181231 09:50:43
 cui	source\dialogs\sdrcelldlg.src	0	pageitem	RID_SVX_FORMAT_CELLS_DLG.1	RID_SVXPAGE_AREA			0	id	Latar Belakang				20181231 09:50:43
@@ -69422,7 +69422,7 @@ cui	source\dialogs\splitcelldlg.src	0	checkbox	RID_SVX_SPLITCELLDLG	CB_PROP			91
 cui	source\dialogs\splitcelldlg.src	0	imageradiobutton	RID_SVX_SPLITCELLDLG	RB_VERT			90	id	~Vertikal				20181231 09:50:43
 cui	source\dialogs\splitcelldlg.src	0	fixedline	RID_SVX_SPLITCELLDLG	FL_DIR			103	id	Arah				20181231 09:50:43
 cui	source\dialogs\splitcelldlg.src	0	modaldialog	RID_SVX_SPLITCELLDLG				169	id	Bagi Sel				20181231 09:50:43
-cui	source\dialogs\charmap.src	0	fixedtext	RID_SVXDLG_CHARMAP	FT_FONT			33	id	~Font				20181231 09:50:43
+cui	source\dialogs\charmap.src	0	fixedtext	RID_SVXDLG_CHARMAP	FT_FONT			33	id	Huru~f				20181231 09:50:43
 cui	source\dialogs\charmap.src	0	fixedtext	RID_SVXDLG_CHARMAP	FT_SUBSET			42	id	~Subset				20181231 09:50:43
 cui	source\dialogs\charmap.src	0	fixedtext	RID_SVXDLG_CHARMAP	FT_SYMBOLE			38	id	Karakter:				20181231 09:50:43
 cui	source\dialogs\charmap.src	0	pushbutton	RID_SVXDLG_CHARMAP	BTN_DELETE			50	id	~Hapus				20181231 09:50:43
@@ -69817,7 +69817,7 @@ cui	source\options\optlingu.src	0	string	RID_SFXPAGE_LINGU	STR_LINGU_OPTIONS_EDI
 cui	source\options\optlingu.src	0	tabpage	RID_SFXPAGE_LINGU		HID_OPTIONS_LINGU		260	id	Opsi				20181231 09:50:43
 cui	source\options\optlingu.src	0	querybox	RID_SFXQB_DELDICT				260	id	Apakah Anda bersedia untuk menghapus kamus?				20181231 09:50:43
 cui	source\options\fontsubs.src	0	checkbox	RID_SVX_FONT_SUBSTITUTION	CB_USETABLE			248	id	~Terapkan tabel pengganti				20181231 09:50:43
-cui	source\options\fontsubs.src	0	fixedtext	RID_SVX_FONT_SUBSTITUTION	FT_FONT1			100	id	~Font				20181231 09:50:43
+cui	source\options\fontsubs.src	0	fixedtext	RID_SVX_FONT_SUBSTITUTION	FT_FONT1			100	id	Huru~f				20181231 09:50:43
 cui	source\options\fontsubs.src	0	fixedtext	RID_SVX_FONT_SUBSTITUTION	FT_FONT2			100	id	~Ganti dengan				20181231 09:50:43
 cui	source\options\fontsubs.src	0	toolboxitem	RID_SVX_FONT_SUBSTITUTION.TBX_SUBSTNEWDEL	BT_SUBSTAPPLY	HID_OFA_SUBST_APPLY		0	id	Terapkan				20181231 09:50:43
 cui	source\options\fontsubs.src	0	toolboxitem	RID_SVX_FONT_SUBSTITUTION.TBX_SUBSTNEWDEL	BT_SUBSTDELETE	HID_OFA_SUBST_DELETE		0	id	Hapus...				20181231 09:50:43
@@ -69827,7 +69827,7 @@ cui	source\options\fontsubs.src	0	checkbox	RID_SVX_FONT_SUBSTITUTION	CB_NONPROP	
 cui	source\options\fontsubs.src	0	fixedtext	RID_SVX_FONT_SUBSTITUTION	FT_FONTHEIGHT			57	id	~Ukuran				20181231 09:50:43
 cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_HEADER1			30	id	Selalu				20181231 09:50:43
 cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_HEADER2			30	id	Hanya layar				20181231 09:50:43
-cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_HEADER3			30	id	Font				20181231 09:50:43
+cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_HEADER3			30	id	Huruf				20181231 09:50:43
 cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_HEADER4			30	id	Ganti dengan				20181231 09:50:43
 cui	source\options\fontsubs.src	0	string	RID_SVX_FONT_SUBSTITUTION	STR_AUTOMATIC			30	id	Otomatis				20181231 09:50:43
 cui	source\options\treeopt.src	0	pushbutton	RID_OFADLG_OPTIONS_TREE	PB_BACK			0	id	~Balik				20181231 09:50:43
@@ -71217,8 +71217,8 @@ cui	source\tabpages\autocdlg.src	0	fixedtext	RID_OFAPAGE_SMARTTAG_OPTIONS	FT_SMA
 cui	source\tabpages\autocdlg.src	0	pushbutton	RID_OFAPAGE_SMARTTAG_OPTIONS	PB_SMARTTAGS			60	id	Atribut...				20181231 09:50:43
 cui	source\tabpages\autocdlg.src	0	tabpage	RID_OFAPAGE_SMARTTAG_OPTIONS		HID_OFAPAGE_SMARTTAG_OPTIONS		260	id	Etiket Pintar				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedline	RID_SVXPAGE_CHAR_NAME	FL_WEST			248	id	Font teks barat				20181231 09:50:43
-cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_NAME			80	id	Font				20181231 09:50:43
-cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_NAME_NOCJK			112	id	~Font				20181231 09:50:43
+cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_NAME			80	id	Huruf				20181231 09:50:43
+cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_NAME_NOCJK			112	id	Huru~f				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_STYLE			40	id	~Tampilan				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_STYLE_NOCJK			72	id	~Tampilan				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_WEST_STYLE	1			0	id	Normal				20181231 09:50:43
@@ -71234,7 +71234,7 @@ cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_SIZE_N
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_LANG			66	id	Bahasa				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_WEST_LANG_NOCJK			72	id	~Bahasa				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedline	RID_SVXPAGE_CHAR_NAME	FL_EAST			248	id	Font teks asia				20181231 09:50:43
-cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_EAST_NAME			80	id	Font				20181231 09:50:43
+cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_EAST_NAME			80	id	Huruf				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_EAST_STYLE			40	id	Tamp~ilan				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_EAST_STYLE	1			0	id	Normal				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_EAST_STYLE	2			0	id	Miring				20181231 09:50:43
@@ -71243,7 +71243,7 @@ cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_EAST_STYLE
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_EAST_SIZE			38	id	Ukuran				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_EAST_LANG			66	id	Bahasa				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedline	RID_SVXPAGE_CHAR_NAME	FL_CTL			248	id	Font CTL				20181231 09:50:43
-cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_CTL_NAME			80	id	Font				20181231 09:50:43
+cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_CTL_NAME			80	id	Huruf				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_CTL_STYLE			40	id	Tam~pilan				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_CTL_STYLE	1			0	id	Normal				20181231 09:50:43
 cui	source\tabpages\chardlg.src	0	stringlist	RID_SVXPAGE_CHAR_NAME.LB_CTL_STYLE	2			0	id	Miring				20181231 09:50:43
@@ -71903,7 +71903,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				1	id
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				1	id	Membuat formulir dengan menentukan sumber data, kontrol, dan properti kontrol.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				1	id	Membuat laporan dengan menetapkan sumber rekaman, kontrol, dan properti kontrol.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				1	id	Wahana pandu akan menuntun Anda untuk membuat formulir.				20181231 09:50:43
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	id	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20181231 09:50:43
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	id	Membuat kuiri dengan menentukan penyaring, tabel masukan, nama kolom, dan properti untuk pengurutan atau pengelompokan.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				1	id	Create a query by entering an SQL statement directly.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				1	id	Wahana pandu akan menuntun Anda untuk membuat kuiri.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				1	id	Membuat tabel dengan menentukan nama kolom dan properti, serta jenis data.				20181231 09:50:43
@@ -72331,7 +72331,7 @@ dbaccess	source\ui\dlg\advancedsettings.src	0	string	DLG_DATABASE_ADVANCED	STR_G
 dbaccess	source\ui\dlg\advancedsettings.src	0	string	DLG_DATABASE_ADVANCED	STR_DS_BEHAVIOUR			0	id	Pengaturan Khusus				20181231 09:50:43
 dbaccess	source\ui\dlg\advancedsettings.src	0	tabdialog	DLG_DATABASE_ADVANCED		HID_DSADMIN_ADVANCED		0	id	Pengaturan Lanjutan				20181231 09:50:43
 dbaccess	source\ui\dlg\dlgattr.src	0	pushbutton	DLG_ATTR	1			40	id	~Kembali				20181231 09:50:43
-dbaccess	source\ui\dlg\dlgattr.src	0	string	DLG_ATTR	TP_ATTR_CHAR			40	id	Font				20181231 09:50:43
+dbaccess	source\ui\dlg\dlgattr.src	0	string	DLG_ATTR	TP_ATTR_CHAR			40	id	Fonta				20181231 09:50:43
 dbaccess	source\ui\dlg\dlgattr.src	0	string	DLG_ATTR	TP_ATTR_NUMBER			40	id	Format				20181231 09:50:43
 dbaccess	source\ui\dlg\dlgattr.src	0	string	DLG_ATTR	TP_ATTR_ALIGN			40	id	Perataan				20181231 09:50:43
 dbaccess	source\ui\dlg\dlgattr.src	0	string	DLG_ATTR	ST_ROW			40	id	Format Tabel				20181231 09:50:43
@@ -72344,10 +72344,10 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	pushbutton	TAB_PAGE_USERADMIN	PB_DELETEUS
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	TAB_PAGE_USERADMIN	FL_TABLE_GRANTS			0	id	Hak akses untuk pengguna yang dipilih				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	querybox	QUERY_USERADMIN_DELETE_USER				0	id	Anda yakin untuk menghapus pengguna tersebut?				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	id	Basis data tidak mendukung administrasi pengguna.				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	id	User "$name$: $"				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	id	Pengguna "$name$:  $"				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	id	S~andi lama				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	id	Sa~ndi				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	id	~Confirm password				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	id	~Konfirmasi sandi				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	id	Ganti Sandi				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	id	Sandi tidak sesuai. Harap masukkan lagi.				20181231 09:50:43
 dbaccess	source\ui\dlg\queryfilter.src	0	stringlist	DLG_FILTERCRIT.LB_WHERECOND2	1			0	id	AND				20181231 09:50:43

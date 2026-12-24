@@ -7007,7 +7007,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	ug	خەت 
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	ug	ئورنى				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	ug	شەرقى ئاسىيا ئۇسلۇبى				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	ug	ئۇلانما				20181231 09:50:43
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ug	Background				20181231 09:50:43
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ug	تەگلىك				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	ug	ھەرپ				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	ug	خەت نۇسخا				20181231 09:50:43
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	ug	خەت نۇسخا				20181231 09:50:43
@@ -7828,7 +7828,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	ug	خ�
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	ug	خەت نۇسخا ئۈنۈمى				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	ug	ئورنى				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	ug	شەرقى ئاسىيا ئۇسلۇبى				20181231 09:50:43
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ug	Background				20181231 09:50:43
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ug	تەگلىك				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	ug	ھەرپ ئۇسلۇبى				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	ug	تارايت & ئارىلىق				20181231 09:50:43
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	ug	توغرىلا				20181231 09:50:43
@@ -8919,7 +8919,7 @@ sc	source\ui\src\textdlgs.src	0	tabdialog	RID_SCDLG_CHAR				289	ug	ھەرپ				2
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_STD_PARAGRAPH			0	ug	تارايت & ئارىلىق				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_ALIGN_PARAGRAPH			0	ug	توغرىلا				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_PARA_ASIAN			0	ug	شەرقى ئاسىيا خېتى				20181231 09:50:43
-sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0	ug	Tab				20181231 09:50:43
+sc	source\ui\src\textdlgs.src	0	pageitem	RID_SCDLG_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0	ug	بەتكۇچ				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	pushbutton	RID_SCDLG_PARAGRAPH	1			50	ug	قايت				20181231 09:50:43
 sc	source\ui\src\textdlgs.src	0	tabdialog	RID_SCDLG_PARAGRAPH				289	ug	ئابزاس				20181231 09:50:43
 sc	source\ui\src\namedlg.src	0	pushbutton	RID_SCDLG_NAMES	BTN_ADD			50	ug	قوش(~A)				20181231 09:50:43
@@ -11845,7 +11845,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	ug	رەت قىلغان ئۆزگەرتىشنى كۆرسەت(~R)				20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	ug	-		كىچىكلەت/چوڭايت		20181231 09:50:43
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	ug	ئۆزگەرتىشنى كۆرسەت				20181231 09:50:43
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ug	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20181231 09:50:43
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ug	چىقارماقچى بولغان پۈتۈكتە بىر ياكى بىر قانچە ئىمدا قوغدالغان تۈر بار. پۈتۈكنى چىقىرىش ئۈچۈن ئىمنى قايتا كىرگۈزۈڭ				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	ug	پۈتۈك قوغدا				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	ug	ھالىتى نامەلۇم				20181231 09:50:43
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	ug	قايتا كىرگۈزۈڭ				20181231 09:50:43
@@ -18801,7 +18801,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	ug	رەت(~M)				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ug	قەۋەت قىستۇر(~I)…				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ug	قەۋەت ئۆزگەرت(~Y)…				20181231 09:50:43
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ug	Delete ~Layer...				20181231 09:50:43
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ug	قەۋەت ئۆچۈر(~L)…				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	ug	ھەممە تام تەسۋىرگە قوللان(~A)				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	ug	تاللانغان تام تەسۋىرگە قوللان(~S)				20181231 09:50:43
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	ug	چوڭ ئالدىن كۆزىتىشنى كۆرسەت(~L)				20181231 09:50:43
@@ -18910,7 +18910,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	ug	يېڭى بەت 
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	ug	تام تەسۋىر قۇر				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	ug	بەت فورماتى ئۆزگەرت				20181231 09:50:43
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	ug	بەت ئارىلىقى ئۆزگەرت				20181231 09:50:43
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ug	~Edit				20181231 09:50:43
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ug	تەھرىر(~E)				20181231 09:50:43
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	ug	بۇ مەشغۇلات يېنىۋېلىشقا يول قويىدىغان مەشغۇلات تىزىملىكىنى ئۆچۈرىدۇ.\nئىلگىرىكى پۈتۈككە ئېلىپ بارغان ئۆزگەرتىش مەشغۇلاتىڭىز يەنىلا كۈچكە ئىگە،\nئەمما بۇ مەشغۇلاتلاردىن قايتا يېنىۋالالمايسىز. داۋاملاشتۇرۇپ، \nيېڭى تام تەسۋىر لايىھىسىنى ئىشلىتەمسىز؟				20181231 09:50:43
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	ug	بۇ ئاگاھلاندۇرۇشنى قايتا كۆرسەتمە(~D)				20181231 09:50:43
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	ug	%PRODUCTNAME %PRODUCTVERSION				20181231 09:50:43
@@ -19691,7 +19691,7 @@ sd	source\ui\animations\SlideTransitionPane.src	0	checkbox	DLG_SLIDE_TRANSITION_
 sd	source\ui\animations\SlideTransitionPane.src	0	fixedline	DLG_SLIDE_TRANSITION_PANE	FL_ADVANCE_SLIDE			1	ug	ئالماشتۇرۇش شەكلى				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_ON_MOUSE	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_ON_MOUSE		1	ug	چاشقىنەك چېكىلگەندە				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_AUTO	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_AUTO		1	ug	ھەر ئاپتوماتىك				20181231 09:50:43
-sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	ug	 sec				20181231 09:50:43
+sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	ug	سېكۇنت				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_APPLY_TO_ALL	HID_SD_SLIDETRANSITIONPANE_PB_APPLY_TO_ALL		1	ug	ھەممە تام تەسۋىرگە قوللان				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_PLAY	HID_SD_SLIDETRANSITIONPANE_PB_PLAY		1	ug	قوي				20181231 09:50:43
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_SLIDE_SHOW	HID_SD_SLIDETRANSITIONPANE_PB_SLIDE_SHOW		1	ug	تام تەسۋىر كۆرسەت				20181231 09:50:43
@@ -19725,7 +19725,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	2			0	ug	ئالدىنقى				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	3			0	ug	ئالدىنقىدىن كېيىن				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_START_DELAY			0	ug	كېچىكتۈر				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	ug	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	ug	سېكۇنت				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_DURATION			0	ug	سۈرئىتى				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_REPEAT			0	ug	قايتلا				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_DURATION	CBX_REWIND			0	ug	قويۇلۇپ بولغاندا باشقا يان				20181231 09:50:43
@@ -19742,7 +19742,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	6			0	ug	تۆتىنچى دەرىجىلىك ئابزاس بويىچە				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	7			0	ug	بەشىنچى دەرىجىلىك ئابزاس بويىچە				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_GROUP_AUTO			0	ug	ھەر ئاپتوماتىك				20181231 09:50:43
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	ug	 sec				20181231 09:50:43
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	ug	سېكۇنت				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_ANIMATE_FORM			0	ug	ھەرىكەت شەكلى				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_REVERSE			0	ug	ئەكسى تەرتىپ				20181231 09:50:43
 sd	source\ui\animations\CustomAnimationDialog.src	0	tabpage	RID_TP_CUSTOMANIMATION_TEXT				0	ug	تېكست ھەرىكىتى				20181231 09:50:43
@@ -20468,7 +20468,7 @@ extensions	source\dbpilots\listcombopages.src	0	string	RID_STR_COMBOWIZ_DBFIELD	
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	ug	تەكشۈرۈۋاتىدۇ…				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	ug	يېڭىلاش بوغچىسى تەكشۈرۈش مەغلۇپ بولدى.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	ug	%PRODUCTNAME %PRODUCTVERSION ئەڭ يېڭى نەشرىگە يېڭىلاندى.				20181231 09:50:43
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ug	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20181231 09:50:43
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ug	%PRODUCTNAME %NEXTVERSION ئىشلەتكىلى بولىدۇ. \n\nقاچىلانغان نەشرى %PRODUCTNAME %PRODUCTVERSION \n\nدىققەت: يېڭىلانغان يۇمشاق دېتال بوغچىسىنى چۈشۈرۈشتىن ئىلگىرى، يۇمشاق دېتال قاچىلاشقا يېتەرلىك ھوقۇقىڭىز بارلىقىنى جەزملەڭ.\nئىم كىرگۈزۈشنى تەلەپ قىلىشى مۇمكىن، ئادەتتە باشقۇرغۇچى ياكى ئالىي باشقۇرغۇچى ئىمنى كۆرسىتىدۇ.				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	ug	يېڭىلاش بوغچىسى تەكشۈر				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	ug	%PRODUCTNAME %NEXTVERSION چۈشۈرۈش ۋاقىتلىق توختىغان جاي…				20181231 09:50:43
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	ug	%PRODUCTNAME %NEXTVERSION چۈشۈرۈش كېچىكتۈرۈلگەن جاي				20181231 09:50:43
@@ -39019,7 +39019,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	u
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	ug	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	ug	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	ug	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20181231 09:50:43
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	ug	Tables				20181231 09:50:43
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	ug	جەدۋەللەر				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	ug	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	ug	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	ug	Drawings and controls				20181231 09:50:43
@@ -43084,7 +43084,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	ug	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	ug	\<ahelp hid=\".\"\>Opens a submenu to show and hide toolbars.\</ahelp\> A toolbar contains icons and options that let you quickly access $[officename] commands.				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	ug	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Customize\"\>Customize\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	ug	Opens a dialog where you can add, edit, and remove icons.				20181231 09:50:43
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	ug	Reset				20181231 09:50:43
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	ug	ئەسلىگە قايتۇر				20181231 09:50:43
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	ug	\<ahelp hid=\".\"\>Choose \<emph\>View - Toolbars - Reset\</emph\> to reset the toolbars to their default context sensitive behavior. Now some toolbars will be shown automatically, dependent on the context.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	tit				0	ug	تاللانما				20181231 09:50:43
 helpcontent2	source\text\shared\01\06050500.xhp	0	help	bm_id4096499				0	ug	\<bookmark_value\>numbering;options\</bookmark_value\>         \<bookmark_value\>bullet lists; formatting options\</bookmark_value\>         \<bookmark_value\>font sizes;bullets\</bookmark_value\>				20181231 09:50:43
@@ -58791,7 +58791,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	ug	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	ug	  				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	ug	To return the cotangent of an angle in degrees, use the RADIANS function.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	ug	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20181231 09:50:43
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	ug	Examples:				20181231 09:50:43
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	ug	مىساللار:				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	ug	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	ug	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20181231 09:50:43
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	ug	\<bookmark_value\>COTH function\</bookmark_value\>				20181231 09:50:43
@@ -63156,7 +63156,7 @@ helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155879
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155895				0	ug	Setting up conditional text in this example is a two-part process. First you create a variable, and then you create the condition.				20181231 09:50:43
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	hd_id3153175				0	ug	To Define a Conditional Variable				20181231 09:50:43
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3153185	62			0	ug	  				20181231 09:50:43
-helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	ug	Choose \<item type=\"menuitem\"\>Insert - Fields - Other\</item\>, and then click the \<item type=\"menuitem\"\>Variables\</item\> tab.				20181231 09:50:43
+helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3155566				0	ug	Choose \<item type=\"menuitem\"\>Insert ? Frame\</item\>               \<emph/\>and click \<item type=\"menuitem\"\>OK\</item\>.				20181231 09:50:43
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147759				0	ug	Click "Set variable" in the \<item type=\"menuitem\"\>Type\</item\> list.				20181231 09:50:43
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147784				0	ug	Type a name for the variable in the \<item type=\"menuitem\"\>Name\</item\> box, for example \<item type=\"literal\"\>Reminder\</item\>.				20181231 09:50:43
 helpcontent2	source\text\swriter\guide\conditional_text.xhp	0	help	par_id3147810				0	ug	Click "Text" in the \<item type=\"menuitem\"\>Format\</item\> list.				20181231 09:50:43
@@ -69735,7 +69735,7 @@ cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			24
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER1_EXPLANATION			248	ug	[L]:ئوبيېكت يۈكلە ۋە ئالماشتۇر				20181231 09:50:43
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER2_EXPLANATION			248	ug	[S]: ئوبيېكت ئالماشتۇر ۋە ساقلا				20181231 09:50:43
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_MATH			248	ug	MathType تىن %PRODUCTNAME Math غا ياكى ئەكسىچە				20181231 09:50:43
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_WRITER			248	ug	Word to %PRODUCTNAME Writer or reverse				20181231 09:50:43
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_WRITER			248	ug	WinWord تىن %PRODUCTNAME Writer غا ياكى ئەكسىچە				20181231 09:50:43
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_CALC			248	ug	Excel دىن %PRODUCTNAME Calc غا ياكى ئەكسىچە				20181231 09:50:43
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_IMPRESS			248	ug	PowerPoint تىن %PRODUCTNAME Impress غا ياكى ئەكسىچە				20181231 09:50:43
 cui	source\options\optaccessibility.src	0	fixedline	RID_SVXPAGE_ACCESSIBILITYCONFIG	FL_MISCELLANEOUS			0	ug	باشقا تاللانما				20181231 09:50:43
@@ -70943,7 +70943,7 @@ cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_LOAD			16	ug
 cui	source\tabpages\tabarea.src	0	imagebutton	RID_SVXPAGE_HATCH	BTN_SAVE			16	ug	-		سايە تىزىملىكى ساقلا		20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	tabpage	RID_SVXPAGE_HATCH		HID_AREA_HATCH		260	ug	كۆلەڭگىلىك سىزىق				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedline	RID_SVXPAGE_BITMAP	FL_PROP			248	ug	خاسلىق				20181231 09:50:43
-cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	ug	Pattern Editor				20181231 09:50:43
+cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_PIXEL_EDIT			85	ug	نۇسخا تەھرىر				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	control	RID_SVXPAGE_BITMAP	CTL_PIXEL			72	ug	Pattern Editor				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_COLOR			85	ug	ئالدى رەڭ(~F)				20181231 09:50:43
 cui	source\tabpages\tabarea.src	0	fixedtext	RID_SVXPAGE_BITMAP	FT_BACKGROUND_COLOR			85	ug	تەگلىك رەڭگى(~B)				20181231 09:50:43
@@ -71906,7 +71906,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				1	ug
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				1	ug	بەلگىلەنگەن خاتىرە مەنبەسى، كونترول ۋە كونترول خاسلىقى بىلەن كۆزنەك قۇر.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				1	ug	بەلگىلەنگەن خاتىرە مەنبەسى، كونترول ۋە كونترول خاسلىقى بىلەن دوكلات قۇر.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				1	ug	يېتەكچى سىزنى يېتەكلەپ كۆزنەك قۇرۇشقا لازىملىق قەدەم باسقۇچنى تاماملايدۇ.				20181231 09:50:43
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	ug	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20181231 09:50:43
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				1	ug	بەلگىلەنگەن سۈزگۈچ، كىرگۈزۈش جەدۋىلى، سۆز بۆلەك ئاتى ۋە تەرتىپلەش ياكى بىرلەشمە خاسلىق ئارقىلىق سۈرۈشتۈرۈش قۇر.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				1	ug	Create a query by entering an SQL statement directly.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				1	ug	يېتەكچى سىزنى يېتەكلەپ سۈرۈشتۈرۈش قۇرۇشقا لازىملىق قەدەم باسقۇچنى تاماملايدۇ.				20181231 09:50:43
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				1	ug	بەلگىلەنگەن سۆز بۆلەك ئاتى، خاسلىق ۋە سانلىق مەلۇمات تىپى ئارقىلىق جەدۋەل قۇر.				20181231 09:50:43
@@ -72347,10 +72347,10 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	pushbutton	TAB_PAGE_USERADMIN	PB_DELETEUS
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	TAB_PAGE_USERADMIN	FL_TABLE_GRANTS			0	ug	تاللانغان ئىشلەتكۈچىنىڭ ئىشلىتىش ھوقۇقى				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	querybox	QUERY_USERADMIN_DELETE_USER				0	ug	بۇ ئىشلەتكۈچىنى راستىنلا ئۆچۈرەمسىز؟				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	ug	ساندان ئىشلەتكۈچى باشقۇرۇشنى قوللىمايدۇ.				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ug	User "$name$: $"				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ug	ئىشلەتكۈچى$name$: $				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	ug	كونا ئىم(~A)				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	ug	ئىم(~P)				20181231 09:50:43
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ug	~Confirm password				20181231 09:50:43
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ug	ئىم جەزملە(~C)				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	ug	ئىم ئۆزگەرت				20181231 09:50:43
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	ug	ئىككى ئىم بىردەك ئەمەس. ئىمنى قايتا كىرگۈزۈڭ.				20181231 09:50:43
 dbaccess	source\ui\dlg\queryfilter.src	0	stringlist	DLG_FILTERCRIT.LB_WHERECOND2	1			0	ug	AND				20181231 09:50:43

@@ -16160,7 +16160,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterLayoutsHandouts	Label			0	fr	Mise en page du masque des prospectus...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterLayoutsNotes	Label			0	fr	Mise en page du masque des notes...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterPage	Label			0	fr	~Masque				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureAttributes	Label			0	fr	Dimen~sions...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureAttributes	Label			0	fr	~Cotation...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureLine	Label			0	fr	Ligne de cote				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Mirror	Label			0	fr	Retourner				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MirrorHorz	Label			0	fr	~Horizontalement				20200411 15:09:53
@@ -47453,7 +47453,7 @@ helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3149030				0	fr	La c
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3155989				0	fr	[2, 3) - intervalle ouvert à droite				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3147169				0	fr	Grâce à "left" et "right", l'expression ci-dessus est valide dans $[officename] Math : "left [2, 3 right )". Cependant, la taille des parenthèses n'est pas fixe : elle s'ajuste à l'argument. Il peut s'avérer difficile de définir la taille d'une parenthèse entrante ou fermante seule. Pour créer une parenthèse de taille fixe, insérez une parenthèse normale précédée d'une double barre oblique inverse (\\). La parenthèse se comportera alors comme tout autre symbole et n'aura plus les fonctionnalités spécifiques des parenthèses : elle ne permettra plus de définir des groupes et son inclinaison correspondra à celle des autres symboles. Exemples : "size *2 \\langle x \\rangle" et "size *2 langle x rangle".				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3153720				0	fr	Voici une vue d'ensemble complète :				20200411 15:09:53
-helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3149715				0	fr	\\{ or \\lbrace, \\} or \\rbrace				20200411 15:09:53
+helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3149715				0	fr	\\{ oder \\lbrace, \\} oder \\rbrace				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3150756				0	fr	\\(, \\)				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3145207				0	fr	\\[, \\]				20200411 15:09:53
 helpcontent2	source\text\smath\01\03091100.xhp	0	help	par_id3153153				0	fr	\\langle, \\rangle				20200411 15:09:53
@@ -65713,9 +65713,9 @@ helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3149289				0	fr	Te
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3145412				0	fr	Paragraphe masqué : masque le paragraphe si la condition est vérifiée (Vrai).				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3147515				0	fr	Enregistrement aléatoire et Enregistrement suivant : contrôle l'accès aux enregistrements de base de données.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3149802	18			0	fr	La méthode la plus simple pour définir une condition consiste à saisir l'expression logique directement dans une zone \<emph\>Condition\</emph\> à l'aide des valeurs suivantes :				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3153677				0	fr	TRUE				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3153677				0	fr	VRAI				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3152960				0	fr	La condition est toujours remplie. Il est également possible d'entrer une valeur quelconque différente de zéro comme texte conditionnel.				20200411 15:09:53
-helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3155900				0	fr	FALSE				20200411 15:09:53
+helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3155900				0	fr	FAUX				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3154191				0	fr	La condition n'est pas remplie. À la place, vous pouvez aussi spécifier la valeur 0.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3147090	23			0	fr	Si vous laissez la zone \<emph\>Condition\</emph\> vide, la condition est considérée comme n'ayant pas été remplie.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04090200.xhp	0	help	par_id3148980				0	fr	Lorsque vous définissez une condition, utilisez les mêmes \<link href=\"text/swriter/02/14020000.xhp\"\>éléments\</link\> que pour la définition d'une formule, c'est-à-dire des opérateurs de comparaison, des fonctions mathématiques et statistiques, des formats numériques, des variables et des constantes.				20200411 15:09:53

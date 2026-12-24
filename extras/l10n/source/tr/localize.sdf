@@ -2453,11 +2453,11 @@ svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_OPEN_HYPERLINK				0	tr	Köprüyü ~Aç		
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_OPEN_SMARTTAGMENU				0	tr	Akıllı Etiket Menü~sünü Aç				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_OPEN_XML_FILTERSETTINGS				0	tr	~XML Süzgeç Ayarları...				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_HANGUL_HANJA_CONVERSION				0	tr	Hangul/Hanja Dönüştürme...				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_INSERT_TEXT				0	tr	INSRT				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_OVERWRITE_TEXT				0	tr	OVER				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_INSERT_TEXT				0	tr	EKLE				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_OVERWRITE_TEXT				0	tr	ÜZR				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_STD				0	tr	STD				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_ER				0	tr	EXT				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_ERG				0	tr	ADD				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_ER				0	tr	UZN				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_ERG				0	tr	TAML				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_BLK				0	tr	BLK				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_OK				0	tr	Sayısal İmza: Belge imzası tamam.				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_OK_NO_VERIFY				0	tr	Sayısal İmza: Belge imzası tamam, fakat sertifikalar doğrulanamadı.				20200411 15:09:53
@@ -4460,10 +4460,10 @@ svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_ADD_NAMES
 svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_EDIT_NAMESPACE			50	tr	~Düzenle...				20200411 15:09:53
 svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_DELETE_NAMESPACE			50	tr	~Sil				20200411 15:09:53
 svx	source\form\datanavi.src	0	string	RID_SVXDLG_NAMESPACE_ITEM	STR_HEADER_PREFIX			50	tr	Önek				20200411 15:09:53
-svx	source\form\datanavi.src	0	string	RID_SVXDLG_NAMESPACE_ITEM	STR_HEADER_URL			50	tr	URL				20200411 15:09:53
+svx	source\form\datanavi.src	0	string	RID_SVXDLG_NAMESPACE_ITEM	STR_HEADER_URL			50	tr	Adres				20200411 15:09:53
 svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_NAMESPACE_ITEM		HID_XFORMS_NAMESPACEITEM_DLG		240	tr	Formlar için Ad Boşlukları				20200411 15:09:53
 svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_MANAGE_NAMESPACE	FT_PREFIX			45	tr	Ö~nek				20200411 15:09:53
-svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_MANAGE_NAMESPACE	FT_URL			150	tr	~URL				20200411 15:09:53
+svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_MANAGE_NAMESPACE	FT_URL			150	tr	~Adres				20200411 15:09:53
 svx	source\form\datanavi.src	0	string	RID_SVXDLG_MANAGE_NAMESPACE	STR_EDIT_TEXT			50	tr	Ad Boşluğunu Düzenle				20200411 15:09:53
 svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_MANAGE_NAMESPACE		HID_XFORMS_MANAGENAMESPACE_DLG		210	tr	Ad Boşluğu Ekle				20200411 15:09:53
 svx	source\form\datanavi.src	0	fixedline	RID_SVXDLG_ADD_SUBMISSION	FL_SUBMISSION			172	tr	Gönderim				20200411 15:09:53
@@ -4488,7 +4488,7 @@ svx	source\form\datanavi.src	0	string	RID_SVXDLG_ADD_MODEL	STR_EDIT_TEXT			50	tr
 svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_ADD_MODEL		HID_XFORMS_ADDMODEL_DLG		180	tr	Model Ekle				20200411 15:09:53
 svx	source\form\datanavi.src	0	fixedline	RID_SVXDLG_ADD_INSTANCE	FL_INSTANCE			202	tr	Örnek				20200411 15:09:53
 svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_ADD_INSTANCE	FT_INST_NAME			51	tr	~Adı				20200411 15:09:53
-svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_ADD_INSTANCE	FT_INST_URL			51	tr	~URL				20200411 15:09:53
+svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_ADD_INSTANCE	FT_INST_URL			51	tr	~Adres				20200411 15:09:53
 svx	source\form\datanavi.src	0	checkbox	RID_SVXDLG_ADD_INSTANCE	CB_INST_LINKINST			198	tr	~Bağlantı örneği				20200411 15:09:53
 svx	source\form\datanavi.src	0	string	RID_SVXDLG_ADD_INSTANCE	STR_EDIT_TEXT			50	tr	Örneği Düzenle				20200411 15:09:53
 svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_ADD_INSTANCE		HID_XFORMS_ADDINSTANCE_DLG		210	tr	Örnek Ekle				20200411 15:09:53
@@ -5969,7 +5969,7 @@ sw	source\ui\frmdlg\frmpage.src	0	radiobutton	TP_GRF_EXT	RB_MIRROR_LEFT_PAGES			
 sw	source\ui\frmdlg\frmpage.src	0	radiobutton	TP_GRF_EXT	RB_MIRROR_RIGHT_PAGES			100	tr	Sağ sayfalarda				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedline	TP_GRF_EXT	FL_MIRROR			248	tr	Çevir				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	string	STR_EDIT_GRF				260	tr	Bağlantı				20200411 15:09:53
-sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_FRM_URL	FT_URL			30	tr	~URL				20200411 15:09:53
+sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_FRM_URL	FT_URL			30	tr	~Adres				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_FRM_URL	FT_NAME			30	tr	~Adı				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	fixedtext	TP_FRM_URL	FT_FRAME			30	tr	Çerçeve				20200411 15:09:53
 sw	source\ui\frmdlg\frmpage.src	0	pushbutton	TP_FRM_URL	PB_SEARCH			50	tr	~Gözat...				20200411 15:09:53
@@ -6342,7 +6342,7 @@ sw	source\ui\fldui\fldvar.src	0	toolboxitem	TP_FLD_VAR.TBX_VARNEWDEL	BT_VARAPPLY
 sw	source\ui\fldui\fldvar.src	0	toolboxitem	TP_FLD_VAR.TBX_VARNEWDEL	BT_VARDELETE	HID_FLDVAR_DELETE		0	tr	Sil				20200411 15:09:53
 sw	source\ui\fldui\fldvar.src	0	tabpage	TP_FLD_VAR		HID_FLD_VAR		260	tr	Değişkenler				20200411 15:09:53
 sw	source\ui\fldui\javaedit.src	0	fixedtext	DLG_JAVAEDIT	FT_TYPE			55	tr	Betik türü				20200411 15:09:53
-sw	source\ui\fldui\javaedit.src	0	radiobutton	DLG_JAVAEDIT	RB_URL			55	tr	URL				20200411 15:09:53
+sw	source\ui\fldui\javaedit.src	0	radiobutton	DLG_JAVAEDIT	RB_URL			55	tr	Adres				20200411 15:09:53
 sw	source\ui\fldui\javaedit.src	0	radiobutton	DLG_JAVAEDIT	RB_EDIT			140	tr	~Metin				20200411 15:09:53
 sw	source\ui\fldui\javaedit.src	0	fixedline	DLG_JAVAEDIT	FL_POSTIT			179	tr	İçerikler				20200411 15:09:53
 sw	source\ui\fldui\javaedit.src	0	string	DLG_JAVAEDIT	STR_JAVA_EDIT			24	tr	Betiği Düzenle				20200411 15:09:53
@@ -6496,7 +6496,7 @@ sw	source\ui\fldui\fldui.src	0	string	STR_SETNO				0	tr	Kayıt numarası				2020
 sw	source\ui\fldui\fldui.src	0	string	STR_OFFSET				0	tr	Kay~dır				20200411 15:09:53
 sw	source\ui\fldui\fldui.src	0	string	STR_VALUE				0	tr	Değer				20200411 15:09:53
 sw	source\ui\fldui\fldui.src	0	string	STR_FORMULA				0	tr	Formül				20200411 15:09:53
-sw	source\ui\fldui\fldui.src	0	string	STR_URLPROMPT				0	tr	~URL				20200411 15:09:53
+sw	source\ui\fldui\fldui.src	0	string	STR_URLPROMPT				0	tr	~Adres				20200411 15:09:53
 sw	source\ui\fldui\fldui.src	0	string	STR_ALL_DATABASE				0	tr	<Tümü>				20200411 15:09:53
 sw	source\ui\fldui\fldui.src	0	pushbutton	PB_FLDEDT_ADDRESS		HID_DLG_FLDEDT_ADDRESS		24	tr	Düzenle				20200411 15:09:53
 sw	source\ui\fldui\fldui.src	0	string	STR_CUSTOM				24	tr	Özel				20200411 15:09:53
@@ -7017,7 +7017,7 @@ sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	tr	Karakter				2020041
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	tr	Yazı tipi				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	tr	Yazı tipi				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	fixedline	TP_CHAR_URL	FL_URL			248	tr	Köprü				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	fixedtext	TP_CHAR_URL	FT_URL			73	tr	~URL				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	fixedtext	TP_CHAR_URL	FT_URL			73	tr	A~dres				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pushbutton	TP_CHAR_URL	PB_URL			50	tr	~Gözat...				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	fixedtext	TP_CHAR_URL	FT_TEXT			73	tr	Me~tin				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	fixedtext	TP_CHAR_URL	FT_NAME			73	tr	~Adı				20200411 15:09:53
@@ -7576,7 +7576,7 @@ sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_TITLE				0	tr	Başlık				
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_TYPE				0	tr	Rapor türü				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_VOLUME				0	tr	Cilt				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_YEAR				0	tr	Yıl				20200411 15:09:53
-sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_URL				0	tr	URL				20200411 15:09:53
+sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_URL				0	tr	Adres				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM1				0	tr	Kullanıcı tanımlı 1				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM2				0	tr	Kullanıcı tanımlı 2				20200411 15:09:53
 sw	source\ui\utlui\initui.src	0	string	STR_AUTH_FIELD_CUSTOM3				0	tr	Kullanıcı tanımlı 3				20200411 15:09:53
@@ -10157,7 +10157,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_ODER			0	tr	VEYA				
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_TABLE_DEF			0	tr	Çalışma Sayfası				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_MOVE_TO_END			0	tr	- bitiş konumuna taşı -				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_BOX_YNI			0	tr	Bu yapımda uygulanmadı.				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_NO_REF_TABLE			0	tr	#REF!				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_NO_REF_TABLE			0	tr	#BAŞV!				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOT_INVALID_DBAREA			0	tr	Veri aralığı en az bir satır içermek zorundadır.				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOT_NODATA			0	tr	Özet tablosu en az bir giriş içermek zorundadır.				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOT_MOVENOTALLOWED			0	tr	Veri aralığı silinemez.				20200411 15:09:53
@@ -10241,7 +10241,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_ILL_FPO			0	tr	Ha
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_NV			0	tr	Hata: Değer mevcut değil				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_NO_ADDIN			0	tr	#ADDIN?				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_NO_ADDIN			0	tr	Hata: Eklenti bulunamadı				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_NO_MACRO			0	tr	#MACRO?				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_NO_MACRO			0	tr	#MAKRO?				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_NO_MACRO			0	tr	Hata: Makro bulunamadı				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_SYNTAX			0	tr	Dahili sözdizimsel hata				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_LONG_ERR_ILL_ARG			0	tr	Hata: Geçersiz bağımsız değişken				20200411 15:09:53
@@ -12063,7 +12063,7 @@ swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	InvalidURL			0	tr	Bir bağlantı oluşturulamadı, çünkü URL geçersiz.				20200411 15:09:53
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	NoURL			0	tr	Bir URL vererek MediaWiki sunucusunu belirleyin.				20200411 15:09:53
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	CancelSending			0	tr	Aktarım yarıda kesildi. Lütfen wiki makalesinin bütünlüğünü kontrol edin.				20200411 15:09:53
-swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	Dlg_EditSetting_UrlLabel			0	tr	U~RL				20200411 15:09:53
+swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	Dlg_EditSetting_UrlLabel			0	tr	Ad~res				20200411 15:09:53
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	Dlg_EditSetting_UsernameLabel			0	tr	K~ullanıcı Adı				20200411 15:09:53
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	Dlg_EditSetting_PasswordLabel			0	tr	~Parola				20200411 15:09:53
 swext	mediawiki\src\registry\data\org\openoffice\Office\Custom\WikiExtension.xcu	0	value	.WikiExtension.Strings	Dlg_SendTitle			0	tr	MediaWiki'ye Gönder				20200411 15:09:53
@@ -13340,7 +13340,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.model	Name			0	tr	Model				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.model	ShortName			0	tr	Model				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.modelnumber	Name			0	tr	ModelNumarasi				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.modelnumber	ShortName			0	tr	ModelNo				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.modelnumber	ShortName			0	tr	OrnekNo				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.serialnumber	Name			0	tr	SeriNumarasi				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.serialnumber	ShortName			0	tr	SeriNo				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.datepurchased	Name			0	tr	SatinAlmaTarihi				20200411 15:09:53
@@ -17322,7 +17322,7 @@ wizards	source\template\template.src	0	string	CorrespondenceFields+14				0	tr	Ev
 wizards	source\template\template.src	0	string	CorrespondenceFields+15				0	tr	İş Telefonu				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+16				0	tr	Faks				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+17				0	tr	E-Posta				20200411 15:09:53
-wizards	source\template\template.src	0	string	CorrespondenceFields+18				0	tr	URL				20200411 15:09:53
+wizards	source\template\template.src	0	string	CorrespondenceFields+18				0	tr	Adres				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+19				0	tr	Notlar				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+20				0	tr	Alt. Alan 1				20200411 15:09:53
 wizards	source\template\template.src	0	string	CorrespondenceFields+21				0	tr	Alt. Alan 2				20200411 15:09:53
@@ -18332,7 +18332,7 @@ basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIB				0	tr	XX küt
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELLIBREF				0	tr	XX kütüphanesine gösterilen kaynağı silmek istiyor musunuz?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_QUERYDELMODULE				0	tr	XX modülünü silmek istiyor musunuz?				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_OBJNOTFOUND				0	tr	Nesne ya da yöntem bulunamadı				20200411 15:09:53
-basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	tr	BASIC				20200411 15:09:53
+basctl	source\basicide\basidesh.src	0	string	RID_STR_BASIC				0	tr	TEMEL				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_LINE				0	tr	Sat				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_COLUMN				0	tr	Süt				20200411 15:09:53
 basctl	source\basicide\basidesh.src	0	string	RID_STR_DOC				0	tr	Belge				20200411 15:09:53
@@ -18677,7 +18677,7 @@ sd	source\ui\app\strings.src	0	string	STR_MIDI_FILE				0	tr	MIDI				20200411 15:
 sd	source\ui\app\strings.src	0	string	STR_AU_FILE				0	tr	Sun/NeXT Ses				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_VOC_FILE				0	tr	Creative Labs Audio				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_AIFF_FILE				0	tr	Apple/SGI Audio				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_SVX_FILE				0	tr	Amiga SVX Audio				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_SVX_FILE				0	tr	Amiga SVX Ses				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_SD_PAGE				0	tr	Slayt				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_ALL_FILES				0	tr	Tüm dosyalar (*.*)				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_INSERT_TEXTFRAME				0	tr	Metin çerçevesi ekle				20200411 15:09:53
@@ -19935,7 +19935,7 @@ extensions	source\propctrlr\formres.src	0	string	RID_STR_SPIN				0	tr	Döndürme
 extensions	source\propctrlr\formres.src	0	string	RID_STR_STRICTFORMAT				0	tr	Kesin biçim				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_SHOWTHOUSANDSEP				0	tr	Binler ayırıcısı				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_PRINTABLE				0	tr	Yazdırılabilir				20200411 15:09:53
-extensions	source\propctrlr\formres.src	0	string	RID_STR_TARGET_URL				0	tr	URL				20200411 15:09:53
+extensions	source\propctrlr\formres.src	0	string	RID_STR_TARGET_URL				0	tr	Adres				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_TARGET_FRAME				0	tr	Çerçeve				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_HELPTEXT				0	tr	Yardım metni				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_HELPURL				0	tr	Yardım URL'si				20200411 15:09:53
@@ -20019,7 +20019,7 @@ extensions	source\propctrlr\formres.src	0	string	RID_STR_REFVALUE				0	tr	Kaynak
 extensions	source\propctrlr\formres.src	0	string	RID_STR_UNCHECKEDREFVALUE				0	tr	Kaynak değeri (kapalı)				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_STRINGITEMLIST				0	tr	Liste girişleri				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_BUTTONTYPE				0	tr	Eylem				20200411 15:09:53
-extensions	source\propctrlr\formres.src	0	string	RID_STR_SUBMIT_ACTION				0	tr	URL				20200411 15:09:53
+extensions	source\propctrlr\formres.src	0	string	RID_STR_SUBMIT_ACTION				0	tr	Adres				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_SUBMIT_METHOD				0	tr	Gönderim türü				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_DEFAULT_STATE				0	tr	Varsayılan durum				20200411 15:09:53
 extensions	source\propctrlr\formres.src	0	string	RID_STR_SUBMIT_ENCODING				0	tr	Gönderim kodlaması				20200411 15:09:53
@@ -20378,7 +20378,7 @@ extensions	source\bibliography\sections.src	0	string	ST_NUMBER				0	tr	S~ayı			
 extensions	source\bibliography\sections.src	0	string	ST_SERIES				0	tr	Ser~iler				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_ANNOTE				0	tr	Ek ~Açıklama				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_NOTE				0	tr	~Not				20200411 15:09:53
-extensions	source\bibliography\sections.src	0	string	ST_URL				0	tr	URL				20200411 15:09:53
+extensions	source\bibliography\sections.src	0	string	ST_URL				0	tr	Adres				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_CUSTOM1				0	tr	Kullanıcı tanımlı alan ~1				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_CUSTOM2				0	tr	Kullanıcı tanımlı alan ~2				20200411 15:09:53
 extensions	source\bibliography\sections.src	0	string	ST_CUSTOM3				0	tr	Kullanıcı tanımlı alan ~3				20200411 15:09:53
@@ -21533,7 +21533,7 @@ svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_HOMETEL				50	tr	T
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_WORKTEL				50	tr	Tel: İş				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_FAX				50	tr	Faks				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_EMAIL				50	tr	E-posta				20200411 15:09:53
-svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_URL				50	tr	URL				20200411 15:09:53
+svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_URL				50	tr	Adres				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_NOTE				50	tr	Not				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_USER1				50	tr	Kullanıcı 1				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	string	STR_FIELD_USER2				50	tr	Kullanıcı 2				20200411 15:09:53
@@ -22090,7 +22090,7 @@ filter	source\config\fragments\internalgraphicfilters\pgm_Import.xcu	0	value	pgm
 filter	source\config\fragments\types\writerweb8_writer_template.xcu	0	value	writerweb8_writer_template	UIName			0	tr	Writer/Web 8 Şablonu				20200411 15:09:53
 filter	source\config\fragments\types\writer_MS_Word_2003_XML.xcu	0	value	writer_MS_Word_2003_XML	UIName			0	tr	Microsoft Word 2003 XML				20200411 15:09:53
 filter	source\config\fragments\types\writerglobal8.xcu	0	value	writerglobal8	UIName			0	tr	Writer 8 Asıl Belgesi				20200411 15:09:53
-filter	source\config\fragments\types\chart8.xcu	0	value	chart8	UIName			0	tr	Chart 8				20200411 15:09:53
+filter	source\config\fragments\types\chart8.xcu	0	value	chart8	UIName			0	tr	Çizelge 8				20200411 15:09:53
 filter	source\config\fragments\types\impress8.xcu	0	value	impress8	UIName			0	tr	Impress 8				20200411 15:09:53
 filter	source\config\fragments\types\writer8.xcu	0	value	writer8	UIName			0	tr	Writer 8				20200411 15:09:53
 filter	source\config\fragments\types\writer8_template.xcu	0	value	writer8_template	UIName			0	tr	Writer 8 Şablonu				20200411 15:09:53
@@ -23925,7 +23925,7 @@ helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3161831				0	tr	
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3151113				0	tr	Sub ExampleReset				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3148575				0	tr	On Error Goto ErrorHandler				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3153093				0	tr	Dim iNumber As Integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3150011				0	tr	Dim iCount As Integer				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3150011				0	tr	Dim iSayim As Integer				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3153363				0	tr	Dim sLine As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3154320				0	tr	Dim aFile As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3163712				0	tr	aFile = "c:\\data.txt"				20200411 15:09:53
@@ -23935,7 +23935,7 @@ helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3148455				0	tr
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3145646				0	tr	Close #iNumber				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3149410				0	tr	iNumber = Freefile				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3147126				0	tr	Open aFile For Input As iNumber				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3154510				0	tr	For iCount = 1 to 5				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3154510				0	tr	For iSayim = 1 to 5				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3146971				0	tr	Line Input #iNumber, sLine				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156277				0	tr	If sLine <>"" then				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3153707				0	tr	rem				20200411 15:09:53
@@ -24018,10 +24018,10 @@ helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3149959				0	tr
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3153418				0	tr	Filecopy "c:\\autoexec.bat", "c:\\test\\autoexec.sav"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3149122				0	tr	SetAttr "c:\\test\\autoexec.sav" ,1				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3154480				0	tr	print GetAttr( "c:\\test\\autoexec.sav" )				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3150753				0	tr	end				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3150753				0	tr	son				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3150323				0	tr	Hata İşleyicisi:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3154754				0	tr	Print Error				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3155764				0	tr	end				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3155764				0	tr	son				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3156382				0	tr	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	tit				0	tr	Randomize İfadesi [Çalışma Zamanı]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	bm_id3150616				0	tr	\<bookmark_value\>Randomize ifadesi\</bookmark_value\>				20200411 15:09:53
@@ -24036,14 +24036,14 @@ helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3151211				0	tr
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3147229				0	tr	Dim iVar As Integer, sText As String				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3150870				0	tr	Dim iSpectral(10) As Integer				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3148673				0	tr	Randomize 2^14-1				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3156423				0	tr	For iCount = 1 To 1000				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3156423				0	tr	For iSayim = 1 To 1000				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3147288				0	tr	iVar = Int((10 * Rnd) ) REM Range from 0 to 9				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3155132				0	tr	iSpectral(iVar) = iSpectral(iVar) +1				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3153143				0	tr	Next iCount				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3153143				0	tr	Next iSayim				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3154011				0	tr	sText = " | "				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3151114				0	tr	For iCount = 0 To 9				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145748				0	tr	sText = sText & iSpectral(iCount) & " | "				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3146921				0	tr	Next iCount				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145748				0	tr	sText = sText & iSpectral(iSayim) & " | "				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3146921				0	tr	Next iSayim				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3148617				0	tr	MsgBox sText,0,"Spectral Distribution"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3152941				0	tr	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	tit				0	tr	ReDim İfadesi [Çalışma Zamanı]				20200411 15:09:53
@@ -29619,8 +29619,8 @@ helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3159222				0	
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3148700				0	tr	REM Liste Kutusuna yeni bir giriş ekler				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3159173				0	tr	oDialog1Model = oDialog1.Model				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153305				0	tr	oListBox = oDialog1.GetControl("ListBox1")				20200411 15:09:53
-helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153914				0	tr	dim iCount as integer				20200411 15:09:53
-helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3151243				0	tr	iCount = oListbox.ItemCount				20200411 15:09:53
+helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153914				0	tr	dim iSayim as integer				20200411 15:09:53
+helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3151243				0	tr	iSayim = oListeKutusu.ItemCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3144504				0	tr	oListbox.additem("Yeni Öğe" & iCount,0)				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3149328				0	tr	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	hd_id3147071				0	tr	Liste Kutusundan bir Girişi kaldır				20200411 15:09:53
@@ -29630,7 +29630,7 @@ helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3149443				0	
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153247				0	tr	REM Liste Kutusundan ilk girişi kaldır				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3151302				0	tr	oDialog1Model = oDialog1.Model				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153976				0	tr	oListBox = oDialog1.GetControl("ListBox1")				20200411 15:09:53
-helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3155383				0	tr	oListbox.removeitems(0,1)				20200411 15:09:53
+helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3155383				0	tr	oListeKutusu.removeitems(0,1)				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3150892				0	tr	end sub				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	tit				0	tr	İleti Öğesi Düzenleyicideki Denetimlerin Çevirisi				20200411 15:09:53
 helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	bm_id8915372				0	tr	\<bookmark_value\>ileti öğeleri;çeviri\</bookmark_value\>\<bookmark_value\>ileti öğelerini yerelleştirme\</bookmark_value\>\<bookmark_value\>ileti öğeleri çevirme\</bookmark_value\>				20200411 15:09:53
@@ -33452,7 +33452,7 @@ helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3145154				0	tr	DDE
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154820				0	tr	Aşağıdaki işlem sırası ile bir DDE bağlantısı yaratabilirsiniz: Bir Calc hesap tablosundan hücreleri seçin, onları panoya kopyalayın ve başka bir hesap tablosuna geçin, \<emph\>Düzenle - Özel Yapıştır \</emph\> menüsünü seçin. Açılan iletişim penceresinde içerikleri bir DDE bağlantısı olarak eklemek için, \<emph\>Bağlantı\</emph\> seçeneğini işaretleyin. Bir bağlantı etkinleştirildiği zaman, eklenmiş hücre aralığı orijinal dosyasından okunur.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3150439				0	tr	Direk ve Stil Biçemleme				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3159254				0	tr	Eğer bir belgeyi stiller olmaksızın biçimlerseniz, bu "direk biçimlendirme" olarak bilinir. Çerçeveler ve tablolar gibi, Metin ve diğer nesnelerin düzenlenmesi çeşitli özniteliklerin direk olarak uygulanacağı anlamına gelir. Biçem sadece seçili alana uygulanır ve bütün değişiklilkler ayrı ayrı yapılmalıdır. Öte taraftan, Stiller metine direk olarak uygulanamazlar, fakat tercihan Stiller ve Biçimlendirme penceresinde tanımlanırlar ve sonra uygulanırlar. Bunun bir avantajı ise siz bir Stili değiştirirseniz, Stil ile ilişkiledirilmiş bütün belge kısımları da aynı zamanda değiştirilecektir.				20200411 15:09:53
-helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	tr	You can remove direct formatting from your document by selecting the entire text with the shortcut keys \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A and then choosing \<emph\>Format - Default Formatting\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3147287				0	tr	Belgenizden direk biçemlendirmeleri bütün metni \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+A kısayol tuşlarıyla seçtikten sonra \<emph\>Biçim - Varsayılan Biçimlendirme\</emph\> menü komutuyla kaldırabilirsiniz.				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	bm_id3155132				0	tr	\<bookmark_value\>pencereler; kenetlenme tanımı\</bookmark_value\>\<bookmark_value\>kenetlenme; tanımı\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	hd_id3155132				0	tr	Kenetlenme				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000005.xhp	0	help	par_id3154638				0	tr	\<variable id=\"andock1\"\> $[officename]'de bazı pencereler, örneğin Biçimler ve Biçimlendirme penceresi ve Gezgin penceresi "kenetlenebilir (dockable)" pencerelerdir. Bu pencere türlerini taşıyabilir, boyutunu değiştirebilir ve bir köşeye kenetleyebilirsiniz. Her bir köşede tepeden aşağıya doğru bir çok pencereyi birbiri ardına kenetleyebilirsiniz; sonra kenar çizgilerini sürükleyerek pencerelerin bağıl oranlarını değiştirebilirsiniz. \</variable\>				20200411 15:09:53
@@ -37973,7 +37973,7 @@ helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3153682				0	t
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153311				0	tr	Specifies which lines are displayed.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3147242				0	tr	Kılavuz çizgileri				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3153088				0	tr	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_GRID\"\>Specifies whether to display grid lines between the cells.\</ahelp\>\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>For printing, choose \<emph\>Format - Page - \</emph\>\<link href=\"text/scalc/01/05070500.xhp\" name=\"Sheet\"\>\<emph\>Sheet\</emph\>\</link\> and mark the \<emph\>Grid\</emph\> check box.\</caseinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	tr	Color				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3156326				0	tr	Renk				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3154286				0	tr	\<ahelp hid=\"SC_LISTBOX_RID_SCPAGE_CONTENT_LB_COLOR\"\>Specifies a color for the grid lines in the current document.\</ahelp\> To see the grid line color that was saved with the document, go to \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - Appearance\</emph\>, under \<emph\>Scheme\</emph\> find the entry \<emph\>Spreadsheet - Grid lines\</emph\> and set the color to "Automatic".				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	hd_id3152349				0	tr	Sayfa sonları				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01060100.xhp	0	help	par_id3151245				0	tr	\<ahelp hid=\"SC_CHECKBOX_RID_SCPAGE_CONTENT_CB_PAGEBREAKS\"\>Specifies whether to view the page breaks within a defined print area.\</ahelp\>				20200411 15:09:53
@@ -38773,7 +38773,7 @@ helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3153143				0	t
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3149261				0	tr	\<variable id=\"grafikenaus\"\>\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_GRF\"\>Specifies whether to display graphics and objects on the screen.\</ahelp\>\</variable\> If these elements are hidden, you will see empty frames as placeholders.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154944				0	tr	You can also control the display of graphics through the \<link href=\"text/swriter/02/18120000.xhp\" name=\"Graphics\"\>\<emph\>Graphics On/Off\</emph\>\</link\> icon. If a text document is open, this icon is displayed on the \<emph\>Tools\</emph\> bar.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3146898	39			0	tr	If the \<emph\>Graphics and objects \</emph\>option is not selected, no graphics will be loaded from the Internet. Graphics within a table and without an indication of their size can cause display problems when using an older HTML standard on the browsed page.				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	tr	Tables				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3156332				0	tr	Tablolar				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3154482				0	tr	\<ahelp hid=\"SW:CHECKBOX:TP_CONTENT_OPT:CB_TBL\"\>Displays the tables contained in your document.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	par_id3153713				0	tr	\<ahelp hid=\".uno:TableBoundaries\"\>To display the table boundaries, right-click any table and choose \<emph\>Table Boundaries\</emph\>, or choose \<emph\>Table - Table Boundaries\</emph\> in a Writer document.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040200.xhp	0	help	hd_id3149018				0	tr	Drawings and controls				20200411 15:09:53
@@ -42589,7 +42589,7 @@ helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3160463				0	tr	\<li
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id3149748				0	tr	\<ahelp hid=\".\"\>Araç çubuklarını göstermek ya da gizlemek için bir alt menü açar.\</ahelp\> Bir Araç çubuğu kolaylıkla $[officename] komutlarına ulaşabileceğiniz, simgeleri ve seçenekleri barındırır.				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id3153683				0	tr	\<link href=\"text/shared/guide/edit_symbolbar.xhp\" name=\"Customize\"\>Özelleştir\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id2789086				0	tr	Simgeleri ekleyebileceğiniz, düzenleyebileceğiniz ve kaldırabileceğiniz bir iletişim penceresini açar.				20200411 15:09:53
-helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	tr	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\03990000.xhp	0	help	hd_id371715				0	tr	İlk haline getir				20200411 15:09:53
 helpcontent2	source\text\shared\01\03990000.xhp	0	help	par_id1886654				0	tr	\<ahelp hid=\".\"\>Araç çubuklarını kurulum sırasındaki ilk durumlarına döndürmek için, \<emph\>Görünüm - Araç Çubukları - İlk haline getir\</emph\> menü komutunu seçin. Şimdi bazı araç çubukları ilk tanımlandığı gibi otomatik görüntülenirler.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	tit				0	tr	Yukarı				20200411 15:09:53
 helpcontent2	source\text\shared\01\05100500.xhp	0	help	hd_id3154765				0	tr	\<link href=\"text/shared/01/05100500.xhp\" name=\"Top\"\>Üst\</link\>				20200411 15:09:53
@@ -43843,7 +43843,7 @@ helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3155342				0	tr	Topl
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3149795				0	tr	Dosya yaratıldıktan bu güne kadar geçen süre içinde dosyanın düzenleme amacıyla kaç saat açık kaldığını görüntüler. Düzenleme süresi dosya kaydedildiğinde güncellenir.				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154810				0	tr	Kullanıcı verilerini kullan				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3143271				0	tr	\<ahelp hid=\"SFX2:CHECKBOX:TP_DOCINFODOC:CB_USE_USERDATA\"\>Saves the user's full name with the file. You can edit the name by choosing \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - $[officename] - User Data\</emph\>.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	tr	Reset				20200411 15:09:53
+helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3154046				0	tr	Sil				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3152349				0	tr	\<ahelp hid=\"SFX2:PUSHBUTTON:TP_DOCINFODOC:BTN_DELETE\"\>Toplam düzenleme süresini sıfırlar, oluşturma tarihi ve saatini şu andaki zamana çevirir ve sürüm numarasını 1 değerine ayarlar. Ayrıca düzenleme ve yazdırma tarihleri de silinir.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	hd_id3149576				0	tr	Şablon:				20200411 15:09:53
 helpcontent2	source\text\shared\01\01100200.xhp	0	help	par_id3147530				0	tr	Dosyanın yaratılmasında kullanılan şablonu görüntüler.				20200411 15:09:53
@@ -44635,7 +44635,7 @@ helpcontent2	source\text\shared\01\05010000.xhp	0	help	bm_id3157959				0	tr	\<bo
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	hd_id3153391				0	tr	\<link href=\"text/shared/01/05010000.xhp\" name=\"Default Formatting\"\>Varsayılan Biçimlendirme\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3145829				0	tr	\<ahelp hid=\".uno:StandardTextAttributes\"\>Seçimden direk biçimlendirmeyi ve karakter stilleriyle biçemlendirmeyi kaldırır.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3147261				0	tr	\<switchinline select=\"appl\"\>\<caseinline select=\"CHART\"\>\</caseinline\>\<defaultinline\>Doğrudan biçimleme stiller kullanılmadan yapılan biçimlendirmelerdir, \<emph\>Koyu\</emph\> simgesine tıklayarak koyu yazı tipinin uygulanması gibi.\</defaultinline\>\</switchinline\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	tr	To stop applying a direct format, such as underlining, while you type new text at the end of a line, press the right arrow key.				20200411 15:09:53
+helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3157959				0	tr	Altını çizme gibi, doğrudan biçimleme uygulanmasını durdurmak için, bir satırın sonunda yeni metin girerken, sağ ok tuşuna basın. 				20200411 15:09:53
 helpcontent2	source\text\shared\01\05010000.xhp	0	help	par_id3146797	4			0	tr	Köprülerdeki tüm metinleri normal metin haline çevirmek için, \<emph\>Biçim - Varsayılan Biçimlendirme\</emph\> menü komutunu seçin.				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	tit				0	tr	Biçem				20200411 15:09:53
 helpcontent2	source\text\shared\01\05110000.xhp	0	help	bm_id3147366				0	tr	\<bookmark_value\>yanıp sönen yazı tipleri\</bookmark_value\>\<bookmark_value\>görünüp kaybolan yazı tipleri\</bookmark_value\>				20200411 15:09:53
@@ -54305,7 +54305,7 @@ helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	tit				0	tr	Hücre
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	bm_id3155686				0	tr	\<bookmark_value\>sürükle bırak; hücrelerin taşınması\</bookmark_value\>\<bookmark_value\>hücreler; sürükleme ve bırakmayla taşıma\</bookmark_value\>\<bookmark_value\>taşıma;hücrelerin sürüklenip bırakılması\</bookmark_value\>\<bookmark_value\>ekleme;hücreler, sürükleme bırakma\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	hd_id986358				0	tr	\<variable id=\"move_dragdrop\"\>\<link href=\"text/scalc/guide/move_dragdrop.xhp\"\>Hücrelerin sürükleyip bırakılmasıyla taşınması\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id2760093				0	tr	Seçilmiş bir hücre aralığını, bir calc çalışma sayfasına sürükleyip bıraktığınız zaman, normal olarak hücreler var olan bırakılan aralıktaki hücre değerlerinin üzerine yazılır. Bu normal \<emph\>üzerine yaz kipi\</emph\>'dir.				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	tr	When you hold down the \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> key while releasing the mouse button, you enter the \<emph\>insert mode\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id9527268				0	tr	\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Option\</caseinline\>\<defaultinline\>Alt\</defaultinline\>\</switchinline\> tuşuna basılıyken fare düğmesini bıraktığınızda, \<emph\>ekleme kipi\</emph\>'ne girersiniz.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id79653				0	tr	Ekleme kipinde, üzerine bırakılan hücreler sağa veya aşağıya doğru kaydırılacaklardır, ve bırakılmış hücreler eski değerler üzerine yazılmaksızın, boş pozisyonlara ekleneceklerdir.				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id8676717				0	tr	Ekleme kipinde taşınan hücreleri çevreleyen kutu farklı görünür. 				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\move_dragdrop.xhp	0	help	par_id3968932				0	tr	Üzerine yazma kipinde seçilmiş alanın dört çevresindeki sınırları da görürsünüz. Ekleme kipinde, hedef hücreler sağa doğru kaydırılırken sadece sol sınırı görürsünüz, hedef hücreler aşağıya doğru kaydırılırken sadece alanın yukarı sınırını görürsünüz.				20200411 15:09:53
@@ -54716,7 +54716,7 @@ helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150297				0	tr	\<ah
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3148487				0	tr	Sözdizimi				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150205				0	tr	ARTIKYILMI("Tarih")				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3159239				0	tr	\<emph\>Tarih\</emph\> verilen bir tarihin artık bir yıla isabet edip etmediğini belirler. Tarih parametresi %PRODUCTNAME yerel ayarlarına göre geçerli bir gösterim olmalıdır.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	tr	Example				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060111.xhp	0	help	hd_id3149817				0	tr	Örnek				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_id3150786				0	tr	=ARTIKYILMI(A1) eğer A1 17/02/08 tarihini içeriyorsa, 1 sonucunu verir. 2008 yılı artık bir yıldır.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107E7				0	tr	=ARTIKYILMI("1968-02-29") veya =ARTIKYILMI("29/2/68") şeklinde de kullanabilirsiniz.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060111.xhp	0	help	par_idN107EA				0	tr	Asla =ARTIKYILMI(29/2/68) şeklinde kullanmayın, çünkü önce 29 2'ye bölünür, 2 ise 68'e bölünür ve sonra ARTIKYILMI bu küçük sayıdan seri tarih sayısı varmış gibi hesaplamaya çalışır.				20200411 15:09:53
@@ -59757,7 +59757,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	tr	COT(
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	tr	\<emph\>Sayı\</emph\> (trigonometrik) radyan cinsinden verilen bir açının kotanjantını verir.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	tr	Bir açının kotanjantını derece cinsinden döndürmek için RADYANLAR fonksiyonunu kullanın.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	tr	Bir açının kotanjantı, 1 sayısının açının tanjantına bölünmesine eşdeğerdir.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	tr	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	tr	Örnekler:				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	tr	\<item type=\"input\"\>=COT(Pİ()/4)\</item\> Pİ/4 radyanlık açının kotanjantı, olan 1 değerini verir.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	tr	\<item type=\"input\"\>=COT(RADYANLAR(45))\</item\> 45 derecenin kotanjantı olan 1 sonucunu verir.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	tr	\<bookmark_value\>COTH fonksiyonu\</bookmark_value\>				20200411 15:09:53
@@ -67518,7 +67518,7 @@ helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3154502				0	tr	Bir
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	hd_id3150020				0	tr	Minimum Size				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05150104.xhp	0	help	par_id3145241				0	tr	\<ahelp hid=\"OFFMGR:METRICFIELD:RID_OFADLG_PRCNT_SET:ED_RIGHT_MARGIN\"\>Enter the minimum length for combining single-lined paragraphs as a percentage of the page width.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	tr	Dipnot/Sonnot				20200411 15:09:53
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	tr	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	tr	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit  Footnotes\"\>Dipnot/Sonnot\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	tr	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Edits the selected footnote or endnote anchor. Click in front of the footnote or endnote, and then choose this command.\</ahelp\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	tr	To edit the text of a footnote or endnote, click in the footnote area at the bottom of the page, or at the end of the document.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	tr	To quickly jump to the footnote or endnote text, click the anchor for note in the document. You can also position the cursor in front of or behind the marker, and then press Ctrl+Shift+PgDn. To jump back to the anchor for the note, press PgUp.				20200411 15:09:53
@@ -67794,7 +67794,7 @@ helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10581				0	tr	
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10584				0	tr	\<ahelp hid=\".\"\>Select the address block layout that you want to use.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	hd_id9355754				0	tr	Suppress lines with just empty fields				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_id3109225				0	tr	\<ahelp hid=\".\"\>Enable to leave empty lines out of the address.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	tr	More				20200411 15:09:53
+helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN10587				0	tr	Diğer				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1058B				0	tr	\<ahelp hid=\".\"\>Opens the \<link href=\"text/swriter/01/mm_seladdblo.xhp\"\>Select Address Block\</link\> dialog.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN1059C				0	tr	Match fields				20200411 15:09:53
 helpcontent2	source\text\swriter\01\mailmerge03.xhp	0	help	par_idN105A0				0	tr	\<ahelp hid=\".\"\>Opens the \<link href=\"text/swriter/01/mm_matfie.xhp\"\>Match Fields\</link\> dialog.\</ahelp\>				20200411 15:09:53
@@ -69062,7 +69062,7 @@ cui	source\dialogs\srchxtra.src	0	fixedtext	RID_SVXDLG_SEARCHSIMILARITY	FT_SHORT
 cui	source\dialogs\srchxtra.src	0	checkbox	RID_SVXDLG_SEARCHSIMILARITY	CB_RELAX			98	tr	~Birleştir				20200411 15:09:53
 cui	source\dialogs\srchxtra.src	0	fixedline	RID_SVXDLG_SEARCHSIMILARITY	FL_SIMILARITY			110	tr	Ayarlar				20200411 15:09:53
 cui	source\dialogs\srchxtra.src	0	modaldialog	RID_SVXDLG_SEARCHSIMILARITY		HID_SEARCHSIMILARITY		178	tr	Benzerlik Araması				20200411 15:09:53
-cui	source\dialogs\cuiimapdlg.src	0	fixedtext	RID_SVXDLG_IMAPURL	FT_URL1			202	tr	~URL				20200411 15:09:53
+cui	source\dialogs\cuiimapdlg.src	0	fixedtext	RID_SVXDLG_IMAPURL	FT_URL1			202	tr	Adres				20200411 15:09:53
 cui	source\dialogs\cuiimapdlg.src	0	fixedtext	RID_SVXDLG_IMAPURL	FT_TARGET			202	tr	Çe~rçeve				20200411 15:09:53
 cui	source\dialogs\cuiimapdlg.src	0	fixedtext	RID_SVXDLG_IMAPURL	FT_NAME			202	tr	~Adı				20200411 15:09:53
 cui	source\dialogs\cuiimapdlg.src	0	fixedtext	RID_SVXDLG_IMAPURL	FT_URLDESCRIPTION			202	tr	Alternatif ~metin				20200411 15:09:53
@@ -69287,7 +69287,7 @@ cui	source\dialogs\hyperdlg.src	0	fixedtext	RID_SVXPAGE_HYPERLINK_DOCUMENT	FT_PA
 cui	source\dialogs\hyperdlg.src	0	imagebutton	RID_SVXPAGE_HYPERLINK_DOCUMENT	BTN_FILEOPEN			0	tr	Dosya Aç		Dosya Aç		20200411 15:09:53
 cui	source\dialogs\hyperdlg.src	0	fixedline	RID_SVXPAGE_HYPERLINK_DOCUMENT	GRP_TARGET			248	tr	Belgedeki hedef				20200411 15:09:53
 cui	source\dialogs\hyperdlg.src	0	fixedtext	RID_SVXPAGE_HYPERLINK_DOCUMENT	FT_TARGET_DOC			39	tr	Hed~ef				20200411 15:09:53
-cui	source\dialogs\hyperdlg.src	0	fixedtext	RID_SVXPAGE_HYPERLINK_DOCUMENT	FT_URL			39	tr	URL				20200411 15:09:53
+cui	source\dialogs\hyperdlg.src	0	fixedtext	RID_SVXPAGE_HYPERLINK_DOCUMENT	FT_URL			39	tr	Adres				20200411 15:09:53
 cui	source\dialogs\hyperdlg.src	0	fixedtext	RID_SVXPAGE_HYPERLINK_DOCUMENT	FT_FULL_URL			176	tr	Deneme metni				20200411 15:09:53
 cui	source\dialogs\hyperdlg.src	0	imagebutton	RID_SVXPAGE_HYPERLINK_DOCUMENT	BTN_BROWSE			0	tr	Belgedeki Hedef		Belgedeki Hedef		20200411 15:09:53
 cui	source\dialogs\hyperdlg.src	0	fixedline	RID_SVXPAGE_HYPERLINK_DOCUMENT	GRP_MORE			248	tr	Diğer ayarlar				20200411 15:09:53
@@ -71198,7 +71198,7 @@ cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_CTL_LANG			
 cui	source\tabpages\chardlg.src	0	window	RID_SVXPAGE_CHAR_NAME	WIN_CHAR_PREVIEW			248	tr	Örnek				20200411 15:09:53
 cui	source\tabpages\chardlg.src	0	fixedline	RID_SVXPAGE_CHAR_NAME	FL_COLOR2			248	tr	Renk				20200411 15:09:53
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_NAME	FT_COLOR2			58	tr	Yazı tipi ~rengi				20200411 15:09:53
-cui	source\tabpages\chardlg.src	0	string	RID_SVXPAGE_CHAR_NAME	STR_CHARNAME_NOSTYLE			58	tr	No %1				20200411 15:09:53
+cui	source\tabpages\chardlg.src	0	string	RID_SVXPAGE_CHAR_NAME	STR_CHARNAME_NOSTYLE			58	tr	%1 Hayır				20200411 15:09:53
 cui	source\tabpages\chardlg.src	0	string	RID_SVXPAGE_CHAR_NAME	STR_CHARNAME_TRANSPARENT			58	tr	Saydam				20200411 15:09:53
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_EFFECTS	FT_FONTCOLOR			82	tr	Yazı tipi ~rengi				20200411 15:09:53
 cui	source\tabpages\chardlg.src	0	fixedtext	RID_SVXPAGE_CHAR_EFFECTS	FT_EFFECTS			82	tr	~Efektler				20200411 15:09:53

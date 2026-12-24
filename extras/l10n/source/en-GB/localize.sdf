@@ -610,7 +610,7 @@ uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_NOTREADY_VOLUME_REMOV
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_WRONGMEDIUM & ERRCODE_RES_MASK)			0	en-GB	Please insert disc $(ARG1).				20200411 15:09:53
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_CANTCREATE_NONAME & ERRCODE_RES_MASK)			0	en-GB	The object cannot be created in directory $(ARG1).				20200411 15:09:53
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_UNSUPPORTEDOVERWRITE & ERRCODE_RES_MASK)			0	en-GB	%PRODUCTNAME cannot keep files from being overwritten when this transmission protocol is used. Do you want to continue anyway?				20200411 15:09:53
-uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE & ERRCODE_RES_MASK)			1	en-GB	The file '$(ARG1)' is corrupt and therefore cannot be opened. %PRODUCTNAME can try to repair the file.\n\nThe corruption could be the result of document manipulation or of structural document damage due to data transmission.\n\nWe recommend that you do not trust the content of the repaired document.\nExecution of macros is disabled for this document.\n\nShould %PRODUCTNAME repair the file?\n				20200411 15:09:53
+uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE & ERRCODE_RES_MASK)			1	en-GB	The file '$(ARG1)' is corrupt and therefore cannot be opened. %PRODUCTNAME can try to repair the file.\n\nThe corruption could be the result of document manipulation or of structural document damage due to data transmission.\n\nWe recommend that you do not trust the content of the repaired document.\nExecution of macros is disabled for this document.\n\nShould %PRODUCTNAME attempt to repair the file?				20200411 15:09:53
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_IO_BROKENPACKAGE_CANTREPAIR & ERRCODE_RES_MASK)			1	en-GB	The file '$(ARG1)' could not be repaired and therefore cannot be opened.				20200411 15:09:53
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_CONFIGURATION_BROKENDATA_NOREMOVE & ERRCODE_RES_MASK)			1	en-GB	Configuration data in '$(ARG1)' is corrupted. Without this data some functions may not operate correctly.\nDo you want to continue start-up of %PRODUCTNAME without the corrupt configuration data?				20200411 15:09:53
 uui	source\ids.src	0	string	RID_UUI_ERRHDL	(ERRCODE_UUI_CONFIGURATION_BROKENDATA_WITHREMOVE & ERRCODE_RES_MASK)			1	en-GB	The personal configuration file '$(ARG1)' is corrupted and must be deleted to continue. Some of your personal settings may be lost.\nDo you want to continue start-up of %PRODUCTNAME without the corrupt configuration data?				20200411 15:09:53
@@ -647,7 +647,7 @@ uui	source\masterpassworddlg.src	0	fixedtext	DLG_UUI_MASTERPASSWORD	FT_MASTERPAS
 uui	source\masterpassworddlg.src	0	modaldialog	DLG_UUI_MASTERPASSWORD		HID_DLG_MASTERPASSWORD_UUI		175	en-GB	Enter Master Password				20200411 15:09:53
 uui	source\passworderrs.src	0	string	STR_ERROR_PASSWORD_TO_OPEN_WRONG				0	en-GB	The password is incorrect. The file cannot be opened.				20200411 15:09:53
 uui	source\passworderrs.src	0	string	STR_ERROR_PASSWORD_TO_MODIFY_WRONG				0	en-GB	The password is incorrect. The file cannot be modified.				20200411 15:09:53
-uui	source\passworderrs.src	0	string	STR_ERROR_MASTERPASSWORD_WRONG				0	en-GB	The master password is incorrect.				20200411 15:09:53
+uui	source\passworderrs.src	0	string	STR_ERROR_MASTERPASSWORD_WRONG				0	en-GB	The wrong Master Password has been entered. %PRODUCTNAME could not access web login information protected by Master Password.\n\nNote: Passwords are case-sensitive and at least five characters long.				20200411 15:09:53
 uui	source\passworderrs.src	0	string	STR_ERROR_SIMPLE_PASSWORD_WRONG				0	en-GB	The password is incorrect.				20200411 15:09:53
 uui	source\passworderrs.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	en-GB	The password confirmation does not match.				20200411 15:09:53
 uui	source\trylater.src	0	string	STR_TRYLATER_TITLE				0	en-GB	Document in Use				20200411 15:09:53
@@ -2459,7 +2459,7 @@ svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_ERG				0	en-GB	ADD	
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_SELMODE_BLK				0	en-GB	BLK				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_OK				0	en-GB	Digital Signature: The document signature is OK.				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_OK_NO_VERIFY				0	en-GB	Digital Signature: The document signature is OK, but the certificates could not be validated.				20200411 15:09:53
-svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_NOT_OK				0	en-GB	Digital Signature: The document signature does not match the document content. We strongly recommend that you do not trust this document.				20200411 15:09:53
+svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_NOT_OK				0	en-GB	Digital Signature: The document signature does not match the document content. We strongly recommend you to do not trust this document.				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_NO_SIG				0	en-GB	Digital Signature: The document is not signed.				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	string	RID_SVXSTR_XMLSEC_SIG_CERT_OK_PARTIAL_SIG				0	en-GB	Digital Signature: The document signature and the certificate are OK, but not all parts of the document are signed.				20200411 15:09:53
 svx	source\stbctrls\stbctrls.src	0	menuitem	RID_SVXMNU_ZOOM	ZOOM_200	HID_MNU_ZOOM_200		0	en-GB	200 %				20200411 15:09:53
@@ -3410,7 +3410,7 @@ svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_CONNECT			0	en-GB	Cou
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_READ			0	en-GB	Error reading data from the Internet.\nServer error message: $(ARG1).				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_WRITE			0	en-GB	Error transferring data to the Internet.\nServer error message: $(ARG1).				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_GENERAL			0	en-GB	General Internet error has occurred.				20200411 15:09:53
-svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_OFFLINE			0	en-GB	The requested Internet data is not available in the cache and cannot be transmitted as the Online mode has not been activated.				20200411 15:09:53
+svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_INET_OFFLINE			0	en-GB	The requested Internet data is not available in the cache and cannot be transmitted as the On-line mode has not been activated.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_SFXMSG_STYLEREPLACE			0	en-GB	Should the $(ARG1) Style be replaced?				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_SFX_NOFILTER			0	en-GB	A filter has not been found.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_SFX_CANTFINDORIGINAL			0	en-GB	The original could not be determined.				20200411 15:09:53
@@ -3450,7 +3450,7 @@ svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_IO_NOTSAMEDEVICE			0	en-GB
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_IO_DEVICENOTREADY			0	en-GB	Device (drive) not ready.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_IO_BADCRC			0	en-GB	Wrong check amount.				20200411 15:09:53
 svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_IO_WRITEPROTECTED			0	en-GB	Function not possible: write protected.				20200411 15:09:53
-svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_SFX_SHARED_NOPASSWORDCHANGE			0	en-GB	The password of a shared spreadsheet cannot be set or changed.\nDeactivate sharing mode first.				20200411 15:09:53
+svx	source\src\errtxt.src	0	string	RID_ERRHDL	ERRCODE_SFX_SHARED_NOPASSWORDCHANGE			0	en-GB	The password of a shared spreadsheet cannot be set or changed.\n\nDeactivate sharing mode first.				20200411 15:09:53
 svx	source\gallery2\gallery.src	0	dockingwindow	RID_SVXDLG_GALLERYBROWSER				211	en-GB	Gallery				20200411 15:09:53
 svx	source\gallery2\gallery.src	0	string	RID_SVXSTR_GALLERY_ACTUALIZE_PROGRESS				211	en-GB	Update				20200411 15:09:53
 svx	source\gallery2\gallery.src	0	string	RID_SVXSTR_GALLERY_FOPENERROR				211	en-GB	This file cannot be opened				20200411 15:09:53
@@ -5055,7 +5055,7 @@ xmlsecurity	source\dialogs\certificateviewer.src	0	string	RID_XMLSECTP_CERTPATH	
 xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR1A			0	en-GB	The document contains document macros signed by:				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR1B			0	en-GB	The document contains document macros.				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	pushbutton	RID_XMLSECTP_MACROWARN	PB_VIEWSIGNS			0	en-GB	View Signatures...				20200411 15:09:53
-xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR2			0	en-GB	Macros may contain viruses. Disabling macros for a document is always safe. If you disable macros you may lose functionality provided by the document macros.				20200411 15:09:53
+xmlsecurity	source\dialogs\warnings.src	0	fixedtext	RID_XMLSECTP_MACROWARN	FI_DESCR2			0	en-GB	Macros may contain viruses. Disabling macros for a document is always save. If you disable macros you may lose functionality provided by the document macros.				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	checkbox	RID_XMLSECTP_MACROWARN	CB_ALWAYSTRUST			0	en-GB	Always trust macros from this source				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	pushbutton	RID_XMLSECTP_MACROWARN	PB_ENABLE			0	en-GB	Enable Macros				20200411 15:09:53
 xmlsecurity	source\dialogs\warnings.src	0	cancelbutton	RID_XMLSECTP_MACROWARN	PB_DISABLE			0	en-GB	Disable Macros				20200411 15:09:53
@@ -15299,7 +15299,7 @@ officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..G
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertSymbol	Label			0	en-GB	S~pecial Character...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTable	Label			0	en-GB	~Table...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTextFrame	Label			0	en-GB	Insert Text Frame				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTimeField	Label			0	en-GB	~Time				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTimeField	Label			0	en-GB	Time Field				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertTreeControl	Label			0	en-GB	Tree Control				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertVideo	Label			0	en-GB	~Video...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\GenericCommands.xcu	0	value	..GenericCommands.UserInterface.Commands..uno:InsertZWNBSP	Label			0	en-GB	No-width no ~break				20200411 15:09:53
@@ -17441,7 +17441,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_WELCOME				0	en-GB	Welcom
 desktop	source\migration\wizard.src	0	string	STR_STATE_LICENSE				0	en-GB	Licence Agreement				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_MIGRATION				0	en-GB	Personal Data				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	en-GB	User name				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	en-GB	Online Update				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	en-GB	On-line Update				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	en-GB	Registration				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	en-GB	This wizard will guide you through the licence agreement, the transfer of user data from %OLD_VERSION and the registration of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	en-GB	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
@@ -17462,7 +17462,7 @@ desktop	source\migration\wizard.src	0	string	STR_LICENSE_DECLINE				0	en-GB	~Dec
 desktop	source\migration\wizard.src	0	fixedtext	TP_MIGRATION	FT_MIGRATION_HEADER			0	en-GB	Transfer personal data				20200411 15:09:53
 desktop	source\migration\wizard.src	0	fixedtext	TP_MIGRATION	FT_MIGRATION_BODY			0	en-GB	Most personal data from %OLDPRODUCT installation can be reused in %PRODUCTNAME %PRODUCTVERSION.\n\nIf you do not want to reuse any settings in %PRODUCTNAME %PRODUCTVERSION, unmark the check box.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	checkbox	TP_MIGRATION	CB_MIGRATION			0	en-GB	Transfer personal data				20200411 15:09:53
-desktop	source\migration\wizard.src	0	fixedtext	TP_UPDATE_CHECK	FT_UPDATE_CHECK_HEADER			0	en-GB	Online Update				20200411 15:09:53
+desktop	source\migration\wizard.src	0	fixedtext	TP_UPDATE_CHECK	FT_UPDATE_CHECK_HEADER			0	en-GB	On-line Update				20200411 15:09:53
 desktop	source\migration\wizard.src	0	fixedtext	TP_UPDATE_CHECK	FT_UPDATE_CHECK_BODY			0	en-GB	%PRODUCTNAME searches automatically at regular intervals for new versions.\nIn doing so online update does not transfer personal data.\nAs soon as a new version is available, you will be notified.\n\nYou can configure this feature at Tools - Options... - %PRODUCTNAME - Online Update.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	checkbox	TP_UPDATE_CHECK	CB_UPDATE_CHECK			0	en-GB	~Check for updates automatically				20200411 15:09:53
 desktop	source\migration\wizard.src	0	fixedtext	TP_USER	FT_USER_HEADER			0	en-GB	Provide your full name and initials below				20200411 15:09:53
@@ -21486,7 +21486,7 @@ svtools	source\filter\exportdialog.src	0	radiobutton	DLG_EXPORT	RB_EPS_COLOR_FOR
 svtools	source\filter\exportdialog.src	0	radiobutton	DLG_EXPORT	RB_EPS_COMPRESSION_LZW			105	en-GB	LZW encoding				20200411 15:09:53
 svtools	source\filter\exportdialog.src	0	radiobutton	DLG_EXPORT	RB_EPS_COMPRESSION_NONE			105	en-GB	None				20200411 15:09:53
 svtools	source\filter\exportdialog.src	0	string	DLG_EXPORT	STR_ESTIMATED_SIZE_PIX_1			41	en-GB	The picture needs about %1 KB of memory.				20200411 15:09:53
-svtools	source\filter\exportdialog.src	0	string	DLG_EXPORT	STR_ESTIMATED_SIZE_PIX_2			41	en-GB	The picture needs about %1 KB of memory,\n the file size is %2 KB.				20200411 15:09:53
+svtools	source\filter\exportdialog.src	0	string	DLG_EXPORT	STR_ESTIMATED_SIZE_PIX_2			41	en-GB	The picture needs about %1 KB of memory,\n\n the file size is %2 KB.				20200411 15:09:53
 svtools	source\filter\exportdialog.src	0	string	DLG_EXPORT	STR_ESTIMATED_SIZE_VEC			41	en-GB	The file size is %1 KB.				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	fixedline	DLG_ADDRESSBOOKSOURCE	FL_DATASOURCEFRAME			288	en-GB	Address Book Source				20200411 15:09:53
 svtools	source\dialogs\addresstemplate.src	0	fixedtext	DLG_ADDRESSBOOKSOURCE	FT_DATASOURCE			90	en-GB	Data source				20200411 15:09:53
@@ -23865,9 +23865,9 @@ helpcontent2	source\text\smath\main0101.xhp	0	help	hd_id3149871				0	en-GB	\<lin
 helpcontent2	source\text\smath\main0101.xhp	0	help	hd_id3146325				0	en-GB	\<link href=\"text/shared/01/01100000.xhp\" name=\"Properties\"\>Properties\</link\>				20200411 15:09:53
 helpcontent2	source\text\smath\main0101.xhp	0	help	hd_id3155621				0	en-GB	\<link href=\"text/shared/01/01130000.xhp\" name=\"Print\"\>Print\</link\>				20200411 15:09:53
 helpcontent2	source\text\smath\main0101.xhp	0	help	hd_id3145826				0	en-GB	\<link href=\"text/shared/01/01140000.xhp\" name=\"Printer Setup\"\>Printer Setup\</link\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	tit				0	en-GB	DimArray Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	tit				0	en-GB	DimArray Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	bm_id3150616				0	en-GB	\<bookmark_value\>DimArray function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3150616				0	en-GB	\<link href=\"text/sbasic/shared/03104300.xhp\" name=\"DimArray Function [Runtime]\"\>DimArray Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3150616				0	en-GB	\<link href=\"text/sbasic/shared/03104300.xhp\" name=\"DimArray Function [Run-time]\"\>DimArray Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3153527				0	en-GB	Returns a Variant array.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3149762				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3148473				0	en-GB	DimArray ( Argument list)				20200411 15:09:53
@@ -23877,9 +23877,9 @@ helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3154760				0	en-
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3159414				0	en-GB	\<emph\>Argument list:\</emph\> A list of any number of arguments that are separated by commas.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	hd_id3150358				0	en-GB	Example:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03104300.xhp	0	help	par_id3154939				0	en-GB	DimArray( 2, 2, 4 ) is the same as DIM a( 2, 2, 4 )				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	tit				0	en-GB	Rem Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	tit				0	en-GB	Rem Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	bm_id3154347				0	en-GB	\<bookmark_value\>Rem statement\</bookmark_value\> \<bookmark_value\>comments;Rem statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	hd_id3154347				0	en-GB	\<link href=\"text/sbasic/shared/03090407.xhp\" name=\"Rem Statement [Runtime]\"\>Rem Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	hd_id3154347				0	en-GB	\<link href=\"text/sbasic/shared/03090407.xhp\" name=\"Rem Statement [Run-time]\"\>Rem Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3153525				0	en-GB	Specifies that a program line is a comment.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	hd_id3153360				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3154141				0	en-GB	Rem Text				20200411 15:09:53
@@ -23894,9 +23894,9 @@ helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3145365				0	en
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3146984				0	en-GB	Print Mid(sVar,3,5) REM Returns "ackpo"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3153140				0	en-GB	REM Nothing occurs here				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090407.xhp	0	help	par_id3152596				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	tit				0	en-GB	Reset Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	tit				0	en-GB	Reset Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	bm_id3154141				0	en-GB	\<bookmark_value\>Reset statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3154141				0	en-GB	\<link href=\"text/sbasic/shared/03020104.xhp\"\>Reset Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3154141				0	en-GB	\<link href=\"text/sbasic/shared/03020104.xhp\"\>Reset Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156423				0	en-GB	Closes all open files and writes the contents of all file buffers to the hard disc.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	hd_id3154124				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3156281				0	en-GB	Reset				20200411 15:09:53
@@ -23926,9 +23926,9 @@ helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3159264				0	en
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3145147				0	en-GB	Reset				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3163805				0	en-GB	MsgBox "All files will be closed",0,"Error"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020104.xhp	0	help	par_id3147364				0	en-GB	End Sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	tit				0	en-GB	DefCur Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	tit				0	en-GB	DefCur Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	bm_id9555345				0	en-GB	\<bookmark_value\>DefCur statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	par_idN1057D				0	en-GB	\<link href=\"text/sbasic/shared/03101110.xhp\"\>DefCur Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	par_idN1057D				0	en-GB	\<link href=\"text/sbasic/shared/03101110.xhp\"\>DefCur Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	par_idN1058D				0	en-GB	If no type-declaration character or keyword is specified, the DefCur statement sets the default variable type, according to a letter range.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	par_idN10590				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101110.xhp	0	help	par_idN10594				0	en-GB	Defxxx Characterrange1[, Characterrange2[,...]]				20200411 15:09:53
@@ -23954,9 +23954,9 @@ helpcontent2	source\text\sbasic\shared\03120000.xhp	0	help	tit				0	en-GB	String
 helpcontent2	source\text\sbasic\shared\03120000.xhp	0	help	hd_id3156153				0	en-GB	\<link href=\"text/sbasic/shared/03120000.xhp\" name=\"Strings\"\>Strings\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120000.xhp	0	help	par_id3159176				0	en-GB	The following functions and statements validate and return strings.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120000.xhp	0	help	par_id3154285				0	en-GB	You can use strings to edit text within $[officename] Basic programs.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	tit				0	en-GB	Sub Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	tit				0	en-GB	Sub Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	bm_id3147226				0	en-GB	\<bookmark_value\>Sub statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3147226				0	en-GB	\<link href=\"text/sbasic/shared/03090409.xhp\" name=\"Sub Statement [Runtime]\"\>Sub Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3147226				0	en-GB	\<link href=\"text/sbasic/shared/03090409.xhp\" name=\"Sub Statement [Run-time]\"\>Sub Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3153311				0	en-GB	Defines a subroutine.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3149416				0	en-GB	Syntax				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_idN105E7				0	en-GB	Sub Name[(VarName1 [As Type][, VarName2 [As Type][,...]])]				20200411 15:09:53
@@ -23970,9 +23970,9 @@ helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	hd_id3153770				0	en-
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3151113				0	en-GB	Sub Example				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_idN1063F				0	en-GB	REM some statements				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090409.xhp	0	help	par_id3154319				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	tit				0	en-GB	GetAttr Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	tit				0	en-GB	GetAttr Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	bm_id3150984				0	en-GB	\<bookmark_value\>GetAttr function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	hd_id3150984				0	en-GB	\<link href=\"text/sbasic/shared/03020409.xhp\" name=\"GetAttr Function [Runtime]\"\>GetAttr Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	hd_id3150984				0	en-GB	\<link href=\"text/sbasic/shared/03020409.xhp\" name=\"GetAttr Function [Run-time]\"\>GetAttr Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3154347				0	en-GB	Returns a bit pattern that identifies the file type or the name of a volume or a directory.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	hd_id3149457				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020409.xhp	0	help	par_id3150359				0	en-GB	GetAttr (Text As String)				20200411 15:09:53
@@ -24025,9 +24025,9 @@ helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3145748				0	en
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3146921				0	en-GB	Next iCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3148617				0	en-GB	MsgBox sText,0,"Spectral Distribution"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080301.xhp	0	help	par_id3152941				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	tit				0	en-GB	ReDim Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	tit				0	en-GB	ReDim Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	bm_id3150398				0	en-GB	\<bookmark_value\>ReDim statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	hd_id3150398				0	en-GB	\<link href=\"text/sbasic/shared/03102101.xhp\" name=\"ReDim Statement [Runtime]\"\>ReDim Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	hd_id3150398				0	en-GB	\<link href=\"text/sbasic/shared/03102101.xhp\" name=\"ReDim Statement [Run-time]\"\>ReDim Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3154685				0	en-GB	Declares a variable or an array.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	hd_id3154218				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3156214				0	en-GB	[ReDim]Dim VarName [(start To end)] [As VarType][, VarName2 [(start To end)] [As VarType][,...]]				20200411 15:09:53
@@ -24067,9 +24067,9 @@ helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3147364				0	en
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3155335				0	en-GB	iVar(iCount) = iCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3154662				0	en-GB	Next iCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102101.xhp	0	help	par_id3149926				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	tit				0	en-GB	Fix Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	tit				0	en-GB	Fix Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	bm_id3159201				0	en-GB	\<bookmark_value\>Fix function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3159201				0	en-GB	\<link href=\"text/sbasic/shared/03080501.xhp\" name=\"Fix Function [Runtime]\"\>Fix Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3159201				0	en-GB	\<link href=\"text/sbasic/shared/03080501.xhp\" name=\"Fix Function [Run-time]\"\>Fix Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3149346				0	en-GB	Returns the integer value of a numeric expression by removing the fractional part of the number.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	hd_id3155419				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3156152				0	en-GB	Fix (Expression)				20200411 15:09:53
@@ -24083,9 +24083,9 @@ helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3156214				0	en
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3154217				0	en-GB	Print Fix(0) REM returns 0.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3145786				0	en-GB	Print Fix(-3.1415926)REM returns -3.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080501.xhp	0	help	par_id3153188				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	tit				0	en-GB	Join Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	tit				0	en-GB	Join Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	bm_id3149416				0	en-GB	\<bookmark_value\>Join function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	hd_id3149416				0	en-GB	\<link href=\"text/sbasic/shared/03120315.xhp\" name=\"Join Function [Runtime]\"\>Join Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	hd_id3149416				0	en-GB	\<link href=\"text/sbasic/shared/03120315.xhp\" name=\"Join Function [Run-time]\"\>Join Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	par_id3149670				0	en-GB	Returns a string from a number of substrings in a string array.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	hd_id3159414				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	par_id3156344				0	en-GB	Join (Text As String Array, delimiter)				20200411 15:09:53
@@ -24095,9 +24095,9 @@ helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	hd_id3148798				0	en-
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	par_id3145171				0	en-GB	\<emph\>Text:\</emph\> A string array.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	par_id3154908				0	en-GB	\<emph\>delimiter (optional:\</emph\>) A string character that is used to separate the substrings in the resulting string. The default delimiter is the space character. If delimiter is a string of length zero "", the substrings are joined without separator.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120315.xhp	0	help	hd_id3154218				0	en-GB	Example:				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	tit				0	en-GB	Call Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	tit				0	en-GB	Call Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	bm_id3154422				0	en-GB	\<bookmark_value\>Call statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	hd_id3154422				0	en-GB	\<link href=\"text/sbasic/shared/03090401.xhp\" name=\"Call Statement [Runtime]\"\>Call Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	hd_id3154422				0	en-GB	\<link href=\"text/sbasic/shared/03090401.xhp\" name=\"Call Statement [Run-time]\"\>Call Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3153394				0	en-GB	Transfers the control of the program to a subroutine, a function, or a DLL procedure.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	hd_id3153345				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3150984				0	en-GB	[Call] Name [Parameter]				20200411 15:09:53
@@ -24114,9 +24114,9 @@ helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3147435				0	en
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3155414				0	en-GB	Sub f_callFun (sText as String)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3151112				0	en-GB	Msgbox sText				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090401.xhp	0	help	par_id3148646				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	tit				0	en-GB	End Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	tit				0	en-GB	End Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	bm_id3150771				0	en-GB	\<bookmark_value\>End statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	hd_id3150771				0	en-GB	\<link href=\"text/sbasic/shared/03090404.xhp\" name=\"End Statement [Runtime]\"\>End Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	hd_id3150771				0	en-GB	\<link href=\"text/sbasic/shared/03090404.xhp\" name=\"End Statement [Run-time]\"\>End Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3153126				0	en-GB	Ends a procedure or block.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	hd_id3147264				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3148552				0	en-GB	End, End Function, End If, End Select, End Sub				20200411 15:09:53
@@ -24143,9 +24143,9 @@ helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3155418				0	en
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3150418				0	en-GB	Print "Outside range 1 to 10"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3156285				0	en-GB	End Select				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090404.xhp	0	help	par_id3149582				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	tit				0	en-GB	Str Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	tit				0	en-GB	Str Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	bm_id3143272				0	en-GB	\<bookmark_value\>Str function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	hd_id3143272				0	en-GB	\<link href=\"text/sbasic/shared/03120103.xhp\" name=\"Str Function [Runtime]\"\>Str Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	hd_id3143272				0	en-GB	\<link href=\"text/sbasic/shared/03120103.xhp\" name=\"Str Function [Run-time]\"\>Str Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3155100				0	en-GB	Converts a numeric expression into a string.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	hd_id3109850				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3149497				0	en-GB	Str (Expression)				20200411 15:09:53
@@ -24162,9 +24162,9 @@ helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3145069				0	en
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3153897				0	en-GB	sVar = LTrim(Str(iVar))				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3154924				0	en-GB	Msgbox sVar & chr(13) & Str(iVar)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120103.xhp	0	help	par_id3152811				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	tit				0	en-GB	"*" Operator [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	tit				0	en-GB	"*" Operator [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	bm_id3147573				0	en-GB	\<bookmark_value\>"*" operator (mathematical)\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	hd_id3147573				0	en-GB	\<link href=\"text/sbasic/shared/03070200.xhp\"\>"*" Operator [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	hd_id3147573				0	en-GB	\<link href=\"text/sbasic/shared/03070200.xhp\"\>"*" Operator [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3154347				0	en-GB	Multiplies two values.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	hd_id3148946				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3150358				0	en-GB	Result = Expression1 * Expression2				20200411 15:09:53
@@ -24182,9 +24182,9 @@ helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3153727				0	en
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3147348				0	en-GB	iValue2 = 10				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3149261				0	en-GB	Print iValue1 * iValue2				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03070200.xhp	0	help	par_id3148646				0	en-GB	End Sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	tit				0	en-GB	CDbl Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	tit				0	en-GB	CDbl Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	bm_id3153750				0	en-GB	\<bookmark_value\>CDbl function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	hd_id3153750				0	en-GB	\<link href=\"text/sbasic/shared/03100400.xhp\" name=\"CDbl Function [Runtime]\"\>CDbl Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	hd_id3153750				0	en-GB	\<link href=\"text/sbasic/shared/03100400.xhp\" name=\"CDbl Function [Run-time]\"\>CDbl Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3149233				0	en-GB	Converts a numeric expression or string expression to a double type.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	hd_id3149516				0	en-GB	Syntax				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3156152				0	en-GB	CDbl (Expression)				20200411 15:09:53
@@ -24198,9 +24198,9 @@ helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3147229				0	en
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3151042				0	en-GB	Msgbox CInt(1234.5678)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3150616				0	en-GB	Msgbox CLng(1234.5678)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100400.xhp	0	help	par_id3153969				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	tit				0	en-GB	GoTo Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	tit				0	en-GB	GoTo Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	bm_id3159413				0	en-GB	\<bookmark_value\>GoTo statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	hd_id3159413				0	en-GB	\<link href=\"text/sbasic/shared/03090302.xhp\" name=\"GoTo Statement [Runtime]\"\>GoTo Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	hd_id3159413				0	en-GB	\<link href=\"text/sbasic/shared/03090302.xhp\" name=\"GoTo Statement [Run-time]\"\>GoTo Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	par_id3153379				0	en-GB	Continues program execution within a Sub or Function at the procedure line indicated by a label.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	hd_id3149656				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090302.xhp	0	help	par_id3154367				0	en-GB	see Parameters				20200411 15:09:53
@@ -24223,9 +24223,9 @@ helpcontent2	source\text\sbasic\shared\03060000.xhp	0	help	tit				0	en-GB	Logica
 helpcontent2	source\text\sbasic\shared\03060000.xhp	0	help	hd_id3147559				0	en-GB	\<link href=\"text/sbasic/shared/03060000.xhp\" name=\"Logical Operators\"\>Logical Operators\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03060000.xhp	0	help	par_id3153379				0	en-GB	The following logical operators are supported by $[officename] Basic.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03060000.xhp	0	help	par_id3154138				0	en-GB	Logical operators combine (bitwise) the contents of two expressions or variables, for example, to test if specific bits are set or not.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	tit				0	en-GB	CVErr Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	tit				0	en-GB	CVErr Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	bm_id531022				0	en-GB	\<bookmark_value\>CVErr function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1054B				0	en-GB	\<link href=\"text/sbasic/shared/03100080.xhp\"\>CVErr Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1054B				0	en-GB	\<link href=\"text/sbasic/shared/03100080.xhp\"\>CVErr Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1055B				0	en-GB	Converts a string expression or numeric expression to a variant expression of the sub-type "Error".				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1055E				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10562				0	en-GB	CVErr(Expression)				20200411 15:09:53
@@ -24233,9 +24233,9 @@ helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10565				0	en-
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10569				0	en-GB	Variant.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN1056C				0	en-GB	Parameter:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100080.xhp	0	help	par_idN10570				0	en-GB	Expression: A string or numeric expression that you want to convert.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	tit				0	en-GB	DateSerial Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	tit				0	en-GB	DateSerial Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	bm_id3157896				0	en-GB	\<bookmark_value\>DateSerial function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	hd_id3157896				0	en-GB	\<link href=\"text/sbasic/shared/03030101.xhp\" name=\"DateSerial Function [Runtime]\"\>DateSerial Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	hd_id3157896				0	en-GB	\<link href=\"text/sbasic/shared/03030101.xhp\" name=\"DateSerial Function [Run-time]\"\>DateSerial Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3143267				0	en-GB	Returns a \<emph\>Date\</emph\> value for a specified year, month, or day.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	hd_id3147264				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3149670				0	en-GB	DateSerial (year, month, day)				20200411 15:09:53
@@ -24258,9 +24258,9 @@ helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3147125				0	en
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3154942				0	en-GB	msgbox lDate REM returns 23476				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3151074				0	en-GB	msgbox sDate REM returns 09/04/1964				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030101.xhp	0	help	par_id3153878				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	tit				0	en-GB	IsEmpty Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	tit				0	en-GB	IsEmpty Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	bm_id3153394				0	en-GB	\<bookmark_value\>IsEmpty function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	hd_id3153394				0	en-GB	\<link href=\"text/sbasic/shared/03102400.xhp\" name=\"IsEmpty Function [Runtime]\"\>IsEmpty Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	hd_id3153394				0	en-GB	\<link href=\"text/sbasic/shared/03102400.xhp\" name=\"IsEmpty Function [Run-time]\"\>IsEmpty Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3163045				0	en-GB	Tests if a Variant variable contains the Empty value. The Empty value indicates that the variable is not initialised.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	hd_id3159158				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3153126				0	en-GB	IsEmpty (Var)				20200411 15:09:53
@@ -24274,9 +24274,9 @@ helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3150449				0	en
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3153970				0	en-GB	sVar = Empty				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3154863				0	en-GB	Print IsEmpty(sVar) REM Returns True				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102400.xhp	0	help	par_id3151043				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	tit				0	en-GB	CCur Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	tit				0	en-GB	CCur Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	bm_id8926053				0	en-GB	\<bookmark_value\>CCur function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN10541				0	en-GB	\<link href=\"text/sbasic/shared/03100050.xhp\"\>CCur Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN10541				0	en-GB	\<link href=\"text/sbasic/shared/03100050.xhp\"\>CCur Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN10545				0	en-GB	Converts a string expression or numeric expression to a currency expression. The locale settings are used for decimal separators and currency symbols.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN10548				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN105E8				0	en-GB	CCur(Expression)				20200411 15:09:53
@@ -24284,9 +24284,9 @@ helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN105EB				0	en-
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN105EF				0	en-GB	Currency				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN105F2				0	en-GB	Parameter:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100050.xhp	0	help	par_idN105F6				0	en-GB	Expression: A string or numeric expression that you want to convert.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	tit				0	en-GB	Function Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	tit				0	en-GB	Function Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	bm_id3153346				0	en-GB	\<bookmark_value\>Function statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	hd_id3153346				0	en-GB	\<link href=\"text/sbasic/shared/03090406.xhp\" name=\"Function Statement [Runtime]\"\>Function Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	hd_id3153346				0	en-GB	\<link href=\"text/sbasic/shared/03090406.xhp\" name=\"Function Statement [Run-time]\"\>Function Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3159158				0	en-GB	Defines a subroutine that can be used as an expression to determine a return type.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	hd_id3145316				0	en-GB	Syntax				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3148944				0	en-GB	see Parameter				20200411 15:09:53
@@ -24325,9 +24325,9 @@ helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3156275				0	en
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3156054				0	en-GB	if iCount = Ubound( sList() ) then iCount = 0				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3153765				0	en-GB	LinSearch = iCount				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03090406.xhp	0	help	par_id3153713				0	en-GB	end function				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	tit				0	en-GB	Const Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	tit				0	en-GB	Const Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	bm_id3146958				0	en-GB	\<bookmark_value\>Const statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	hd_id3146958				0	en-GB	\<link href=\"text/sbasic/shared/03100700.xhp\" name=\"Const Statement [Runtime]\"\>Const Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	hd_id3146958				0	en-GB	\<link href=\"text/sbasic/shared/03100700.xhp\" name=\"Const Statement [Run-time]\"\>Const Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3154143				0	en-GB	Defines a string as a constant.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	hd_id3150670				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3150984				0	en-GB	Const Text = Expression				20200411 15:09:53
@@ -24343,7 +24343,7 @@ helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3156281				0	en
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3153969				0	en-GB	Const sVar = "Program", dVar As Double = 1.00				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3149560				0	en-GB	Msgbox sVar & " " & dVar				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100700.xhp	0	help	par_id3153368				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120309.xhp	0	help	tit				0	en-GB	RTrim Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120309.xhp	0	help	tit				0	en-GB	RTrim Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120309.xhp	0	help	bm_id3154286				0	en-GB	\<bookmark_value\>RTrim function\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120309.xhp	0	help	hd_id3154286				0	en-GB	\<link href=\"text/sbasic/shared/03120309.xhp\" name=\"RTrim Function [Runtime]\"\>RTrim Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120309.xhp	0	help	par_id3153127				0	en-GB	Deletes the spaces at the end of a string expression.				20200411 15:09:53
@@ -24834,9 +24834,9 @@ helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3151278				0	en
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3149034				0	en-GB	sVar = MsgBox("Blackpool",1)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3166424				0	en-GB	sVar = MsgBox("Blackpool",256 + 16 + 2,"Dialog Title")				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010102.xhp	0	help	par_id3152581				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	tit				0	en-GB	InputBox Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	tit				0	en-GB	InputBox Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	bm_id3148932				0	en-GB	\<bookmark_value\>InputBox function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3148932				0	en-GB	\<link href=\"text/sbasic/shared/03010201.xhp\" name=\"InputBox Function [Runtime]\"\>InputBox Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3148932				0	en-GB	\<link href=\"text/sbasic/shared/03010201.xhp\" name=\"InputBox Function [Run-time]\"\>InputBox Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3151262				0	en-GB	Displays a prompt in a dialogue box at which the user can enter text. The input is assigned to a variable.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	par_id3151100				0	en-GB	The \<emph\>InputBox\</emph\> statement is a convenient method of entering text through a dialogue box. Confirm the input by clicking OK or pressing Return. The input is returned as the function return value. If you close the dialogue box with Cancel, \<emph\>InputBox\</emph\> returns a zero-length string ("").				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03010201.xhp	0	help	hd_id3152347				0	en-GB	Syntax:				20200411 15:09:53
@@ -25425,9 +25425,9 @@ helpcontent2	source\text\sbasic\shared\03102900.xhp	0	help	par_id3150486				0	en
 helpcontent2	source\text\sbasic\shared\03102900.xhp	0	help	par_id3149665				0	en-GB	Print LBound(sVar(),2) REM Returns 5				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102900.xhp	0	help	par_id3159154				0	en-GB	Print UBound(sVar(),2) REM Returns 70				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03102900.xhp	0	help	par_id3154013				0	en-GB	end Sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	tit				0	en-GB	Atn Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	tit				0	en-GB	Atn Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	bm_id3150616				0	en-GB	\<bookmark_value\>Atn function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	hd_id3150616				0	en-GB	\<link href=\"text/sbasic/shared/03080101.xhp\" name=\"Atn Function [Runtime]\"\>Atn Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	hd_id3150616				0	en-GB	\<link href=\"text/sbasic/shared/03080101.xhp\" name=\"Atn Function [Run-time]\"\>Atn Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	par_id3149346				0	en-GB	Trigonometric function that returns the arc tangent of a numeric expression. The return value is in the range -Pi/2 to +Pi/2.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	par_id3143271				0	en-GB	The arc tangent is the inverse of the tangent function. The Atn Function returns the angle "Alpha", expressed in radians, using the tangent of this angle. The function can also return the angle "Alpha" by comparing the ratio of the length of the side that is opposite of the angle to the length of the side that is adjacent to the angle in a right-angled triangle.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03080101.xhp	0	help	par_id3145315				0	en-GB	Atn(side opposite the angle/side adjacent to angle) = Alpha				20200411 15:09:53
@@ -25546,9 +25546,9 @@ helpcontent2	source\text\sbasic\shared\03120305.xhp	0	help	par_id3154322				0	en
 helpcontent2	source\text\sbasic\shared\03120305.xhp	0	help	par_id3146924				0	en-GB	sOut = sOut +"'"+ sText +"'"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120305.xhp	0	help	par_id3156444				0	en-GB	MsgBox sOut				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120305.xhp	0	help	par_id3147318				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	tit				0	en-GB	ConvertFromURL Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	tit				0	en-GB	ConvertFromURL Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	bm_id3153894				0	en-GB	\<bookmark_value\>ConvertFromURL function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	hd_id3153894				0	en-GB	\<link href=\"text/sbasic/shared/03120313.xhp\" name=\"ConvertFromURL Function [Runtime]\"\>ConvertFromURL Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	hd_id3153894				0	en-GB	\<link href=\"text/sbasic/shared/03120313.xhp\" name=\"ConvertFromURL Function [Run-time]\"\>ConvertFromURL Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	par_id3147226				0	en-GB	Converts a file URL to a system file name.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	hd_id3143267				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120313.xhp	0	help	par_id3154142				0	en-GB	ConvertFromURL(filename)				20200411 15:09:53
@@ -25685,9 +25685,9 @@ helpcontent2	source\text\sbasic\shared\03030204.xhp	0	help	hd_id3147426				0	en-
 helpcontent2	source\text\sbasic\shared\03030204.xhp	0	help	par_id3154012				0	en-GB	Sub ExampleSecond				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030204.xhp	0	help	par_id3156441				0	en-GB	MsgBox "The exact second of the current time is "& Second( Now )				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03030204.xhp	0	help	par_id3151112				0	en-GB	End sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	tit				0	en-GB	Environ Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	tit				0	en-GB	Environ Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	bm_id3155364				0	en-GB	\<bookmark_value\>Environ function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	hd_id3155364				0	en-GB	\<link href=\"text/sbasic/shared/03130800.xhp\" name=\"Environ Function [Runtime]\"\>Environ Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	hd_id3155364				0	en-GB	\<link href=\"text/sbasic/shared/03130800.xhp\" name=\"Environ Function [Run-time]\"\>Environ Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	par_id3145090				0	en-GB	Returns the value of an environment variable as a string. Environment variables are dependent on the type of operating system that you have.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	hd_id3150670				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03130800.xhp	0	help	par_id3159176				0	en-GB	Environ (Environment As String)				20200411 15:09:53
@@ -26984,9 +26984,9 @@ helpcontent2	source\text\sbasic\shared\03101300.xhp	0	help	par_id3150010				0	en
 helpcontent2	source\text\sbasic\shared\03101300.xhp	0	help	par_id3149263				0	en-GB	Sub ExampleDefDate				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101300.xhp	0	help	par_id3152462				0	en-GB	tDate=Date REM tDate is an implicit date variable				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03101300.xhp	0	help	par_id3149664				0	en-GB	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	tit				0	en-GB	Split Function [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	tit				0	en-GB	Split Function [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	bm_id3156027				0	en-GB	\<bookmark_value\>Split function\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	hd_id3156027				0	en-GB	\<link href=\"text/sbasic/shared/03120314.xhp\" name=\"Split Function [Runtime]\"\>Split Function [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	hd_id3156027				0	en-GB	\<link href=\"text/sbasic/shared/03120314.xhp\" name=\"Split Function [Run-time]\"\>Split Function [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	par_id3155805				0	en-GB	Returns an array of substrings from a string expression.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	hd_id3149177				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03120314.xhp	0	help	par_id3153824				0	en-GB	Split (Text As String, delimiter, number)				20200411 15:09:53
@@ -27537,9 +27537,9 @@ helpcontent2	source\text\sbasic\shared\03020404.xhp	0	help	par_id3147324				0	en
 helpcontent2	source\text\sbasic\shared\03020404.xhp	0	help	par_id3155335				0	en-GB	Loop Until sValue = ""				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020404.xhp	0	help	par_id3147345				0	en-GB	MsgBox sDir,0,sPath				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020404.xhp	0	help	par_id3163808				0	en-GB	End sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	tit				0	en-GB	MkDir Statement [Runtime]				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	tit				0	en-GB	MkDir Statement [Run-time]				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	bm_id3156421				0	en-GB	\<bookmark_value\>MkDir statement\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	hd_id3156421				0	en-GB	\<link href=\"text/sbasic/shared/03020411.xhp\" name=\"MkDir Statement [Runtime]\"\>MkDir Statement [Runtime]\</link\>				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	hd_id3156421				0	en-GB	\<link href=\"text/sbasic/shared/03020411.xhp\" name=\"MkDir Statement [Run-time]\"\>MkDir Statement [Run-time]\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	par_id3147000				0	en-GB	Creates a new directory on a data medium.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	hd_id3148520				0	en-GB	Syntax:				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020411.xhp	0	help	par_id3155150				0	en-GB	MkDir Text As String				20200411 15:09:53
@@ -33261,7 +33261,7 @@ helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3083278				0	en-GB	
 helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3156053				0	en-GB	\<ahelp hid=\"HID_GALLERY_MN_ADD\"\>Inserts a copy of the selected graphic object directly into the document.\</ahelp\> No link with the original graphic exists. Documents saved after using "Copy" require more storage space than using "Link".				20200411 15:09:53
 helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3149038				0	en-GB	\<ahelp hid=\"HID_GALLERY_MN_ADD_LINK\"\>Inserts the selected graphic as a link.\</ahelp\> A linked graphic object is a reference to the original. The advantage of a link is that it requires less storage space than a "copy" of the original.				20200411 15:09:53
 helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3158428	15			0	en-GB	\<ahelp hid=\"HID_GALLERY_MN_PREVIEW\"\>The\<emph\> Preview \</emph\>command displays the selected graphic.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3154522				0	en-GB	\<ahelp hid=\"SVX:EDIT:RID_SVXDLG_GALLERY_TITLE:EDT_TITLE\"\>Assigns a title to a selected Gallery object.\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3154522				0	en-GB	\<ahelp hid=\"SVX:EDIT:RID_SVXDLG_GALLERY_TITLE:EDT_TITLE\"\>Assigns a title to a selected Gallery object.\</ahelp\> The Gallery theme must not be write protected. The title will be set when you close the \<emph\>Enter Title\</emph\> dialogue box with OK. With linked objects, the source path appears after the title, within brackets.				20200411 15:09:53
 helpcontent2	source\text\shared\00\01010000.xhp	0	help	par_id3149750				0	en-GB	\<ahelp hid=\"HID_GALLERY_MN_DELETE\"\>Deletes the selected graphic after confirmation.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000007.xhp	0	help	tit				0	en-GB	Toolbars				20200411 15:09:53
 helpcontent2	source\text\shared\00\00000007.xhp	0	help	hd_id3155620				0	en-GB	Toolbars				20200411 15:09:53
@@ -35395,7 +35395,7 @@ helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3157139				
 helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3083443				0	en-GB	In the \<emph\>File format\</emph\> field, select the file format you want, for example GIF or JPEG.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3152462				0	en-GB	If you only want to export the selected objects, mark the \<emph\>Selection\</emph\> box.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3150874				0	en-GB	If \<emph\>Selection\</emph\> is not marked, the entire page of the document is exported.				20200411 15:09:53
-helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3149417				0	en-GB	Enter a name for the file and click \<emph\>Export\</emph\>.				20200411 15:09:53
+helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id3149417				0	en-GB	Enter a name for the file and click \<emph\>Save\</emph\> (or \<emph\>Export\</emph\>).				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id0801200803525078				0	en-GB	\<ahelp hid=\".\"\>To export a bitmap in Writer: Right-click the bitmap, choose Save Graphics. You will see the Graphics Export dialogue box. Enter a file name and select a file type.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\insert_bitmap.xhp	0	help	par_id1033051				0	en-GB	\<link href=\"text/shared/02/24010000.xhp\"\>Graphic Filter Bar from the Picture Bar\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\text_color.xhp	0	help	tit				0	en-GB	Changing the Colour of Text				20200411 15:09:53
@@ -35567,8 +35567,8 @@ helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3147561	
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3153360				0	en-GB	Replace \<emph\>{install}\</emph\> with the path to your installation of the $[officename] software (for example, \<emph\>C:\\Program Files\\Office\</emph\>, or \<emph\>~/office\</emph\>)				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3158407				0	en-GB	Where required, replace \<emph\>{parameter}\</emph\> with one or more of the following command line parameters.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	hd_id3145171				0	en-GB	Valid Command Line Parameters				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3148451				0	en-GB	Parameter				20200411 15:09:53
-helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3149167				0	en-GB	Meaning				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3148451				0	en-GB	\<emph\>Parameter\</emph\>				20200411 15:09:53
+helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3149167				0	en-GB	\<emph\>Meaning\</emph\>				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3149983				0	en-GB	-help / -h / -?				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3147349				0	en-GB	Lists the available command line parameters \<switchinline select=\"sys\"\>\<caseinline select=\"WIN\"\>in a dialogue box\</caseinline\>\<defaultinline\>to the console\</defaultinline\>\</switchinline\>.				20200411 15:09:53
 helpcontent2	source\text\shared\guide\start_parameters.xhp	0	help	par_id3150010				0	en-GB	-writer				20200411 15:09:53
@@ -39098,10 +39098,10 @@ helpcontent2	source\text\shared\optionen\01040300.xhp	0	help	hd_id3152463				0	e
 helpcontent2	source\text\shared\optionen\01040300.xhp	0	help	par_id3146923				0	en-GB	\<ahelp hid=\"SW_COMBOBOX_TP_STD_FONT_LB_IDX\"\>Specifies the font used for indexes, alphabetical indexes, and tables of contents.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040300.xhp	0	help	hd_id3150103				0	en-GB	Current document only				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01040300.xhp	0	help	par_id3083444				0	en-GB	\<ahelp hid=\"SW_CHECKBOX_TP_STD_FONT_CB_DOCONLY\"\>Specifies that the settings apply to the current document only.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	tit				0	en-GB	Online Update				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	tit				0	en-GB	On-line Update				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	bm_id7657094				0	en-GB	\<bookmark_value\>update options\</bookmark_value\>\<bookmark_value\>online update options\</bookmark_value\>\<bookmark_value\>options;online update\</bookmark_value\>\<bookmark_value\>online updates; checking automatically\</bookmark_value\>\<bookmark_value\>updates; checking automatically\</bookmark_value\>\<bookmark_value\>Internet; checking for updates\</bookmark_value\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id29297				0	en-GB	\<link href=\"text/shared/optionen/online_update.xhp\"\>Online Update\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id8754844				0	en-GB	Specifies some options for the automatic notification and downloading of online updates to %PRODUCTNAME.				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id29297				0	en-GB	\<link href=\"text/shared/optionen/online_update.xhp\"\>On-line Update\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id8754844				0	en-GB	Specifies some options for the automatic notification and downloading of on-line updates to %PRODUCTNAME.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id2189397				0	en-GB	Check for updates automatically				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id7523728				0	en-GB	\<ahelp hid=\".\"\>Mark this check box to check for online updates periodically, then select the time interval how often %PRODUCTNAME will check for online updates.\</ahelp\> %PRODUCTNAME will check once a day, week, or month, as soon as a working Internet connection is detected. If you connect to the Internet by a proxy server, set the proxy on \<item type=\"menuitem\"\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - Internet - Proxy\</item\>.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id8994109				0	en-GB	When an update is available, an icon in the menu bar displays some explaining text. Click the icon to proceed.				20200411 15:09:53
@@ -39116,7 +39116,7 @@ helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id209051		
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id1418805				0	en-GB	Check now				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id1743522				0	en-GB	\<ahelp hid=\".\"\>A check will be performed now.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id5994140				0	en-GB	Download updates automatically				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id7870113				0	en-GB	\<ahelp hid=\".\"\>Select to download an available online update file automatically to the specified folder.\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id7870113				0	en-GB	\<ahelp hid=\".\"\>Select to download an available on-line update file automatically to the specified folder.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id3051545				0	en-GB	Download destination				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	par_id3061311				0	en-GB	\<ahelp hid=\".\"\>Displays the selected folder to store the downloaded files.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\online_update.xhp	0	help	hd_id4814905				0	en-GB	Change				20200411 15:09:53
@@ -39502,7 +39502,7 @@ helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	hd_id3154071				0	e
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	par_id3148798				0	en-GB	\<ahelp hid=\"SVX_CHECKBOX_RID_SFXPAGE_SAVE_BTN_DOCINFO\"\>Specifies that the \<emph\>Properties\</emph\> dialogue box will appear every time that you select the \<emph\>Save As\</emph\> command.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	hd_id3145606				0	en-GB	Always create a backup copy				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	par_id3154123				0	en-GB	\<ahelp hid=\"SVX_CHECKBOX_RID_SFXPAGE_SAVE_BTN_BACKUP\"\>Saves the previous version of a document as a backup copy whenever you save a document. Every time \<item type=\"productname\"\>%PRODUCTNAME\</item\> creates a backup copy, the previous backup copy is replaced. The backup copy gets the extension .BAK.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	par_id3153192				0	en-GB	To change the location of the backup copy, choose \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - Paths\</emph\>, and then enter a new path for the backup file.				20200411 15:09:53
+helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	par_id3153192				0	en-GB	To change the location of the backup copy, choose \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME\</emph\>\<emph\>- Paths\</emph\>, and then enter a new path for the backup file.				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	hd_id3154908				0	en-GB	Save AutoRecovery information every				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	par_id3149560				0	en-GB	\<ahelp hid=\"SVX_CHECKBOX_RID_SFXPAGE_SAVE_BTN_AUTOSAVE\"\>Specifies that \<item type=\"productname\"\>%PRODUCTNAME\</item\> saves the information needed to restore all open documents in case of a crash. You can specify the time interval between saves.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\optionen\01010200.xhp	0	help	hd_id3146147				0	en-GB	Minutes				20200411 15:09:53
@@ -40041,7 +40041,7 @@ helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	tit				0	en-G
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	hd_id4959257				0	en-GB	\<link href=\"text/shared/01/online_update_dialog.xhp\"\>Check for Updates\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id1906491				0	en-GB	\<ahelp hid=\".\"\>Checks for available updates to your version of %PRODUCTNAME. If a newer version is available, you can choose to download the update. After downloading, if you have write permissions for the installation directory, you can install the update.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id4799340				0	en-GB	Once the download starts, you see a progress bar and three buttons on the dialogue box. You can pause and resume the download by clicking the Pause and Resume buttons. Click Cancel to abort the download and delete the partly downloaded file.				20200411 15:09:53
-helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id1502121				0	en-GB	By default, downloads will be stored to your desktop. You can change the folder where the downloaded file will be stored in \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - Online Update.				20200411 15:09:53
+helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id1502121				0	en-GB	By default, downloads will be stored to your desktop. You can change the folder where the downloaded file will be stored in \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - On-line Update.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id8266853				0	en-GB	After the download is complete, you can click Install to start the installation of the update. You will see a confirmation dialogue box, where you can choose to close %PRODUCTNAME.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id2871181				0	en-GB	Under some operating systems, it may be required to manually go to the download folder, unzip the download file, and start the setup script.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id2733542				0	en-GB	After installation of the update you can delete the download file to save space.				20200411 15:09:53
@@ -40050,7 +40050,7 @@ helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id8277230
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id4086428				0	en-GB	\<ahelp hid=\".\" visibility=\"hidden\"\>Pauses the download. Later click Resume to continue downloading.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id9024628				0	en-GB	\<ahelp hid=\".\" visibility=\"hidden\"\>Continues a paused download.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id3067110				0	en-GB	\<ahelp hid=\".\" visibility=\"hidden\"\>Aborts the download and deletes the partly downloaded file.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id8841822				0	en-GB	\<link href=\"text/shared/01/online_update.xhp\"\>Starting online updates\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\01\online_update_dialog.xhp	0	help	par_id8841822				0	en-GB	\<link href=\"text/shared/01/online_update.xhp\"\>Starting on-line updates\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06010101.xhp	0	help	tit				0	en-GB	Writing aids				20200411 15:09:53
 helpcontent2	source\text\shared\01\06010101.xhp	0	help	hd_id3145138				0	en-GB	Writing aids				20200411 15:09:53
 helpcontent2	source\text\shared\01\06010101.xhp	0	help	par_id3148882				0	en-GB	Select the user-defined dictionaries and set the rules for checking spelling.				20200411 15:09:53
@@ -42224,7 +42224,7 @@ helpcontent2	source\text\shared\01\05100000.xhp	0	help	hd_id3153391				0	en-GB	\
 helpcontent2	source\text\shared\01\05100000.xhp	0	help	par_id3146856				0	en-GB	Set the font size for the selected text.				20200411 15:09:53
 helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	tit				0	en-GB	Extension Update				20200411 15:09:53
 helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	hd_id9688100				0	en-GB	Extension Update				20200411 15:09:53
-helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	par_id5084688				0	en-GB	\<ahelp hid=\".\"\>Click the \<emph\>Check for Updates\</emph\> button in the \<link href=\"text/shared/01/packagemanager.xhp\"\>Extension Manager\</link\> to check for online updates for all installed extensions. To check for online updates for only the selected extension, right-click to open the context menu, then choose \<emph\>Update\</emph\>.\</ahelp\>				20200411 15:09:53
+helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	par_id5084688				0	en-GB	\<ahelp hid=\".\"\>Click the \<emph\>Check for Updates\</emph\> button in the \<link href=\"text/shared/01/packagemanager.xhp\"\>Extension Manager\</link\> to check for on-line updates for all installed extensions. To check for on-line updates for only the selected extension, right-click to open the context menu, then choose \<emph\>Update\</emph\>.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	par_id6401257				0	en-GB	When you click the \<item type=\"menuitem\"\>Check for Updates\</item\> button or choose the \<item type=\"menuitem\"\>Update\</item\> command, the Extension Update dialogue box is displayed and the check for availability of updates starts immediately.				20200411 15:09:53
 helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	par_id5841242				0	en-GB	\<ahelp hid=\".\"\>While checking for updates, you see a progress indicator. Wait for some messages to show up in the dialogue box, or click Cancel to abort the update check.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\extensionupdate.xhp	0	help	par_id6794030				0	en-GB	If no updates are available, the message in the dialogue box tells you there are no updates. Close the dialogue box.				20200411 15:09:53
@@ -43701,7 +43701,7 @@ helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id01162009010639
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id6797082				0	en-GB	\<ahelp hid=\".\"\>You can check for updates manually or automatically.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id4218878				0	en-GB	Checking for updates will also look for updates of all installed extensions.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id8132267				0	en-GB	Choose \<item type=\"menuitem\"\>Help - Check for Updates\</item\> to check manually.				20200411 15:09:53
-helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id702230				0	en-GB	You can disable or enable the automatic check in \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - \<link href=\"text/shared/optionen/online_update.xhp\"\>Online Update\</link\>.				20200411 15:09:53
+helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id702230				0	en-GB	You can disable or enable the automatic check in \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - %PRODUCTNAME - \<link href=\"text/shared/optionen/online_update.xhp\"\>On-line Update\</link\>.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id3422345				0	en-GB	If an update is available, an icon\<image id=\"img_id3155415\" src=\"extensions/source/update/ui/onlineupdate_16.png\" width=\"0.4583in\" height=\"0.1354in\"\>\<alt id=\"alt_id3155415\"\>Icon\</alt\>\</image\> on the menu bar will notify you of the update. Click the icon to open a dialogue box with more information.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id9313638				0	en-GB	You will see the \<link href=\"text/shared/01/online_update_dialog.xhp\"\>Check for Updates\</link\> dialogue box with some information about the on-line update of %PRODUCTNAME.				20200411 15:09:53
 helpcontent2	source\text\shared\01\online_update.xhp	0	help	par_id9951780				0	en-GB	Enable an Internet connection for %PRODUCTNAME.				20200411 15:09:53
@@ -51119,7 +51119,7 @@ helpcontent2	source\text\simpress\guide\printing.xhp	0	help	hd_id3154486				0	en
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id3156385				0	en-GB	To set the default printing options for $[officename] Impress, choose \<emph\>Tools - Options - %PRODUCTNAME Impress - Print\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	hd_id3153914				0	en-GB	Setting printer options for the current presentation				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id3154651				0	en-GB	Choose \<emph\>File - Print\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id3149870				0	en-GB	Click the \<emph\>%PRODUCTNAME Impress\</emph\> or the \<emph\>Options\</emph\> tab page, and then select the printer options.				20200411 15:09:53
+helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id3149870				0	en-GB	Click \<emph\>Options\</emph\>, and then select the printer options.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id3150431				0	en-GB	These settings override the default printer options in \<emph\>Tools - Options - %PRODUCTNAME Impress - Print\</emph\> for the current print job only.				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	hd_id4555192				0	en-GB	Choosing a print layout for handouts				20200411 15:09:53
 helpcontent2	source\text\simpress\guide\printing.xhp	0	help	par_id7197790				0	en-GB	Choose \<item type=\"menuitem\"\>File - Print\</item\>.				20200411 15:09:53
@@ -51466,7 +51466,7 @@ helpcontent2	source\text\simpress\minimizer\main.xhp	0	help	hd_id77665503				0	e
 helpcontent2	source\text\simpress\minimizer\main.xhp	0	help	par_id7766550b				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:PBFinish\"\>According to your selections, the Presentation Minimizer will optimise the size of the presentation.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\main.xhp	0	help	par_id77665504				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:PBCancel\"\>Cancels the wizard without performing any optimisation in the presentation size.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	tit				0	en-GB	Presentation Minimizer - Slides				20200411 15:09:53
-helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id77665504				0	en-GB	\<link href=\"text/simpress/minimizer/step2.xhp\" name=\"Presentation Minimizer - Slides\"\>Presentation Minimizer - Slides\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id77665504				0	en-GB	\<link href=\"text/simpress/minimizer/step2.xhp\" name=\"Presentation Minimizer - Introduction\"\>Presentation Minimizer - Slides\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id77665505				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:Step2\"\>Choose which slides to delete.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	hd_id77665501				0	en-GB	Delete unused master pages				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id77665503c				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step2:CBMasterPages\"\>Delete unused master pages.\</ahelp\>				20200411 15:09:53
@@ -51479,7 +51479,7 @@ helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	hd_id77665505				0	
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id77665503g				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step2:CBNotes\"\>Clear the contents of all notes.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step2.xhp	0	help	par_id3153087				0	en-GB	            \<link href=\"text/simpress/minimizer/step3.xhp\" name=\"Go to Presentation Minimizer - Graphics\"\>Go to Presentation Minimizer - Graphics\</link\>        				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	tit				0	en-GB	Presentation Minimizer - OLE Objects				20200411 15:09:53
-helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id77665507				0	en-GB	\<link href=\"text/simpress/minimizer/step4.xhp\" name=\"Presentation Minimizer - OLE Objects\"\>Presentation Minimizer - OLE Objects\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id77665507				0	en-GB	\<link href=\"text/simpress/minimizer/step4.xhp\" name=\"Presentation Minimizer - Introduction\"\>Presentation Minimizer - OLE Objects\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id77665508				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:Step4\"\>Choose settings for replacing OLE objects.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	hd_id77665501				0	en-GB	Create static replacement graphics for OLE objects				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id77665503n				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step4:CBOLE\"\>Replace OLE object with a static graphic.\</ahelp\>				20200411 15:09:53
@@ -51489,7 +51489,7 @@ helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	hd_id77665503				0	
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id77665503p				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step4:RBNotODF\"\>Replace only OLE objects not based on the Open Document Format used by %PRODUCTNAME.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step4.xhp	0	help	par_id3153087				0	en-GB	            \<link href=\"text/simpress/minimizer/step5.xhp\" name=\"Go to Presentation Minimizer - Summary\"\>Go to Presentation Minimizer - Summary\</link\>        				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	tit				0	en-GB	Presentation Minimizer - Graphics				20200411 15:09:53
-helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id77665505b				0	en-GB	\<link href=\"text/simpress/minimizer/step3.xhp\" name=\"Presentation Minimizer - Graphics\"\>Presentation Minimizer - Graphics\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id77665505b				0	en-GB	\<link href=\"text/simpress/minimizer/step3.xhp\" name=\"Presentation Minimizer - Introduction\"\>Presentation Minimizer - Graphics\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id77665506				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:Step3\"\>Choose settings for optimising pictures and graphics.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	hd_id77665501				0	en-GB	Lossless compression				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id77665503h				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step3:RBLossless\"\>Lossless compression.\</ahelp\>				20200411 15:09:53
@@ -51505,7 +51505,7 @@ helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	hd_id77665506				0	
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id77665503m				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step3:CBLinks\"\>Break all links to external graphics.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step3.xhp	0	help	par_id3153087				0	en-GB	            \<link href=\"text/simpress/minimizer/step4.xhp\" name=\"Go to Presentation Minimizer - OLE Objects\"\>Go to Presentation Minimizer - OLE Objects\</link\>        				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	tit				0	en-GB	Presentation Minimizer - Summary				20200411 15:09:53
-helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	par_id77665509				0	en-GB	\<link href=\"text/simpress/minimizer/step5.xhp\" name=\"Presentation Minimizer - Summary\"\>Presentation Minimizer - Summary\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	par_id77665509				0	en-GB	\<link href=\"text/simpress/minimizer/step5.xhp\" name=\"Presentation Minimizer - Introduction\"\>Presentation Minimizer - Summary\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	par_id77665510				0	en-GB	\<ahelp hid=\"hid/sdext:Minimizer:Wizard:Step5\"\>Choose where to apply the following changes.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	hd_id77665501				0	en-GB	Apply changes to current presentation				20200411 15:09:53
 helpcontent2	source\text\simpress\minimizer\step5.xhp	0	help	par_id77665500				0	en-GB	\<ahelp hid=\"sdext:Minimizer:Wizard:Step5:RBCurDoc\"\>Apply the changes to the current presentation.\</ahelp\>				20200411 15:09:53
@@ -59737,7 +59737,7 @@ helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3154856				0	en-GB	C
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3149969				0	en-GB	Returns the (trigonometric) cotangent of \<emph\>Number\</emph\>, the angle in radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3444624				0	en-GB	To return the cotangent of an angle in degrees, use the RADIANS function.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id6814477				0	en-GB	The cotangent of an angle is equivalent to 1 divided by the tangent of that angle.				20200411 15:09:53
-helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	en-GB	Examples:				20200411 15:09:53
+helpcontent2	source\text\scalc\01\04060106.xhp	0	help	hd_id3149800				0	en-GB	Examples				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148616				0	en-GB	\<item type=\"input\"\>=COT(PI()/4)\</item\> returns 1, the cotangent of PI/4 radians.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	par_id3148986				0	en-GB	\<item type=\"input\"\>=COT(RADIANS(45))\</item\> returns 1, the cotangent of 45 degrees.				20200411 15:09:53
 helpcontent2	source\text\scalc\01\04060106.xhp	0	help	bm_id3154337				0	en-GB	\<bookmark_value\>COTH function\</bookmark_value\>				20200411 15:09:53
@@ -69821,7 +69821,7 @@ cui	source\options\optlingu.src	0	string	RID_SFXPAGE_LINGU	STR_LINGU_DICS_EDIT_D
 cui	source\options\optlingu.src	0	string	RID_SFXPAGE_LINGU	STR_LINGU_OPTIONS_EDIT			182	en-GB	Edit Options				20200411 15:09:53
 cui	source\options\optlingu.src	0	tabpage	RID_SFXPAGE_LINGU		HID_OPTIONS_LINGU		260	en-GB	Options				20200411 15:09:53
 cui	source\options\optlingu.src	0	querybox	RID_SFXQB_DELDICT				260	en-GB	Do you want to delete the dictionary?				20200411 15:09:53
-cui	source\options\optupdt.src	0	fixedline	RID_SVXPAGE_ONLINEUPDATE	FL_OPTIONS			248	en-GB	Online Update Options				20200411 15:09:53
+cui	source\options\optupdt.src	0	fixedline	RID_SVXPAGE_ONLINEUPDATE	FL_OPTIONS			248	en-GB	On-line Update Options				20200411 15:09:53
 cui	source\options\optupdt.src	0	checkbox	RID_SVXPAGE_ONLINEUPDATE	CB_AUTOCHECK			210	en-GB	~Check for updates automatically				20200411 15:09:53
 cui	source\options\optupdt.src	0	radiobutton	RID_SVXPAGE_ONLINEUPDATE	RB_EVERYDAY			160	en-GB	Every Da~y				20200411 15:09:53
 cui	source\options\optupdt.src	0	radiobutton	RID_SVXPAGE_ONLINEUPDATE	RB_EVERYWEEK			160	en-GB	Every ~Week				20200411 15:09:53
@@ -70296,7 +70296,7 @@ cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_HEADER2			24
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER1_EXPLANATION			248	en-GB	[L]: Load and convert the object				20200411 15:09:53
 cui	source\options\optfltr.src	0	fixedtext	RID_OFAPAGE_MSFILTEROPT2	FT_HEADER2_EXPLANATION			248	en-GB	[S]: Convert and save the object				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_MATH			248	en-GB	MathType to %PRODUCTNAME Math or reverse				20200411 15:09:53
-cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_WRITER			248	en-GB	Word to %PRODUCTNAME Writer or reverse				20200411 15:09:53
+cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_WRITER			248	en-GB	WinWord to %PRODUCTNAME Writer or reverse				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_CALC			248	en-GB	Excel to %PRODUCTNAME Calc or reverse				20200411 15:09:53
 cui	source\options\optfltr.src	0	string	RID_OFAPAGE_MSFILTEROPT2	ST_CHG_IMPRESS			248	en-GB	PowerPoint to %PRODUCTNAME Impress or reverse				20200411 15:09:53
 cui	source\options\optasian.src	0	fixedline	RID_SVXPAGE_ASIAN_LAYOUT	GB_KERNING			248	en-GB	Kerning				20200411 15:09:53
@@ -71903,7 +71903,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	en
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	en-GB	Create a form by specifying the record source, controls and control properties.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	en-GB	Create a report by specifying the record source, controls and control properties.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	en-GB	The wizard will guide you through the steps necessary to create a form.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	en-GB	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	en-GB	Create a query by specifying the filters, input tables, field names and properties for sorting or grouping.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	en-GB	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	en-GB	The wizard will guide you through the steps necessary to create a query.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	en-GB	Create a table by specifying the field names and properties, as well as the data types.				20200411 15:09:53
@@ -72119,8 +72119,8 @@ dbaccess	source\ui\querydesign\query.src	0	string	STR_QRY_CHECK_CASESENSITIVE			
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERYDESIGN				0	en-GB	 - %PRODUCTNAME Base: Query Design				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_VIEWDESIGN				0	en-GB	 - %PRODUCTNAME Base: View Design				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERY_SAVEMODIFIED				0	en-GB	$object$ has been changed.\nDo you want to save the changes?				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	en-GB	$object$ is based on an SQL command which could not be parsed.				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	en-GB	$object$ will be opened in SQL view.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	en-GB	$object$ is based on an SQL command which could not be parsed.(except "SQL command", which doesn't make sense here) will be inserted.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	en-GB	$object$ will be opened in SQL view.(except "SQL command", which doesn't make sense here) will be inserted.				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	1			0	en-GB	The table view				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	2			0	en-GB	The query				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	3			0	en-GB	The SQL statement				20200411 15:09:53

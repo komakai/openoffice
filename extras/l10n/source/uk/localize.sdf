@@ -3601,7 +3601,7 @@ dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_SAVED_COPY_TO
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_MOVED_LIBRARY				0	uk	бібліотеку $type$ "$old$" перенесено до "$new$"				20220827 09:49:47
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_LIBRARY_TYPE_AND_NAME				0	uk	$type$ бібліотека "$library$"				20220827 09:49:47
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_MIGRATING_LIBS				0	uk	міграція бібліотек...				20220827 09:49:47
-dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_OOO_BASIC				0	uk	%PRODUCTNAME Basic				20220827 09:49:47
+dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_OOO_BASIC				0	uk	%PRODUCTNAME% Basic				20220827 09:49:47
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_JAVA_SCRIPT				0	uk	JavaScript				20220827 09:49:47
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_BEAN_SHELL				0	uk	BeanShell				20220827 09:49:47
 dbaccess	source\ext\macromigration\macromigration.src	0	string	STR_JAVA				0	uk	Java				20220827 09:49:47
@@ -28032,9 +28032,9 @@ helpcontent2	source\text\shared\01\05270000.xhp	0	help	hd_id3155271				0	uk	\<li
 helpcontent2	source\text\shared\01\05270000.xhp	0	help	par_id3153391				0	uk	\<ahelp hid=\".uno:ToggleObjectBezierMode\"\>Lets you change the shape of the selected drawing object.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\01\05270000.xhp	0	help	par_id3148668				0	uk	To edit the shape of a selected drawing object, click the \<emph\>Points\</emph\> icon on the \<emph\>Drawing\</emph\> Bar, and then drag one of the points on the object.				20220827 09:49:47
 helpcontent2	source\text\shared\01\05270000.xhp	0	help	par_id3093440				0	uk	\<link href=\"text/shared/main0227.xhp\" name=\"Edit Points Bar\"\>Edit Points Bar\</link\>				20220827 09:49:47
-helpcontent2	source\text\shared\01\05020300.xhp	0	help	tit				0	uk	Number Format				20220827 09:49:47
+helpcontent2	source\text\shared\01\05020300.xhp	0	help	tit				0	uk	Numbers / Format				20220827 09:49:47
 helpcontent2	source\text\shared\01\05020300.xhp	0	help	bm_id3152942				0	uk	\<bookmark_value\>formats; number and currency formats\</bookmark_value\>\<bookmark_value\>number formats; formats\</bookmark_value\>\<bookmark_value\>currencies;format codes\</bookmark_value\>\<bookmark_value\>defaults; number formats\</bookmark_value\>				20220827 09:49:47
-helpcontent2	source\text\shared\01\05020300.xhp	0	help	hd_id3152942				0	uk	Number Format				20220827 09:49:47
+helpcontent2	source\text\shared\01\05020300.xhp	0	help	hd_id3152942				0	uk	Numbers / Format				20220827 09:49:47
 helpcontent2	source\text\shared\01\05020300.xhp	0	help	par_id3145071				0	uk	\<variable id=\"zahlen\"\>\<ahelp hid=\".uno:TableNumberFormatDialog\"\>Specify the formatting options for the selected cell(s).\</ahelp\>\</variable\>				20220827 09:49:47
 helpcontent2	source\text\shared\01\05020300.xhp	0	help	hd_id3155392				0	uk	Category				20220827 09:49:47
 helpcontent2	source\text\shared\01\05020300.xhp	0	help	par_id3150774	4			0	uk	\<ahelp hid=\"SVX:LISTBOX:RID_SVXPAGE_NUMBERFORMAT:LB_CATEGORY\"\>Select a category from the list, and then select a formatting style in the \<emph\>Format \</emph\>box.\</ahelp\>				20220827 09:49:47
@@ -40998,7 +40998,7 @@ helpcontent2	source\text\simpress\01\05150000.xhp	0	help	hd_id3155928				0	uk	Au
 helpcontent2	source\text\simpress\01\05150000.xhp	0	help	par_id3149882				0	uk	\<ahelp hid=\"SVX_TRISTATEBOX_RID_SVXPAGE_MEASURE_TSB_AUTOPOSH\"\>Determines the optimal horizontal position for the dimension text.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\simpress\01\05150000.xhp	0	help	hd_id3150930				0	uk	Parallel to line				20220827 09:49:47
 helpcontent2	source\text\simpress\01\05150000.xhp	0	help	par_id3156060				0	uk	\<ahelp hid=\"SVX:TRISTATEBOX:RID_SVXPAGE_MEASURE:TSB_PARALLEL\"\>Displays the text parallel to or at 90 degrees to the dimension line.\</ahelp\>				20220827 09:49:47
-helpcontent2	source\text\simpress\01\05150000.xhp	0	help	hd_id3145247				0	uk	Show measurement unit				20220827 09:49:47
+helpcontent2	source\text\simpress\01\05150000.xhp	0	help	hd_id3145247				0	uk	Show meas. units				20220827 09:49:47
 helpcontent2	source\text\simpress\01\05150000.xhp	0	help	par_id3148386				0	uk	\<ahelp hid=\"SVX:LISTBOX:RID_SVXPAGE_MEASURE:LB_UNIT\"\>Shows or hides the dimension measurement unit. You can also select a measurement unit you want to display from the list.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\simpress\01\05120500m.xhp	0	help	tit				0	uk	Delete				20220827 09:49:47
 helpcontent2	source\text\simpress\01\05120500m.xhp	0	help	hd_id3145801				0	uk	\<link href=\"text/simpress/01/05120500m.xhp\" name=\"Delete\"\>Delete\</link\>				20220827 09:49:47
@@ -44675,7 +44675,7 @@ helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147470				0	uk	\<im
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3145129				0	uk	Ділення				20220827 09:49:47
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151319				0	uk	\<image id=\"Graphic5\" src=\"starmath/res/un21213.png\" width=\"0.25inch\" height=\"0.25inch\"\>\<alt id=\"alt_\"\>піктограма\</alt\>\</image\>				20220827 09:49:47
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3147527				0	uk	Булівське заперечення				20220827 09:49:47
-helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	uk	No symbol.				20220827 09:49:47
+helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3959776				0	uk	Без символу.				20220827 09:49:47
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3150729				0	uk	Похила риска / у колі				20220827 09:49:47
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id1206701				0	uk	Без символу.				20220827 09:49:47
 helpcontent2	source\text\smath\01\03091501.xhp	0	help	par_id3151227				0	uk	Малий символ множення у колі				20220827 09:49:47
@@ -46309,7 +46309,7 @@ helpcontent2	source\text\swriter\01\mm_finent.xhp	0	help	par_idN1055C				0	uk	Se
 helpcontent2	source\text\swriter\01\mm_finent.xhp	0	help	par_idN1055F				0	uk	Find				20220827 09:49:47
 helpcontent2	source\text\swriter\01\mm_finent.xhp	0	help	par_idN10563				0	uk	\<ahelp hid=\".\"\>Displays the next record that contains the search text.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	tit				0	uk	Виноски/Кінцеві виноски				20220827 09:49:47
-helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	uk	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Edit Footnotes\"\>Footnote/Endnote\</link\>				20220827 09:49:47
+helpcontent2	source\text\swriter\01\02150000.xhp	0	help	hd_id3143276				0	uk	\<link href=\"text/swriter/01/02150000.xhp\" name=\"Редагування виносок\"\>Редагування виносок\</link\>				20220827 09:49:47
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149097				0	uk	\<variable id=\"fusstext\"\>\<ahelp hid=\".uno:EditFootnote\"\>Edits the selected footnote or endnote anchor. Click in front of the footnote or endnote, and then choose this command.\</ahelp\>\</variable\>				20220827 09:49:47
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3149035				0	uk	To edit the text of a footnote or endnote, click in the footnote area at the bottom of the page, or at the end of the document.				20220827 09:49:47
 helpcontent2	source\text\swriter\01\02150000.xhp	0	help	par_id3145776				0	uk	To quickly jump to the footnote or endnote text, click the anchor for note in the document. You can also position the cursor in front of or behind the marker, and then press Ctrl+Shift+PgDn. To jump back to the anchor for the note, press PgUp.				20220827 09:49:47
@@ -47379,7 +47379,7 @@ helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3147490				0	uk	In
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3146326				0	uk	Створено				20220827 09:49:47
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3149833				0	uk	Inserts the name of the author, or the date, or the time when the document was created.				20220827 09:49:47
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3148856				0	uk	Інформація 0 - 3				20220827 09:49:47
-helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3154784				0	uk	Shows the names and inserts the contents of the value fields found on the \<link href=\"text/shared/01/01100300.xhp\" name=\"Custom Properties\"\>\<emph\>Custom Properties\</emph\>\</link\> tab of the \<emph\>File - Properties\</emph\> dialog. Item is only visible if fields have been added.				20220827 09:49:47
+helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3154784				0	uk	Inserts the contents of the info fields found on the \<emph\>User Defined \</emph\>tab of the \<link href=\"text/shared/01/01100300.xhp\" name=\"File - Properties\"\>\<emph\>File - Properties\</emph\>\</link\> dialog.				20220827 09:49:47
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3156122				0	uk	Ключові слова				20220827 09:49:47
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3150912				0	uk	Inserts the keywords as entered in the \<emph\>Description\</emph\> tab of the \<emph\>File Properties\</emph\> dialog.				20220827 09:49:47
 helpcontent2	source\text\swriter\01\04090004.xhp	0	help	par_id3150177				0	uk	Останнє друкування				20220827 09:49:47
@@ -49491,7 +49491,7 @@ helpcontent2	source\text\swriter\02\10050000.xhp	0	help	par_id3151168				0	uk	П
 helpcontent2	source\text\swriter\02\18030500.xhp	0	help	tit				0	uk	Тема				20220827 09:49:47
 helpcontent2	source\text\swriter\02\18030500.xhp	0	help	bm_id3147169				0	uk	\<bookmark_value\>підвладні поля\</bookmark_value\>\<bookmark_value\>поля; тема\</bookmark_value\>				20220827 09:49:47
 helpcontent2	source\text\swriter\02\18030500.xhp	0	help	hd_id3147169				0	uk	\<link href=\"text/swriter/02/18030500.xhp\" name=\"Тема\"\>Тема\</link\>				20220827 09:49:47
-helpcontent2	source\text\swriter\02\18030500.xhp	0	help	par_id3152892				0	uk	\<ahelp hid=\".uno:InsertTopicField\"\>Inserts the subject specified in the document properties as a field.\</ahelp\> This field displays the data entered in the \<emph\>Subject\</emph\> field under \<emph\>File - Properties - Description\</emph\>.				20220827 09:49:47
+helpcontent2	source\text\swriter\02\18030500.xhp	0	help	par_id3152892				0	uk	\<ahelp hid=\".uno:InsertTopicField\" visibility=\"visible\"\>Вставляє як поле тему, вказану у властивостях документа.\</ahelp\> Це поле відображує дані, введені в поле \<emph\>Тема\</emph\> на вкладці \<emph\>Файл - Властивості - Опис\</emph\>.				20220827 09:49:47
 helpcontent2	source\text\swriter\02\18030500.xhp	0	help	par_id3156380				0	uk	If you would like to insert a different document property as a field, select \<emph\>Insert - Fields - Other\</emph\> and make the desired settings in the \<link href=\"text/swriter/01/04090000.xhp\" name=\"Fields\"\>\<emph\>Fields\</emph\>\</link\> dialog. The \<emph\>DocInformation\</emph\> category contains all of the fields shown in the document properties.				20220827 09:49:47
 helpcontent2	source\text\swriter\02\06120000.xhp	0	help	tit				0	uk	Перемістити по підпунктах вверх				20220827 09:49:47
 helpcontent2	source\text\swriter\02\06120000.xhp	0	help	hd_id3147174				0	uk	\<link href=\"text/swriter/02/06120000.xhp\" name=\"Перемістити по підпунктах вверх\"\>Перемістити по підпунктах вверх\</link\>				20220827 09:49:47
@@ -51776,7 +51776,7 @@ helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id0104201010554
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	hd_id3149294				0	uk	Застосування тла до текстової таблиці або її частини				20220827 09:49:47
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3154346				0	uk	У текстовому документі встановіть курсор у таблиці.				20220827 09:49:47
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3148664				0	uk	Виберіть \<emph\>Таблиця - Властивості таблиці\</emph\>.				20220827 09:49:47
-helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3154938				0	uk	On the \<emph\>Background\</emph\> tab page, select the background color or a background graphic.				20220827 09:49:47
+helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3154938				0	uk	На вкладці \<emph\>Тло\</emph\> виберіть колір фону або фоновий малюнок.				20220827 09:49:47
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3156280				0	uk	У полі \<emph\>Для\</emph\> вкажіть, чи слід застосовувати колір або малюнок до поточної комірки, поточного рядку або до всієї таблиці. Якщо, перед відкриттям діалогового вікна виділити декілька осередків або рядків, зміна буде застосована до виділеної області.				20220827 09:49:47
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	hd_id3151041				0	uk	You may also use an icon to apply a background to table parts.				20220827 09:49:47
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3150767				0	uk	Для застосування фонового кольору до комірок виділіть їх і виберіть потрібний колір на панелі інструментів \<emph\>Колір тла\</emph\>.				20220827 09:49:47
@@ -52793,7 +52793,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.categories.Fields.categoryID	ShortName			0	uk	CategoryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.categories.Fields.categoryname	Name			0	uk	CategoryName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.categories.Fields.categoryname	ShortName			0	uk	CategName				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products	Name			0	uk	Products				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products	Name			0	uk	Продукція				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.productID	Name			0	uk	ProductID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.productID	ShortName			0	uk	ProductID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.productname	Name			0	uk	ProductName				20220827 09:49:47
@@ -52818,7 +52818,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.discontinued	ShortName			0	uk	Discontin				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.leadtime	Name			0	uk	LeadTime				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.products.Fields.leadtime	ShortName			0	uk	LeadTime				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers	Name			0	uk	Suppliers				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers	Name			0	uk	Постачальники				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.supplierID	Name			0	uk	SupplierID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.supplierID	ShortName			0	uk	SupplierID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.suppliername	Name			0	uk	SupplierName				20220827 09:49:47
@@ -52829,8 +52829,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.contacttitle	ShortName			0	uk	ContctTitl				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.address	Name			0	uk	Address				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.address	ShortName			0	uk	Address				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.city	Name			0	uk	City				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.city	ShortName			0	uk	City				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.city	Name			0	uk	Місто				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.city	ShortName			0	uk	Місто				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.postalcode	Name			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.postalcode	ShortName			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.stateorprovince	Name			0	uk	StateOrProvince				20220827 09:49:47
@@ -52845,9 +52845,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.paymentterms	ShortName			0	uk	PaymntTerm				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.emailaddress	Name			0	uk	EmailAddress				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.emailaddress	ShortName			0	uk	EmailAddr				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist	Name			0	uk	MailingList				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.suppliers.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist	Name			0	uk	Розсилка				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.mailinglistID	Name			0	uk	MailingListID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.mailinglistID	ShortName			0	uk	MailingID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.prefix	Name			0	uk	Prefix				20220827 09:49:47
@@ -52882,8 +52882,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.mobilenumber	ShortName			0	uk	MobileNo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.emailaddress	Name			0	uk	EmailAddress				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.emailaddress	ShortName			0	uk	EmailAddr				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.birthdate	Name			0	uk	Birthdate				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.birthdate	ShortName			0	uk	Birthdate				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.birthdate	Name			0	uk	Дата народження				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.birthdate	ShortName			0	uk	Дата народження				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.nationality	Name			0	uk	Nationality				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.nationality	ShortName			0	uk	Nationality				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.dateupdated	Name			0	uk	DateUpdated				20220827 09:49:47
@@ -52902,9 +52902,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.duespaiddate	ShortName			0	uk	DuesPdDate				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts	Name			0	uk	Contacts				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.mailinglist.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts	Name			0	uk	Контакти				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contactID	Name			0	uk	ContactID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contactID	ShortName			0	uk	ContactID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.firstname	Name			0	uk	FirstName				20220827 09:49:47
@@ -52915,8 +52915,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.title	ShortName			0	uk	Title				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.address	Name			0	uk	Address				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.address	ShortName			0	uk	Address				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.city	Name			0	uk	City				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.city	ShortName			0	uk	City				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.city	Name			0	uk	Місто				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.city	ShortName			0	uk	Місто				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.postalcode	Name			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.postalcode	ShortName			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.stateorprovince	Name			0	uk	StateOrProvince				20220827 09:49:47
@@ -52934,7 +52934,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.salutation	Name			0	uk	Salutation				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.salutation	ShortName			0	uk	Salutation				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.birthdate	Name			0	uk	Дата народження				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.birthdate	ShortName			0	uk	Birthdate				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.birthdate	ShortName			0	uk	Дата народження				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contacttypeID	Name			0	uk	ContactTypeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contacttypeID	ShortName			0	uk	CntctTypID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.maritalstatus	Name			0	uk	MaritalStatus				20220827 09:49:47
@@ -52945,13 +52945,13 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.spousesinterests	ShortName			0	uk	SpouseIntr				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contactsinterests	Name			0	uk	ContactsInterests				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.contactsinterests	ShortName			0	uk	CntctInter				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.childrennames	Name			0	uk	ChildrenNames				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.childrennames	Name			0	uk	Імена дітей				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.childrennames	ShortName			0	uk	ChildName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers	Name			0	uk	Customers				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.contacts.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers	Name			0	uk	Клієнти				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.customerID	ShortName			0	uk	CustomerID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.companyname	Name			0	uk	CompanyName				20220827 09:49:47
@@ -52960,12 +52960,12 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.firstname	ShortName			0	uk	FirstName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.lastname	Name			0	uk	LastName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.lastname	ShortName			0	uk	LastName				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.department	Name			0	uk	Department				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.department	ShortName			0	uk	Department				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.department	Name			0	uk	Відділ				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.department	ShortName			0	uk	Відділ				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.address	Name			0	uk	Address				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.address	ShortName			0	uk	Address				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.city	Name			0	uk	City				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.city	ShortName			0	uk	City				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.city	Name			0	uk	Місто				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.city	ShortName			0	uk	Місто				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.postalcode	Name			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.postalcode	ShortName			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.stateorprovince	Name			0	uk	StateOrProvince				20220827 09:49:47
@@ -52982,9 +52982,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.emailaddress	ShortName			0	uk	EmailAddr				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.title	Name			0	uk	Title				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.title	ShortName			0	uk	Title				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees	Name			0	uk	Employees				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.customers.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees	Name			0	uk	Робітники				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.employeeID	Name			0	uk	EmployeeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.employeeID	ShortName			0	uk	EmployeeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.firstname	Name			0	uk	FirstName				20220827 09:49:47
@@ -52995,8 +52995,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.lastname	ShortName			0	uk	LastName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.title	Name			0	uk	Title				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.title	ShortName			0	uk	Title				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.department	Name			0	uk	Department				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.department	ShortName			0	uk	Department				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.department	Name			0	uk	Відділ				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.department	ShortName			0	uk	Відділ				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.socialsecuritynumber	Name			0	uk	SocialSecurityNumber				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.socialsecuritynumber	ShortName			0	uk	SocSecNo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.employeenumber	Name			0	uk	EmployeeNumber				20220827 09:49:47
@@ -53007,8 +53007,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.extension	ShortName			0	uk	Extension				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.address	Name			0	uk	Address				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.address	ShortName			0	uk	Address				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.city	Name			0	uk	City				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.city	ShortName			0	uk	City				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.city	Name			0	uk	Місто				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.city	ShortName			0	uk	Місто				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.postalcode	Name			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.postalcode	ShortName			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.stateorprovince	Name			0	uk	StateOrProvince				20220827 09:49:47
@@ -53021,8 +53021,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.faxnumber	ShortName			0	uk	FaxNo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.mobilenumber	Name			0	uk	MobileNumber				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.mobilenumber	ShortName			0	uk	MobileNo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.birthdate	Name			0	uk	Birthdate				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.birthdate	ShortName			0	uk	Birthdate				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.birthdate	Name			0	uk	Дата народження				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.birthdate	ShortName			0	uk	Дата народження				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.datehired	Name			0	uk	DateHired				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.datehired	ShortName			0	uk	DateHired				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.departmentID	Name			0	uk	DepartmentID				20220827 09:49:47
@@ -53042,8 +53042,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders	Name			0	uk	Orders				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employees.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders	Name			0	uk	Замовлення				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.orderID	Name			0	uk	OrderID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.orderID	ShortName			0	uk	OrderID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53080,7 +53080,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.freightcharge	ShortName			0	uk	FreightCharge				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.salestaxrate	Name			0	uk	SalesTaxRate				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orders.Fields.salestaxrate	ShortName			0	uk	SalesTaxRt				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails	Name			0	uk	OrderDetails				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails	Name			0	uk	Подробиці_Замовлень				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.orderdetailID	Name			0	uk	OrderDetailID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.orderdetailID	ShortName			0	uk	OrderDetID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.orderID	Name			0	uk	OrderID				20220827 09:49:47
@@ -53101,7 +53101,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.salestax	ShortName			0	uk	SalesTax				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.linetotal	Name			0	uk	LineTotal				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.orderdetails.Fields.linetotal	ShortName			0	uk	LineTotal				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments	Name			0	uk	Payments				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments	Name			0	uk	Платежі				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.paymentID	Name			0	uk	PaymentID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.paymentID	ShortName			0	uk	PaymentID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53140,9 +53140,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.paymentterms	ShortName			0	uk	PaymntTerm				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.paymentmethodID	Name			0	uk	PaymentMethodID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.paymentmethodID	ShortName			0	uk	PaymMethID				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices	Name			0	uk	Invoices				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.payments.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices	Name			0	uk	Рахунки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.invoiceID	Name			0	uk	InvoiceID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.invoiceID	ShortName			0	uk	InvoiceID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53165,9 +53165,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.shippedvia	ShortName			0	uk	ShippedVia				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.shippingcost	Name			0	uk	ShippingCost				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.shippingcost	ShortName			0	uk	ShipCost				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails	Name			0	uk	InvoiceDetails				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoices.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails	Name			0	uk	Подробиці_рахунків				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.invoicedetailID	Name			0	uk	InvoiceDetailID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.invoicedetailID	ShortName			0	uk	InvoiDetID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.invoiceID	Name			0	uk	InvoiceID				20220827 09:49:47
@@ -53184,7 +53184,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.discount	ShortName			0	uk	Discount				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.paymentterms	Name			0	uk	PaymentTerms				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.invoicedetails.Fields.paymentterms	ShortName			0	uk	PaymntTerm				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.projects	Name			0	uk	Projects				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.projects	Name			0	uk	Проекти				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.projects.Fields.projectID	Name			0	uk	ProjectID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.projects.Fields.projectID	ShortName			0	uk	ProjectID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.projects.Fields.projectname	Name			0	uk	ProjectName				20220827 09:49:47
@@ -53234,9 +53234,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.availablespaces	ShortName			0	uk	AvailSpace				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.costperperson	Name			0	uk	CostPerPerson				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.costperperson	ShortName			0	uk	CostPPersn				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations	Name			0	uk	Reservations				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.events.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations	Name			0	uk	Бронювання				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.reservationID	Name			0	uk	ReservationID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.reservationID	ShortName			0	uk	ReservID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53260,8 +53260,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.confirmation	Name			0	uk	Confirmation				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.confirmation	ShortName			0	uk	Confirmation				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled	Name			0	uk	TimeBilled				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.reservations.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled	Name			0	uk	ОплачуваніГодини				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.timebilledID	Name			0	uk	TimeBilledID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.timebilledID	ShortName			0	uk	TimeBillID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53276,9 +53276,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.rateperhour	ShortName			0	uk	RatePrHour				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.billablehours	Name			0	uk	BillableHours				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.billablehours	ShortName			0	uk	BillablHrs				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses	Name			0	uk	Expenses				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.timebilled.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses	Name			0	uk	Витрати				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.expenseID	Name			0	uk	ExpenseID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.expenseID	ShortName			0	uk	ExpenseID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.expensetype	Name			0	uk	ExpenseType				20220827 09:49:47
@@ -53298,8 +53298,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.paymentmethod	Name			0	uk	PaymentMethod				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.paymentmethod	ShortName			0	uk	PaymntMeth				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries	Name			0	uk	Deliveries				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.expenses.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries	Name			0	uk	Доставки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.deliveryID	Name			0	uk	DeliveryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.deliveryID	ShortName			0	uk	DeliveryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.customerID	Name			0	uk	CustomerID				20220827 09:49:47
@@ -53349,8 +53349,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.freightcharge	Name			0	uk	FreightCharge				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.freightcharge	ShortName			0	uk	FrghtChrge				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets	Name			0	uk	Assets				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.deliveries.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets	Name			0	uk	Активи				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.assetID	Name			0	uk	AssetID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.assetID	ShortName			0	uk	AssetID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.description	Name			0	uk	Description				20220827 09:49:47
@@ -53389,8 +53389,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.salvagevalue	ShortName			0	uk	SalvageVal				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.currentvalue	Name			0	uk	CurrentValue				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.currentvalue	ShortName			0	uk	CurrentVal				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.comments	Name			0	uk	Comments				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.comments	ShortName			0	uk	Comments				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.comments	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.comments	ShortName			0	uk	Примітки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.nextscheduledmaintenance	Name			0	uk	NextScheduledMaintenance				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.assets.Fields.nextscheduledmaintenance	ShortName			0	uk	NtSchMaint				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions	Name			0	uk	Транзакції				20220827 09:49:47
@@ -53426,9 +53426,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.servicecharge	ShortName			0	uk	ServiChrge				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.taxable	Name			0	uk	Taxable				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.taxable	ShortName			0	uk	Taxable				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks	Name			0	uk	Tasks				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.transactions.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks	Name			0	uk	Завдання				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.taskID	Name			0	uk	TaskID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.taskID	ShortName			0	uk	TaskID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.description	Name			0	uk	Description				20220827 09:49:47
@@ -53437,22 +53437,22 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.startdate	ShortName			0	uk	StartDate				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.enddate	Name			0	uk	EndDate				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.enddate	ShortName			0	uk	EndDate				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks	Name			0	uk	EmployeesTasks				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.tasks.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks	Name			0	uk	Завдання_робітників				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.employeetaskID	Name			0	uk	EmployeeTaskID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.employeetaskID	ShortName			0	uk	EmplTaskID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.employeeID	Name			0	uk	EmployeeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.employeeID	ShortName			0	uk	EmployeeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.taskID	Name			0	uk	TaskID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.business.Tables.employeestasks.Fields.taskID	ShortName			0	uk	TaskID				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private	Name			0	uk	Private				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private	Name			0	uk	Особисті				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.categories	Name			0	uk	Категорії				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.categories.Fields.categoryID	Name			0	uk	CategoryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.categories.Fields.categoryID	ShortName			0	uk	CategoryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.categories.Fields.categoryname	Name			0	uk	CategoryName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.categories.Fields.categoryname	ShortName			0	uk	CategName				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses	Name			0	uk	Addresses				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses	Name			0	uk	Адреси				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.addressID	Name			0	uk	AddressID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.addressID	ShortName			0	uk	AddressID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.firstname	Name			0	uk	FirstName				20220827 09:49:47
@@ -53463,8 +53463,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.title	ShortName			0	uk	Title				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.address	Name			0	uk	Address				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.address	ShortName			0	uk	Address				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.city	Name			0	uk	City				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.city	ShortName			0	uk	City				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.city	Name			0	uk	Місто				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.city	ShortName			0	uk	Місто				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.postalcode	Name			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.postalcode	ShortName			0	uk	PostalCode				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.stateorprovince	Name			0	uk	StateOrProvince				20220827 09:49:47
@@ -53481,27 +53481,27 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.emailaddress	ShortName			0	uk	EmailAddr				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.salutation	Name			0	uk	Salutation				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.salutation	ShortName			0	uk	Salutation				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.birthdate	Name			0	uk	Birthdate				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.birthdate	ShortName			0	uk	Birthdate				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.birthdate	Name			0	uk	Дата народження				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.birthdate	ShortName			0	uk	Дата народження				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.sendcard	Name			0	uk	SendCard				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.sendcard	ShortName			0	uk	SendCard				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.maritalstatus	Name			0	uk	MaritalStatus				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.maritalstatus	ShortName			0	uk	MaritlStat				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.spousename	Name			0	uk	SpouseName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.spousename	ShortName			0	uk	SpouseName				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.nickname	Name			0	uk	Nickname				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.nickname	ShortName			0	uk	Nickname				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.nickname	Name			0	uk	Прізвисько				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.nickname	ShortName			0	uk	Прізвисько				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.hobbies	Name			0	uk	Hobbies				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.hobbies	ShortName			0	uk	Hobbies				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.childrennames	Name			0	uk	ChildrenNames				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.childrennames	Name			0	uk	Імена дітей				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.childrennames	ShortName			0	uk	ChildName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.dateupdated	Name			0	uk	DateUpdated				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.addresses.Fields.dateupdated	ShortName			0	uk	DatUpdated				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory	Name			0	uk	HouseholdInventory				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory	Name			0	uk	Домашній_Інвентар				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.inventoryID	Name			0	uk	InventoryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.inventoryID	ShortName			0	uk	InventryID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.categoryID	Name			0	uk	CategoryID				20220827 09:49:47
@@ -53520,7 +53520,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.model	ShortName			0	uk	Model				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.modelnumber	Name			0	uk	ModelNumber				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.modelnumber	ShortName			0	uk	ModelNo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.serialnumber	Name			0	uk	SerialNumber				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.serialnumber	Name			0	uk	Серійний номер				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.serialnumber	ShortName			0	uk	SerialNo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.datepurchased	Name			0	uk	DatePurchased				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.datepurchased	ShortName			0	uk	DatePurch				20220827 09:49:47
@@ -53532,21 +53532,21 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.appraisedvalue	ShortName			0	uk	AppraisVal				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.insured	Name			0	uk	Insured				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.insured	ShortName			0	uk	Insured				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes	Name			0	uk	Recipes				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.householdinventory.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes	Name			0	uk	Рецепти				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.recipeID	Name			0	uk	RecipeID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.recipeID	ShortName			0	uk	RecipeID				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.name	Name			0	uk	Name				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.name	ShortName			0	uk	Name				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.name	Name			0	uk	Ім'я				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.name	ShortName			0	uk	Ім'я				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.description	Name			0	uk	Description				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.description	ShortName			0	uk	Descrption				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.source	Name			0	uk	Source				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.source	ShortName			0	uk	Source				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.source	Name			0	uk	Джерело				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.source	ShortName			0	uk	Джерело				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.whichmeal	Name			0	uk	WhichMeal				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.whichmeal	ShortName			0	uk	WhichMeal				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.vegetarian	Name			0	uk	Vegetarian				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.vegetarian	ShortName			0	uk	Vegetarian				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.vegetarian	Name			0	uk	Вегетаріанець				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.vegetarian	ShortName			0	uk	Вегетаріанець				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.timetoprepare	Name			0	uk	TimeToPrepare				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.timetoprepare	ShortName			0	uk	TimePrepar				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.numberofservings	Name			0	uk	NumberofServings				20220827 09:49:47
@@ -53560,10 +53560,10 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.instructions	Name			0	uk	Instructions				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.instructions	ShortName			0	uk	Instrction				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.utensils	Name			0	uk	Utensils				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.utensils	ShortName			0	uk	Utensils				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants	Name			0	uk	Plants				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.utensils	ShortName			0	uk	Приладдя				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.recipes.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants	Name			0	uk	Рослини				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.plantID	Name			0	uk	PlantID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.plantID	ShortName			0	uk	PlantID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.commonname	Name			0	uk	CommonName				20220827 09:49:47
@@ -53596,9 +53596,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.datewatered	ShortName			0	uk	DateWaterd				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs	Name			0	uk	Photographs				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.plants.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs	Name			0	uk	Фотографії				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.photoID	Name			0	uk	PhotoID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.photoID	ShortName			0	uk	PhotoID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.filmID	Name			0	uk	FilmID				20220827 09:49:47
@@ -53621,9 +53621,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.flash	ShortName			0	uk	Flash				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.printsize	Name			0	uk	PrintSize				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.printsize	ShortName			0	uk	PrintSize				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms	Name			0	uk	MiniatureFilms				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.photographs.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms	Name			0	uk	Мініплівки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.filmID	Name			0	uk	FilmID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.filmID	ShortName			0	uk	FilmID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.make	Name			0	uk	Make				20220827 09:49:47
@@ -53642,9 +53642,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.developedby	ShortName			0	uk	DevelopdBy				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.camera	Name			0	uk	Camera				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.camera	ShortName			0	uk	Camera				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection	Name			0	uk	DVD-Collection				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.miniaturefilms.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection	Name			0	uk	DVD-Колекція				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.dvdcollectionID	Name			0	uk	CollectionID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.dvdcollectionID	ShortName			0	uk	CollectnID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.movietitle	Name			0	uk	MovieTitle				20220827 09:49:47
@@ -53673,9 +53673,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.purchaseprice	ShortName			0	uk	PurchPrice				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.review	Name			0	uk	Review				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.review	ShortName			0	uk	Review				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection	Name			0	uk	CD-Collection				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dvdcollection.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection	Name			0	uk	CD-Колекція				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.cdcollectionID	Name			0	uk	CollectionID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.cdcollectionID	ShortName			0	uk	CollectnID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.albumtitle	Name			0	uk	AlbumTitle				20220827 09:49:47
@@ -53704,9 +53704,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.purchaseprice	ShortName			0	uk	PurchPrice				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.review	Name			0	uk	Review				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.review	ShortName			0	uk	Review				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library	Name			0	uk	Library				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.cdcollection.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library	Name			0	uk	Бібліотека				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.bookID	Name			0	uk	BookID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.bookID	ShortName			0	uk	BookID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.title	Name			0	uk	Title				20220827 09:49:47
@@ -53737,9 +53737,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.covertype	ShortName			0	uk	CoverType				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.editionnumber	Name			0	uk	EditionNumber				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.editionnumber	ShortName			0	uk	EditionNo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors	Name			0	uk	Authors				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.library.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors	Name			0	uk	Автори				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.authorID	Name			0	uk	AuthorID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.authorID	ShortName			0	uk	AuthorID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.firstname	Name			0	uk	FirstName				20220827 09:49:47
@@ -53748,8 +53748,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.lastname	ShortName			0	uk	LastName				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.nationality	Name			0	uk	Nationality				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.nationality	ShortName			0	uk	Nationlity				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthdate	Name			0	uk	Birthdate				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthdate	ShortName			0	uk	Birthdate				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthdate	Name			0	uk	Дата народження				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthdate	ShortName			0	uk	Дата народження				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthplace	Name			0	uk	Birthplace				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.birthplace	ShortName			0	uk	Birthplace				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.dateofdeath	Name			0	uk	DateofDeath				20220827 09:49:47
@@ -53760,9 +53760,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.majorinfluences	ShortName			0	uk	MajrInflue				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.photo	Name			0	uk	Photo				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.photo	ShortName			0	uk	Photo				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts	Name			0	uk	Accounts				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.authors.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts	Name			0	uk	Рахунки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.accountID	Name			0	uk	AccountID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.accountID	ShortName			0	uk	AccountID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.accountnumber	Name			0	uk	AccountNumber				20220827 09:49:47
@@ -53775,9 +53775,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.accounttype	ShortName			0	uk	AccountTyp				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.description	Name			0	uk	Description				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.description	ShortName			0	uk	Descrption				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments	Name			0	uk	Investments				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.accounts.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments	Name			0	uk	Інвестиції				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.investmentID	Name			0	uk	InvestmentID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.investmentID	ShortName			0	uk	InvestmtID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.accountID	Name			0	uk	AccountID				20220827 09:49:47
@@ -53790,9 +53790,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.securitytype	ShortName			0	uk	SecuriType				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.sharesowned	Name			0	uk	SharesOwned				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.sharesowned	ShortName			0	uk	ShareOwned				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog	Name			0	uk	ExerciseLog				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.investments.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog	Name			0	uk	Журнал_Тренувань				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.exerciselogID	Name			0	uk	LogID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.exerciselogID	ShortName			0	uk	LogID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.personID	Name			0	uk	PersonID				20220827 09:49:47
@@ -53815,9 +53815,9 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.caloriesburned	ShortName			0	uk	CalsBurned				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.hourssleep	Name			0	uk	HoursSleep				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.hourssleep	ShortName			0	uk	HoursSleep				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog	Name			0	uk	DietLog				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.exerciselog.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog	Name			0	uk	Журнал_Дієти				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.dietlogID	Name			0	uk	LogID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.dietlogID	ShortName			0	uk	LogID				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.personID	Name			0	uk	PersonID				20220827 09:49:47
@@ -53828,7 +53828,7 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.dateacquired	ShortName			0	uk	DateAcquir				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.whichmeal	Name			0	uk	WhichMeal				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.whichmeal	ShortName			0	uk	WhichMeal				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.gramscarbohydrates	Name			0	uk	GramsCarbohydrates				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.gramscarbohydrates	Name			0	uk	ГрамВуглеводів				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.gramscarbohydrates	ShortName			0	uk	GrCarbohyd				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.gramsprotein	Name			0	uk	GramsProtein				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.gramsprotein	ShortName			0	uk	GrsProtein				20220827 09:49:47
@@ -53840,8 +53840,8 @@ officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWiz
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.milligramssodium	ShortName			0	uk	MilligrSod				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.vitamins	Name			0	uk	Vitamins				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.vitamins	ShortName			0	uk	Vitamins				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.notes	Name			0	uk	Notes				20220827 09:49:47
-officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.notes	ShortName			0	uk	Notes				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.notes	Name			0	uk	Примітки				20220827 09:49:47
+officecfg	registry\data\org\openoffice\Office\TableWizard.xcu	0	value	..TableWizard.TableWizard.private.Tables.dietlog.Fields.notes	ShortName			0	uk	Примітки				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\UI.xcu	0	value	..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.text.TextDocument	DisplayName			0	uk	Текстові документи				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\UI.xcu	0	value	..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.sheet.SpreadsheetDocument	DisplayName			0	uk	Електронні таблиці				20220827 09:49:47
 officecfg	registry\data\org\openoffice\Office\UI.xcu	0	value	..UI.FilterClassification.GlobalFilters.Classes.com.sun.star.presentation.PresentationDocument	DisplayName			0	uk	Презентації				20220827 09:49:47
@@ -71036,7 +71036,7 @@ sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_INDEX				0	uk	По
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_POSTIT				0	uk	Коментар				20220827 09:49:47
 sw	source\ui\utlui\utlui.src	0	string	STR_CONTENT_TYPE_SINGLE_DRAWOBJECT				0	uk	Об'єкт рисунка				20220827 09:49:47
 sw	source\ui\utlui\utlui.src	0	string	STR_DEFINE_NUMBERFORMAT				0	uk	Додаткові формати...				20220827 09:49:47
-sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	uk	[System]				20220827 09:49:47
+sw	source\ui\utlui\utlui.src	0	string	RID_STR_SYSTEM				0	uk	[Система]				20220827 09:49:47
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_SPELL_WARN				0	uk	Інтерактивну перевірку орфографії\nвже увімкнено у іншому документі				20220827 09:49:47
 sw	source\ui\utlui\utlui.src	0	string	STR_MULT_INTERACT_HYPH_WARN				0	uk	Інтерактивну розстановку переносів\nвже увімкнено у іншому документі				20220827 09:49:47
 sw	source\ui\utlui\utlui.src	0	string	STR_SPELL_TITLE				0	uk	Перевірка орфографії				20220827 09:49:47

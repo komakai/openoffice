@@ -2372,7 +2372,7 @@ svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_NAVIGATOR			!defined _GLOBLMN_HRC	0
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_BIBLIOGRAPHY			!defined _GLOBLMN_HRC	0	ro	~Bază de date bibliografică				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_PLUGINS_ACTIVE			!defined _GLOBLMN_HRC	0	ro	Modu~l				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_IMAP			!defined _GLOBLMN_HRC	0	ro	Hartă a imaginii				20200411 15:09:53
-svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_OBJECT			!defined _GLOBLMN_HRC	0	ro	~Object				20200411 15:09:53
+svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_EDIT_OBJECT			!defined _GLOBLMN_HRC	0	ro	~Obiect				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_ATTR_ZOOM			!defined _GLOBLMN_HRC	0	ro	Zoom...				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEFUNCTIONBAR			!defined _GLOBLMN_HRC	0	ro	Bară de ~funcții				20200411 15:09:53
 svx	inc\globlmn_tmpl.hrc	0	#define	ITEM_VIEW_TOGGLEOBJECTBAR			!defined _GLOBLMN_HRC	0	ro	Bară de ~obiecte				20200411 15:09:53
@@ -2866,8 +2866,8 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	ro	
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	ro	Dată				20200411 15:09:53
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	ro	Comentariu				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH_STYLES				0	ro	Se includ stiluri				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ro	 (Search)				20200411 15:09:53
-svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ro	 (Replace)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_SEARCH				0	ro	(Caută)				20200411 15:09:53
+svx	source\dialog\srchdlg.src	0	string	RID_SVXSTR_REPLACE				0	ro	(Înlocuiește)				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_SEARCH			132	ro	~Caută după				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	fixedtext	RID_SVXDLG_SEARCH	FT_REPLACE			132	ro	Î~nlocuiește cu				20200411 15:09:53
 svx	source\dialog\srchdlg.src	0	pushbutton	RID_SVXDLG_SEARCH	BTN_SEARCH			50	ro	~Găsește				20200411 15:09:53
@@ -3110,7 +3110,7 @@ svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_OFF	HID_FONTWORK_TBI_SHADOW_OFF		0	ro	Fără umbră				20200411 15:09:53
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_NORMAL	HID_FONTWORK_TBI_SHADOW_NORMAL		0	ro	Vertical				20200411 15:09:53
 svx	source\dialog\fontwork.src	0	toolboxitem	RID_SVXDLG_FONTWORK.TBX_SHADOW	TBI_SHADOW_SLANT	HID_FONTWORK_TBI_SHADOW_SLANT		0	ro	Aplecat				20200411 15:09:53
-svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_X			48	ro	 degrees		Distance X		20200411 15:09:53
+svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_X			48	ro	 grade		Distance X		20200411 15:09:53
 svx	source\dialog\fontwork.src	0	metricfield	RID_SVXDLG_FONTWORK	MTR_FLD_SHADOW_Y			48	ro	-		Distance Y		20200411 15:09:53
 svx	source\dialog\fontwork.src	0	listbox	RID_SVXDLG_FONTWORK	CLB_SHADOW_COLOR			71	ro	-		Shadow Color		20200411 15:09:53
 svx	source\dialog\fontwork.src	0	dockingwindow	RID_SVXDLG_FONTWORK		CMD_SID_FONTWORK		89	ro	Fontwork				20200411 15:09:53
@@ -3548,7 +3548,7 @@ svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_NOIOSERVI
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ro	An error occurred while reading the form controls. The form layer has not been loaded.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_FORMS_READWRITEFAILED | ERRCODE_CLASS_WRITE) & ERRCODE_RES_MASK			0	ro	An error occurred while writing the form controls. The form layer has not been saved.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	(ERRCODE_SVX_BULLETITEM_NOBULLET | ERRCODE_CLASS_READ) & ERRCODE_RES_MASK			0	ro	A apărut o eroare la citirea uneia dintre buline. Nu toate bulinele au fost încărcate.				20200411 15:09:53
-svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ro	All changes to the Basic Code are lost. The original VBA Macro Code is saved instead.				20200411 15:09:53
+svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_MODIFIED_VBASIC_STORAGE & ERRCODE_RES_MASK			0	ro	Totate schimbările operate codului Basic au fost pierdute. Este salvat în schimb codul macro VBA original.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_VBASIC_STORAGE_EXIST & ERRCODE_RES_MASK			0	ro	Codul original VBA BASIC din document nu va fi salvat.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_WRONGPASS & ERRCODE_RES_MASK			0	ro	Parola este incorectă. Documentul nu poate fi deschis.				20200411 15:09:53
 svx	source\items\svxerr.src	0	string	RID_SVXERRCODE	ERRCODE_SVX_READ_FILTER_CRYPT & ERRCODE_RES_MASK			0	ro	The encryption method used in this document is not supported. Only Microsoft Office 97/2000 compatible password encryption is supported.				20200411 15:09:53
@@ -4456,7 +4456,7 @@ svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_ADD_CONDITION		HID_XFORMS_
 svx	source\form\datanavi.src	0	fixedtext	RID_SVXDLG_NAMESPACE_ITEM	FT_NAMESPACES			228	ro	~Namespaces				20200411 15:09:53
 svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_ADD_NAMESPACE			50	ro	~Adaugă...				20200411 15:09:53
 svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_EDIT_NAMESPACE			50	ro	~Editează...				20200411 15:09:53
-svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_DELETE_NAMESPACE			50	ro	~Delete				20200411 15:09:53
+svx	source\form\datanavi.src	0	pushbutton	RID_SVXDLG_NAMESPACE_ITEM	PB_DELETE_NAMESPACE			50	ro	~Șterge				20200411 15:09:53
 svx	source\form\datanavi.src	0	string	RID_SVXDLG_NAMESPACE_ITEM	STR_HEADER_PREFIX			50	ro	Prefix				20200411 15:09:53
 svx	source\form\datanavi.src	0	string	RID_SVXDLG_NAMESPACE_ITEM	STR_HEADER_URL			50	ro	URL				20200411 15:09:53
 svx	source\form\datanavi.src	0	modaldialog	RID_SVXDLG_NAMESPACE_ITEM		HID_XFORMS_NAMESPACEITEM_DLG		240	ro	Spații de nume pentru formulare				20200411 15:09:53
@@ -5697,7 +5697,7 @@ sw	source\ui\app\mn.src	0	string	MN_DRAWFORM_POPUPMENU				0	ro	Control				202004
 sw	source\ui\app\mn.src	0	string	MN_DRWTXT_POPUPMENU				0	ro	Desenează obiect text				20200411 15:09:53
 sw	source\ui\app\mn.src	0	menuitem	MN_REDCOMMENT	FN_DELETE_COMMENT	CMD_FN_DELETE_COMMENT		0	ro	Șterge modifi~cările la notă				20200411 15:09:53
 sw	source\ui\app\mn.src	0	string	MN_GRF_POPUPMENU				0	ro	Grafică				20200411 15:09:53
-sw	source\ui\app\mn.src	0	menuitem	MN_ALIGN_FRAME	MN_SUB_ALIGN	HID_MN_SUB_ALIGN		0	ro	~Arrange				20200411 15:09:53
+sw	source\ui\app\mn.src	0	menuitem	MN_ALIGN_FRAME	MN_SUB_ALIGN	HID_MN_SUB_ALIGN		0	ro	~Aranjare				20200411 15:09:53
 sw	source\ui\app\mn.src	0	menuitem	MN_ALIGN_FRAME.MN_FORMAT_FRM_HORZ	FN_FRAME_ALIGN_HORZ_LEFT	CMD_FN_FRAME_ALIGN_HORZ_LEFT		0	ro	~Stânga				20200411 15:09:53
 sw	source\ui\app\mn.src	0	menuitem	MN_ALIGN_FRAME.MN_FORMAT_FRM_HORZ	FN_FRAME_ALIGN_HORZ_CENTER	CMD_FN_FRAME_ALIGN_HORZ_CENTER		0	ro	~Centrat				20200411 15:09:53
 sw	source\ui\app\mn.src	0	menuitem	MN_ALIGN_FRAME.MN_FORMAT_FRM_HORZ	FN_FRAME_ALIGN_HORZ_RIGHT	CMD_FN_FRAME_ALIGN_HORZ_RIGHT		0	ro	D~reapta				20200411 15:09:53
@@ -6028,7 +6028,7 @@ sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_BEGINNING			182	ro	Deasu
 sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_END			182	ro	Dedesubt				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_ABOVE			182	ro	Deasupra				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_CP_BELOW			182	ro	Dedesubt				20200411 15:09:53
-sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_CATEGORY_NONE			182	ro	<None>				20200411 15:09:53
+sw	source\ui\frmdlg\cption.src	0	string	DLG_CAPTION	STR_CATEGORY_NONE			182	ro	<Niciuna>				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	modaldialog	DLG_CAPTION		HID_DLG_CAPTION		250	ro	Subtitrare				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	fixedline	DLG_SEQUENCE_OPTION	FL_HEADER			132	ro	Numerotare titluri după capitol				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	fixedtext	DLG_SEQUENCE_OPTION	FT_LEVEL			50	ro	Nive~l				20200411 15:09:53
@@ -6038,7 +6038,7 @@ sw	source\ui\frmdlg\cption.src	0	fixedline	DLG_SEQUENCE_OPTION	FL_CATANDFRAME			
 sw	source\ui\frmdlg\cption.src	0	fixedtext	DLG_SEQUENCE_OPTION	FT_CHARSTYLE			50	ro	Stilul de formatare al caracterelor				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	stringlist	DLG_SEQUENCE_OPTION.LB_CHARSTYLE	1			0	ro	<Niciunul>				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	checkbox	DLG_SEQUENCE_OPTION	CB_APPLYBAS			136	ro	~Aplică bordură și umbră				20200411 15:09:53
-sw	source\ui\frmdlg\cption.src	0	fixedline	DLG_SEQUENCE_OPTION	FL_ORDER			132	ro	Caption				20200411 15:09:53
+sw	source\ui\frmdlg\cption.src	0	fixedline	DLG_SEQUENCE_OPTION	FL_ORDER			132	ro	Titlu				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	fixedtext	DLG_SEQUENCE_OPTION	FT_ORDER			50	ro	Ordinea titlurilor				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	stringlist	DLG_SEQUENCE_OPTION.LB_ORDER	1			0	ro	Prima dată categoria				20200411 15:09:53
 sw	source\ui\frmdlg\cption.src	0	stringlist	DLG_SEQUENCE_OPTION.LB_ORDER	2			0	ro	Prima dată numerotarea				20200411 15:09:53
@@ -6307,7 +6307,7 @@ sw	source\ui\fldui\flddok.src	0	string	TP_FLD_DOK	STR_DOKDATEOFF			72	ro	D~ecala
 sw	source\ui\fldui\flddok.src	0	string	TP_FLD_DOK	STR_DOKTIMEOFF			72	ro	D~ecalaj în minute				20200411 15:09:53
 sw	source\ui\fldui\flddok.src	0	tabpage	TP_FLD_DOK		HID_FLD_DOK		260	ro	Document				20200411 15:09:53
 sw	source\ui\fldui\flddinf.src	0	fixedtext	TP_FLD_DOKINF	FT_DOKINFTYPE			76	ro	~Tip				20200411 15:09:53
-sw	source\ui\fldui\flddinf.src	0	fixedtext	TP_FLD_DOKINF	FT_DOKINFSELECTION			76	ro	S~elect				20200411 15:09:53
+sw	source\ui\fldui\flddinf.src	0	fixedtext	TP_FLD_DOKINF	FT_DOKINFSELECTION			76	ro	S~electare				20200411 15:09:53
 sw	source\ui\fldui\flddinf.src	0	stringlist	TP_FLD_DOKINF.LB_DOKINFSELECTION	1			0	ro	Autor				20200411 15:09:53
 sw	source\ui\fldui\flddinf.src	0	stringlist	TP_FLD_DOKINF.LB_DOKINFSELECTION	2			0	ro	Time				20200411 15:09:53
 sw	source\ui\fldui\flddinf.src	0	stringlist	TP_FLD_DOKINF.LB_DOKINFSELECTION	3			0	ro	Dată				20200411 15:09:53
@@ -6984,8 +6984,8 @@ sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	26			0	ro	Al op
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	27			0	ro	Al nouălea nivel de numerotare				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	itemlist	TP_CONDCOLL.STR_REGIONS	28			0	ro	Al zecelea nivel de numerotare				20200411 15:09:53
 sw	source\ui\chrdlg\ccoll.src	0	string	TP_CONDCOLL	STR_NOTEMPL			50	ro	<niciuna>				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ro	 (Paragraph Style: 				20200411 15:09:53
-sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ro	 (Page Style: 				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_TEXTCOLL_HEADER				0	ro	(Stil paragraf:				20200411 15:09:53
+sw	source\ui\chrdlg\chrdlg.src	0	string	STR_PAGEFMT_HEADER				0	ro	(Stil pagină:				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	string	SW_STR_NONE				0	ro	[Nimic]				20200411 15:09:53
 sw	source\ui\chrdlg\chrdlg.src	0	infobox	MSG_ILLEGAL_PAGENUM				0	ro	Page numbers cannot be applied to the current page. Even numbers can be used on left pages, odd numbers on right pages.				20200411 15:09:53
 sw	source\ui\chrdlg\paradlg.src	0	pageitem	DLG_PARA.1	TP_PARA_STD			0	ro	Spațiere și alinieri				20200411 15:09:53
@@ -7009,7 +7009,7 @@ sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_EXT			0	ro	Efecte 
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_POS			0	ro	Poziție				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_TWOLN			0	ro	Aranjament asiatic				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_CHAR_URL			0	ro	Legătură web				20200411 15:09:53
-sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ro	Background				20200411 15:09:53
+sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_CHAR.1	TP_BACKGROUND			0	ro	Fundal				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_CHAR				0	ro	Caracter				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	pageitem	DLG_DRAWCHAR.1	TP_CHAR_STD			0	ro	Font				20200411 15:09:53
 sw	source\ui\chrdlg\chardlg.src	0	tabdialog	DLG_DRAWCHAR				0	ro	Font				20200411 15:09:53
@@ -7064,7 +7064,7 @@ sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	4			0	ro	
 sw	source\ui\config\redlopt.src	0	stringlist	TP_REDLINE_OPT.LB_MARKPOS	5			0	ro	Marginea dinăuntru				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	fixedtext	TP_REDLINE_OPT	FT_LC_COL			70	ro	~Culoare				20200411 15:09:53
 sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_AUTHOR			70	ro	De autor				20200411 15:09:53
-sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	ro	[None]				20200411 15:09:53
+sw	source\ui\config\redlopt.src	0	string	TP_REDLINE_OPT	STR_NOTHING			70	ro	[Nimic]				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedline	TP_MAILCONFIG	FL_IDENTITY			248	ro	Informații despre utilizator				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_DISPLAYNAME			74	ro	~Numele dumneavoastră				20200411 15:09:53
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	TP_MAILCONFIG	FT_ADDRESS			74	ro	Adr~esă de email				20200411 15:09:53
@@ -7817,7 +7817,7 @@ sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_STD			0	ro	Fon
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_EXT			0	ro	Efecte pentru fonturi				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_POS			0	ro	Poziție				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_CHAR_TWOLN			0	ro	Aranjament asiatic				20200411 15:09:53
-sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ro	Background				20200411 15:09:53
+sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_1.1	TP_BACKGROUND			0	ro	Fundal				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	tabdialog	DLG_TEMPLATE_1				0	ro	Stil de caracter				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_STD			0	ro	Spațiere și paragrafări				20200411 15:09:53
 sw	source\ui\fmtui\tmpdlg.src	0	pageitem	DLG_TEMPLATE_2.1	TP_PARA_ALIGN			0	ro	Aliniere				20200411 15:09:53
@@ -10172,7 +10172,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_MAX			0	ro	MAX		
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_MIN			0	ro	MIN				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_PROD			0	ro	PRODUS				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_COUNT2			0	ro	NUMĂRARE.VALORI				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV			0	ro	STDEV				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV			0	ro	DEVST				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_STDDEV2			0	ro	DEVSTP				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_VAR			0	ro	VAR				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_PIVOTFUNC_VAR2			0	ro	VAR.P				20200411 15:09:53
@@ -10361,7 +10361,7 @@ sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_MODIFIED			0	ro	Modifi
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_PRINTED			0	ro	Tipărit				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_THEME			0	ro	Subiect				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_KEYWORDS			0	ro	Cuvinte cheie				20200411 15:09:53
-sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_COMMENT			0	ro	Comments				20200411 15:09:53
+sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_DOC_COMMENT			0	ro	Comentarii				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_BY			0	ro	prin 				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_ON			0	ro	pe				20200411 15:09:53
 sc	source\ui\src\globstr.src	0	string	RID_GLOBSTR	STR_RELOAD_TABLES			0	ro	Acest fișier conține legături la alte fișiere.\nDoriți să actualizați legăturile?				20200411 15:09:53
@@ -11843,7 +11843,7 @@ sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGH
 sc	source\ui\miscdlgs\highred.src	0	checkbox	RID_SCDLG_HIGHLIGHT_CHANGES	CB_HIGHLIGHT_REJECT			246	ro	A~rată modificările respinse				20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	imagebutton	RID_SCDLG_HIGHLIGHT_CHANGES	RB_ASSIGN			13	ro	-		Minimize/Maximize		20200411 15:09:53
 sc	source\ui\miscdlgs\highred.src	0	modelessdialog	RID_SCDLG_HIGHLIGHT_CHANGES		CMD_FID_CHG_ACCEPT		318	ro	Arată modificările				20200411 15:09:53
-sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ro	The document you are about to export has one or more protected items with password that cannot be exported. Please re-type your password to be able to export your document.				20200411 15:09:53
+sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DESC			190	ro	Documentul pe care îl exportați conține unul sau mai multe elemente protejate cu parolă ce nu pot fi exportate. Reintroduceți parola pentru a putea exporta documentul.				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedline	RID_SCDLG_RETYPEPASS	FL_DOCUMENT			190	ro	Protejare document				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	fixedtext	RID_SCDLG_RETYPEPASS	FT_DOCSTATUS			140	ro	Stare necunoscută				20200411 15:09:53
 sc	source\ui\miscdlgs\retypepassdlg.src	0	pushbutton	RID_SCDLG_RETYPEPASS	BTN_RETYPE_DOC			30	ro	Reintroduceți				20200411 15:09:53
@@ -13802,7 +13802,7 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	FirstName			0	ro	Prenume				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	LastName			0	ro	Nume				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	DisplayName			0	ro	Afișare nume				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	NickName			0	ro	Nickname				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	NickName			0	ro	Poreclă				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	PrimaryEmail			0	ro	Email				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	SecondEmail			0	ro	Email (2)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	PreferMailFormat			0	ro	Format corespondență				20200411 15:09:53
@@ -13813,7 +13813,7 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	CellularNumber			0	ro	Mobil				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeAddress			0	ro	Adresă 1				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeAddress2			0	ro	Adresă 2				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeCity			0	ro	City				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeCity			0	ro	Localitate				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeState			0	ro	Stat				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeZipCode			0	ro	Cod Poștal (Zip ) (acasă)				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	HomeCountry			0	ro	Țară				20200411 15:09:53
@@ -13835,7 +13835,7 @@ officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAcces
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom2			0	ro	Personalizat 2				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom3			0	ro	Personalizat 3				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Custom4			0	ro	Personalizat 4				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Notes			0	ro	Comments				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\DataAccess.xcu	0	value	..DataAccess.DriverSettings.com.sun.star.comp.sdbc.MozabDriver.ColumnAliases	Notes			0	ro	Comentarii				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbRelationWindowState.xcu	0	value	..DbRelationWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ro	Standard				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:Adjust	Label			0	ro	~Arată tot				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\MathCommands.xcu	0	value	..MathCommands.UserInterface.Commands..uno:ChangeAlignment	Label			0	ro	A~liniere...				20200411 15:09:53
@@ -13896,16 +13896,16 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..C
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/toolbar	UIName			0	ro	Unelte				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fullscreenbar	UIName			0	ro	Pe tot ecranul				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/viewerbar	UIName			0	ro	Standard (mod vizualizare)				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	ro	Drawing				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/drawbar	UIName			0	ro	Desen				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/mediaobjectbar	UIName			0	ro	Redare fișiere multimedia				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/colorbar	UIName			0	ro	Culoare				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/alignmentbar	UIName			0	ro	Aliniere				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	ro	Basic Shapes				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	ro	Block Arrows				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/flowchartshapes	UIName			0	ro	Flowchart				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/starshapes	UIName			0	ro	Stars and Banners				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/symbolshapes	UIName			0	ro	Symbol Shapes				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/calloutshapes	UIName			0	ro	Callouts				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/basicshapes	UIName			0	ro	Forme simple				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/arrowshapes	UIName			0	ro	Săgeți pline				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/flowchartshapes	UIName			0	ro	Organigramă				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/starshapes	UIName			0	ro	Steluțe și afișe				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/symbolshapes	UIName			0	ro	Forme de simboluri				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/calloutshapes	UIName			0	ro	Legende				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkobjectbar	UIName			0	ro	Fontwork				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcWindowState.xcu	0	value	..CalcWindowState.UIElements.States.private:resource/toolbar/fontworkshapetype	UIName			0	ro	Formă Fontwork				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\WriterFormWindowState.xcu	0	value	..WriterFormWindowState.UIElements.States.private:resource/toolbar/standardbar	UIName			0	ro	Standard				20200411 15:09:53
@@ -14368,7 +14368,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:DrawChart	Label			0	ro	Inserează diagramă				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditHeaderAndFooter	Label			0	ro	~Antete și subsoluri...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditLinks	Label			0	ro	~Editează legăturile...				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditLinks	ContextLabel			0	ro	Lin~ks...				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditLinks	ContextLabel			0	ro	Le~gături...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditPrintArea	Label			0	ro	~Editează zona de tipărit...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EditPrintArea	ContextLabel			0	ro	~Editează...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:EuroConverter	Label			0	ro	Convertor de euro				20200411 15:09:53
@@ -14442,7 +14442,7 @@ officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..Calc
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:Name	Label			0	ro	Redenumește pagina				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NextPage	Label			0	ro	Pagina următoare				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	Label			0	ro	Vedere ~normală				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ro	~Normal				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NormalViewMode	ContextLabel			0	ro	~Normală				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NoteVisible	Label			0	ro	Arată nota				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatDecDecimals	Label			0	ro	Format numeric: ștergere zecimale				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\CalcCommands.xcu	0	value	..CalcCommands.UserInterface.Commands..uno:NumberFormatIncDecimals	Label			0	ro	Format numeric: adăugare zecimale				20200411 15:09:53
@@ -14749,7 +14749,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCo
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBUserAdmin	Label			0	ro	Administrare utilizatori...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewAliases	Label			0	ro	Alias				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewForms	Label			0	ro	Formulare				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	ro	Functions				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewFunctions	Label			0	ro	Funcții				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewQueries	Label			0	ro	Interogări				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewReports	Label			0	ro	Rapoarte				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DbuCommands.xcu	0	value	..DbuCommands.UserInterface.Commands..uno:DBViewTableNames	Label			0	ro	Nume tabel				20200411 15:09:53
@@ -16158,7 +16158,7 @@ officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MasterPage	Label			0	ro	~Principal				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureAttributes	Label			0	ro	Dimen~siuni...				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MeasureLine	Label			0	ro	Linie de cotă				20200411 15:09:53
-officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Mirror	Label			0	ro	Flip				20200411 15:09:53
+officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:Mirror	Label			0	ro	Inversează				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MirrorHorz	Label			0	ro	~Orizontal				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:MirrorVert	Label			0	ro	~Vertical				20200411 15:09:53
 officecfg	registry\data\org\openoffice\Office\UI\DrawImpressCommands.xcu	0	value	..DrawImpressCommands.UserInterface.Commands..uno:ModifyField	Label			0	ro	Câmpur~i...				20200411 15:09:53
@@ -17462,7 +17462,7 @@ desktop	source\migration\wizard.src	0	string	STR_STATE_USER				0	ro	Nume de util
 desktop	source\migration\wizard.src	0	string	STR_STATE_UPDATE_CHECK				0	ro	Actualizare online				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_STATE_REGISTRATION				0	ro	Înregistrare				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_WELCOME_MIGRATION				0	ro	Acest asistent vă va ghida pe parcursul acordului de licențiere, transferului datelor de utilizator din %OLD_VERSION și înregistrării %PRODUCTNAME.\n\nApăsați „Înainte” pentru a continua.				20200411 15:09:53
-desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ro	This wizard will guide you through the setup of %PRODUCTNAME.\n\nClick 'Next' to continue.				20200411 15:09:53
+desktop	source\migration\wizard.src	0	string	STR_WELCOME_WITHOUT_LICENSE				0	ro	Acest asistent vă va ghida pe parcursul înregistrării %PRODUCTNAME.\n\nApăsați „Înainte” pentru a continua.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_FINISH				0	ro	În~cheiere				20200411 15:09:53
 desktop	source\migration\wizard.src	0	string	STR_REGISTRATION_OOO				0	ro	Aveți acum posibilitatea de a sprijini și de a contribui la comunitatea Open Source cu cea mai rapidă creștere din lume. \n\nAjutați-ne să dovedim că %PRODUCTNAME a câștigat deja o cotă de piață semnificativă înregistrându-vă.\n\nÎnregistrarea este voluntară și nu implică obligații.				20200411 15:09:53
 desktop	source\migration\wizard.src	0	errorbox	ERRBOX_REG_NOSYSBROWSER				0	ro	A intervenit o eroare la pornirea navigatorului.\nVă rugăm să verificați setările %PRODUCTNAME și ale navigatorului.				20200411 15:09:53
@@ -18413,7 +18413,7 @@ basctl	source\basicide\macrodlg.src	0	pushbutton	RID_MACROCHOOSER	RID_PB_NEWLIB	
 basctl	source\basicide\macrodlg.src	0	pushbutton	RID_MACROCHOOSER	RID_PB_NEWMOD			50	ro	M~odul nou				20200411 15:09:53
 basctl	source\basicide\macrodlg.src	0	pushbutton	RID_MACROCHOOSER	RID_PB_DEL			50	ro	~Șterge				20200411 15:09:53
 basctl	source\basicide\macrodlg.src	0	pushbutton	RID_MACROCHOOSER	RID_PB_ORG			50	ro	~Organizator...				20200411 15:09:53
-basctl	source\basicide\macrodlg.src	0	modaldialog	RID_MACROCHOOSER				287	ro	%PRODUCTNAME Basic Macros				20200411 15:09:53
+basctl	source\basicide\macrodlg.src	0	modaldialog	RID_MACROCHOOSER				287	ro	%NUMEPRODUS Macro-uri Basic				20200411 15:09:53
 basctl	source\basicide\macrodlg.src	0	string	RID_STR_STDMACRONAME				287	ro	Macro-comandă				20200411 15:09:53
 basctl	source\basicide\macrodlg.src	0	string	RID_STR_BTNDEL				287	ro	~Șterge				20200411 15:09:53
 basctl	source\basicide\macrodlg.src	0	string	RID_STR_BTNNEW				287	ro	~Nou				20200411 15:09:53
@@ -18685,7 +18685,7 @@ sd	source\ui\app\strings.src	0	string	STR_SCALE_OBJECTS				0	ro	Formatul noii pa
 sd	source\ui\app\strings.src	0	string	STR_CREATE_PAGES				0	ro	Crează diapozitive				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEFORMAT				0	ro	Modifică format pagină				20200411 15:09:53
 sd	source\ui\app\strings.src	0	string	STR_UNDO_CHANGE_PAGEBORDER				0	ro	Modifică margini pagină				20200411 15:09:53
-sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ro	~Edit				20200411 15:09:53
+sd	source\ui\app\strings.src	0	string	STR_EDIT_OBJ				0	ro	~Editare				20200411 15:09:53
 sd	source\ui\app\strings.src	0	fixedtext	RID_UNDO_DELETE_WARNING	FT_UNDO_DELETE_WARNING			175	ro	Această acțiune elimină lista acțiunilor care \nnu pot fi anulate. Modificările anterioare aplicate documentului sunt încă valide,\ndar nu pot fi anulate. Doriți să continuați și \nastfel să atribuiți diapozitivului noul său design ?				20200411 15:09:53
 sd	source\ui\app\strings.src	0	checkbox	RID_UNDO_DELETE_WARNING	CB_UNDO_DELETE_DISABLE			175	ro	~Nu arăta acest avertisment pe viitor				20200411 15:09:53
 sd	source\ui\app\strings.src	0	modaldialog	RID_UNDO_DELETE_WARNING		HID_UNDO_DELETE_WARNING		175	ro	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
@@ -19106,7 +19106,7 @@ sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP.DUMMY+12	SI
 sd	source\ui\app\popup.src	0	menuitem	RID_DRAW_TABLEOBJ_INSIDE_POPUP	DUMMY+12			0	ro	~Coloană				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_INSERTLAYER	CMD_SID_INSERTLAYER		0	ro	~Inserează un strat...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_MODIFYLAYER	CMD_SID_MODIFYLAYER		0	ro	~Modifică stratul...				20200411 15:09:53
-sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ro	Delete ~Layer...				20200411 15:09:53
+sd	source\ui\app\popup.src	0	menuitem	RID_LAYERTAB_POPUP	SID_DELETE_LAYER	CMD_SID_DELETE_LAYER		0	ro	Șterge stratu~l...				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_ALL_SLIDES	CMD_SID_TP_APPLY_TO_ALL_SLIDES		0	ro	~Aplică tuturor diapozitivelor				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_APPLY_TO_SELECTED_SLIDES	CMD_SID_TP_APPLY_TO_SELECTED_SLIDES		0	ro	Aplică diapozitivelor ~selectate				20200411 15:09:53
 sd	source\ui\app\popup.src	0	menuitem	RID_TASKPANE_MASTERPAGESSELECTOR_POPUP	SID_TP_SHOW_LARGE_PREVIEW	CMD_SID_TP_SHOW_LARGE_PREVIEW		0	ro	Arată previzua~lizarea mare				20200411 15:09:53
@@ -19346,7 +19346,7 @@ sd	source\ui\dlg\tpoption.src	0	fixedtext	TP_OPTIONS_MISC	FT_PAGEWIDTH			49	ro	~
 sd	source\ui\dlg\tpoption.src	0	fixedtext	TP_OPTIONS_MISC	FT_PAGEHEIGHT			49	ro	Î~nălțime de pagină				20200411 15:09:53
 sd	source\ui\dlg\tpoption.src	0	tabpage	TP_OPTIONS_MISC		HID_SD_OPTIONS_MISC		260	ro	Alt				20200411 15:09:53
 sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_LINE			0	ro	Linie				20200411 15:09:53
-sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_AREA			0	ro	Area				20200411 15:09:53
+sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_AREA			0	ro	Arie				20200411 15:09:53
 sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_SHADOW			0	ro	Umbră				20200411 15:09:53
 sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_TRANSPARENCE			0	ro	Transparență				20200411 15:09:53
 sd	source\ui\dlg\prltempl.src	0	pageitem	TAB_PRES_LAYOUT_TEMPLATE.1	RID_SVXPAGE_CHAR_NAME			0	ro	Font				20200411 15:09:53
@@ -19526,7 +19526,7 @@ sd	source\ui\dlg\dlgass.src	0	okbutton	DLG_ASS	BUT_FINISH			50	ro	~Creează				2
 sd	source\ui\dlg\dlgass.src	0	string	DLG_ASS	STR_OPEN			50	ro	~Deschide				20200411 15:09:53
 sd	source\ui\dlg\dlgass.src	0	string	DLG_ASS	STR_CREATE			50	ro	~Creează				20200411 15:09:53
 sd	source\ui\dlg\dlgass.src	0	modaldialog	DLG_ASS		HID_SD_AUTOPILOT_PAGE1		272	ro	Asistent de prezentare				20200411 15:09:53
-sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_STD_PARAGRAPH			0	ro	Indents & Spacing				20200411 15:09:53
+sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_STD_PARAGRAPH			0	ro	Paragrafare și spațiere				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_ALIGN_PARAGRAPH			0	ro	Aliniere				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_PARA_ASIAN			0	ro	Tipografie asiatică				20200411 15:09:53
 sd	source\ui\dlg\paragr.src	0	pageitem	TAB_PARAGRAPH.1	RID_SVXPAGE_TABULATOR			0	ro	Tabulatori				20200411 15:09:53
@@ -19710,7 +19710,7 @@ sd	source\ui\animations\SlideTransitionPane.src	0	checkbox	DLG_SLIDE_TRANSITION_
 sd	source\ui\animations\SlideTransitionPane.src	0	fixedline	DLG_SLIDE_TRANSITION_PANE	FL_ADVANCE_SLIDE			1	ro	Avansare diapozitiv				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_ON_MOUSE	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_ON_MOUSE		1	ro	La clicul mausului				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	radiobutton	DLG_SLIDE_TRANSITION_PANE	RB_ADVANCE_AUTO	HID_SD_SLIDETRANSITIONPANE_RB_ADVANCE_AUTO		1	ro	Automat după				20200411 15:09:53
-sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	ro	 sec				20200411 15:09:53
+sd	source\ui\animations\SlideTransitionPane.src	0	metricfield	DLG_SLIDE_TRANSITION_PANE	MF_ADVANCE_AUTO_AFTER	HID_SD_SLIDETRANSITIONPANE_MF_ADVANCE_AUTO_AFTER		1	ro	sec.				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_APPLY_TO_ALL	HID_SD_SLIDETRANSITIONPANE_PB_APPLY_TO_ALL		1	ro	Aplică tuturor diapozitivelor				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_PLAY	HID_SD_SLIDETRANSITIONPANE_PB_PLAY		1	ro	Redare				20200411 15:09:53
 sd	source\ui\animations\SlideTransitionPane.src	0	pushbutton	DLG_SLIDE_TRANSITION_PANE	PB_SLIDE_SHOW	HID_SD_SLIDETRANSITIONPANE_PB_SLIDE_SHOW		1	ro	Prezentare				20200411 15:09:53
@@ -19744,7 +19744,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	2			0	ro	Cu precedentul				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_DURATION.LB_START	3			0	ro	După precedentul				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_START_DELAY			0	ro	Întârziere				20200411 15:09:53
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	ro	 sec				20200411 15:09:53
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_DURATION	MF_START_DELAY			0	ro	sec.				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_DURATION			0	ro	Viteză				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	fixedtext	RID_TP_CUSTOMANIMATION_DURATION	FT_REPEAT			0	ro	Repetă				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_DURATION	CBX_REWIND			0	ro	Derulează înapoi la sfârșitul redării				20200411 15:09:53
@@ -19761,7 +19761,7 @@ sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIM
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	6			0	ro	După paragrafe de nivel 4				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	stringlist	RID_TP_CUSTOMANIMATION_TEXT.LB_GROUP_TEXT	7			0	ro	După paragrafe de nivel 5				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_GROUP_AUTO			0	ro	Automat după				20200411 15:09:53
-sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	ro	 sec				20200411 15:09:53
+sd	source\ui\animations\CustomAnimationDialog.src	0	metricfield	RID_TP_CUSTOMANIMATION_TEXT	MF_GROUP_AUTO			0	ro	sec.				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_ANIMATE_FORM			0	ro	Animează forma anexată				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	checkbox	RID_TP_CUSTOMANIMATION_TEXT	CBX_REVERSE			0	ro	În ordine inversă				20200411 15:09:53
 sd	source\ui\animations\CustomAnimationDialog.src	0	tabpage	RID_TP_CUSTOMANIMATION_TEXT				0	ro	Animație de text				20200411 15:09:53
@@ -20479,7 +20479,7 @@ extensions	source\dbpilots\commonpagesdbp.src	0	string	RID_STR_TYPE_COMMAND				0
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING				0	ro	Verificare...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_CHECKING_ERR				0	ro	Verificarea pentru actualizare a eșuat.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_NO_UPD_FOUND				0	ro	%PRODUCTNAME %PRODUCTVERSION este actualizat.				20200411 15:09:53
-extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ro	%PRODUCTNAME %NEXTVERSION is available.\n\nThe installed version is %PRODUCTNAME %PRODUCTVERSION.\n\nNote: Before downloading an update, please ensure that you have sufficient access rights to install it.\nA password, usually the administrator's or root password, may be required.				20200411 15:09:53
+extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_UPD_FOUND				0	ro	Este disponibil %PRODUCTNAME %NEXTVERSION.\n\nVersiunea instalată este %PRODUCTNAME %PRODUCTVERSION.\n\nNotă: Înainte de a descărca o actualizare, asigurați-vă că aveți suficiente drepturi de acces pentru a o instala.\nPoate fi necesară o parolă, de obicei parola de root.				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DLG_TITLE				0	ro	Verificare actualizări				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_PAUSE				0	ro	Descărcarea %PRODUCTNAME %NEXTVERSION oprită la...				20200411 15:09:53
 extensions	source\update\check\updatehdl.src	0	string	RID_UPDATE_STR_DOWNLOAD_ERR				0	ro	Descărcarea %PRODUCTNAME %NEXTVERSION înfrânată la				20200411 15:09:53
@@ -21992,7 +21992,7 @@ filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_IMPORT_EXPORT		
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_EXPORT_ONLY				0	ro	exportă filtru				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_WARN_DELETE				0	ro	Doriți să ștergeți filtrul XML „%s”? Această acțiune este ireversibilă.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_FILTER_NAME_EXISTS				0	ro	Există deja un filtru XML cu numele „%s”. Introduceți un alt nume.				20200411 15:09:53
-filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ro	The name for the user interface '%s1' is already used by the XML filter '%s2'. Please enter a different name.				20200411 15:09:53
+filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_TYPE_NAME_EXISTS				0	ro	Numele pentru interfața cu utilizatorul „%s1” este folosită deja de filtrul XML „%s”. Introduceți un alt nume.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_DTD_NOT_FOUND				0	ro	DTD nu poate fi găsit. Vă rugăm introduceți o cale validă.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_EXPORT_XSLT_NOT_FOUND				0	ro	XSLT pentru export nu poate fi găsit. Vă rugăm introduceți o cale validă.				20200411 15:09:53
 filter	source\xsltdialog\xmlfilterdialogstrings.src	0	string	STR_ERROR_IMPORT_XSLT_NOT_FOUND				0	ro	XSLT pentru import nu poate fi găsit. Vă rugăm introduceți o cale validă.				20200411 15:09:53
@@ -22574,7 +22574,7 @@ vcl	source\src\helptext.src	0	string	SV_SHORTCUT_SPLITTER				0	ro	Split window s
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_SERVICENOTAVAILABLE				0	ro	The component (%s) could not be loaded.\nPlease start setup with the repair option.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTHINTAGAIN				0	ro	Nu arăta această informație pe viitor.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTASKAGAIN				0	ro	Nu arăta această întrebare pe viitor.				20200411 15:09:53
-vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ro	Do not show this warning again.				20200411 15:09:53
+vcl	source\src\stdtext.src	0	string	SV_STDTEXT_DONTWARNAGAIN				0	ro	Nu arăta acest avertisment pe viitor.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_WRONG_VERSION				0	ro	Versiune greșită				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_BRIDGE_MSG				0	ro	%PRODUCTNAME %PRODUCTVERSION requires a Java Access Bridge 1.0.3 or later version to support accessibility.				20200411 15:09:53
 vcl	source\src\stdtext.src	0	string	SV_ACCESSERROR_OK_CANCEL_MSG				0	ro	Click '%OK' to start %PRODUCTNAME %PRODUCTVERSION without accessibility support, or click '%CANCEL' to exit %PRODUCTNAME %PRODUCTVERSION.				20200411 15:09:53
@@ -69623,7 +69623,7 @@ cui	source\customize\cfg.src	0	pushbutton	MD_ICONSELECTOR	BTN_DELETE			50	ro	Şt
 cui	source\customize\cfg.src	0	fixedtext	MD_ICONSELECTOR	FT_NOTE			200	ro	Notă:\nMărimea unei pictograme ar trebui să fie de 16x16 pixeli pentru a obține cea mai bună calitate. Pictogramele de alte mărimi vor fi re-dimensionate automat.				20200411 15:09:53
 cui	source\customize\cfg.src	0	modaldialog	MD_ICONSELECTOR		HID_SVX_CONFIG_ICON_SELECTOR		240	ro	Schimbă pictogramă				20200411 15:09:53
 cui	source\customize\cfg.src	0	fixedtext	MD_ICONCHANGE	FTCHGE_DESCRIPTION			200	ro	Fişierele enumerate mai jos nu au putut fi importate.\nFormatul fişierului nu a putut fi procesat.				20200411 15:09:53
-cui	source\customize\cfg.src	0	modaldialog	MD_ICONCHANGE				200	ro	%PRODUCTNAME %PRODUCTVERSION				20200411 15:09:53
+cui	source\customize\cfg.src	0	modaldialog	MD_ICONCHANGE				200	ro	%NUMEPRODUS%VERSIUNEPRODUS				20200411 15:09:53
 cui	source\customize\cfg.src	0	string	RID_SVXSTR_IMPORT_ICON_ERROR				200	ro	Fişierele enumerate mai jos nu au putut fi importate. Formatul fişierului nu a putut fi procesat.				20200411 15:09:53
 cui	source\customize\cfg.src	0	string	RID_SVXSTR_DELETE_ICON_CONFIRM				200	ro	Sunteți sigur cā vreți să ştergeți imaginea?				20200411 15:09:53
 cui	source\customize\cfg.src	0	string	RID_SVXSTR_REPLACE_ICON_WARNING				200	ro	Pictograma %NUMEPICTOGRAMĂ este deja conținută în lista de imagini.\nVreți să înlocuiți pictograma existentă?				20200411 15:09:53
@@ -69667,13 +69667,13 @@ cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_KEYBOARD	STR_LOADACCELCONFI
 cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_KEYBOARD	STR_SAVEACCELCONFIG			75	ro	Salvează configurația tastaturii				20200411 15:09:53
 cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_KEYBOARD	STR_FILTERNAME_CFG			75	ro	Configurare (*.cfg)				20200411 15:09:53
 cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_MYMACROS			75	ro	Macro-urile mele				20200411 15:09:53
-cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_PRODMACROS			75	ro	%PRODUCTNAME Macros				20200411 15:09:53
+cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_PRODMACROS			75	ro	%NUMEPRODUS Macro-uri				20200411 15:09:53
 cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_BASICMACROS			75	ro	Macro-uri DE BAZA				20200411 15:09:53
-cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_DLG_MACROS			75	ro	%PRODUCTNAME Macros				20200411 15:09:53
+cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_DLG_MACROS			75	ro	%NUMEPRODUS Macro-uri				20200411 15:09:53
 cui	source\customize\acccfg.src	0	string	RID_SVXPAGE_CONFIGGROUPBOX	STR_GROUP_STYLES			75	ro	Stiluri				20200411 15:09:53
 cui	source\customize\selector.src	0	#define	FIXEDTEXT_DIALOG_DESCRIPTION				0	ro	Selectați biblioteca care conține macro-ul dorit. Apoi selectați macro-ul din „Nume macro”.				20200411 15:09:53
 cui	source\customize\selector.src	0	string	STR_SELECTOR_ADD_COMMANDS				0	ro	Adaugă comenzi				20200411 15:09:53
-cui	source\customize\selector.src	0	string	STR_SELECTOR_MACROS				0	ro	%PRODUCTNAME Macros				20200411 15:09:53
+cui	source\customize\selector.src	0	string	STR_SELECTOR_MACROS				0	ro	%NUMEPRODUS Macro-uri				20200411 15:09:53
 cui	source\customize\selector.src	0	string	STR_SELECTOR_CATEGORIES				0	ro	~Categorie				20200411 15:09:53
 cui	source\customize\selector.src	0	string	STR_SELECTOR_COMMANDS				0	ro	Comenzi				20200411 15:09:53
 cui	source\customize\selector.src	0	string	STR_SELECTOR_ADD				0	ro	Adaugă				20200411 15:09:53
@@ -69683,7 +69683,7 @@ cui	source\customize\selector.src	0	string	STR_SELECTOR_ADD_COMMANDS_DESCRIPTION
 cui	source\customize\selector.src	0	string	STR_BASICMACROS				0	ro	Macro-uri DE BAZA				20200411 15:09:53
 cui	source\customize\selector.src	0	fixedtext	RID_DLG_SCRIPTSELECTOR	TXT_SELECTOR_CATEGORIES			83	ro	Bibliotecă				20200411 15:09:53
 cui	source\customize\selector.src	0	string	RID_DLG_SCRIPTSELECTOR.BOX_SELECTOR_CATEGORIES	STR_MYMACROS			0	ro	Macro-urile mele				20200411 15:09:53
-cui	source\customize\selector.src	0	string	RID_DLG_SCRIPTSELECTOR.BOX_SELECTOR_CATEGORIES	STR_PRODMACROS			0	ro	%PRODUCTNAME Macros				20200411 15:09:53
+cui	source\customize\selector.src	0	string	RID_DLG_SCRIPTSELECTOR.BOX_SELECTOR_CATEGORIES	STR_PRODMACROS			0	ro	%NUMEPRODUS Macro-uri				20200411 15:09:53
 cui	source\customize\selector.src	0	fixedtext	RID_DLG_SCRIPTSELECTOR	TXT_SELECTOR_COMMANDS			93	ro	Nume macro-comandă				20200411 15:09:53
 cui	source\customize\selector.src	0	fixedline	RID_DLG_SCRIPTSELECTOR	GRP_SELECTOR_DESCRIPTION			224	ro	Descriere				20200411 15:09:53
 cui	source\customize\selector.src	0	modelessdialog	RID_DLG_SCRIPTSELECTOR		HID_SELECTOR_DIALOG		256	ro	Selector macro-comandă				20200411 15:09:53
@@ -71919,7 +71919,7 @@ dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORTS_HELP_TEXT_WIZARD				0	ro
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT				0	ro	Creați un formular specificând sursa înregistrărilor, controalele și proprietățile lor.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_REPORT_HELP_TEXT				0	ro	Creați un raport specificând sursa de date, comenzile și caracteristicile comenzii.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_FORMS_HELP_TEXT_WIZARD				0	ro	Asistentul vă va ghida pașii necesari pentru a crea un formular.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ro	Create a query by specifying the filters, input tables, field names, and properties for sorting or grouping.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT				0	ro	Creați o interogare specificând filtrele, tabelele de intrare, numele câmpurilor și proprietăți pentru sortare sau grupare.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_SQL				0	ro	Create a query by entering an SQL statement directly.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_QUERIES_HELP_TEXT_WIZARD				0	ro	Asistentul vă va ghida pașii necesari pentru a crea o interogare.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_TABLES_HELP_TEXT_DESIGN				0	ro	Creați un tabel specificând numele câmpurilor și proprietățile lor, precum și tipul datelor.				20200411 15:09:53
@@ -71942,7 +71942,7 @@ dbaccess	source\ui\app\app.src	0	string	STR_FRM_LABEL				0	ro	Nume f~ormular				
 dbaccess	source\ui\app\app.src	0	string	STR_RPT_LABEL				0	ro	Nume ~raport				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_FOLDER_LABEL				0	ro	Nume d~osar				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS				0	ro	Documentul conține formulare sau rapoarte cu macrouri încorporate.				20200411 15:09:53
-dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ro	Macros should be embedded into the database document itself.\n\nYou can continue to use your document as before, however, you are encouraged to migrate your macros. The menu item 'Tools - Migrate Macros...' will assist you with this.\n\nNote that you won't be able to embed macros into the database document itself until this migration is done.				20200411 15:09:53
+dbaccess	source\ui\app\app.src	0	string	STR_SUB_DOCS_WITH_SCRIPTS_DETAIL				0	ro	Macrourile ar trebui să fie încorporate chiar în baza de date.\n\nPuteți continua sa folosiți documentul ca și până acum, dar vă încurajăm să migrați macrourile. Elementul de meniu „Unelte / Migrează macrouri ...” vă va asista în acest scop.\n\nLuați aminte că nu veți putea încorpora macrouri în baza de date până când nu este  făcută această migrare. 				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_EMBEDDED_DATABASE				0	ro	Bază de date încorporată				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_NO_DIFF_CAT				0	ro	You cannot select different categories.				20200411 15:09:53
 dbaccess	source\ui\app\app.src	0	string	RID_STR_UNSUPPORTED_OBJECT_TYPE				0	ro	Unsupported object type found ($type$).				20200411 15:09:53
@@ -72144,8 +72144,8 @@ dbaccess	source\ui\querydesign\query.src	0	string	STR_QRY_CHECK_CASESENSITIVE			
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERYDESIGN				0	ro	- %PRODUCTNAME Base: Creare vizuală a unei interogări				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_VIEWDESIGN				0	ro	 - %PRODUCTNAME Base: Design de vedere				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	STR_QUERY_SAVEMODIFIED				0	ro	$object$ a fost schimbat.\nDoriți să salvați schimbările?				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	ro	$object$ is based on an SQL command which could not be parsed.				20200411 15:09:53
-dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	ro	$object$ will be opened in SQL view.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_ERROR_PARSING_STATEMENT				0	ro	$object$ e bazat pe o comandă SQL ce nu poate fi analizată.				20200411 15:09:53
+dbaccess	source\ui\querydesign\query.src	0	string	STR_INFO_OPENING_IN_SQL_VIEW				0	ro	$object$ va fi deschis într-o vedere SQL.				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	1			0	ro	Vederea de tabel				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	2			0	ro	Interogarea				20200411 15:09:53
 dbaccess	source\ui\querydesign\query.src	0	string	RSC_QUERY_OBJECT_TYPE	3			0	ro	Interogarea SQL				20200411 15:09:53
@@ -72243,7 +72243,7 @@ dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_USERADMIN_NOT_AVAILABLE				0	r
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedline	DLG_PASSWORD	FL_USER			0	ro	Utilizator "$name$: $"				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_OLDPASSWORD			0	ro	P~arolă veche				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD			0	ro	~Parolă				20200411 15:09:53
-dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ro	~Confirm password				20200411 15:09:53
+dbaccess	source\ui\dlg\UserAdmin.src	0	fixedtext	DLG_PASSWORD	FT_PASSWORD_REPEAT			0	ro	~Confirmați parola				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	modaldialog	DLG_PASSWORD		HID_DLG_PASSWORD		0	ro	Schimbare parolă				20200411 15:09:53
 dbaccess	source\ui\dlg\UserAdmin.src	0	string	STR_ERROR_PASSWORDS_NOT_IDENTICAL				0	ro	Parolele nu se potrivesc. Vă rugăm să introduceți parola din nou.				20200411 15:09:53
 dbaccess	source\ui\dlg\dsselect.src	0	fixedtext	DLG_DATASOURCE_SELECTION	FT_DESCRIPTION			154	ro	Alegeți o sursă de date:				20200411 15:09:53
@@ -72500,7 +72500,7 @@ dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_ADABAS_DATABASE_NAME				0	r
 dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_MSACCESS_MDB_FILE				0	ro	Fișierul cu baza de date Microsoft Access				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_NO_ADDITIONAL_SETTINGS				0	ro	Nu mai sunt necesare alte setări. Pentru a verifica dacă conexiunea funcționează, apăsați butonul „%test”.				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_COMMONURL				0	ro	URL sursă de date				20200411 15:09:53
-dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_HOSTNAME				0	ro	~Host name				20200411 15:09:53
+dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_HOSTNAME				0	ro	~Nume de gazdă				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_MOZILLA_PROFILE_NAME				0	ro	Nume profil ~Mozilla				20200411 15:09:53
 dbaccess	source\ui\dlg\AutoControls.src	0	string	STR_THUNDERBIRD_PROFILE_NAME				0	ro	Nume profil ~Thunderbird				20200411 15:09:53
 dbaccess	source\ui\dlg\RelationDlg.src	0	fixedline	DLG_REL_PROPERTIES.WND_CONTROL	FL_INVOLVED_TABLES			174	ro	Tabele implicate				20200411 15:09:53
@@ -72627,7 +72627,7 @@ dbaccess	source\core\resource\strings.src	0	string	RID_STR_NAME_ALREADY_USED				
 dbaccess	source\core\resource\strings.src	0	string	RID_STR_OBJECT_CONTAINER_MISMATCH				0	ro	Acest obiect nu poate fi parte a acestui container.				20200411 15:09:53
 dbaccess	source\core\resource\strings.src	0	string	RID_STR_OBJECT_ALREADY_CONTAINED				0	ro	Obiectul original este deja, cu un nume diferit, parte a acestui container.				20200411 15:09:53
 dbaccess	source\core\resource\strings.src	0	string	RID_STR_NAME_NOT_FOUND				0	ro	Documentul „$name$” nu poate fi găsit.				20200411 15:09:53
-dbaccess	source\core\resource\strings.src	0	string	RID_STR_ERROR_WHILE_SAVING				0	ro	Could not save the document to $location$:\n$message$				20200411 15:09:53
+dbaccess	source\core\resource\strings.src	0	string	RID_STR_ERROR_WHILE_SAVING				0	ro	Nu se poate salva documentul:\n\n$except$:\n$message$				20200411 15:09:53
 dbaccess	source\core\resource\strings.src	0	string	RID_NO_SUCH_DATA_SOURCE				0	ro	Error accessing data source '$name$':\n$error$				20200411 15:09:53
 dbaccess	source\core\resource\strings.src	0	string	RID_STR_NO_SUB_FOLDER				0	ro	There exists no folder named "$folder$".				20200411 15:09:53
 dbaccess	source\core\resource\strings.src	0	string	RID_STR_NO_DELETE_BEFORE_AFTER				0	ro	Cannot delete the before-first or after-last row.				20200411 15:09:53
