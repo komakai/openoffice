@@ -29868,6 +29868,7 @@ helpcontent2	source\text\sbasic\shared\03030303.xhp	0	help	par_id3148575				0	gu
 helpcontent2	source\text\sbasic\shared\03030303.xhp	0	help	par_id3150418				0	gu	lMin = lMin Mod 60				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\03030303.xhp	0	help	par_id3156283				0	gu	MsgBox Right("00" & lHour , 2) & ":"& Right("00" & lMin , 2) & ":" & Right("00" & lSec , 2) ,0,"The time is"				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	tit				0	gu	ઘટનાઓ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	gu	ઘટનાઓ				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	hd_id3155506				0	gu	\<link href=\"text/sbasic/shared/01170103.xhp\" name=\"Events\"\>Events\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	par_id3146114				0	gu	Define event assignments for the selected control or dialog. The available events depend on the type of control selected.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	hd_id3145387				0	gu	જ્યારે ફોકસ મેળવો ત્યારે				2002-02-02 02:02:02
@@ -32261,6 +32262,7 @@ helpcontent2	source\text\sbasic\shared\03104400.xhp	0	help	par_id3155419				0	gu
 helpcontent2	source\text\sbasic\shared\03104400.xhp	0	help	par_id3149236				0	gu	\<emph\>Uno-Interface-Name:\</emph\> list of Uno interface names.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\03104400.xhp	0	help	par_id3149580				0	gu	bHas = HasUnoInterfaces( oTest, "com.sun.star.beans.XIntrospection" )				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	gu	સામાન્ય				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	gu	સામાન્ય				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147436				0	gu	\<link href=\"text/sbasic/shared/01170101.xhp\" name=\"General\"\>General\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3155855				0	gu	Define the properties for the selected control or dialog. The available properties depend on the type of control selected. The following properties therefore are not available for every type of control.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3148647				0	gu	ગોઠવણી				2002-02-02 02:02:02
@@ -51052,6 +51054,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*304 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*500 + 0				0	gu	$1$ અસ્તિત્વ ધરાવતુ નથી.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*550 + 0				0	gu	સંપૂર્ણ કોષ્ટક સમાવિષ્ટને દર્શાવવાનું અસમર્થ. મહેરબાની કરીને ગાળકને લાગુ કરો.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	gu	સ્પ્રેડશીટ				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	gu	સ્પ્રેડશીટ				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:local	DriverTypeDisplayName			0	gu	Evolution Local				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	gu	Evolution LDAP				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	gu	Groupwise				2002-02-02 02:02:02

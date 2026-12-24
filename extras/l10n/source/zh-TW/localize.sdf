@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	zh-TW	圖式控制項(~p)				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	zh-TW	格式化的欄位(~C)				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	zh-TW	捲動軸				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	zh-TW	微調按鈕				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	zh-TW	瀏覽位址列				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	zh-TW	微調按鈕				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	zh-TW	瀏覽位址列				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	zh-TW	路徑				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	zh-TW	選擇表單				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	zh-TW	表單助手				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	zh-TW	作者(~T)：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	zh-TW	匯出為檔案格式(~E)：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	zh-TW	輸入網站一般資訊				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	zh-TW	標題：				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	zh-TW	標題：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	zh-TW	說明：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	zh-TW	已建立：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	zh-TW	電子郵件：				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	zh-TW	圖示集：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	zh-TW	圖示集用於 HTML 格式的簡報。				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	zh-TW	HTML 中介資料				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	zh-TW	選擇...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	zh-TW	選擇...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	zh-TW	選擇...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	zh-TW	選擇...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	zh-TW	<預設>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	zh-TW	不支援透過 FTP 代理伺服器發佈的動作。				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	zh-TW	<無背景影像>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	zh-TW	<無圖示集>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	zh-TW	無法建立 FTP 目錄「%FILENAME」。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	zh-TW	FTP 目錄「%FILENAME」不存在。\n現在建立目錄？				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	zh-TW	FTP 目錄「%FILENAME」不存在。\n現在建立目錄？				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	zh-TW	無法建立 Zip 檔案「%FILENAME」：具有相同名稱的目錄已存在。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	zh-TW	無法建立本機目錄「%FILENAME'。\n請檢查您的寫入權限。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	zh-TW	本機目錄「%FILENAME」不存在。\n現在建立目錄？				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	zh-TW	無法建立本機目錄「%FILENAME'。\n請檢查您的寫入權限。				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	zh-TW	本機目錄「%FILENAME」不存在。\n現在建立目錄？				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	zh-TW	大小：%NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	zh-TW	沒有找到檔案。您要指定新的檔案位置嗎？				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	zh-TW	FTP 連線				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	zh-TW	連線中...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	zh-TW	會議議程精靈				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	zh-TW	對此待辦事項範本進行手動變更(~M)				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	zh-TW	範本名稱：				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	zh-TW	範本名稱：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	zh-TW	位置與檔案名稱：				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	zh-TW	您接下來想執行何種動作？				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	zh-TW	您接下來想執行何種動作？				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	zh-TW	請選擇待辦事項的頁面設計				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	zh-TW	請選擇您要加到會議議程範本中的標題				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	zh-TW	請輸入事件的一般資訊				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	zh-TW	請指定代辦事項的項目				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	zh-TW	請選擇您要加到待辦事項範本中的名稱				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	zh-TW	選擇名稱並儲存範本				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	zh-TW	選擇名稱並儲存範本				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	zh-TW	加入表單以記錄會議事項				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	zh-TW	這個精靈可協助您建立待辦事項範本。需要時，此範本可用來建立待辦事項。				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	zh-TW	時間：				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	zh-TW	名稱：				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	zh-TW	名稱：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	zh-TW	位置：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	zh-TW	在空白欄位中使用預留位置字元。稍後您可以文字取代預留位置字元。				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	zh-TW	...				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	zh-TW	待辦事項項目				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	zh-TW	負責				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	zh-TW	期間				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	zh-TW	會議召集人				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	zh-TW	主席				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	zh-TW	會議記錄者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	zh-TW	會議主持人				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	zh-TW	參與者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	zh-TW	旁聽者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	zh-TW	裝置負責人員				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	zh-TW	會議召集人				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	zh-TW	主席				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	zh-TW	會議記錄者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	zh-TW	會議主持人				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	zh-TW	參與者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	zh-TW	旁聽者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	zh-TW	裝置負責人員				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	zh-TW	會議議程範本將包含選取人員的名稱預留位置。利用範本建立會議議程時，可將這些預留位置替換成適當的名稱。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	zh-TW	會議類型				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	zh-TW	請閱讀				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	zh-TW	請攜帶				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	zh-TW	備註				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	zh-TW	會議類型				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	zh-TW	請閱讀				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	zh-TW	請攜帶				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	zh-TW	備註				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	zh-TW	待辦事項範本將包含選取項目的預留位置字元。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	zh-TW	日期：				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	zh-TW	日期：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	zh-TW	此精靈可建立待辦事項範本，讓您依據範本建立相同版面配置和設定的多筆待辦事項。				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	zh-TW	頁面設計：				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	zh-TW	myAgendaTemplate.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	zh-TW	時間				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	zh-TW	位置				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	zh-TW	按一下以取代此文字				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	zh-TW	頁面設計				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	zh-TW	頁面設計				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	zh-TW	一般資訊				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	zh-TW	欲包含之標題				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	zh-TW	名稱				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	zh-TW	待辦事項項目				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	zh-TW	名稱與位置				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	zh-TW	名稱與位置				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	zh-TW	正在開啟待辦事項範本時發生未預期的錯誤。				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	zh-TW	會議類型				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	zh-TW	請攜帶				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	zh-TW	請閱讀				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	zh-TW	備註				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	zh-TW	會議召集人				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	zh-TW	主席				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	zh-TW	參與者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	zh-TW	會議記錄者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	zh-TW	會議主持人				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	zh-TW	旁聽者				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	zh-TW	裝置負責人員				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	zh-TW	會議類型				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	zh-TW	請攜帶				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	zh-TW	請閱讀				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	zh-TW	備註				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	zh-TW	會議召集人				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	zh-TW	主席				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	zh-TW	參與者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	zh-TW	會議記錄者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	zh-TW	會議主持人				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	zh-TW	旁聽者				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	zh-TW	裝置負責人員				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	zh-TW	插入				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	zh-TW	移除				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	zh-TW	上移				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	zh-TW	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	zh-TW	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	zh-TW	試算表				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	zh-TW	試算表				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	zh-TW	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	zh-TW	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	zh-TW	MySQL (JDBC)				20200411 15:09:53
@@ -23234,9 +23235,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	zh-TW	Table Bar				
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	zh-TW	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	zh-TW	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	zh-TW	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	zh-TW	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	zh-TW	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	zh-TW	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	zh-TW	\<link href=\"text/shared/01/05100100.xhp\" name=\"合併儲存格\"\>合併儲存格\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	zh-TW	\<link href=\"text/swriter/01/05110500.xhp\" name=\"刪除列\"\>刪除列\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	zh-TW	\<link href=\"text/swriter/01/05120500.xhp\" name=\"刪除欄\"\>刪除欄\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	zh-TW	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	zh-TW	Opens the Table Design. Double-click a preview to insert a new table.				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	zh-TW	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20200411 15:09:53
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	zh-TW	和資料庫的連線已經關閉。要重新連線？				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	zh-TW	遇到警告訊息				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	zh-TW	讀取資料表時，資料庫連線傳回警告。				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	zh-TW	連線到「$name$」……				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	zh-TW	載入查詢 $name$ ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	zh-TW	載入資料表 $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	zh-TW	連線到「$name$」……				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	zh-TW	載入查詢 $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	zh-TW	載入資料表 $name$ ...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	zh-TW	找不到資料表格式。				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	zh-TW	無法建立與資料來源「$name$」的連線。				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	zh-TW	重新建立				20200411 15:09:53

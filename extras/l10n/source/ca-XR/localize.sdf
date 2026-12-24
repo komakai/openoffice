@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	ca-XR	Control d'ima~ge				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	ca-XR	Camp for~matejat				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	ca-XR	Barra de desplaçament				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ca-XR	Girar el botó				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	ca-XR	Barra de navegació				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ca-XR	Girar el botó				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	ca-XR	Barra de navegació				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	ca-XR	Ruta				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	ca-XR	Seleccionar el formulari				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	ca-XR	Navegador de formulari				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	ca-XR	Au~tor:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	ca-XR	~Exportar a format d'archiu:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	ca-XR	Escriga l'informació general per a la pàgina Web				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	ca-XR	Títul:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	ca-XR	Títul:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	ca-XR	Descripció:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	ca-XR	Creat el:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	ca-XR	Correu electrònic:				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	ca-XR	Conjunt d'icons:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	ca-XR	El conjunt d'iconos s'utilisa per a presentacions en format HTML.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	ca-XR	Metasenyes HTML				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	ca-XR	Triar...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	ca-XR	Triar...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	ca-XR	Triar...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	ca-XR	Triar...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	ca-XR	<predeterminat>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	ca-XR	No s'admet la publicació mijant un servidor proxy FTP.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	ca-XR	<cap d'image de fondo>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	ca-XR	<cap de conjunt d'icons>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	ca-XR	No s'ha pogut crear el directori FTP '%FILENAME'.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	ca-XR	El directori FTP '%FILENAME' no existix. \n¿Vols crear-lo ara?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	ca-XR	El directori FTP '%FILENAME' no existix. \n¿Vols crear-lo ara?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	ca-XR	L'archiu Zip '%FILENAME' no se pot crear: ya existix un directori en el mateix nom.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	ca-XR	El directori local '%FILENAME' no se pot crear. \nComprove que te permis d'escritura.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	ca-XR	El directori local '%FILENAME' no existix. \n¿Vols crear-lo ara?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	ca-XR	El directori local '%FILENAME' no se pot crear. \nComprove que te permis d'escritura.				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	ca-XR	El directori local '%FILENAME' no existix. \n¿Vols crear-lo ara?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	ca-XR	Tamany: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	ca-XR	Archiu no trobat. ¿Vols especificar una nova ubicació de l'archiu?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	ca-XR	Conexió FTP				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	ca-XR	Conectant...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	ca-XR	Assistent d'agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	ca-XR	Fer ~modificacions manuals en esta plantilla per a l'agenda				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	ca-XR	Nom de la plantilla:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	ca-XR	Nom de la plantilla:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	ca-XR	Ubicació i nom de l'archiu:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	ca-XR	¿Quin vols fer a continuació?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	ca-XR	¿Quin vols fer a continuació?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	ca-XR	Seleccione el disseny de la pàgina per a l'agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	ca-XR	Per favor seleccione els encapçalats que vols incloure en la plantilla per a les agendes				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	ca-XR	Per favor pose l'informació general per a l'event				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	ca-XR	Especifique els punts de l'agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	ca-XR	Seleccione els noms que vols incloure en la plantilla de l'agenda				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	ca-XR	Triar un nom i guardar la plantilla				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	ca-XR	Triar un nom i guardar la plantilla				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	ca-XR	Incloure formulari per a gravar minuts				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	ca-XR	Este assistent l'ajuda a crear una plantilla per a l'agenda. La plantilla se pot utilisar per a crear una agenda quant ho necessite.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	ca-XR	Hora:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	ca-XR	Nom:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	ca-XR	Nom:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	ca-XR	Ubicació:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	ca-XR	En els camps buits s'utilisen marcadors de posició. Més avant pot reemplaçar-els per text.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	ca-XR	...				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	ca-XR	Punt de l'agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	ca-XR	Responsable:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	ca-XR	Duració				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	ca-XR	Reunió convocada per				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	ca-XR	President				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	ca-XR	Controlador de minuts				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	ca-XR	Moderador				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	ca-XR	Assistents				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	ca-XR	Observadors				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	ca-XR	Personal de les instalacions				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	ca-XR	Reunió convocada per				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	ca-XR	President				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	ca-XR	Controlador de minuts				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	ca-XR	Moderador				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	ca-XR	Assistents				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	ca-XR	Observadors				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	ca-XR	Personal de les instalacions				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	ca-XR	La plantilla per a agendes contindrà marcadors de posició per als noms de les persones que se seleccionen. Si se crea una agenda a partir de la plantilla, els marcadors de posició se poden sustituir per els noms corresponents.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	ca-XR	Tipo de reunió				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	ca-XR	Per favor llegir				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	ca-XR	Per favor portar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	ca-XR	Tipo de reunió				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	ca-XR	Per favor llegir				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	ca-XR	Per favor portar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	ca-XR	Notes				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	ca-XR	La plantilla de agenda inclourà els marcadors de posició per als punts seleccionats.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	ca-XR	Data:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	ca-XR	Data:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	ca-XR	Este assistent l'ajuda a crear una plantilla per a l'agenda, que permet crear varies agendes en el mateix disseny i els mateixos ajusts.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	ca-XR	Disseny de la pàgina:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	ca-XR	myAgendaTemplate.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	ca-XR	Hora				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	ca-XR	Ubicació				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	ca-XR	Pulse per a reemplaçar este text				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	ca-XR	Disseny de la pàgina				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	ca-XR	Disseny de la pàgina				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	ca-XR	Informació general				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	ca-XR	Encapçalats a incloure				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	ca-XR	Noms				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	ca-XR	Punts de l'agenda				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	ca-XR	Nom i ubicació				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	ca-XR	Nom i ubicació				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	ca-XR	S'ha produït un erro inesperat durant l'apertura de la plantilla de l'agenda.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	ca-XR	Tipo de reunió				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	ca-XR	Per favor portar				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	ca-XR	Per favor llegir				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	ca-XR	Tipo de reunió				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	ca-XR	Per favor portar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	ca-XR	Per favor llegir				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	ca-XR	Notes				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	ca-XR	Reunió convocada per				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	ca-XR	President				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	ca-XR	Assistents				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	ca-XR	Controlador de minuts				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	ca-XR	Moderador				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	ca-XR	Observadors				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	ca-XR	Personal de les instalacions				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	ca-XR	Reunió convocada per				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	ca-XR	President				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	ca-XR	Assistents				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	ca-XR	Controlador de minuts				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	ca-XR	Moderador				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	ca-XR	Observadors				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	ca-XR	Personal de les instalacions				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	ca-XR	Insertar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	ca-XR	Llevar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	ca-XR	Moure amunt				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	ca-XR	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	ca-XR	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ca-XR	Fulla de càlcul				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ca-XR	Fulla de càlcul				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	ca-XR	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	ca-XR	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	ca-XR	MySQL (JDBC)				20200411 15:09:53
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	ca-XR	S'ha perdut la conexió en la base de senyes. ¿Desija restablir-la?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	ca-XR	S'han trobat advertències				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	ca-XR	Recuperant les taules, les advertències foren informades per la conexió a la base de senyes.				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	ca-XR	Conectant a "$name$" ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	ca-XR	Carregant consulta $name$ ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	ca-XR	Carregant taula $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	ca-XR	Conectant a "$name$" ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	ca-XR	Carregant consulta $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	ca-XR	Carregant taula $name$ ...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	ca-XR	No s'ha trobat cap de format de taula.				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	ca-XR	No s'ha pogut establir la conexió a l'orige de les senyes "$name$".				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	ca-XR	Reconstruir				20200411 15:09:53

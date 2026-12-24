@@ -4651,8 +4651,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	si	පිළිබිඹු පාලක (~g)				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	si	හැඩසවි කල ක්‍ෂේත්‍රය (~r)				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	si	ස්ක්‍රෝල් දණ්ඩ				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	si	පැන්නුම් බොත්තම				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	si	මගපෙන්වුම් දණ්ඩ				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	si	පැන්නුම් බොත්තම				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	si	මගපෙන්වුම් දණ්ඩ				20181231 09:50:43
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	si	මග				20181231 09:50:43
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	si	පෝරමය තෝරාගන්න				20181231 09:50:43
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	si	පෝරම මගපෙන්වුම				20181231 09:50:43
@@ -17020,7 +17020,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	si	කර්තෘ: (~t)				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	si	ගොනු ආකෘතියට නිර්යාත කරන්න: (~E)				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	si	ඔබගේ වියුණු කාලය සඳහා සාමාන්‍ය තොරතුරු ඇතුල් කරන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	si	තේමාව:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	si	තේමාව:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	si	විස්තරය:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	si	සෑදූ:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	si	විද්‍යුත් තැපෑල:				20181231 09:50:43
@@ -17125,17 +17125,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	si	අයිකන කුලකය:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	si	අයිකන කුලකය HTML ආකෘතියෙන් ඉදිරිපත් කිරීම් සඳහා භාවිතා කරයි.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	si	HTML මෙටා දත්ත				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	si	තෝරන්න...				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	si	තෝරන්න...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	si	තෝරන්න...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	si	තෝරන්න...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	si	<පෙරනිමි>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	si	FTP ප්‍රොක්සි හරහා ප්‍රකාශයට පත් කිරීම සහය දක්වන්නේ නැත.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	si	<පසුබිම් පින්තූරයක් නැත>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	si	<අයිකන කුලකයක් නැත>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	si	'%FILENAME' FTP නාමාවලිය සෑදීමට නොහැකි විය.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	si	'%FILENAME' FTP නාමාවලිය නොපවතීග \‍‍‍‍nදැන් නාමාවලිය සාදන්නද?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	si	'%FILENAME' FTP නාමාවලිය නොපවතීග \‍‍‍‍nදැන් නාමාවලිය සාදන්නද?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	si	'%FILENAME' Zip ගොනුව සෑදීමට නොහැක: එම නමින් නාමාවලියක් දැනටමත් පවතී.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	si	'%FILENAME' ප්‍රාදේශීය නාමාවලිය සෑදීමට නොහැක. \nකරුණාකර ඔබගේ ලිවීමේ-හැකියාව පරීක්ෂා කරන්න.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	si	'%FILENAME' පෙදෙසි නාමාවලිය නොපවතී. ‍‍\nදැන් නාමාවලිය සාදන්නද ?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	si	'%FILENAME' ප්‍රාදේශීය නාමාවලිය සෑදීමට නොහැක. \nකරුණාකර ඔබගේ ලිවීමේ-හැකියාව පරීක්ෂා කරන්න.				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	si	'%FILENAME' පෙදෙසි නාමාවලිය නොපවතී. ‍‍\nදැන් නාමාවලිය සාදන්නද ?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	si	ප්‍රමාණය: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	si	ගොනුව හමු නොවිණි. ඔබට නම ගොනු පිහිටීමක් විශේෂණය කිරීමට අවශ්‍යද?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	si	FTP සම්බන්ධතාවය				20181231 09:50:43
@@ -17159,19 +17159,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	si	සම්බන්ධ වෙමින්...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	si	න්‍යාය පත්‍ර විශාරදය				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	si	මෙම න්‍යය පත්‍ර අච්චුවට අතින් වෙනස්කම් කරන්න (~m)				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	si	අච්චුවේ නම:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	si	අච්චුවේ නම:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	si	පිහිටීම සහ ගොනු නාමය:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	si	ඔබට ඊළඟට කිරීමට අවශ්‍ය කුමක්ද?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	si	ඔබට ඊළඟට කිරීමට අවශ්‍ය කුමක්ද?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	si	කරුණාකර න්‍යාය පත්‍රය සඳහා පිටු මෝස්තරය තෝරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	si	කරුණාකර ඔබගේ න්‍යාය පත්‍ර අච්චුවේ අඩංගු කිරීමට අවශ්‍ය ශීර්ෂ තෝරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	si	කරුණාකර වැඩසටහන සඳහා සාමාන්‍ය තොරතුරු ඇතුල් කරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	si	කරුණාකර න්‍යාය පත්‍රය සඳහා අයිතම විශේෂණය කරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	si	කරුණාකර ඔබගේ න්‍යාය පත්‍ර අච්චුවේ අඩංගු කිරීමට අවශ්‍ය නම් තෝරන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	si	නමක් තෝර අච්චුව සුරකින්න				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	si	නමක් තෝර අච්චුව සුරකින්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	si	වාර්තා පටිගත කිරීම සඳහා පෝරමය අඩංගු කරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	si	මෙම විශාරදය ඔබට න්‍යායපත්‍ර අච්චුවක් සෑදීමට උදව් කරයි. එවිට එම අච්චුව අවශ්‍ය ඕනෑම අවස්ථාවක න්‍යායපත්‍රයක් සැදීම සඳහා භාවිතා කළ හැක.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	si	වෙලාව:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	si	නම:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	si	නම:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	si	පිහිටීම:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	si	හිස් ක්ෂේත්‍ර වල තැන් දරණු භාවිතා කෙරෙනු ඇත. ඔබට පසුව තැන් දරණු පෙළ වලින් ප්‍රතිස්ථාපනය කළ හැක.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	si	...				20181231 09:50:43
@@ -17180,20 +17180,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	si	න්‍යාය පත්‍ර අයිතමය				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	si	වගකියයුතු				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	si	කාල සීමාව				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	si	හමුවීම කැඳවනු ලැබුවේ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	si	සභාපති				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	si	වාර්තා තබා ගන්නා				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	si	විකරණය කරන්නා				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	si	පැමිණ සිටින්නන්				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	si	නිරීක්ෂකයින්				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	si	පුද්ගලික දක්ෂකම				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	si	හමුවීම කැඳවනු ලැබුවේ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	si	සභාපති				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	si	වාර්තා තබා ගන්නා				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	si	විකරණය කරන්නා				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	si	පැමිණ සිටින්නන්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	si	නිරීක්ෂකයින්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	si	පුද්ගලික දක්ෂකම				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	si	තෝරාගත් පුද්ගලයින්ගේ නම් සඳහා තැන් දරණු න්‍යාය පත්‍ර අච්චුවේ අඩංගු වනු ඇත. අච්චුවෙන් න්‍යාය පත්‍රයක් සෑදීමේදී, ඔබට මෙම තැන් දරණු සුදුසු නම් වලින් ප්‍රතිස්ථාපනය කළ හැක.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	si	රැස්වීමේ ආකාරය				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	si	කරුණාකර කියවන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	si	කරුණාකර රැගෙන එන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	si	සටහන්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	si	රැස්වීමේ ආකාරය				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	si	කරුණාකර කියවන්න				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	si	කරුණාකර රැගෙන එන්න				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	si	සටහන්				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	si	තෝරාගත් අයිතම සඳහා තැන් දරණු න්‍යාය පත්‍ර අච්චුවේ අඩංගු වනු ඇත.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	si	දිනය:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	si	දිනය:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	si	මෙම විශාරදය එකම පිරිසැලසුමෙන් සහ සැකසීම් වලින් බහු න්‍යායපත්‍ර සෑදිය හැකි න්‍යායපත්‍ර අච්චුවක් සාදයි.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	si	පිටු මෝස්තරය:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	si	myAgendaTemplate.stw				20181231 09:50:43
@@ -17204,24 +17204,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	si	වෙලාව				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	si	පිහිටීම				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	si	මෙම පෙළ ප්‍රතිස්ථාපනය කිරීමට ක්ලික් කරන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	si	පිටු මෝස්තරය				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	si	පිටු මෝස්තරය				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	si	සාමාන්‍ය තොරතුරු				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	si	අඩංගු කිරීමට ශීර්ෂ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	si	නම්				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	si	න්‍යාය පත්‍ර අයිතම				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	si	නම සහ පිහිටීම				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	si	නම සහ පිහිටීම				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	si	න්‍යාය පත්‍ර අච්චුව විවෘත කිරීමේදී බලාපොරොත්තු නොවූ දෝෂයක් මතු විය.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	si	රැස්වීමේ ආකාරය				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	si	කරුණාකර රැගෙන එන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	si	කරුණාකර කියවන්න				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	si	සටහන්				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	si	හමුවීම කැඳවනු ලැබුවේ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	si	සභාපති				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	si	පැමිණ සිටින්නන්				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	si	වාර්තා තබා ගන්නා				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	si	විකරණය කරන්නා				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	si	නිරීක්ෂකයින්				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	si	පුද්ගලික දක්ෂකම				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	si	රැස්වීමේ ආකාරය				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	si	කරුණාකර රැගෙන එන්න				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	si	කරුණාකර කියවන්න				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	si	සටහන්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	si	හමුවීම කැඳවනු ලැබුවේ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	si	සභාපති				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	si	පැමිණ සිටින්නන්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	si	වාර්තා තබා ගන්නා				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	si	විකරණය කරන්නා				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	si	නිරීක්ෂකයින්				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	si	පුද්ගලික දක්ෂකම				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	si	ඇතුල් කරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	si	ඉවත් කරන්න				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	si	ඉහළට ගමන් කරවන්න				20181231 09:50:43
@@ -22346,6 +22346,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	si	මයික්‍රොසොෆ්ට් ඇක්සස්				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	si	මයික්‍රොසොෆ්ට් ඇක්සස් 2007				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	si	පැතුරුම්පත්‍ර				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	si	පැතුරුම්පත්‍ර				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	si	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	si	ඔරකල් JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	si	MySQL (JDBC)				20181231 09:50:43
@@ -23441,9 +23442,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	si	Table Bar				201
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	si	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	si	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	si	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	si	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	si	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	si	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	si	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>හා කරන ලද කොටු\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	si	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>පේළිය මකන්න\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	si	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>සිරස් පේළිය මකන්න\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	si	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	si	Opens the Table Design. Double-click a preview to insert a new table.				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	si	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20181231 09:50:43
@@ -32095,7 +32096,7 @@ helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0514200804261097			
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0514200804261043				0	si	\<ahelp hid=\".\"\>Drag any of the eight cropping handles to crop the picture.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0522200809440491				0	si	\<image id=\"img_id0522200809434429\" src=\"res/commandimagelist/sc_crop.png\" width=\"0.1665in\" height=\"0.1665in\"\>\<alt id=\"alt_id0522200809434429\"\>icon\</alt\>\</image\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id3154927				0	si	Crop				20181231 09:50:43
-helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	si	Events				20181231 09:50:43
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	si	සිද්ධි				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	bm_id3148643				0	si	\<bookmark_value\>controls; events\</bookmark_value\>         \<bookmark_value\>events; controls\</bookmark_value\>         \<bookmark_value\>macros; assigning to events in forms\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	si	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Events\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	si	On the\<emph\> Events \</emph\>tab page you can link macros to events that occur in a form's control fields.				20181231 09:50:43
@@ -42150,7 +42151,7 @@ helpcontent2	source\text\shared\01\05190000.xhp	0	help	par_id3152924				0	si	\<a
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	tit				0	si	Show Columns				20181231 09:50:43
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	hd_id3152876				0	si	\<link href=\"text/shared/01/05340600.xhp\" name=\"Show Columns\"\>Show Columns\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	par_id3147212	2			0	si	\<ahelp hid=\".\"\>Displays hidden columns. Choose the column that you want to display from the list, or click \<emph\>All \</emph\>to display all of the hidden columns.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	si	Append libraries				20181231 09:50:43
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	si	පුස්තකාල ඈදීම				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3158442				0	si	Append libraries				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	par_id3155271				0	si	\<ahelp hid=\"\"\>Locate the \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3152952				0	si	File name:				20181231 09:50:43
@@ -52716,7 +52717,7 @@ helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id4283883				0	si	\<lin
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3149410				0	si	\<link href=\"text/shared/01/04100000.xhp\" name=\"Special Character\"\>Special Character\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3151117				0	si	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>From File\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3633533				0	si	\<link href=\"text/shared/01/04160300.xhp\" name=\"Formula\"\>Formula\</link\>				20181231 09:50:43
-helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	si	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				20181231 09:50:43
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	si	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>ප්‍රස්තාරය\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id7581408				0	si	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE Object\</link\>				20181231 09:50:43
 helpcontent2	source\text\scalc\02\08010000.xhp	0	help	tit				0	si	Position in document				20181231 09:50:43
 helpcontent2	source\text\scalc\02\08010000.xhp	0	help	hd_id3145119				0	si	\<link href=\"text/scalc/02/08010000.xhp\" name=\"Position in document\"\>Position in document\</link\>				20181231 09:50:43
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	si	දත්ත සමුදායට වූ සම්බන්ධතාවය නැති විය. නැවත සම්බන්ධ කිරීමට ඔබට අවශ්‍යද?				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	si	අනතුරු හැඟවීම් හමුවිය				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	si	වගු සමුද්ධරණය කරමින් සිටින විට දත්ත සමුදාය සම්බන්ධතාවයෙන් අනතුරු හැඟවීම් වාර්තා විය.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	si	"$name$" ට සම්බන්ධ වෙමින් ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	si	$name$ විමසුම ප්‍රවේශනය කරමින් ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	si	$name$ වගුව ප්‍රවේශනය වෙමින් ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	si	"$name$" ට සම්බන්ධ වෙමින් ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	si	$name$ විමසුම ප්‍රවේශනය කරමින් ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	si	$name$ වගුව ප්‍රවේශනය වෙමින් ...				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	si	වගු හැඩතල‍යක් සොයා ගැනීමට නොහැකි විය.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	si	"$name$" දත්ත මූලයට සම්බන්ධතාවයක් ගොඩනැගීමට නොහැකි විය.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	si	නැවත සාදන්න				20181231 09:50:43

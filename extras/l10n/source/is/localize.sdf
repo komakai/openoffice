@@ -4651,8 +4651,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	is	~Myndstýring				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	is	Fo~rsniðinn gagnareitur				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	is	Skrunslá				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	is	Talnavalshnappur				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	is	Uppbyggingarslá				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	is	Talnavalshnappur				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	is	Uppbyggingarslá				20181231 09:50:43
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	is	Slóð				20181231 09:50:43
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	is	Velja eyðublað				20181231 09:50:43
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	is	Gagnastýring				20181231 09:50:43
@@ -17020,7 +17020,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	is	~Höfundur:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	is	~Flytja út í skráasnið:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	is	Settu inn almennar upplýsingar um vefsvæðið þitt				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	is	Titill:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	is	Titill:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	is	Lýsing:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	is	Búið til:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	is	Tölvupóstfang:				20181231 09:50:43
@@ -17125,17 +17125,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	is	Táknmyndasett:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	is	Táknmyndasettið er notað fyrir kynningar á HTML-sniði.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	is	HTML lýsigögn (metadata)				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	is	Velja...				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	is	Velja...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	is	Velja...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	is	Velja...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	is	<sjálfgefið>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	is	Útgáfa um FTP milliþjón er ekki studd.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	is	<engin bakgrunnsmynd>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	is	<engin táknmynd stillt>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	is	Ekki tókst að búa til FTP möppu '%FILENAME'.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	is	FTP mappan '%FILENAME' er ekki til. \nViltu búa til möppuna núna?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	is	FTP mappan '%FILENAME' er ekki til. \nViltu búa til möppuna núna?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	is	Ekki er hægt að búa til Zip skránna '%FILENAME': þegar er til mappa með sama nafni.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	is	Ekki er hægt að búa til möppu '%FILENAME'. \nAthugaðu skrifréttindi.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	is	Mappan '%FILENAME' er ekki til. \nViltu búa til möppuna núna?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	is	Ekki er hægt að búa til möppu '%FILENAME'. \nAthugaðu skrifréttindi.				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	is	Mappan '%FILENAME' er ekki til. \nViltu búa til möppuna núna?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	is	Stærð: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	is	Skrá fannst ekki. Viltu skilgreina nýja slóð fyrir skrá?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	is	FTP tenging				20181231 09:50:43
@@ -17159,19 +17159,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	is	Tengist...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	is	Hjálparforrit fyrir dagskrá				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	is	Gera handvirkar breytingar á þessu dagskrársniðmáti				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	is	Nafn sniðmáts:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	is	Nafn sniðmáts:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	is	Staðsetning og skráarheiti:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	is	Hvað viltu gera næst?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	is	Hvað viltu gera næst?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	is	Veldu hönnun á síðu fyrir dagskrána				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	is	Vinsamlega veldu þær fyrirsagnir sem þú vilt láta fylgja með í dagskrársniðinu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	is	Sláðu inn almennar upplýsingar fyrir atburðinn				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	is	Tilgreindu atriði fyrir dagskrána				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	is	Veldu nöfnin sem þú vilt hafa með í þessu dagskrársniðmáti				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	is	Veldu nafn og vistaðu sniðmátið				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	is	Veldu nafn og vistaðu sniðmátið				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	is	Hafa með reitaform til að skrá mínútur				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	is	Þetta leiðsagnarforrit aðstoðar við að búa til dagskrársniðmát. Sniðmátið er síðan hægt að nota til að búa til dagskrá, hvenær sem á því þarf að halda.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	is	Tími:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	is	Nafn:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	is	Nafn:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	is	Staðsetning:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	is	Í auðum gagnareitum verða gagnastaðgenglar. Þú getur síðar skrifað yfir þá með texta.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	is	...				20181231 09:50:43
@@ -17180,20 +17180,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	is	Dagskráratriði				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	is	Ábyrgðarmaður				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	is	Tímalengd				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	is	Fundur umbeðinn af				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	is	Fundarstjóri				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	is	Tímavörður				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	is	Ritstjóri				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	is	Þátttakendur				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	is	Eftirlitsaðilar				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	is	Starfsmenn				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	is	Fundur umbeðinn af				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	is	Fundarstjóri				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	is	Tímavörður				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	is	Ritstjóri				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	is	Þátttakendur				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	is	Eftirlitsaðilar				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	is	Starfsmenn				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	is	Sniðmátið fyrir dagskrárgerð mun innihalda staðgöngusvæði fyrir nöfn fólksins sem valið er. Þegar dagskrá er búin til út frá sniðmátinu, geturðu skipt þessum svæðum út fyrir viðeiganfi nöfn.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	is	Tegund fundar				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	is	Vinsamlega lestu				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	is	Vinsamlega komdu með				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	is	Athugasemdir				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	is	Tegund fundar				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	is	Vinsamlega lestu				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	is	Vinsamlega komdu með				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	is	Athugasemdir				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	is	Dagskrársniðið inniheldur útskiptanleg tákn fyrir valda hluti.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	is	Dagsetning:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	is	Dagsetning:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	is	Þetta leiðsagnarforrit aðstoðar við að búa til dagskrársniðmát sem síðan er hægt að nota til að búa til margar dagskrár með sömu framsetningu og stillingum.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	is	Hönnun síðu:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	is	Dagskrársniðmátið_mitt.stw				20181231 09:50:43
@@ -17204,24 +17204,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	is	Tími				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	is	Staðsetning				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	is	Smelltu til að skipta út þessum texta				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	is	Hönnun síðu				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	is	Hönnun síðu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	is	Almennar upplýsingar				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	is	Fyrirsagnir sem eiga að fylgja með				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	is	Nöfn				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	is	Dagskráratriði				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	is	Nafn og staðsetning				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	is	Nafn og staðsetning				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	is	Óvænt villa kom upp við að opna dagskrársniðmátið.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	is	Tegund fundar				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	is	Vinsamlega komdu með				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	is	Vinsamlega lestu				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	is	Minnispunktar				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	is	Fundur umbeðinn af				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	is	Fundarstjóri				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	is	Þátttakendur				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	is	Tímavörður				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	is	Ritstjóri				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	is	Eftirlitsaðilar				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	is	Starfsmenn				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	is	Tegund fundar				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	is	Vinsamlega komdu með				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	is	Vinsamlega lestu				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	is	Minnispunktar				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	is	Fundur umbeðinn af				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	is	Fundarstjóri				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	is	Þátttakendur				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	is	Tímavörður				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	is	Ritstjóri				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	is	Eftirlitsaðilar				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	is	Starfsmenn				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	is	Setja inn				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	is	Fjarlægja				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	is	Færa upp				20181231 09:50:43
@@ -22346,6 +22346,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	is	Microsoft Access				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	is	Microsoft Access 2007				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	is	Töflureiknir				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	is	Töflureiknir				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	is	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	is	Oracle JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	is	MySQL (JDBC)				20181231 09:50:43
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	is	Tengingin við gagnagrunnin slitnaði. Viltu tengjast aftur?				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	is	Viðvaranir komu upp				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	is	Þegar náð var í tölurnar komu upp viðvaranir frá gagnagrunnstengingunni.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	is	Tengist við "$name$" ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	is	Hleð inn fyrirspurn $name$ ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	is	Hleð inn töflu $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	is	Tengist við "$name$" ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	is	Hleð inn fyrirspurn $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	is	Hleð inn töflu $name$ ...				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	is	Engin töflusnið fundust.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	is	Tókst ekki að tengjast við "$name$" gagnagjafann.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	is	Endurbyggja				20181231 09:50:43

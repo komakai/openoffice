@@ -6502,6 +6502,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drive
 connectivity	registry\org\openoffice\Office\DataAccess\dbase.xcu	0	value	.Drivers.Installed.sdbc:dbase:*	DriverTypeDisplayName			0	be-BY	dBASE				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\odbc.xcu	0	value	.Drivers.Installed.sdbc:odbc:*	DriverTypeDisplayName			0	be-BY	ODBC				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	be-BY	Разліковы аркуш				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	be-BY	Разліковы аркуш				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	be-BY	MySQL (JDBC)				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:odbc:*	DriverTypeDisplayName			0	be-BY	MySQL (ODBC)				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:mysqlc:*	DriverTypeDisplayName			0	be-BY	MySQL (Native)				2002-02-02 02:02:02
@@ -23865,10 +23866,62 @@ helpcontent2	source\text\swriter\main0000.xhp	0	help	hd_id3147233				0	be-BY	Д�
 helpcontent2	source\text\swriter\main0101.xhp	0	help	tit				0	be-BY	Файл				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0103.xhp	0	help	tit				0	be-BY	Від				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0105.xhp	0	help	tit				0	be-BY	Фармат				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0102.xhp	0	help	tit				0	be-BY	Праца				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0101.xhp	0	help	tit				0	be-BY	Файл				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\sdraw\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0200.xhp	0	help	tit				0	be-BY	Стужкі прылад				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\main0107.xhp	0	help	tit				0	be-BY	Акно				2002-02-02 02:02:02
 helpcontent2	source\text\smath\main0100.xhp	0	help	tit				0	be-BY	Меню				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\02250000.xhp	0	help	tit				0	be-BY	База даных бібліяграфіі				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\02250000.xhp	0	help	hd_id3150999				0	be-BY	\<link href=\"text/shared/01/02250000.xhp\" name=\"Bibliography Database\"\>База даных бібліяграфіі\</link\>				2002-02-02 02:02:02

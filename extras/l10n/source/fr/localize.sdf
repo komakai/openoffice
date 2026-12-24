@@ -17034,7 +17034,6 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	fr	~Auteur :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	fr	~Exporter au format de fichier :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	fr	Entrez les informations générales relatives à votre site Web				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	fr	Titre :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	fr	Description :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	fr	Créé le :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	fr	E-mail :				20200411 15:09:53
@@ -17139,17 +17138,12 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	fr	Jeu d'icônes :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	fr	Le jeu d'icônes est utilisé pour les présentations au format HTML.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	fr	Métadonnées HTML				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	fr	Choisir...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	fr	Choisir...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	fr	<par défaut>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	fr	La publication par proxy FTP n'est pas prise en charge.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	fr	<pas d'image d'arrière-plan>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	fr	<pas de jeu d'icônes>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	fr	Impossible de créer le répertoire FTP '%FILENAME'.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	fr	Le répertoire FTP '%FILENAME' n'existe pas. \nVoulez-vous le créer maintenant ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	fr	Impossible de créer le fichier ZIP '%FILENAME' : un répertoire ou un fichier du même nom du même nom existe déjà.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	fr	Impossible de créer le répertoire local '%FILENAME'. \nVérifiez vos droits d'accès en écriture.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	fr	Le répertoire local '%FILENAME' n'existe pas. \nVoulez-vous le créer maintenant ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	fr	Taille : %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	fr	Fichier introuvable. Voulez-vous choisir un autre emplacement de fichier ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	fr	Connexion FTP				20200411 15:09:53
@@ -17173,19 +17167,15 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	fr	Connexion...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	fr	Assistant Agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	fr	Modifier ~manuellement ce modèle d'agenda				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	fr	Nom du modèle :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	fr	Chemin et nom du fichier :				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	fr	Que voulez-vous faire ensuite ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	fr	Choisissez le modèle de page de votre agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	fr	Sélectionnez les en-têtes à inclure dans votre modèle d'agenda				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	fr	Saisissez des informations générales concernant l'événement				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	fr	Spécifiez les points de l'ordre du jour				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	fr	Sélectionnez les noms à inclure dans votre modèle d'agenda				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	fr	Sélectionnez un nom et enregistrez le modèle				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	fr	Inclure le formulaire de compte rendu				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	fr	L'assistant vous aide tout au long du processus de création d'un modèle d'agenda. Ce modèle peut servir à la création d'un agenda à tout moment.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	fr	Heure :				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	fr	Nom :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	fr	Emplacement :				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	fr	Les substituants seront utilisés dans les champs vides. Vous pourrez remplacer ces substituants par du texte ultérieurement.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	fr	...				20200411 15:09:53
@@ -17194,17 +17184,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	fr	Point de l'ordre du jour				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	fr	Responsable				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	fr	Durée				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	fr	Réunion convoquée par				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	fr	Président				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	fr	Rédacteur				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	fr	Modérateur				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	fr	Participants				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	fr	Observateurs				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	fr	Personnel des installations				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	fr	Le modèle d'agenda ajoute des substituants aux noms des personnes sélectionnées. Lors de la création d'un agenda à partir d'un modèle, vous pouvez remplacer ces substituants par les noms correspondants.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	fr	Type de réunion				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	fr	Lire				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	fr	Apporter				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	fr	Notes				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	fr	Le modèle d'agenda ajoute des substituants aux éléments sélectionnés.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	fr	Date :				20200411 15:09:53
@@ -17218,28 +17198,48 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	fr	Heure				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	fr	Emplacement				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	fr	Cliquez ici pour remplacer ce texte				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	fr	Modèle de page				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	fr	Informations générales				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	fr	En-têtes à inclure				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	fr	Noms				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	fr	Points de l'ordre du jour				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	fr	Nom et emplacement				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	fr	Une erreur inattendue s'est produite lors de l'ouverture du modèle d'agenda.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	fr	Type de réunion				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	fr	Apporter				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	fr	Lire				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	fr	Notes				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	fr	Réunion convoquée par				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	fr	Président				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	fr	Participants				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	fr	Rédacteur				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	fr	Modérateur				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	fr	Observateurs				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	fr	Personnel des installations				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	fr	Insérer				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	fr	Supprimer				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	fr	Vers le haut				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 71				0	fr	Vers le bas				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	fr	Titre :				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	fr	Choisir...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	fr	Choisir...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	fr	Le répertoire FTP '%FILENAME' n'existe pas. \nVoulez-vous le créer maintenant ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	fr	Impossible de créer le répertoire local '%FILENAME'. \nVérifiez vos droits d'accès en écriture.				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	fr	Le répertoire local '%FILENAME' n'existe pas. \nVoulez-vous le créer maintenant ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	fr	Nom du modèle :				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	fr	Que voulez-vous faire ensuite ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	fr	Sélectionnez un nom et enregistrez le modèle				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	fr	Nom :				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	fr	Réunion convoquée par				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	fr	Président				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	fr	Rédacteur				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	fr	Modérateur				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	fr	Participants				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	fr	Observateurs				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	fr	Personnel des installations				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	fr	Type de réunion				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	fr	Lire				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	fr	Apporter				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	fr	Modèle de page				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	fr	Nom et emplacement				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	fr	Type de réunion				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	fr	Apporter				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	fr	Lire				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	fr	Réunion convoquée par				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	fr	Président				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	fr	Participants				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	fr	Rédacteur				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	fr	Modérateur				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	fr	Observateurs				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	fr	Personnel des installations				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitle				0	fr	Calendrier %PRODUCTNAME				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitleBack				0	fr	Précédent				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitleOwnData				0	fr	Mes données				20200411 15:09:53
@@ -72956,3 +72956,4 @@ padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_TXT			14
 padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_USER_TXT			60	fr	~Utilisateur				20200411 15:09:53
 padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_PASS_TXT			60	fr	~Mot de passe				20200411 15:09:53
 padmin	source\rtsetup.src	0	modaldialog	RID_RTS_PWDIALOG				150	fr	Demande d'authentification				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	fr	Classeur				20200411 15:09:53

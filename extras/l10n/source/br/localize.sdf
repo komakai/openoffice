@@ -16023,7 +16023,7 @@ helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3147336	2			0	br	\<a
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3148664				0	br	Tools bar icon:				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3150767				0	br	\<image id=\"img_id3156423\" src=\"res/commandimagelist/sc_insertgraphic.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3156423\"\>Icon\</alt\>\</image\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3153188				0	br	You can select the following icons:				2002-02-02 02:02:02
-helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	br	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	br	\<link href=\"text/shared/01/04160100.xhp\" name=\"Insert Chart\"\>Chart\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	tit				0	br	Insert				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18020000.xhp	0	help	bm_id3150275				0	br	\<bookmark_value\>inserting; cells, toolbar icon\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18020000.xhp	0	help	hd_id3146119				0	br	\<link href=\"text/scalc/01/04020000.xhp\" name=\"Insert Cells Right\"\>Insert Cells Right\</link\>				2002-02-02 02:02:02
@@ -47285,6 +47285,7 @@ helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	br	Picture Bar				
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	br	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	br	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	br	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	br	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	br	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	br	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>The \<emph\>Table \</emph\>Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	br	Table Bar				2002-02-02 02:02:02

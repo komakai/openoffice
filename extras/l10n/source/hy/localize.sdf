@@ -17037,7 +17037,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	hy	Հե~ղինակ։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	hy	~Արտահանիր նիշքի ձևաչափով։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	hy	Ձեր կայքի համար մուտքագրեք ընդհանուր տեղեկություններ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	hy	Վերնագիր։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	hy	Վերնագիր։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	hy	Նկարագրություն։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	hy	Ստեղծված է։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	hy	էլ․ փոստ։				20200411 15:09:53
@@ -17142,17 +17142,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	hy	Պատկերիկների բազմություն։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	hy	Պատկերիկների բազմությունն օգտագործվում է HTML ձևաչափով շնորհանդեսների համար։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	hy	HTML մետատվյալներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	hy	Ընտրեք․․․				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	hy	Ընտրեք․․․				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	hy	Ընտրեք․․․				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	hy	Ընտրեք․․․				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	hy	<լռակյաց>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	hy	Հրատարակությունը FTP Proxy -ի միջոցով չի աջակցվում:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	hy	<չկա հետնամասի պատկեր>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	hy	<չկա պատկերիկների բազմություն>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	hy	FTP '%FILENAME' գրացուցակը չի կարող ստեղծվել։				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	hy	FTP '%FILENAME' գրացուցակը առկա չէ։ \nՍտեղծե՞լ գրացուցակը հիմա:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	hy	FTP '%FILENAME' գրացուցակը առկա չէ։ \nՍտեղծե՞լ գրացուցակը հիմա:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	hy	ZIP նիշքը '%FILENAME' չի կարող ստեղծվել. համանուն գրացուցակն արդեն գոյություն ունի:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	hy	'%FILENAME' տեղային տեղեկատուն չի կարող ստեղծվել: \nԽնդրում ենք ստուգել ձեր գրելու հասանելիությունը:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	hy	Տեղային '%FILENAME' գրացուցակը առկա չէ։ \nՍտեղծե՞լ նոր գրադարան։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	hy	'%FILENAME' տեղային տեղեկատուն չի կարող ստեղծվել: \nԽնդրում ենք ստուգել ձեր գրելու հասանելիությունը:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	hy	Տեղային '%FILENAME' գրացուցակը առկա չէ։ \nՍտեղծե՞լ նոր գրադարան։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	hy	Չափ: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	hy	Նիշքը չի գտնվել։ Ցանկանու՞մ եք նշել նոր նիշքի տեղադրությունը:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	hy	FTP միացում				20200411 15:09:53
@@ -17176,19 +17176,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	hy	Միացում․․․				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	hy	Օրակարգի հրաշագործ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	hy	Կատարեք ~ձեռքով փոփոխություններ օրակարգի այս կաղապարում				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	hy	Կաղապարի անուն։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	hy	Կաղապարի անուն։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	hy	Տեղադրություն և նիշքի անուն:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	hy	Ի՞նչ եք ցանկանում անել հաջորդիվ։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	hy	Ի՞նչ եք ցանկանում անել հաջորդիվ։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	hy	Օրակարգի համար ընտրեք էջի ձևավորումը				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	hy	Խնդրում ենք ընտրել գլխագրերը, որոնք ցանկանում եք ներառել ձեր օրակարգի ձևանմուշում				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	hy	Խնդրում ենք միջոցառման համար մուտքագրել ընդհանուր տեղեկատվություն 				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	hy	Խնդրում ենք նշել օրակարգի կետերը				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	hy	Խնդրում ենք ընտրել այն անունները, որոնք ցանկանում եք ներառել ձեր օրակարգի ձևանմուշում				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	hy	Ընտրեք անունը և հիշեք կաղապարը				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	hy	Ընտրեք անունը և հիշեք կաղապարը				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	hy	Ներառեք ձևը րոպեների գրացման համար				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	hy	Այս հրաշագործը օգնում է ձեզ ստեղծելու օրակարգի ձևանմուշ: Կաղապարը հետո կարող է օգտագործվել, անհրաժեշտության դեպքում ստեղծել օրակարգ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	hy	Ժամ։				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	hy	Անուն։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	hy	Անուն։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	hy	Տեղաբաշխում։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	hy	Տեղապահները կօգտագործվեն դատարկ դաշտերում: Դուք ավելի ուշ կարող եք տեղապահներին փոխարինել տեքստով:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	hy	...				20200411 15:09:53
@@ -17197,20 +17197,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	hy	Օրակարգի նյութ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	hy	Պատասխանատու				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	hy	Տևողություն				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	hy	Հանդիպումը հրավիրվել է				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	hy	Նախագահող				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	hy	Րոպեի պահապան				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	hy	Մոդերատոր				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	hy	Մասնակիցներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	hy	Դիտորդներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	hy	Հաստատության անձնակազմը				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	hy	Հանդիպումը հրավիրվել է				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	hy	Նախագահող				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	hy	Րոպեի պահապան				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	hy	Մոդերատոր				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	hy	Մասնակիցներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	hy	Դիտորդներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	hy	Հաստատության անձնակազմը				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	hy	Օրակարգի կաղապարը կներառի ընտրված մարդկանց անունների տեղապահները: Կաղապարից օրակարգ ստեղծելու ժամանակ դուք կարող եք փոխարինել այդ տեղապահին համապատասխան անուններով:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	hy	Հանդիպման տեսակ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	hy	Կարդացեք				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	hy	Բերեք				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	hy	Նշումներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	hy	Հանդիպման տեսակ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	hy	Կարդացեք				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	hy	Բերեք				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	hy	Նշումներ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	hy	Օրակարգի կաղապարը կներառի ընտրված տարրերի տեղապահներին:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	hy	Ամսաթիվ։				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	hy	Ամսաթիվ։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	hy	Այս հրաշագործը ստեղծում է օրակարգի կաղապար, որը հնարավորություն է տալիս ստեղծել բազմակի օրկարգեր նույն դասավորությամբ և կարգավորումներով:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	hy	Էջի ձևավորում։				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	hy	myAgendaTemplate.stw				20200411 15:09:53
@@ -17221,24 +17221,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	hy	Ժամ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	hy	Տեղաբաշխում				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	hy	Սեղմեք այս տեքստը փոխարինելու համար				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	hy	Էջի ձևավորում				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	hy	Էջի ձևավորում				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	hy	Ընդհանուր տեղեկատվեություն				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	hy	Ներառելու գլխագրեր				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	hy	Անուններ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	hy	Օրակարգի նյութեր				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	hy	Անուն և տեղաբաշխում				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	hy	Անուն և տեղաբաշխում				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	hy	Մինչ բացվում էր օրակարգի կաղապարը անսպասելի սխալ տեղի ունեցավ:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	hy	Հանդիպման  տեսակ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	hy	Խնդրվում է բերել				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	hy	Խնդրվում է կարդալ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	hy	Նշումներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	hy	Հանդիպումը հրավիրել է				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	hy	Նախագահող				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	hy	Մասնակիցներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	hy	Րոպեի պահակ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	hy	Մոդերատոր				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	hy	Դիտորդներ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	hy	Հաստատության աշխատակազմ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	hy	Հանդիպման  տեսակ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	hy	Խնդրվում է բերել				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	hy	Խնդրվում է կարդալ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	hy	Նշումներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	hy	Հանդիպումը հրավիրել է				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	hy	Նախագահող				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	hy	Մասնակիցներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	hy	Րոպեի պահակ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	hy	Մոդերատոր				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	hy	Դիտորդներ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	hy	Հաստատության աշխատակազմ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	hy	Տեղադրեք				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	hy	Հեռացրեք				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	hy	Շարժեք վեր				20200411 15:09:53
@@ -22366,6 +22366,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	hy	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	hy	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	hy	Աղյուսակ				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	hy	Աղյուսակ				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	hy	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	hy	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	hy	MySQL (JDBC)				20200411 15:09:53
@@ -22946,8 +22947,8 @@ helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106CD				0	hy	\<lin
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106DD				0	hy	Draws a filled oval where you drag in the current document. Click where you want to draw the oval, and drag to the size you want. To draw a circle, hold down Shift while you drag.				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106EA				0	hy	\<link href=\"text/simpress/02/10050000.xhp\"\>Text\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106FA				0	hy	Draws a text box where you click or drag in the current document. Click anywhere in the document, and then type or paste your text.				20200411 15:09:53
-helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN107C8				0	hy	\<link href=\"text/simpress/02/10120000.xhp\" name=\"Lines and Arrows\"\>Lines and Arrows\</link\>				20200411 15:09:53
-helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN126D7				0	hy	Opens the Arrows toolbar to insert lines and arrows.				20200411 15:09:53
+helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN107C8				0	hy	\<link href=\"text/simpress/02/10120000.xhp\" name=\"Գծեր և նետեր\"\>Գծեր և նետեր\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN126D7				0	hy	Բացում է «Սլաքներ» գործիքագոտին՝ տողեր և սլաքներ տեղադրելու համար:				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10770				0	hy	\<link href=\"text/shared/01/05270000.xhp\" name=\"Points\"\>Points\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10780				0	hy	Enables you to edit points on your drawing.				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10783				0	hy	\<link href=\"text/simpress/02/10030200.xhp\" name=\"Glue points\"\>Glue Points\</link\>				20200411 15:09:53
@@ -23735,9 +23736,9 @@ helpcontent2	source\text\swriter\main0107.xhp	0	help	par_id3147269				0	hy	\<ahe
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	hy	Աղյուսակի վահանակ				20200411 15:09:53
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	hy	\<link href=\"text/swriter/main0204.xhp\" name=\"Աղյուսակի վահանակ\"\>Աղյուսակի վահանակ\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	hy	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\> \<emph\>Աղյուսակի \</emph\>վահանակը պարունակում է անհրաժեշտ գործառույթներ աղյուսակների հետ աշխատելիս: Այն հայտնվում է, երբ կուրսորը տեղափոխում եք աղյուսակի վրա:\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	hy	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20200411 15:09:53
-helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	hy	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20200411 15:09:53
-helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	hy	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	hy	\<link href=\"text/shared/01/05100100.xhp\" name=\"Միավորել բջիջները\"\>Միավորել բջիջները\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	hy	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Ջնջել տողը\"\>Ջնջել տողը\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	hy	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Ջնջել սյունակը\"\>Ջնջել սյունակը\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id943333820				0	hy	\<link href=\"text/swriter/01/05150101.xhp\" name=\"AutoFormat\"\>AutoFormat\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id947820				0	hy	\<link href=\"text/swriter/01/05090000.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id94007820				0	hy	\<link href=\"text/swriter/01/06100000.xhp\" name=\"Sort\"\>Sort\</link\>				20200411 15:09:53
@@ -52547,7 +52548,7 @@ helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10747				0	hy	Sl
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10778				0	hy	\<ahelp hid=\".\"\>Starts the slide show from the current slide.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN1074D				0	hy	Automatic preview				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10785				0	hy	\<ahelp hid=\".\"\>Select to see the slide transitions automatically in the document.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	hy	Arrange				20200411 15:09:53
+helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	hy	Կարգավորել				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	hd_id3155444				0	hy	\<link href=\"text/simpress/01/05250000.xhp\" name=\"Arrange\"\>Arrange\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	par_id3149259				0	hy	Changes the stacking order of a selected object.				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02130000.xhp	0	help	tit				0	hy	Delete Slide				20200411 15:09:53
@@ -62045,7 +62046,7 @@ helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10768				0	hy	\<l
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN107ED				0	hy	The Controls icon opens a toolbar with the tools that you need to create an interactive form.				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id3155174				0	hy	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>From File\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN106F4				0	hy	\<link href=\"text/shared/01/04160300.xhp\" name=\"Insert Formula\"\>Formula\</link\>				20200411 15:09:53
-helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	hy	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	hy	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Ներդրեք դիագրամա\"\>Դիագրամա\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id1586962				0	hy	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE Object\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id666524				0	hy	\<link href=\"text/shared/01/04150200.xhp\" name=\"Plug-in\"\>Plug-in\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN1076D				0	hy	\<link href=\"text/swriter/01/04120200.xhp\"\>Insert Index\</link\>				20200411 15:09:53
@@ -63867,7 +63868,7 @@ helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	hd_id3147688	
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3153417				0	hy	Choose \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - Language Settings - Writing Aids\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3151391				0	hy	Select the user-defined dictionary that you want to edit in the \<item type=\"menuitem\"\>User-defined\</item\> list, and then click \<item type=\"menuitem\"\>Edit\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3154233				0	hy	Select the word that you want to delete in the \<emph\>Word\</emph\> list, and then click \<emph\>Delete\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	tit				0	hy	Merging and Splitting Cells				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	tit				0	hy	Բջիջների ձուլում և բաժանում				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	bm_id3147240				0	hy	\<bookmark_value\>cells; merging/splitting\</bookmark_value\>      \<bookmark_value\>tables; merging cells\</bookmark_value\>      \<bookmark_value\>cell merges\</bookmark_value\>      \<bookmark_value\>splitting cells;by menu command\</bookmark_value\>      \<bookmark_value\>merging;cells\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	hd_id6618243				0	hy	\<variable id=\"table_cellmerge\"\>\<link href=\"text/swriter/guide/table_cellmerge.xhp\" name=\"Merging and Splitting Cells\"\>Merging and Splitting Cells\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	par_id1211890				0	hy	You can select adjacent cells, then merge them into a single cell. Conversely, you can take a large cell and divide it into individual cells.				20200411 15:09:53
@@ -64046,7 +64047,7 @@ helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3159149				0
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3156282				0	hy	Repeat the last two steps for every border edge.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3151041				0	hy	Select the distance between the border lines and the page contents in the \<emph\>Spacing to contents\</emph\> area.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3145606				0	hy	Click \<emph\>OK\</emph\> to apply the changes.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	hy	Rotating Text				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	hy	Պտտվող տեքստ				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	bm_id3155911				0	hy	\<bookmark_value\>text; rotating\</bookmark_value\>      \<bookmark_value\>rotating;text\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	hd_id3155911				0	hy	\<variable id=\"text_rotate\"\>\<link href=\"text/swriter/guide/text_rotate.xhp\" name=\"Rotating Text\"\>Rotating Text\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	par_id3147410				0	hy	You can only rotate text that is contained in a drawing object.				20200411 15:09:53
@@ -66400,7 +66401,7 @@ helpcontent2	source\text\swriter\01\04990000.xhp	0	help	tit				0	hy	Fields				20
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	hd_id3147405				0	hy	\<link href=\"text/swriter/01/04990000.xhp\" name=\"Fields\"\>Fields\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	par_id3145827				0	hy	Inserts a field at the current cursor position. The submenu lists the most common field types. To view all of the available fields, choose \<emph\>Other\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	hd_id3147571				0	hy	\<link href=\"text/swriter/01/04090000.xhp\" name=\"Other\"\>Other\</link\>				20200411 15:09:53
-helpcontent2	source\text\swriter\01\05060700.xhp	0	help	tit				0	hy	Macro				20200411 15:09:53
+helpcontent2	source\text\swriter\01\05060700.xhp	0	help	tit				0	hy	Մակրո				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	hd_id3145241				0	hy	\<link href=\"text/swriter/01/05060700.xhp\" name=\"Macro\"\>Macro\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	par_id3158429				0	hy	\<ahelp hid=\"SFX2:TABPAGE:RID_SFX_TP_MACROASSIGN\"\>Specifies the macro to run when you click a graphic, frame, or an OLE object.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	hd_id3147176				0	hy	Event				20200411 15:09:53

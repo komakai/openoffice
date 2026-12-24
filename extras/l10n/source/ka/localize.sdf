@@ -1060,10 +1060,13 @@ xmlsecurity	source\dialogs\certificatechooser.src	0	fixedtext	RID_XMLSECDLG_CERT
 xmlsecurity	source\dialogs\certificatechooser.src	0	modaldialog	RID_XMLSECDLG_CERTCHOOSER		HID_XMLSEC_DLG_CERTCHOOSER		0	ka	სერტიფიკატის არჩევა				2002-02-02 02:02:02
 xmlsecurity	source\component\warnbox.src	0	warningbox	RID_XMLSECWB_NO_MOZILLA_PROFILE				0	ka	ელ ხელმოცერა ფუნქციურად ვერ იქნა გამოყენებული, რადგან მოზილას პროპილი არ იქნა  ნაპოვნი, გთხოვთ შეამოწმეთ მოზილას ინსტალაცია.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	ka	ცხრილის ზოლი				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	ka	ცხრილის ზოლი				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	ka	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>ცხრილის ზოლი\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	ka	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>The \<emph\>Table \</emph\>ზოლი შეიცავს ცხრილებთან მუშაობისთვის საჭირო ფუნქციებს. ის ჩნდება როდესაც კურსორს დააყენებთ ცხრილზე.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	ka	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>რიგის წაშლა\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ka	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>რიგის წაშლა\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	ka	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>სვეტის წაშლა\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ka	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>სვეტის წაშლა\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	ka	სურათის ზოლი				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	hd_id3154263				0	ka	\<link href=\"text/swriter/main0203.xhp\" name=\"Picture Bar\"\>სურათის ზოლი\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	par_id3147756				0	ka	\<ahelp hid=\"HID_GRAFIK_TOOLBOX\"\>The \<emph\>Picture\</emph\>ზოლი შეიცავს ფუნქციებს არჩეული bitmap გრაფიკის ფორმატირებისა და განლაგებისათვის.\</ahelp\>				2002-02-02 02:02:02
@@ -2470,6 +2473,7 @@ helpcontent2	source\text\swriter\01\01150000.xhp	0	help	par_id3149829				0	ka	\<
 helpcontent2	source\text\swriter\01\01150000.xhp	0	help	hd_id3149848				0	ka	მანუალური პარამეტრები				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\01150000.xhp	0	help	par_id3153289				0	ka	\<ahelp hid=\"SW:EDIT:DLG_MAILMERGE:ED_FILENAME\"\>ქმნის ფაილის სახელს თქვენს მიერ შეყვანილ ტექსტზე დაფუძნებით,სერიული ნომრის თანხლებით.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	tit				0	ka	ველები				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\01\04990000.xhp	0	help	tit				0	ka	ველები				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	hd_id3147405				0	ka	\<link href=\"text/swriter/01/04990000.xhp\" name=\"Fields\"\>ველები\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	par_id3145827				0	ka	ჩაურთავს ველს კურსორის მიმდინარე პოზიციაზე. ქვემენიუ ჩამოთვლის ყველაზე ჩვეულ ველების ტიპებს. ყველა ხელმისაწვდომი ველის სანახავად ამოირჩიეთ \<emph\>Other\</emph\>.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\04990000.xhp	0	help	hd_id3147571				0	ka	\<link href=\"text/swriter/01/04090000.xhp\" name=\"Other\"\>Other\</link\>				2002-02-02 02:02:02
@@ -7651,7 +7655,9 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN1110B				0	ka	ზ�
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN1110F				0	ka	\<ahelp hid=\".\"\>განსაზღვრავს ბიჯური რეგულატორის სამართავი ღილაკის თითოეული აქტივაციისას დამატების ან გამოკლების ინტერვალებს.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3146779				0	ka	მნიშვნელობის ნაბიჯი				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	ka	გადაადგილების ზოლის მნიშვნელობის მაქსიმუმი				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	ka	გადაადგილების ზოლის მნიშვნელობის მაქსიმუმი				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	ka	გადაადგილების ზოლის მნიშვნელობის მინიმუმი				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	ka	გადაადგილების ზოლის მნიშვნელობის მინიმუმი				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN12314				0	ka	ხილული ზომა				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170200.xhp	0	help	bm_id3147285				0	ka	\<bookmark_value\>სამართავი ღილაკები; ფორმის სამართავი ღილაკების პარამეტრები\</bookmark_value\>\<bookmark_value\>პარამეტრები; ფორმის სამართავი ღილაკები\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170001.xhp	0	help	par_id3147304				0	ka	სამართავი ღილაკის ველის კონტექსტუალურ მენიუს მოიცავს შემდეგ ბრძანებებს.				2002-02-02 02:02:02
@@ -14089,6 +14095,13 @@ helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3153188				0	ka	შ�
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3149410				0	ka	\<link href=\"text/shared/01/04100000.xhp\" name=\"Special Character\"\>განსაკუთღებული სიმბოლო\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3151117				0	ka	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>ფაილიდან\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	hd_id3147264				0	ka	ხელსაწყოების მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3150541				0	ka	\<variable id=\"exdektv\"\>აირჩიეთ \<emph\>ხელსაწყოები - ძიება\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3153194				0	ka	აირჩიეთ \<emph\>ხელსაწყოები - ძიება -პირველადი უჯრები\</emph\>				2002-02-02 02:02:02
@@ -14118,6 +14131,7 @@ helpcontent2	source\text\scalc\00\00000004.xhp	0	help	tit				0	ka	წვდო�
 helpcontent2	source\text\scalc\00\00000004.xhp	0	help	hd_id3155535	1			0	ka	\<variable id=\"wie\"\>ამ ფუნქციასთან დასაკავშირებლად... \</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000004.xhp	0	help	par_idN1056E				0	ka	\<variable id=\"moreontop\"\>მეტი განმარტებისთვის იხილეთ გვერდის დასაწყისი. \</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000407.xhp	0	help	tit				0	ka	სარკმლის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000407.xhp	0	help	tit				0	ka	სარკმლის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000407.xhp	0	help	hd_id3155628				0	ka	სარკმლის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000407.xhp	0	help	par_id3147335				0	ka	\<variable id=\"fete\"\>არჩევა \<emph\>ფანჯარა - გაყოფა\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000407.xhp	0	help	par_id3153663				0	ka	\<variable id=\"fefix\"\>არჩევა \<emph\>ფანჯარა - გაშეშება\</emph\>\</variable\>				2002-02-02 02:02:02
@@ -14167,12 +14181,26 @@ helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3154709				0	ka	\<va
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_id3150397				0	ka	\<variable id=\"dndakt\"\>არჩევა \<emph\>მონაცემები - განახლების არეალი\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000412.xhp	0	help	par_idN10B8F				0	ka	\<variable id=\"grouping\"\>არჩევა \<emph\>მონაცემები - მონახაზი - ჯგუფი\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000403.xhp	0	help	tit				0	ka	ხედის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	hd_id3145673				0	ka	ხედის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	par_id3150275				0	ka	\<variable id=\"aspze\"\>არჩევა \<emph\>ჩვენება - სვეტი & მწკივის თავი\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	par_id3154514				0	ka	\<variable id=\"awehe\"\>არჩევა \<emph\>ჩვენება - მნიშვნელობის მონიშვნა\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	par_id3148947				0	ka	\<variable id=\"rechenleiste\"\>არჩევა \<emph\>ჩვენება - ხელსაწყოთა ზოლი - ფორმულის ზოლი \</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000403.xhp	0	help	par_id3148663				0	ka	\<variable id=\"seumvo\"\>არჩევა \<emph\>ჩვენება - გვერდის გამყოფის დათვალიერება\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000404.xhp	0	help	tit				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	hd_id3149346				0	ka	ჩასმის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3149095				0	ka	\<variable id=\"eimaum\"\>არჩევა \<emph\>ჩასმა - ხელით გაყოფა\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3149398				0	ka	\<variable id=\"eimaumze\"\>არჩევა \<emph\>ჩასმა - ხელით გაყოფა - სტრიქონის გაყოფა\</emph\>\</variable\>				2002-02-02 02:02:02
@@ -14218,6 +14246,9 @@ helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3145214				0	ka	\<va
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3153558				0	ka	\<variable id=\"einaueb\"\>არჩევა\<emph\>ჩასმა - სახელები - შექმნა\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3153483				0	ka	\<variable id=\"einabesch\"\>არჩევა\<emph\>ჩასმა - სახელები - სათაურები\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	tit				0	ka	ფორმატის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000405.xhp	0	help	tit				0	ka	ფორმატის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000405.xhp	0	help	tit				0	ka	ფორმატის მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000405.xhp	0	help	tit				0	ka	ფორმატის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	hd_id3150769				0	ka	ფორმატის მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3154685				0	ka	\<variable id=\"fozelle\"\>არჩევა\<emph\>ფორმატი - უჯრები\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3153194	3			0	ka	\<variable id=\"fozelstz\"\>არჩევა\<emph\>ფორმატი - უჯრები - უჯრების დაცვა\</emph\> tab \</variable\>				2002-02-02 02:02:02
@@ -14248,6 +14279,13 @@ helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3149332				0	ka	\<im
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3154060				0	ka	ავტოფორმატი				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3154618				0	ka	\<variable id=\"bedingte\"\>არჩევა \<emph\>ფორმატი - პირობითი ფორმატირება\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000402.xhp	0	help	tit				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000402.xhp	0	help	hd_id3147303				0	ka	რედაქტირების მენიუ				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000402.xhp	0	help	par_id3155555				0	ka	\<variable id=\"kopffuss\"\>არჩევა \<emph\> ქვედა და ზედა კოლინტიტულების - რედაქტირება \</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000402.xhp	0	help	par_id3159233				0	ka	\<variable id=\"bkopfzeile\"\>არჩევა \<emph\>ქვედა და ზედა კოლინტიტულების - რედაქტირება - ზედა კოლინტიტული/ქვედა კოლინტიტული\</emph\> tabs\</variable\>				2002-02-02 02:02:02

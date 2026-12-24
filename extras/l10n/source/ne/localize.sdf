@@ -40770,6 +40770,7 @@ helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN106F4				0	ne	\<l
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10759				0	ne	\<link href=\"text/swriter/01/04090000.xhp\"\>फाँट घुसाउनुहोस्\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10768				0	ne	\<link href=\"text/shared/02/01170000.xhp\"\>फर्म नियन्त्रणहरू\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	ne	\<link href=\"text/shared/01/04160100.xhp\" name=\"Insert Chart\"\>चित्रपट\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	ne	\<link href=\"text/shared/01/04160100.xhp\" name=\"Insert Chart\"\>चित्रपट\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN1076D				0	ne	\<link href=\"text/swriter/01/04120200.xhp\"\>अनुक्रमणिका घुसाउनुहोस्\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10772				0	ne	\<link href=\"text/swriter/01/02120000.xhp\" name=\"AutoText\"\>स्वत: पाठ\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10777				0	ne	द्रष्टव्य घुसाउनुहोस्				2002-02-02 02:02:02
@@ -42938,8 +42939,11 @@ helpcontent2	source\text\swriter\main0203.xhp	0	help	par_id3147756	2			0	ne	\<ah
 helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	ne	तस्वीर पट्टी				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	ne	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>तालिका पट्टी\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	ne	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>स्तम्भ मेटाउनुहोस्\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ne	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>स्तम्भ मेटाउनुहोस्\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	ne	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>कक्ष गाभ्नुहोस्\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	ne	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>कक्ष गाभ्नुहोस्\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	ne	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>पङ्क्ति मेटाउनुहोस्\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ne	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>पङ्क्ति मेटाउनुहोस्\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	ne	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\> \<emph\>तालिका \</emph\>पट्टीले कार्यहरू समाविष्ट गर्दछ जुन तपाईँलाई तालिकाहरू सँग काम गर्दा आवश्यक पर्दछ । तपाईँले तालिकामा कर्सर सार्नु हुँदा यो देखापर्छ ।\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	ne	तालिका पट्टी				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0205.xhp	0	help	hd_id3147229				0	ne	\<link href=\"text/shared/01/05200100.xhp\" name=\"Line Color\"\>रेखा रङ\</link\>				2002-02-02 02:02:02

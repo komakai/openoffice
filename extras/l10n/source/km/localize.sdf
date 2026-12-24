@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	km	​វត្ថុ​​​​បញ្ជា​រូបភាព 				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	km	វាល​មាន​ទ្រង់ទ្រាយ 				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	km	របារ​រមូរ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	km	​ប៊ូតុង​​​​បង្កើន​​​​បន្ថយ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	km	របារ​រុករក				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	km	​ប៊ូតុង​​​​បង្កើន​​​​បន្ថយ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	km	របារ​រុករក				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	km	ផ្លូវ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	km	ជ្រើស​សំណុំ​បែបបទ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	km	កម្មវិធី​រុករក​សំណុំ​បែបបទ				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	km	អ្នក​និពន្ធ ៖ 				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	km	នាំ​ចេញ​ទៅ​ទ្រង់ទ្រាយ​ឯកសារ ៖ 				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	km	បញ្ចូល​ព័ត៌មាន​ទូទៅ សម្រាប់​តំបន់​បណ្តាញ​របស់​អ្នក				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	km	ចំណងជើង ៖				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	km	ចំណងជើង ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	km	ពិពណ៌នា ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	km	​បាន​បង្កើត​ ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	km	អ៊ីមែល ៖				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	km	សំណុំ​រូបតំណាង ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	km	សំណុំ​រូបតំណាង​ត្រូវ​បាន​ប្រើ សម្រាប់​ការ​បង្ហាញ​ក្នុង​ទ្រង់ទ្រាយ HTML ។				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	km	ទិន្នន័យ​មេតា HTML				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	km	ជ្រើស ...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	km	ជ្រើស ...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	km	ជ្រើស ...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	km	ជ្រើស ...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	km	<លំនាំដើម>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	km	បោះពុម្ព​ផ្សាយ​តាម​ប្រូកស៊ី FTP មិន​ត្រូវ​បាន​គាំទ្រ​ឡើយ ។				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	km	<​គ្មាន​រូបភាព​ផ្ទៃ​ខាង​ក្រោយ​>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	km	<​គ្មាន​សំណុំ​រូបតំណាង​>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	km	មិន​អាច​បង្កើត​ថត FTP '%FILENAME' ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	km	ថត FTP '%FILENAME' មិន​ទាន់​មាន​ទេ ។ \nបង្កើត​ថត​ឥឡូវ​ឬ ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	km	ថត FTP '%FILENAME' មិន​ទាន់​មាន​ទេ ។ \nបង្កើត​ថត​ឥឡូវ​ឬ ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	km	មិន​អាចបង្កើត​ឯកសារ ZIP '%FILENAME' ៖ ថត​មួយ​ដែល​មាន​ឈ្មោះ​ដូចគ្នា មាន​រួច​ហើយ ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	km	មិន​អាច​បង្កើត​ថត​មូលដ្ឋាន '%FILENAME' ។​\nសូម​ពិនិត្យមើល​សិទ្ធ​ចូល​ដំណើរការ​សរសេរ​របស់​អ្នក ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	km	មិន​មាន​ថត​​មូលដ្ឋាន '%FILENAME' ។​\nបង្កើត​ថត​ឥឡូវ​ឬ ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	km	មិន​អាច​បង្កើត​ថត​មូលដ្ឋាន '%FILENAME' ។​\nសូម​ពិនិត្យមើល​សិទ្ធ​ចូល​ដំណើរការ​សរសេរ​របស់​អ្នក ។				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	km	មិន​មាន​ថត​​មូលដ្ឋាន '%FILENAME' ។​\nបង្កើត​ថត​ឥឡូវ​ឬ ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	km	ទំហំ ៖ %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	km	រក​មិន​ឃើញ​ឯកសារ ។ តើ​អ្នក​ចង់​បញ្ជាក់​ទីតាំង​ឯកសារ​ថ្មី​ឬ​ទេ ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	km	ការ​តភ្ជាប់ FTP				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	km	កំពុង​ត​ភ្ជាប់ ...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	km	អ្នក​ជំនួយការ​របៀប​វារៈ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	km	ធ្វើ​​ការ​ផ្លាស់ប្តូរ​ដោយ​ដៃ ចំពោះ​​ពុម្ព​របៀបវារៈ​នេះ 				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	km	ឈ្មោះ​ពុម្ព ៖				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	km	ឈ្មោះ​ពុម្ព ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	km	ទីតាំង និង​ឈ្មោះ​ឯកសារ ៖				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	km	តើ​អ្នក​ចង់​ធ្វើ​អ្វី​បន្ត​ទៅ​ទៀត ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	km	តើ​អ្នក​ចង់​ធ្វើ​អ្វី​បន្ត​ទៅ​ទៀត ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	km	សូម​ជ្រើស​រចនា​ទំព័រ សម្រាប់​របៀបវារៈ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	km	សូម​ជ្រើស​ក្បាល​ដែល​អ្នក​ចង់​បញ្ចូល​ក្នុង​ពុម្ព​របៀប​វារៈ​របស់​អ្នក				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	km	សូម​បញ្ចូល​ព័ត៌មាន​ទូទៅ សម្រាប់​ព្រឹត្តិការណ៍				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	km	សូម​បញ្ជាក់​​លម្អិត​អំពី​វត្ថុ​ទាំងឡាយ សម្រាប់​របៀបវារៈ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	km	សូម​ជ្រើស​ឈ្មោះ​ដែល​អ្នក​ចង់​រួម​បញ្ចូល​​ក្នុង​ពុម្ព​របៀបវារៈ​របស់​អ្នក				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	km	ជ្រើស​ឈ្មោះ​មួយ និង​រក្សាទុក​ពុម្ព				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	km	ជ្រើស​ឈ្មោះ​មួយ និង​រក្សាទុក​ពុម្ព				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	km	រួម​បញ្ចូល​សំណុំ​បែប​បទ សម្រាប់​កត់ត្រា​កំណត់​ហេតុ​ប្រជុំ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	km	អ្នក​ជំនួយការ​នេះ​ជួយ​អ្នក ដើម្បី​​បង្កើត​ពុម្ព​របៀបវារៈ​មួយ ។ បន្ទាប់​មក​ពុម្ព​អាច​ត្រូវ​បាន​ប្រើ​ ដើម្បី​បង្កើត​របៀបវារៈ​មួយ តាម​សេចក្តី​ត្រូវការ ។				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	km	ពេលវេលា ៖				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	km	ឈ្មោះ ៖				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	km	ឈ្មោះ ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	km	ទីតាំង ៖​				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	km	កន្លែង​ដាក់​នឹង​ត្រូវ​បាន​ប្រើ​ក្នុង​វាល​ទទេ ។ អ្នក​អាច​ជំនួស​កន្លែង​ដាក់​ជាមួយ​អត្ថបទ​ពេល​ក្រោយ ។				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	km	...				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	km	ធាតុ​របៀបវារៈ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	km	ទទួល​​ខុស​​ត្រូវ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	km	ថិរវេលា				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	km	កិច្ចប្រជុំ​អញ្ជើញ​ដោយ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	km	ប្រធាន				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	km	អ្នក​រក្សាទុក​កំណត់ហេតុ​ប្រជុំ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	km	អន្តរការី​				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	km	អ្នក​ចូលរួម				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	km	អ្នក​​សង្កេត​ការណ៍				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	km	បុគ្គលិក​​បន្ទប់ឧបករណ៍				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	km	កិច្ចប្រជុំ​អញ្ជើញ​ដោយ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	km	ប្រធាន				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	km	អ្នក​រក្សាទុក​កំណត់ហេតុ​ប្រជុំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	km	អន្តរការី​				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	km	អ្នក​ចូលរួម				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	km	អ្នក​​សង្កេត​ការណ៍				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	km	បុគ្គលិក​​បន្ទប់ឧបករណ៍				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	km	ពុមÒព​របៀប​វារៈ​នឹង​រួម​បញ្ចូល​កន្លែង​ដាក់ សម្រាប់​ឈ្មោះ​នៃ​បុគ្គលិក​ទាំង​ឡាយ​ដែល​បាន​ជ្រើស ។ ពេល​បង្កើត​របៀប​វារៈ​ពីពុម្ព អ្នក​អាច​ជំនួស​កន្លែង​ដាក់​ទាំង​នេះ ដោយ​ឈ្មោះ​សមរម្យ​មួយ ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	km	ប្រភេទ​ប្រជុំ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	km	សូម​អាន				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	km	សូម​នាំយកមក​នូវ​​				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	km	ចំណាំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	km	ប្រភេទ​ប្រជុំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	km	សូម​អាន				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	km	សូម​នាំយកមក​នូវ​​				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	km	ចំណាំ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	km	ពុម្ព​របៀបវារៈ​នឹង​រួម​បញ្ចូល​កន្លែង​ដាក់ សម្រាប់​ធាតុ​ដែល​ត្រូវ​បាន​ជ្រើស ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	km	កាលបរិច្ឆេទ ៖				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	km	កាលបរិច្ឆេទ ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	km	អ្នក​ជំនួយការ​នេះ បង្កើត​ពុម្ព​របៀបវារៈ​មួយ ដែល​អាច​ឲ្យ​អ្នក​បង្កើត​របៀបវារៈ​ច្រើន​ជាមួយ​ប្លង់​ និង​ការ​កំណត់​ដូចគ្នា ។				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	km	រចនា​ទំព័រ ៖				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	km	myAgendaTemplate.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	km	ពេល​វេលា​				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	km	ទី​តាំង				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	km	ចុច ដើម្បី​ជំនួស​អត្ថបទ​នេះ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	km	រចនា​ទំព័រ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	km	រចនា​ទំព័រ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	km	ព័ត៌មាន​ទូទៅ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	km	ក្បាល​ដែល​ត្រូវ​រួម​បញ្ចូល				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	km	ឈ្មោះ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	km	ធាតុរបៀបវារៈ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	km	ឈ្មោះ និង​ទីតាំង				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	km	ឈ្មោះ និង​ទីតាំង				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	km	កំហុស​ស្មាន​មិន​ដល់​មួយ​បាន​កើតឡើង ខណៈ​​ពេល​កំពុង​បើក​ពុម្ព​របៀបវារៈ ។				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	km	ប្រភេទ​ប្រជុំ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	km	សូម​នាំយក​មក​នូវ​				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	km	សូម​អាន				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	km	ចំណាំ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	km	កិច្ចប្រជុំ​អញ្ជើញ​ដោយ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	km	ប្រធាន				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	km	អ្នក​ចូលរួម				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	km	អ្នក​រក្សាទុក​កំណត់ហេតុ​ប្រជុំ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	km	អន្តរការី​				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	km	អ្នក​​សង្កេត​ការណ៍				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	km	បុគ្គលិក​​បន្ទប់ឧបករណ៍				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	km	ប្រភេទ​ប្រជុំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	km	សូម​នាំយក​មក​នូវ​				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	km	សូម​អាន				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	km	ចំណាំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	km	កិច្ចប្រជុំ​អញ្ជើញ​ដោយ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	km	ប្រធាន				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	km	អ្នក​ចូលរួម				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	km	អ្នក​រក្សាទុក​កំណត់ហេតុ​ប្រជុំ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	km	អន្តរការី​				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	km	អ្នក​​សង្កេត​ការណ៍				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	km	បុគ្គលិក​​បន្ទប់ឧបករណ៍				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	km	បញ្ចូល​				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	km	យក​ចេញ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	km	​ឡើង​លើ				20200411 15:09:53
@@ -71966,9 +71966,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	km	បាត់​បង់​ការ​​ត​ភ្ចាប់​​ទៅ​​​​មូល​ដ្ឋាន​​ទិន្នន័យ ។ តើ​អ្នក​​ចង់​​ត​ភ្ជាប់​​ឡើ​ង​​វិញ​ឬ​ទេ ?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	km	បាន​ជួប​ប្រទះ​ការ​ព្រមាន				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	km	ការ​តភ្ជាប់​មូលដ្ឋានទិន្នន័យ​បាន​រាយការណ៍​ការ​ព្រមាន​មួយ ខណៈ​ពេល​ទៅ​យក​តារាង ។				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	km	កំពុង​​ត​​ភ្ជាប់​​ទៅ​ "$name$"...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	km	កំពុង​​ផ្ទុក​​សំណួរ​​ $name$...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	km	កំពុង​ផ្ទុក​តារាង $name$...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	km	កំពុង​​ត​​ភ្ជាប់​​ទៅ​ "$name$"...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	km	កំពុង​​ផ្ទុក​​សំណួរ​​ $name$...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	km	កំពុង​ផ្ទុក​តារាង $name$...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	km	គ្មាន​​ទ្រង់​ទ្រាយរបស់​​​តារាង ​​អាច​​ត្រូវ​បាន​​រក​​ឃើញ ។				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	km	មិន​អាច​បង្កើត​ការ​​ត​ភ្ចាប់​​ទៅ​​ប្រភព​​ទិន្នន័យ "$name$" ។				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	km	ស្ថាបនា​​​ឡើងវិញ				20200411 15:09:53

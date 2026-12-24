@@ -4538,7 +4538,7 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	ta	பிம்பக் கட்டுப்பாடு				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	ta	வடிவமைத்த புலன்				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	ta	நகர்த்தும் பட்டி்டி				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ta	சுழல் பொத்தான்				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ta	சுழல் பொத்தான்				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	ta	Navigation Bar				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	ta	பாதை				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	ta	இதிலிருந்து தேர்ந்தெடு				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	ta	Au~thor:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	ta	~Export to file format:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	ta	Enter general information for your web site				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	ta	தலைப்பு:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	ta	தலைப்பு:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	ta	விவரம்:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	ta	உருவாக்கப்பட்ட:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	ta	E-mail:				20200411 15:09:53
@@ -17136,8 +17136,8 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	ta	Icon set:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	ta	The icon set is used for presentations in HTML format.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	ta	HTML Metadata				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	ta	தேர்ந்தெடு...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	ta	தேர்ந்தெடு...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	ta	தேர்ந்தெடு...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	ta	தேர்ந்தெடு...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	ta	<முன்னிருப்பு>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	ta	Publishing via FTP Proxy is not supported.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	ta	<no background image>				20200411 15:09:53
@@ -17182,7 +17182,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	ta	Include form for recording minutes				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	ta	This wizard helps you to create an agenda template. The template can then be used to create an agenda whenever needed.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	ta	Time:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	ta	பெயர்:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	ta	பெயர்:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	ta	இடம்:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	ta	Placeholders will be used in empty fields. You can replace placeholders with text later.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	ta	...				20200411 15:09:53
@@ -17192,17 +17192,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	ta	பொறுப்பான				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	ta	நேர அளவு				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	ta	Meeting called by				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	ta	தலைவர்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	ta	தலைவர்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	ta	Minute keeper				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	ta	Moderator				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	ta	பங்கேற்றவர்கள்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	ta	பங்கேற்றவர்கள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	ta	Observers				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	ta	Facility personnel				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	ta	The agenda template will include placeholders for the names of the selected people. When creating an agenda from the template, you can replace these placeholder with the appropriate names.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	ta	சந்திப்பின் வகை				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	ta	வாசிக்கவும்				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	ta	கொண்டுவரவும்				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	ta	குறிப்புகள்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	ta	சந்திப்பின் வகை				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	ta	வாசிக்கவும்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	ta	கொண்டுவரவும்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	ta	குறிப்புகள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	ta	The agenda template will include placeholders for the selected items.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	ta	Date:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	ta	This wizard creates an agenda template which enables you to create multiple agendas with the same layout and settings.				20200411 15:09:53
@@ -17215,20 +17215,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	ta	நேரம்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	ta	இடம்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	ta	Click to replace this text				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	ta	பக்க வடிவமைப்பு				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	ta	பக்க வடிவமைப்பு				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	ta	General information				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	ta	சேர்க்கவேண்டிய தலைப்புகள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	ta	பெயர்கள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	ta	Agenda items				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	ta	பெயர் மற்றும் இடம்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	ta	பெயர் மற்றும் இடம்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	ta	An unexpected error occurred while opening the agenda template.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	ta	சந்திப்பின் வகை				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	ta	கொண்டுவரவும்				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	ta	வாசிக்கவும்				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	ta	குறிப்புகள்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	ta	சந்திப்பின் வகை				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	ta	கொண்டுவரவும்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	ta	வாசிக்கவும்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	ta	குறிப்புகள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	ta	Meeting called by				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	ta	தலைவர்				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	ta	பங்கேற்றவர்கள்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	ta	தலைவர்				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	ta	பங்கேற்றவர்கள்				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	ta	Minute keeper				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	ta	Moderator				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	ta	Observers				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	ta	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	ta	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ta	விரிதாள்				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ta	விரிதாள்				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	ta	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	ta	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	ta	MySQL (JDBC)				20200411 15:09:53
@@ -22940,8 +22941,8 @@ helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106CD				0	ta	\<lin
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106DD				0	ta	Draws a filled oval where you drag in the current document. Click where you want to draw the oval, and drag to the size you want. To draw a circle, hold down Shift while you drag.				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106EA				0	ta	\<link href=\"text/simpress/02/10050000.xhp\"\>Text\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN106FA				0	ta	Draws a text box where you click or drag in the current document. Click anywhere in the document, and then type or paste your text.				20200411 15:09:53
-helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN107C8				0	ta	\<link href=\"text/simpress/02/10120000.xhp\" name=\"Lines and Arrows\"\>Lines and Arrows\</link\>				20200411 15:09:53
-helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN126D7				0	ta	Opens the Arrows toolbar to insert lines and arrows.				20200411 15:09:53
+helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN107C8				0	ta	\<link href=\"text/simpress/02/10120000.xhp\" name=\"Lines and Arrows\"\>கோடுகளும் அம்புகளும்\</link\>				20200411 15:09:53
+helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN126D7				0	ta	கோடுகளையும் அம்புகளையும் சேர்ப்பதற்கு அம்புகள் கருவிப்பட்டையைத் திறக்கிறது.				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10770				0	ta	\<link href=\"text/shared/01/05270000.xhp\" name=\"Points\"\>Points\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10780				0	ta	Enables you to edit points on your drawing.				20200411 15:09:53
 helpcontent2	source\text\simpress\main0210.xhp	0	help	par_idN10783				0	ta	\<link href=\"text/simpress/02/10030200.xhp\" name=\"Glue points\"\>Glue Points\</link\>				20200411 15:09:53
@@ -23234,9 +23235,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	ta	Table Bar				202
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	ta	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	ta	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	ta	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	ta	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ta	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ta	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	ta	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>சிற்றறைகளை ஒன்றிணை\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ta	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>வரிசையை அழி\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ta	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>பத்தியை அழி\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	ta	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	ta	Opens the Table Design. Double-click a preview to insert a new table.				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	ta	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20200411 15:09:53
@@ -29940,7 +29941,7 @@ helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3154259				0	
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	par_id3156169				0	ta	\<ahelp hid=\"BASCTL_EDIT_RID_DLG_NEWLIB_RID_ED_LIBNAME\"\>Enter a name for the new module, dialog, or library.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3151183				0	ta	Append				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	par_id3155126				0	ta	\<ahelp hid=\"BASCTL_PUSHBUTTON_RID_TP_LIBS_RID_PB_APPEND\"\>Locate that $[officename] Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	tit				0	ta	Change Password				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	tit				0	ta	Sprememba gesla				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3159399				0	ta	Change Password				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	par_id3150276				0	ta	\<ahelp hid=\"HID_PASSWORD\"\>Protects the selected library with a password.\</ahelp\> You can enter a new password, or change the current password.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3154285				0	ta	Old password				20200411 15:09:53
@@ -29951,7 +29952,7 @@ helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3153628				0	
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	par_id3159413				0	ta	\<ahelp hid=\"SVX:EDIT:RID_SVXDLG_PASSWORD:ED_NEW_PASSWD\"\>Enter a new password for the selected library.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3148947				0	ta	Confirm				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	par_id3149457				0	ta	\<ahelp hid=\"SVX:EDIT:RID_SVXDLG_PASSWORD:ED_REPEAT_PASSWD\"\>Repeat the new password for the selected library.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	tit				0	ta	Append libraries				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	tit				0	ta	Dodaj knjižnice				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	bm_id3150502				0	ta	\<bookmark_value\>libraries; adding\</bookmark_value\>\<bookmark_value\>inserting;Basic libraries\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3150502				0	ta	Append libraries				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	par_id3154840				0	ta	\<ahelp hid=\".\"\>Locate that \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20200411 15:09:53
@@ -52539,7 +52540,7 @@ helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10747				0	ta	Sl
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10778				0	ta	\<ahelp hid=\".\"\>Starts the slide show from the current slide.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN1074D				0	ta	Automatic preview				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10785				0	ta	\<ahelp hid=\".\"\>Select to see the slide transitions automatically in the document.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	ta	Arrange				20200411 15:09:53
+helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	ta	Razporedi				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	hd_id3155444				0	ta	\<link href=\"text/simpress/01/05250000.xhp\" name=\"Arrange\"\>Arrange\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	par_id3149259				0	ta	Changes the stacking order of a selected object.				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02130000.xhp	0	help	tit				0	ta	Delete Slide				20200411 15:09:53
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	ta	தரவுத்தளத்தின் இணைப்பு துண்டிக்கப்பட்டது. மீண்டும் இணைக்க விரும்புகிறீர்களா?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	ta	எச்சரிக்கைகள் எதிர்கொள்ளப்பட்டன				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	ta	அட்டவணைகளை மீட்கையில், எச்சரிக்கைகள் தரவுத்தள இணைப்பால் தெரிவிக்கப்பட்டன.				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	ta	"$name$" உடன் இணைக்கப்படுகிறது ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	ta	$name$ கேள்வி ஏற்றப்படுகிறது ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	ta	$name$ அட்டவணை ஏற்றப்படுகிறது ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	ta	"$name$" உடன் இணைக்கப்படுகிறது ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	ta	$name$ கேள்வி ஏற்றப்படுகிறது ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	ta	$name$ அட்டவணை ஏற்றப்படுகிறது ...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	ta	எந்த ஒரு அட்டவணை வடிவமைப்புமில்லை.				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	ta	"$name$" தரவு மூலத்துடனான இணைப்பை ஏற்படுத்த முடியவில்லை.				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	ta	மறுஉருவாக்கம்				20200411 15:09:53

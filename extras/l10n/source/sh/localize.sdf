@@ -4651,8 +4651,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	sh	Kontrola s~like				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	sh	~Formatirano polje				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	sh	Klizač				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	sh	Taster za menjanje vrednosti				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	sh	Traka navigacije				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	sh	Taster za menjanje vrednosti				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	sh	Traka navigacije				20181231 09:50:43
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	sh	Putanja				20181231 09:50:43
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	sh	Obrazac za izbor				20181231 09:50:43
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	sh	Navigator obrasca				20181231 09:50:43
@@ -17020,7 +17020,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	sh	Au~tor:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	sh	~Izvezi u format datoteke:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	sh	Unesite opšte podatke za veb sajt				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	sh	Naslov:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	sh	Naslov:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	sh	Opis:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	sh	Napravljeno:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	sh	E-pošta:				20181231 09:50:43
@@ -17125,17 +17125,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	sh	Skup ikonica				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	sh	Skup ikonica se koristi za prezentcije u HTML formatu.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	sh	HTML metapodaci				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	sh	Izaberi...				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	sh	Izaberi...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	sh	Izaberi...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	sh	Izaberi...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	sh	<podrazumevano>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	sh	Nije podržano objavljivanje preko FTP posrednika.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	sh	<nema slike za pozadinu>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	sh	<nema skupa ikonica>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	sh	Ne mogu da napravim FTP direktorijum „%FILENAME“.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	sh	FTP direktorijum „%FILENAME“ ne postoji. \nDa napravim ovaj direktorijum?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	sh	FTP direktorijum „%FILENAME“ ne postoji. \nDa napravim ovaj direktorijum?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	sh	Ne mogu da napravim ZIP arhivsku datoteku „%FILENAME“: već postoji direktorijum sa istim imenom.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	sh	Ne mogu da napravim lokalni direktorijum „%FILENAME“. \nProverite ovlašćenja za upis.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	sh	Ne postoji lokalni direktorijum „%FILENAME“. \nDa napravim ovaj direktorijum?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	sh	Ne mogu da napravim lokalni direktorijum „%FILENAME“. \nProverite ovlašćenja za upis.				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	sh	Ne postoji lokalni direktorijum „%FILENAME“. \nDa napravim ovaj direktorijum?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	sh	Veličina: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	sh	Datoteka nije pronađena. Želite li da navedete novo mesto za datoteku?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	sh	FTP veza				20181231 09:50:43
@@ -17159,19 +17159,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	sh	Povezivanje...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	sh	Pomoćnik za planer				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	sh	Napravi ~ručne izmene u šablonu planera				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	sh	Ime šablona:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	sh	Ime šablona:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	sh	Mesto i ime datoteke:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	sh	Šta sada želite da uradite?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	sh	Šta sada želite da uradite?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	sh	Izaberite dizajn stranice za planer				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	sh	Izaberite naslove za uključenje u šablon planera				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	sh	Unesite opšte podatke za događaj				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	sh	Naznačite stavke za planer				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	sh	Izaberite imena za uključenje u šablon planera				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	sh	Izaberite ime i sačuvajte šablon				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	sh	Izaberite ime i sačuvajte šablon				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	sh	Uključi obrazac za beleženje minuta				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	sh	Ovaj pomoćnik pomaže pri izradi šablona za planer. Šablon se onda može koristiti za izradu planera po potrebi.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	sh	Vreme:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	sh	Ime:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	sh	Ime:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	sh	Lokacija:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	sh	Mestodržači će biti korišćeni u praznim poljima. Kasnije se mogu zameniti tekstom.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	sh	...				20181231 09:50:43
@@ -17180,20 +17180,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	sh	Stavka planera				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	sh	Odgovoran				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	sh	Trajanje				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	sh	Sastanak sazvaše				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	sh	Predsedavajući				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	sh	Čuvar minuta				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	sh	Precedavajući				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	sh	Učesnici				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	sh	Posmatrači				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	sh	Osoblje zgrade				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	sh	Sastanak sazvaše				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	sh	Predsedavajući				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	sh	Čuvar minuta				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	sh	Precedavajući				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	sh	Učesnici				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	sh	Posmatrači				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	sh	Osoblje zgrade				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	sh	Šablon planera će uključiti mestodržače za imena izabranih ljudi. U toku pravljenja planera od šablona, taj mestodržač se može zameniti odgovarajućim imenom.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	sh	Vrsta sastanka				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	sh	Pročitajte				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	sh	Ponesite				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	sh	Beleške				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	sh	Vrsta sastanka				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	sh	Pročitajte				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	sh	Ponesite				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	sh	Beleške				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	sh	Šablon planera će uključiti mestodržače za izabrane stavke.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	sh	Datum:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	sh	Datum:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	sh	Ovaj pomoćnik pravi šablon planera koji omogućava izradu više planera sa istim razmeštajem i podešavanjima.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	sh	Dizajn stranice:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	sh	mojŠablonPlanera.stw				20181231 09:50:43
@@ -17204,24 +17204,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	sh	Vreme				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	sh	Lokacija				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	sh	Kliknite da zamenite ovaj tekst				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	sh	Dizajn stranice				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	sh	Dizajn stranice				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	sh	Opšti podaci				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	sh	Naslovi za uključivanje				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	sh	Imena				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	sh	Stavke planera				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	sh	Ime i mesto				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	sh	Ime i mesto				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	sh	Pri otvaranju šablona planera pojavila se neočekivana greška.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	sh	Vrsta sastanka				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	sh	Ponesite				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	sh	Pročitajte				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	sh	Beleške				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	sh	Sastanak sazvaše				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	sh	Predsedavajući				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	sh	Učesnici				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	sh	Čuvar minuta				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	sh	Precedavajući				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	sh	Posmatrači				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	sh	Osoblje zgrade				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	sh	Vrsta sastanka				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	sh	Ponesite				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	sh	Pročitajte				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	sh	Beleške				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	sh	Sastanak sazvaše				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	sh	Predsedavajući				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	sh	Učesnici				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	sh	Čuvar minuta				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	sh	Precedavajući				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	sh	Posmatrači				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	sh	Osoblje zgrade				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	sh	Umetni				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	sh	Ukloni				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	sh	Pomeri naviše				20181231 09:50:43
@@ -22346,6 +22346,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	sh	Microsoft Access				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	sh	Microsoft Access 2007				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	sh	Tablica				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	sh	Tablica				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	sh	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	sh	Oracle JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	sh	MySQL (JDBC)				20181231 09:50:43
@@ -71961,9 +71962,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	sh	Veza sa bazom podataka je izgubljena. Da li želite da ponovo uspostavite vezu?				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	sh	Pojavila su se upozorenja				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	sh	Prilikom prikupljanja tabela veza sa bazom podataka je prijavila grešku.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	sh	Povezivanje sa „$name$“ ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	sh	Učitavam upit $name$ ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	sh	Učitavam tabelu $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	sh	Povezivanje sa „$name$“ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	sh	Učitavam upit $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	sh	Učitavam tabelu $name$ ...				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	sh	Ne mogu da pronađem format tabele.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	sh	Ne mogu da uspostavim vezu sa izvorom podataka „$name$“.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	sh	Ponovo napravi				20181231 09:50:43

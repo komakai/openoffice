@@ -17001,7 +17001,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	fa	~مؤلف:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	fa	~خروجی به فرمت فایل:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	fa	اطلاعات عمومیِ وب‌سایت خود را وارد کنید				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	fa	عنوان:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	fa	عنوان:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	fa	شرح:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	fa	ایجاد‌شده:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	fa	ایمیل:				20181231 09:50:43
@@ -17106,17 +17106,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	fa	مجموعه تصاویر:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	fa	این مجموعه تصویر برای نمایش در قالب HTML استفاده می‌شود.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	fa	فوق‌دادهٔ HTML				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	fa	انتخاب کنید...				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	fa	انتخاب کنید...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	fa	انتخاب کنید...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	fa	انتخاب کنید...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	fa	<پیش‌فرض>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	fa	انتشار از طریق پراکسیِ FTP پشتیبانی نشده است.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	fa	<عدم وجود مجموعه تصاویر>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	fa	<عدم وجود مجموعه تصویر>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	fa	پوشه FTP با نام '%FILENAME' قابل ایجاد نیست.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	fa	پوشه FTP با نام '%FILENAME' موجود نیست.\nاین پوشه الان ساخته شود؟				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	fa	پوشه FTP با نام '%FILENAME' موجود نیست.\nاین پوشه الان ساخته شود؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	fa	فایل فشرده‌ی '%FILENAME' قابل ایجاد نیست: در حال حاضر یک پوشه با همین نام موجود است.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	fa	The local directory '%FILENAME' cannot be created. \nPlease check your write-access.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	fa	پوشه محلیِ '%FILENAME' وجود ندارد. \nاین پوشه الان ساخته شود؟				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	fa	پوشه محلیِ '%FILENAME' وجود ندارد. \nاین پوشه الان ساخته شود؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	fa	اندازه: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	fa	پرونده پیدا نشد. آیا می‌خواهید یک مکان پروندهٔ جدید مشخص کنید؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	fa	اتصال FTP				20181231 09:50:43
@@ -17174,7 +17174,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	fa	Please bring				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	fa	Notes				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	fa	The agenda template will include placeholders for the selected items.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	fa	تاریخ:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	fa	تاریخ:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	fa	This wizard creates an agenda template which enables you to create multiple agendas with the same layout and settings.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	fa	Page design:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	fa	myAgendaTemplate.stw				20181231 09:50:43
@@ -22327,6 +22327,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	fa	مایکروسافت اکسس				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	fa	مایکروسافت اکسس ۲۰۰۷				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	fa	صفحه گسترده				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	fa	صفحه گسترده				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	fa	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	fa	Oracle JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	fa	MySQL (JDBC)				20181231 09:50:43
@@ -23422,9 +23423,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	fa	Table Bar				201
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	fa	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	fa	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	fa	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	fa	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	fa	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	fa	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	fa	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>ادغام خانه‌ها\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	fa	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>حذف سطر\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	fa	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>حذف ستون\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	fa	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	fa	Opens the Table Design. Double-click a preview to insert a new table.				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	fa	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20181231 09:50:43
@@ -71945,9 +71946,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	fa	اتصال با پایگاه‌داده قطع شد. آیا می‌خواهید دوباره متصل شوید؟				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	fa	اخطار دریافت شد				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	fa	در حال بازیابی جدول‌ها، اخطارهایی از اتصال پایگاه‌داده دریافت شدند.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	fa	در حال اتصال به «$name$» ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	fa	در حال بار کردن پرس و جوی $name$ ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	fa	در حال بار کردن جدول $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	fa	در حال اتصال به «$name$» ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	fa	در حال بار کردن پرس و جوی $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	fa	در حال بار کردن جدول $name$ ...				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	fa	قالب جدولی پیدا نشد.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	fa	برقراری اتصال با منبع دادهٔ «$name$» ممکن نیست.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	fa	Rebuild				20181231 09:50:43

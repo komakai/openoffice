@@ -8050,6 +8050,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Driver
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:odbc:*	DriverTypeDisplayName			0	pa-IN	MySQL (ODBC)				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:mysqlc:*	DriverTypeDisplayName			0	pa-IN	MySQL (ਨੇਟਿਵ)				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	pa-IN	ਸਪਰੈੱਡਸ਼ੀਟ				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	pa-IN	ਸਪਰੈੱਡਸ਼ੀਟ				2002-02-02 02:02:02
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	pa-IN	ਈਵੇਲੂਸ਼ਨ LDAP				2002-02-02 02:02:02
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	pa-IN	ਗਰੁੱਪਵਾਈਜ਼				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\adabas.xcu	0	value	.Drivers.Installed.sdbc:adabas:*	DriverTypeDisplayName			0	pa-IN	Adabas D				2002-02-02 02:02:02

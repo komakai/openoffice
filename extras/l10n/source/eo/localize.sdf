@@ -1199,6 +1199,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	eo	Microsoft Access				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	eo	Microsoft Access 2007				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	eo	Kalkultabelo				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	eo	Kalkultabelo				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\dbase.xcu	0	value	.Drivers.Installed.sdbc:dbase:*	DriverTypeDisplayName			0	eo	dBASE				2002-02-02 02:02:02
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	eo	Groupwise				2002-02-02 02:02:02
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	eo	Evolution LDAP				2002-02-02 02:02:02
@@ -4513,7 +4514,9 @@ helpcontent2	source\text\swriter\main0203.xhp	0	help	par_id3147756	2			0	eo	\<ah
 helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	eo	Bilda breto				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	eo	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>Tabela breto\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	eo	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Forigi kolumnon\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	eo	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Forigi kolumnon\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	eo	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Forigi vicon\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	eo	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Forigi vicon\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	eo	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>La \<emph\>tabela \</emph\>breto enhavas funkciojn, kiujn vi bezonas laborante per tabelojn. Ĝi aperas kiam vi movas la kursoron en tabelon.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	eo	Tabela breto				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0205.xhp	0	help	hd_id3147229				0	eo	\<link href=\"text/shared/01/05200100.xhp\" name=\"Line Color\"\>Linia koloro\</link\>				2002-02-02 02:02:02
@@ -17598,6 +17601,7 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3154638				0	eo	Fala
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3154729				0	eo	Etikeda kampo				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3154818				0	eo	Strikta formato				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	eo	Ruluma valoro maks.				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	eo	Ruluma valoro maks.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155746				0	eo	Dekuma ekzakto				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155962				0	eo	Redakti maskon				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3156054				0	eo	Numeradilo				2002-02-02 02:02:02
@@ -17652,6 +17656,7 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN1084B				0	eo	Fori
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN10856				0	eo	Rekomputi formularon				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN1110B				0	eo	Al-/De-krementa valoro				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	eo	Ruluma valoro min.				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	eo	Ruluma valoro min.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN114EF				0	eo	Vortan salton				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11538				0	eo	Baskuli				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11558				0	eo	Fokusi je alklako				2002-02-02 02:02:02
@@ -17672,6 +17677,7 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN122C4				0	eo	Skal
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN12314				0	eo	Videbla grando				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN12332				0	eo	Orientiĝo				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	eo	Ĝenerala				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	eo	Ĝenerala				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	hd_id3148455				0	eo	Datumkampo				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	hd_id3148901				0	eo	Malplena ĉeno estas NUL				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170102.xhp	0	help	hd_id3149772				0	eo	Tipo de listenhavo				2002-02-02 02:02:02
@@ -17718,6 +17724,7 @@ helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3156286				0	eo	Muso
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3156343				0	eo	Ŝanĝita				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3159197				0	eo	Musa butono premita				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	eo	Eventoj				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	tit				0	eo	Eventoj				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170200.xhp	0	help	tit				0	eo	Formularaj atributoj				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3147275				0	eo	Kodado de sendaĵo				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170201.xhp	0	help	hd_id3149283				0	eo	Nomo				2002-02-02 02:02:02

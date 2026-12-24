@@ -2286,8 +2286,11 @@ helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	mk	Алатник 
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	mk	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>Алатник за табели\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	mk	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>\<emph\>Алатникот за табели\</emph\> содржи функции што Ви се потребни кога работите со табели. Се појавува кога ќе го придвижите покажувачот во табела.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	mk	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\> Спој ќелии\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	mk	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\> Спој ќелии\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	mk	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Избриши ред\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	mk	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Избриши ред\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	mk	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Избриши колона\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	mk	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Избриши колона\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0205.xhp	0	help	tit				0	mk	Алатник за својства на нацртаниот објект				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0205.xhp	0	help	hd_id3154275				0	mk	\<link href=\"text/swriter/main0205.xhp\" name=\"Drawing Object Properties Bar\"\>Алатник за својства на нацртаниот објект\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0205.xhp	0	help	par_id3147578				0	mk	\<ahelp hid=\"HID_DRAW_TOOLBOX\"\>\<emph\>Алатникот за својства на нацртаниот објект\</emph\> што се појавува кога е избран нацртан објект содржи функции за уредување и позиционирање на нацртаните објекти.\</ahelp\>				2002-02-02 02:02:02
@@ -2896,6 +2899,7 @@ helpcontent2	source\text\scalc\guide\table_cellmerge.xhp	0	help	hd_id8005005				
 helpcontent2	source\text\scalc\guide\value_with_name.xhp	0	help	par_id5489364				0	mk	Добар начин за референците да бидат читливи во ќелиите и опсезите на ќелиите во формулите е давање имиња на опсезите. На пример, може да го именувате опсегот A1:B2 \<emph\>Старт\</emph\>.Тогаш може да напишете формула како "=SUM(Start)". Дури и кога вметнувате или бришете редови или колони , $[officename] сè уште правилно ги доделува опсезите идентификувани според име. Имињата на опсезите мора да не содржат ниедно празно место.				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\guide\value_with_name.xhp	0	help	par_id953398				0	mk	На пример, многу е полесно да се прочита формулата за данокот на промет ако може да напишете "= Вредност * Даночна стапка" наместо "= A5 * B12". Во овој случај, би ја именувале ќелијатга A5 "Вредност" и ќелијата B12 "Даночна стапка."				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\01\01120000.xhp	0	help	tit				0	mk	Преглед на страница				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\01\01120000.xhp	0	help	tit				0	mk	Преглед на страница				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\01\01120000.xhp	0	help	hd_id1918698				0	mk	\<link href=\"text/scalc/01/01120000.xhp\"\>Преглед на страница\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	tit				0	mk	Навигатор				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\01\02110000.xhp	0	help	bm_id3150791				0	mk	\<bookmark_value\>Навигатор;за листови\</bookmark_value\>\<bookmark_value\>навигација;низ табеларни пресметки\</bookmark_value\>\<bookmark_value\>прикажување; имиња на сценарија\</bookmark_value\>\<bookmark_value\>сценарија;прикажување имиња\</bookmark_value\>				2002-02-02 02:02:02
@@ -5160,6 +5164,7 @@ helpcontent2	source\text\shared\guide\background.xhp	0	help	tit				0	mk	Дефи
 helpcontent2	source\text\shared\guide\background.xhp	0	help	par_id3153878				0	mk	Изберете \<emph\>Форматирај - Страница\</emph\>.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\guide\background.xhp	0	help	par_id3149581				0	mk	На страница со ливче \<emph\>Позадина\</emph\>, изберете боја на позадина или графика на позадина.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\guide\background.xhp	0	help	par_id3156180				0	mk	\<link href=\"text/shared/01/05030600.xhp\" name=\"Background tab page\"\>\<emph\>Позадина\</emph\> страница со ливче\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\guide\background.xhp	0	help	par_id3156180				0	mk	\<link href=\"text/shared/01/05030600.xhp\" name=\"Background tab page\"\>\<emph\>Позадина\</emph\> страница со ливче\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\guide\border_paragraph.xhp	0	help	tit				0	mk	Дефинирање на граници за параграфи				2002-02-02 02:02:02
 helpcontent2	source\text\shared\guide\border_paragraph.xhp	0	help	hd_id3159233				0	mk	_: border_paragraph.xhp#hd_id3159233.1.help.text\\nПоставување на предефиниран стил на граница				2002-02-02 02:02:02
 helpcontent2	source\text\shared\guide\border_paragraph.xhp	0	help	par_id3156113				0	mk	Сместете го покажувачот во параграфот за кој сакате да се дефинира граница.				2002-02-02 02:02:02
@@ -6805,6 +6810,7 @@ helpcontent2	source\text\shared\01\05230500.xhp	0	help	hd_id3153311				0	mk	До
 helpcontent2	source\text\shared\01\05230500.xhp	0	help	hd_id3149820				0	mk	Оптимално				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\05240000.xhp	0	help	tit				0	mk	Преврти				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\05250000.xhp	0	help	tit				0	mk	Подреди				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	mk	Подреди				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\05250100.xhp	0	help	tit				0	mk	Пренеси напред				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\05250300.xhp	0	help	tit				0	mk	Испрати наназад				2002-02-02 02:02:02
 helpcontent2	source\text\shared\01\05250400.xhp	0	help	tit				0	mk	Испрати во заднина				2002-02-02 02:02:02
@@ -14931,7 +14937,9 @@ helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3148761				0	mk	
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7597277				0	mk	Лента за движење				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147370				0	mk	Лизгачка вредност				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	mk	Лизгачка макс. вредност				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	mk	Лизгачка макс. вредност				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	mk	Лизгачка мин. вредност				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	mk	Лизгачка мин. вредност				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN10EC2				0	mk	Избор				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3154193				0	mk	Копче за вртење				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3156267				0	mk	Земја				2002-02-02 02:02:02

@@ -4540,8 +4540,6 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	tr	Resi~m Denetimi				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	tr	Biçimlendi~rilmiş Alan				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	tr	Kaydırma çubuğu				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	tr	Döndürme Düğmesi				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	tr	Gezinme Çubuğu				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	tr	Yol				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	tr	Form seç				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	tr	Form Gezgini				20200411 15:09:53
@@ -4563,6 +4561,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVE
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		42916	tr	Resi~m Denetimi				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		42916	tr	Biçimlendi~rilmiş Alan				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		42916	tr	Kaydırma çubuğu				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	tr	Döndürme Düğmesi				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	tr	Gezinme Çubuğu				20200411 15:09:53
 svx	source\form\filtnav.src	0	menuitem	RID_FM_FILTER_MENU	SID_FM_DELETE	HID_FM_DELETE		0	tr	~Sil				20200411 15:09:53
 svx	source\form\filtnav.src	0	menuitem	RID_FM_FILTER_MENU	SID_FM_FILTER_EDIT	HID_FM_FILTER_EDIT		0	tr	~Düzenle				20200411 15:09:53
 svx	source\form\filtnav.src	0	menuitem	RID_FM_FILTER_MENU	SID_FM_FILTER_IS_NULL	HID_FM_FILTER_IS_NULL		0	tr	~Boş				20200411 15:09:53
@@ -17033,7 +17033,6 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	tr	Yaza~r:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	tr	Şu dosya biçimine ~aktar:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	tr	Web siteniz için genel bilgileri girin				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	tr	Başlık:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	tr	Tanımı:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	tr	Oluşturma:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	tr	E-posta:				20200411 15:09:53
@@ -17138,17 +17137,12 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	tr	Simge grubu:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	tr	Simge grubu HTML biçiminde sunumlar için kullanılır.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	tr	HTML Meta Verisi				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	tr	Seçin...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	tr	Seçin...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	tr	<varsayılan>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	tr	FTP Proksi aracılığıyla yayımlama desteklenmiyor.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	tr	<arka plan resmi yok>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	tr	<simge grubu yok>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	tr	'%FILENAME' FTP dizini oluşturulamadı.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	tr	'%FILENAME' FTP dizini mevcut değil. \nDizin şimdi oluşturulsun mu?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	tr	'%FILENAME' Zip dosyası oluşturulamaz: aynı isimde bir dizin zaten var.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	tr	'%FILENAME' yerel dizini oluşturulamaz. \nLütfen yazma erişiminizi kontrol edin.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	tr	'%FILENAME' yerel dizini mevcut değil. \nDizin şimdi oluşturulsun mu?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	tr	Boyut: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	tr	Dosya bulunamadı. Yeni bir dosya konumu belirlemek ister misiniz?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	tr	FTP Bağlantısı				20200411 15:09:53
@@ -17172,19 +17166,15 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	tr	Bağlanıyor...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	tr	Ajanda Sihirbazı				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	tr	Bu ajanda şablonunda ~elle değişiklikler yap				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	tr	Şablon adı:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	tr	Konum ve dosya adı:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	tr	Şimdi ne yapmak istiyorsunuz?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	tr	Lütfen ajanda için sayfa tasarımı seçin				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	tr	Lütfen ajanda şablonunuza dahil etmek istediğiniz üst başlıkları seçin				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	tr	Lütfen olay için genel bilgi girin				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	tr	Lütfen ajanda için öğeleri belirleyin				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	tr	Lütfen ajanda şablonunuza dahil etmek istediğiniz adları seçin				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	tr	Bir ad seçin ve şablonu kaydedin				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	tr	Kaydedilen dakikalar için formu dahil et				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	tr	Bu sihirbaz size bir ajanda şablonu oluşturmak için yardımcı olur. Şablon daha sonra bir ajanda oluşturmak için ne zaman gerekirse kullanılabilir.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	tr	Saat:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	tr	Adı:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	tr	Konum:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	tr	Yer tutucular boş alanlarda kullanılacaktır. Bu yer tutucuları daha sonra metin ile değiştirebilirsiniz.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	tr	...				20200411 15:09:53
@@ -17193,20 +17183,8 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	tr	Ajanda öğesi				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	tr	Sorumlu				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	tr	Süre				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	tr	Toplantı çağrısını yapan				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	tr	Toplantı başkanı				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	tr	Tutanak tutucu				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	tr	Yönetici				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	tr	Katılımcılar				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	tr	Gözlemciler				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	tr	Tesis personeli				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	tr	Ajanda şablonu, seçilen kişilerin adları için yer tutucuları dahil edecek. Şablondan bir ajanda oluştururken, bu yer tutucuları uygun adlarla değiştirebilirsiniz.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	tr	Toplantı türü				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	tr	Lütfen okuyun				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	tr	Lütfen getirin				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	tr	Notlar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	tr	Ajanda şablonu seçilen öğeler için yer tutucuları dahil edecek.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	tr	Tarih:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	tr	Bu sihirbaz, çok sayıda ajandayı aynı düzen ve ayarlarla oluşturmanızı etkinleştiren bir ajanda şablonu oluşturur.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	tr	Sayfa tasarımı:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	tr	AjandaŞablonum.stw				20200411 15:09:53
@@ -17217,28 +17195,50 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	tr	Saat				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	tr	Konum				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	tr	Bu metni değiştirmek için tıklayın				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	tr	Sayfa tasarımı				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	tr	Genel bilgi				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	tr	Dahil edilecek üst başlıklar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	tr	Adlar				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	tr	Ajanda öğeleri				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	tr	Adı ve konumu				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	tr	Ajanda şablonunu açarken beklenmedik bir hata meydana geldi.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	tr	Toplantı türü				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	tr	Lütfen getirin				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	tr	Lütfen okuyun				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	tr	Notlar				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	tr	Toplantı çağrısını yapan				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	tr	Toplantı başkanı				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	tr	Katılımcılar				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	tr	Tutanak tutucu				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	tr	Yönetici				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	tr	Gözlemciler				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	tr	Tesis personeli				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	tr	Ekle				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	tr	Kaldır				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	tr	Yukarı taşı				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 71				0	tr	Aşağı taşı				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	tr	Başlık:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	tr	Seçin...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	tr	Seçin...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	tr	'%FILENAME' FTP dizini mevcut değil. \nDizin şimdi oluşturulsun mu?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	tr	'%FILENAME' yerel dizini oluşturulamaz. \nLütfen yazma erişiminizi kontrol edin.				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	tr	'%FILENAME' yerel dizini mevcut değil. \nDizin şimdi oluşturulsun mu?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	tr	Şablon adı:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	tr	Şimdi ne yapmak istiyorsunuz?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	tr	Bir ad seçin ve şablonu kaydedin				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	tr	Adı:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	tr	Toplantı çağrısını yapan				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	tr	Toplantı başkanı				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	tr	Tutanak tutucu				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	tr	Yönetici				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	tr	Katılımcılar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	tr	Gözlemciler				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	tr	Tesis personeli				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	tr	Toplantı türü				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	tr	Lütfen okuyun				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	tr	Lütfen getirin				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	tr	Notlar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	tr	Tarih:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	tr	Sayfa tasarımı				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	tr	Adı ve konumu				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	tr	Toplantı türü				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	tr	Lütfen getirin				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	tr	Lütfen okuyun				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	tr	Notlar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	tr	Toplantı çağrısını yapan				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	tr	Toplantı başkanı				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	tr	Katılımcılar				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	tr	Tutanak tutucu				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	tr	Yönetici				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	tr	Gözlemciler				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	tr	Tesis personeli				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitle				0	tr	%PRODUCTNAME Takvimi				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitleBack				0	tr	Geri				20200411 15:09:53
 wizards	source\schedule\schedule.src	0	string	dlgCalTitleOwnData				0	tr	Kişisel Veriler				20200411 15:09:53
@@ -44580,7 +44580,7 @@ helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN105EB				0	tr
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN10605				0	tr	Calculate / Calculation				20200411 15:09:53
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN10609				0	tr	\<ahelp hid=\".\"\>Declares that the item is calculated.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN1076B				0	tr	The \<emph\>Condition\</emph\> button opens the \<link href=\"text/shared/01/xformsdataaddcon.xhp\"\>Add Condition\</link\> dialog where you can enter the calculation.				20200411 15:09:53
-helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	tr	Append libraries				20200411 15:09:53
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	tr	Ek kütüphaneler				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3158442				0	tr	Append libraries				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	par_id3155271				0	tr	\<ahelp hid=\"\"\>Locate the \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3152952				0	tr	Dosya adı:				20200411 15:09:53
@@ -62040,7 +62040,7 @@ helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10768				0	tr	\<l
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN107ED				0	tr	The Controls icon opens a toolbar with the tools that you need to create an interactive form.				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id3155174				0	tr	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>Dosyadan\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN106F4				0	tr	\<link href=\"text/shared/01/04160300.xhp\" name=\"Insert Formula\"\>Formül\</link\>				20200411 15:09:53
-helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	tr	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				20200411 15:09:53
+helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	tr	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Çizelge\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id1586962				0	tr	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE Object\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id666524				0	tr	\<link href=\"text/shared/01/04150200.xhp\" name=\"Plug-in\"\>Plug-in\</link\>				20200411 15:09:53
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN1076D				0	tr	\<link href=\"text/swriter/01/04120200.xhp\"\>Dizin Ekle\</link\>				20200411 15:09:53
@@ -63862,7 +63862,7 @@ helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	hd_id3147688	
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3153417				0	tr	Choose \<emph\>\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - Language Settings - Writing Aids\</emph\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3151391				0	tr	Select the user-defined dictionary that you want to edit in the \<item type=\"menuitem\"\>User-defined\</item\> list, and then click \<item type=\"menuitem\"\>Edit\</item\>.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\delete_from_dict.xhp	0	help	par_id3154233				0	tr	Select the word that you want to delete in the \<emph\>Word\</emph\> list, and then click \<emph\>Delete\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	tit				0	tr	Merging and Splitting Cells				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	tit				0	tr	Hücrelerin Birleştirilmesi ve Bölünmesi				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	bm_id3147240				0	tr	\<bookmark_value\>cells; merging/splitting\</bookmark_value\>      \<bookmark_value\>tables; merging cells\</bookmark_value\>      \<bookmark_value\>cell merges\</bookmark_value\>      \<bookmark_value\>splitting cells;by menu command\</bookmark_value\>      \<bookmark_value\>merging;cells\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	hd_id6618243				0	tr	\<variable id=\"table_cellmerge\"\>\<link href=\"text/swriter/guide/table_cellmerge.xhp\" name=\"Merging and Splitting Cells\"\>Merging and Splitting Cells\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	par_id1211890				0	tr	You can select adjacent cells, then merge them into a single cell. Conversely, you can take a large cell and divide it into individual cells.				20200411 15:09:53
@@ -64041,7 +64041,7 @@ helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3159149				0
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3156282				0	tr	Repeat the last two steps for every border edge.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3151041				0	tr	Select the distance between the border lines and the page contents in the \<emph\>Spacing to contents\</emph\> area.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3145606				0	tr	Değişiklikleri uygulamak için \<emph\>Tamam\</emph\> düğmesine tıklayın.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	tr	Rotating Text				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	tr	Metin Döndürme				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	bm_id3155911				0	tr	\<bookmark_value\>text; rotating\</bookmark_value\>      \<bookmark_value\>rotating;text\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	hd_id3155911				0	tr	\<variable id=\"text_rotate\"\>\<link href=\"text/swriter/guide/text_rotate.xhp\" name=\"Rotating Text\"\>Rotating Text\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	par_id3147410				0	tr	You can only rotate text that is contained in a drawing object.				20200411 15:09:53
@@ -72950,3 +72950,4 @@ padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_TXT			14
 padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_USER_TXT			60	tr	K~ullanıcı				20200411 15:09:53
 padmin	source\rtsetup.src	0	fixedtext	RID_RTS_PWDIALOG	RID_RTS_PWDIALOG_PASS_TXT			60	tr	~Parola				20200411 15:09:53
 padmin	source\rtsetup.src	0	modaldialog	RID_RTS_PWDIALOG				150	tr	Kimlik doğrulaması isteği				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	tr	Hesap tablosu				20200411 15:09:53

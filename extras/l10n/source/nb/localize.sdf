@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	nb	~Bildekontroll				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	nb	~Formatert felt				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	nb	~Rullefelt				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	nb	~Rulleknapp				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	nb	Navigasjonslinje				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	nb	~Rulleknapp				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	nb	Navigasjonslinje				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	nb	Sti				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	nb	Velg skjema				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	nb	Skjemastruktur				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	nb	~Forfatter:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	nb	~Eksporter til filformat:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	nb	Skriv inn generell informasjon om nettsiden				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	nb	Tittel:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	nb	Tittel:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	nb	Beskrivelse:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	nb	Opprettet:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	nb	E-post:				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	nb	Ikonsamling:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	nb	Ikonsamlinga kan være nyttig når man skal lage presentasjoner i HTML-format.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	nb	HTML-metadata				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	nb	Velg …				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	nb	Velg …				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	nb	Velg …				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	nb	Velg …				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	nb	<standard>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	nb	Opplasting via en FTP-mellomtjener er ikke støttet.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	nb	<bakgrunnsbilde ikke valgt>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	nb	<ingen ikonsamling>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	nb	FTP-mappa «%FILENAME» kunne ikke opprettes.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	nb	FTP-mappa «%FILENAME» finnes ikke. \nVil du opprette mappa nå?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	nb	FTP-mappa «%FILENAME» finnes ikke. \nVil du opprette mappa nå?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	nb	Zip-fila «%FILENAME» kan ikke opprettes: En mappe med det samme navnet eksisterer allerede.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	nb	Den lokale mappa «%FILENAME» kan ikke opprettes. \nKontroller at du har skriverettigheter på det aktuelle området.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	nb	Den lokale mappa «%FILENAME» finnes ikke. \nVil du opprette mappa nå?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	nb	Den lokale mappa «%FILENAME» kan ikke opprettes. \nKontroller at du har skriverettigheter på det aktuelle området.				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	nb	Den lokale mappa «%FILENAME» finnes ikke. \nVil du opprette mappa nå?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	nb	Størrelse: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	nb	Fant ikke fila. Vil du angi en ny filplassering?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	nb	FTP-forbindelse				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	nb	Kobler til …				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	nb	Møteplanveiviser				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	nb	Gjør ~egne endringer i denne møteplanmalen				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	nb	Malnavn:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	nb	Malnavn:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	nb	Plassering og filnavn:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	nb	Hva vil du gjøre nå?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	nb	Hva vil du gjøre nå?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	nb	Velg sideutforminga som skal brukes for møteplanen				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	nb	Velg overskriftene som du vil ha med i møteplanmalen				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	nb	Skriv inn generell informasjon om aktiviteten				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	nb	Angi elementer i møteplanen				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	nb	Velg de navnene du vil ha med i møteplanmalen				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	nb	Velg et navn og lagre malen				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	nb	Velg et navn og lagre malen				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	nb	Ta med skjema for referatskriving				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	nb	Denne veiviseren hjelper deg med å lage en møteplanmal. Malen kan deretter brukes til å lage møteplaner når du selv måtte ønske.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	nb	Tid:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	nb	Navn:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	nb	Navn:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	nb	Sted:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	nb	Plassholdere vil bli brukt i tomme felter. Du kan erstatte disse plassholderne med tekst senere.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	nb	 …				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	nb	Møteplanelement				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	nb	Ansvarlig				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	nb	Varighet				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	nb	Møteinnkaller				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	nb	Møteleder				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	nb	Referent				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	nb	Ordstyrer				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	nb	Deltakere				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	nb	Observatører				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	nb	Tilretteleggere				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	nb	Møteinnkaller				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	nb	Møteleder				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	nb	Referent				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	nb	Ordstyrer				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	nb	Deltakere				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	nb	Observatører				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	nb	Tilretteleggere				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	nb	Møteplanmalen inneholder plassholdere for navnene til de valgte personene. Når du oppretter en møteplan fra denne malen, kan du erstatte disse plassholderne med de riktige navnene.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	nb	Møtetype				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	nb	Vennligst les				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	nb	Vennligst ta med				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	nb	Merknader				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	nb	Møtetype				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	nb	Vennligst les				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	nb	Vennligst ta med				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	nb	Merknader				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	nb	Møteplanmalen vil inneholde plassholdere for valgte elementer.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	nb	Dato:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	nb	Dato:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	nb	Denne veiviseren lager en møteplanmal som gjør at du kan lage flere møteplaner med samme innstillinger og utforming.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	nb	Sideutforming:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	nb	minMoeteplanmal.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	nb	Klokkeslett				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	nb	Plassering				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	nb	Klikk her for å erstatte denne teksten				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	nb	Sideutforming				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	nb	Sideutforming				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	nb	Generell informasjon				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	nb	Overskrifter som skal tas med				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	nb	Navn				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	nb	Møteplanelementer				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	nb	Navn og adresse				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	nb	Navn og adresse				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	nb	En feil oppstod under åpning av møteplanmalen.				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	nb	Møtetype				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	nb	Vennligst ta med				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	nb	Vennligst les				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	nb	Merknader				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	nb	Møteinnkaller				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	nb	Møteleder				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	nb	Deltakere				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	nb	Referent				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	nb	Ordstyrer				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	nb	Observatører				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	nb	Tilretteleggere				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	nb	Møtetype				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	nb	Vennligst ta med				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	nb	Vennligst les				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	nb	Merknader				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	nb	Møteinnkaller				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	nb	Møteleder				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	nb	Deltakere				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	nb	Referent				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	nb	Ordstyrer				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	nb	Observatører				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	nb	Tilretteleggere				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	nb	Sett inn				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	nb	Fjern				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	nb	Flytt opp				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	nb	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	nb	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	nb	Regneark				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	nb	Regneark				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	nb	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	nb	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	nb	MySQL (JDBC)				20200411 15:09:53
@@ -23234,9 +23235,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	nb	Table Bar				202
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	nb	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	nb	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	nb	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	nb	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	nb	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	nb	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	nb	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Slå sammen celler\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	nb	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Slett rad\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	nb	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Slett kolonne\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	nb	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	nb	Opens the Table Design. Double-click a preview to insert a new table.				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	nb	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20200411 15:09:53
@@ -26075,7 +26076,7 @@ helpcontent2	source\text\sbasic\shared\03101130.xhp	0	help	par_idN105D6				0	nb	
 helpcontent2	source\text\sbasic\shared\03100000.xhp	0	help	tit				0	nb	Variables				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100000.xhp	0	help	hd_id3149669				0	nb	\<link href=\"text/sbasic/shared/03100000.xhp\" name=\"Variables\"\>Variables\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03100000.xhp	0	help	par_id3147265				0	nb	The following statements and functions are for working with variables. You can use these functions to declare or define variables, convert variables from one type to another, or determine the variable type.				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	tit				0	nb	Macro				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	tit				0	nb	Makro				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	bm_id3153894				0	nb	\<bookmark_value\>hendelser;koblet til objekter\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	hd_id3153894				0	nb	\<link href=\"text/sbasic/shared/05060700.xhp\" name=\"Macro\"\>Makro\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\05060700.xhp	0	help	par_id3153748				0	nb	\<ahelp hid=\".\"\>Choose the macro that you want to execute when the selected graphic, frame, or OLE object is selected.\</ahelp\> Depending on the object that is selected, the function is either found on the \<emph\>Macro\</emph\> tab of the \<emph\>Object\</emph\> dialog, or in the \<emph\>Assign Macro\</emph\> dialog.				20200411 15:09:53
@@ -27907,7 +27908,7 @@ helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3151112				0	nb
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3147427				0	nb	ChDir "\\"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3153188				0	nb	RmDir "C:\\test2"				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020413.xhp	0	help	par_id3146120				0	nb	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	nb	General				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	nb	Generelt				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147436				0	nb	\<link href=\"text/sbasic/shared/01170101.xhp\" name=\"General\"\>General\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3155855				0	nb	Define the properties for the selected control or dialog. The available properties depend on the type of control selected. The following properties therefore are not available for every type of control.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3148647				0	nb	Alignment				20200411 15:09:53
@@ -28049,9 +28050,9 @@ helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id7597277				0	nb	
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id986968				0	nb	\<ahelp hid=\".\"\>Adds the scrollbar type that you specify to a text box.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3147370				0	nb	Scroll value				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3159622				0	nb	\<ahelp hid=\".\"\>Specify the initial value of a scrollbar control. This determines the position of the scrollbar slider.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	nb	Scroll value max.				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	nb	Høyeste rulleverdi				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id3148877				0	nb	\<ahelp hid=\".\"\>Specify the maximum value of a scrollbar control.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	nb	Scroll value min.				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	nb	Minste rulleverdi				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E8				0	nb	\<ahelp hid=\".\"\>Specify the minimum value of a scrollbar control.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id543534				0	nb	Show handles				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_id5060884				0	nb	\<ahelp hid=\".\"\>Specifies whether the handles of the nodes should be displayed.\</ahelp\>				20200411 15:09:53
@@ -29235,7 +29236,7 @@ helpcontent2	source\text\sbasic\shared\03020201.xhp	0	help	par_id3146916				0	nb
 helpcontent2	source\text\sbasic\shared\03020201.xhp	0	help	par_id3149259				0	nb	Print Lof(#iNumber)				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020201.xhp	0	help	par_id3153790				0	nb	Close #iNumber				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\03020201.xhp	0	help	par_id3155606				0	nb	end sub				20200411 15:09:53
-helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	tit				0	nb	Events				20200411 15:09:53
+helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	tit				0	nb	Hendelser				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	hd_id3155506				0	nb	\<link href=\"text/sbasic/shared/01170103.xhp\" name=\"Events\"\>Hendelser\</link\>				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	par_id3146114				0	nb	Define event assignments for the selected control or dialog. The available events depend on the type of control selected.				20200411 15:09:53
 helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	hd_id3145387				0	nb	Får fokus				20200411 15:09:53
@@ -71964,9 +71965,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	nb	Mistet tilkoblinga til databasen. Vil du koble til igjen?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	nb	Påtrufne advarsler				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	nb	Databaseforbindelsen ga advarsler ved henting av tabellene.				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	nb	Kobler til «$name$» …				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	nb	Henter spørringa «$name$» …				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	nb	Henter tabellen «$name$» …				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	nb	Kobler til «$name$» …				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	nb	Henter spørringa «$name$» …				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	nb	Henter tabellen «$name$» …				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	nb	Fant ingen tabellegenskaper.				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	nb	Klarte ikke opprette forbindelse til datakilden «$name$».				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	nb	Gjenoppbygg				20200411 15:09:53

@@ -31487,6 +31487,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*100 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*300 + 0				0	sq	Emri i tabelës nuk guxon të përmbajë hapësira.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*303 + 0				0	sq	Emri tashmë është në përdorim.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	sq	Tabelë kalkuluese				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	sq	Tabelë kalkuluese				2002-02-02 02:02:02
 readlicense_oo	docs\readme\readme.xrm	0	readmeitem	Welcome	Welcome			0	sq	Prezantim %PRODUCTNAME %PRODUCTVERSION				2002-02-02 02:02:02
 readlicense_oo	docs\readme\readme.xrm	0	readmeitem	rr3fgf42r	rr3fgf42r			0	sq	Operacioni i instalimit ka dështuar.				2002-02-02 02:02:02
 readlicense_oo	docs\readme\readme.xrm	0	readmeitem	sdfsdfgf42r	sdfsdfgf42r			0	sq	Sistem tingulli				2002-02-02 02:02:02

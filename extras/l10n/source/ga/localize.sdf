@@ -3225,7 +3225,7 @@ helpcontent2	source\text\swriter\01\05090200.xhp	0	help	hd_id3155182				0	ga	Lef
 helpcontent2	source\text\swriter\01\05090200.xhp	0	help	par_id3149494				0	ga	\<ahelp hid=\"SW:IMAGEBUTTON:TP_TABLE_COLUMN:COL_BTN_DOWN\"\>Displays the table columns found to the left of the current column.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\05090200.xhp	0	help	hd_id3149814				0	ga	Right Arrow				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\05090200.xhp	0	help	par_id3149099				0	ga	\<ahelp hid=\"SW:IMAGEBUTTON:TP_TABLE_COLUMN:COL_BTN_UP\"\>Displays the table columns found to the right of the current column.\</ahelp\>				2002-02-02 02:02:02
-helpcontent2	source\text\swriter\01\05060700.xhp	0	help	tit				0	ga	Macro				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\01\05060700.xhp	0	help	tit				0	ga	Macra				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	hd_id3145241				0	ga	\<link href=\"text/swriter/01/05060700.xhp\" name=\"Macro\"\>Macro\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	par_id3158429				0	ga	\<ahelp hid=\"SFX2:TABPAGE:RID_SFX_TP_MACROASSIGN\"\>Specifies the macro to run when you click a graphic, frame, or an OLE object.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\05060700.xhp	0	help	hd_id3147176				0	ga	Event				2002-02-02 02:02:02
@@ -18954,7 +18954,7 @@ helpcontent2	source\text\shared\02\12070300.xhp	0	help	par_id3143284	3			0	ga	\<
 helpcontent2	source\text\shared\02\12070300.xhp	0	help	par_id3154289				0	ga	If several records are selected when you choose the \<emph\>Data to Text\</emph\> function, the mail merge fields will be inserted according to the number of records.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\12070300.xhp	0	help	hd_id3155392				0	ga	Text				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\12070300.xhp	0	help	par_id3143267				0	ga	In the \<emph\>Text\</emph\> area, use the arrow button to select the database table columns into which you want to insert field contents.				2002-02-02 02:02:02
-helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	ga	Events				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	ga	Imeachtaí				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	bm_id3148643				0	ga	\<bookmark_value\>controls; events\</bookmark_value\>         \<bookmark_value\>events; controls\</bookmark_value\>         \<bookmark_value\>macros; assigning to events in forms\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	ga	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Events\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	ga	On the\<emph\> Events \</emph\>tab page you can link macros to events that occur in a form's control fields.				2002-02-02 02:02:02
@@ -19706,7 +19706,7 @@ helpcontent2	source\text\shared\02\10010000.xhp	0	help	hd_id3154228				0	ga	\<li
 helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3150445				0	ga	\<ahelp hid=\".uno:PreviousPage\" visibility=\"visible\"\>Moves back to the previous page in the document.\</ahelp\> This function is only active when you select the \<emph\>Page Preview\</emph\> function on the \<emph\>File\</emph\> menu.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3155552				0	ga	\<image src=\"res/commandimagelist/sc_pageup.png\" id=\"img_id3145090\"\>\<alt id=\"alt_id3145090\"\>Icon\</alt\>\</image\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3147577				0	ga	Previous Page				2002-02-02 02:02:02
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	ga	General				2002-02-02 02:02:02
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	ga	Ginearálta				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3153681				0	ga	\<link href=\"text/shared/02/01170101.xhp\" name=\"General\"\>General\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3159233	2			0	ga	This \<emph\>General \</emph\>tab enables you to define the general properties of a form control. These properties differ, depending on the control type. Not all of the following properties are available for every control.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3155342				0	ga	If you export the current form document to HTML format, the default control values are exported, not the current control values. Default values are determined - depending on the type of control - by the properties' Default value (for example, in text fields), Default status (for check boxes and option fields), and Default selection (for list boxes).				2002-02-02 02:02:02
@@ -64033,6 +64033,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*304 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*500 + 0				0	ga	Níl aon $1$ ann.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*550 + 0				0	ga	Ní féidir inneachar an tábla iomláin a thaispeáint. Cuir scagaire i bhfeidhm.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ga	Scarbhileog				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ga	Scarbhileog				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:local	DriverTypeDisplayName			0	ga	Evolution Logánta				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	ga	Evolution LDAP				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	ga	Groupwise				2002-02-02 02:02:02

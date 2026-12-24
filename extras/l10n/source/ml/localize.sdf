@@ -16424,6 +16424,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*304 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*500 + 0				0	ml	$1$ നിലവിലില്ല.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*550 + 0				0	ml	ടേബിളിലുള്ളവ പൂര്‍ണ്ണമായി കാണിക്കുവാന്‍ സാധ്യമല്ല. ദയവായി ഒരു ഫില്‍‌റ്റര്‍ ലഭ്യമാക്കുക.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ml	സ്പ്രെഡ്ഷീറ്റ്				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ml	സ്പ്രെഡ്ഷീറ്റ്				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:local	DriverTypeDisplayName			0	ml	ഇവല്യൂഷന്‍ ലോക്കല്‍				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	ml	ഇവല്യൂഷന്‍ എല്‍ഡാപ്പ്				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	ml	ഗ്രൂപ്പനുസരിച്ചു്				2002-02-02 02:02:02

@@ -19481,7 +19481,7 @@ helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id4283883				0	uk	\<lin
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3149410				0	uk	\<link href=\"text/shared/01/04100000.xhp\" name=\"Special Character\"\>Special Character\</link\>				20220827 09:49:47
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3151117				0	uk	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>From File\</link\>				20220827 09:49:47
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3633533				0	uk	\<link href=\"text/shared/01/04160300.xhp\" name=\"Formula\"\>Formula\</link\>				20220827 09:49:47
-helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	uk	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				20220827 09:49:47
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	uk	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Вставити діаграму\"\>Діаграма\</link\>				20220827 09:49:47
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id7581408				0	uk	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE Object\</link\>				20220827 09:49:47
 helpcontent2	source\text\scalc\02\08080000.xhp	0	help	tit				0	uk	Standard Formula, Date/Time, Error Warning				20220827 09:49:47
 helpcontent2	source\text\scalc\02\08080000.xhp	0	help	bm_id3147335				0	uk	\<bookmark_value\>formulas;status bar\</bookmark_value\>				20220827 09:49:47
@@ -22502,7 +22502,7 @@ helpcontent2	source\text\sdraw\main0503.xhp	0	help	par_id3155112				0	uk	$[offic
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	tit				0	uk	View				20220827 09:49:47
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	hd_id3152576				0	uk	\<link href=\"text/sdraw/main0103.xhp\" name=\"View\"\>View\</link\>				20220827 09:49:47
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_id3159155				0	uk	Sets the display properties of Draw documents.				20220827 09:49:47
-helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_idN105AB				0	uk	Normal				20220827 09:49:47
+helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_idN105AB				0	uk	Звичайне				20220827 09:49:47
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_idN105AF				0	uk	Switch to normal view of the page.				20220827 09:49:47
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_idN105B2				0	uk	Master				20220827 09:49:47
 helpcontent2	source\text\sdraw\main0103.xhp	0	help	par_idN105B6				0	uk	Switch to the master page view.				20220827 09:49:47
@@ -22945,8 +22945,8 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	uk	\<link 
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	uk	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	uk	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20220827 09:49:47
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	uk	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20220827 09:49:47
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	uk	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20220827 09:49:47
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	uk	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20220827 09:49:47
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	uk	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Видалити рядок\</link\>				20220827 09:49:47
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	uk	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Видалити стовпчик\</link\>				20220827 09:49:47
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	uk	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20220827 09:49:47
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	uk	Opens the Table Design. Double-click a preview to insert a new table.				20220827 09:49:47
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	uk	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20220827 09:49:47
@@ -25814,7 +25814,7 @@ helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3156152				0	uk	Tran
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3154905				0	uk	\<ahelp hid=\"SVX:CHECKBOX:RID_SVXDLG_BMPMASK:CBX_TRANS\"\>Replaces transparent areas in the current image with the color that you select.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	hd_id3145087				0	uk	Transparency				20220827 09:49:47
 helpcontent2	source\text\shared\01\06030000.xhp	0	help	par_id3148946				0	uk	\<ahelp hid=\"SVX:LISTBOX:RID_SVXDLG_BMPMASK:LB_TRANS\"\>Select the color to replace the transparent areas in the current image.\</ahelp\>				20220827 09:49:47
-helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	uk	Change Password				20220827 09:49:47
+helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	uk	Змінити пароль				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	hd_id3153514				0	uk	Change Password				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	par_id3154545				0	uk	\<ahelp hid=\"HID_PASSWORD\"\>Protects the selected library with a password.\</ahelp\> You can enter a new password, or change the current password.				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	hd_id3145759				0	uk	Old password				20220827 09:49:47
@@ -30197,7 +30197,7 @@ helpcontent2	source\text\shared\01\02230300.xhp	0	help	hd_id3083278				0	uk	Comm
 helpcontent2	source\text\shared\01\02230300.xhp	0	help	par_id3148983				0	uk	\<variable id=\"kommentartext\"\>\<ahelp hid=\"HID_REDLINING_EDIT\"\>Enter a comment for the recorded change.\</ahelp\>\</variable\>				20220827 09:49:47
 helpcontent2	source\text\shared\01\02230300.xhp	0	help	par_id3155391	3			0	uk	You can attach a comment when \<switchinline select=\"appl\"\>\<caseinline select=\"WRITER\"\>the cursor is in a changed text passage \</caseinline\>\<caseinline select=\"CALC\"\>the changed cell is selected\</caseinline\>\</switchinline\>, or in the \<emph\>Accept or Reject Changes\</emph\> dialog.				20220827 09:49:47
 helpcontent2	source\text\shared\01\02230300.xhp	0	help	par_id3156426	5			0	uk	\<switchinline select=\"appl\"\>\<caseinline select=\"CALC\"\>Comments are displayed as callouts in the sheet when you rest your mouse pointer over a cell with a recorded change. You can also view comments that are attached to a changed cell in the changes list in the \<link href=\"text/shared/01/02230400.xhp\" name=\"Accept or Reject Changes\"\>\<emph\>Accept or Reject Changes\</emph\>\</link\> dialog. \</caseinline\>\</switchinline\>				20220827 09:49:47
-helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	uk	Append libraries				20220827 09:49:47
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	uk	Додавання бібліотек				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3158442				0	uk	Append libraries				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	par_id3155271				0	uk	\<ahelp hid=\"\"\>Locate the \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3152952				0	uk	File name:				20220827 09:49:47
@@ -31920,7 +31920,7 @@ helpcontent2	source\text\shared\02\10100000.xhp	0	help	hd_id3152895				0	uk	\<li
 helpcontent2	source\text\shared\02\10100000.xhp	0	help	par_id3155934				0	uk	\<ahelp hid=\".uno:CloseWin\"\>Closes the current window.\</ahelp\> Choose \<emph\>Window - Close Window\</emph\>, or press \<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>Command\</caseinline\>\<defaultinline\>Ctrl\</defaultinline\>\</switchinline\>+F4. In the page preview of $[officename] Writer and Calc, you can close the current window by clicking the \<emph\>Close Preview\</emph\> button.				20220827 09:49:47
 helpcontent2	source\text\shared\02\10100000.xhp	0	help	par_id3147143				0	uk	If additional views of the current document were opened by \<emph\>Window - New Window\</emph\>, this command will close only the current view.				20220827 09:49:47
 helpcontent2	source\text\shared\02\10100000.xhp	0	help	par_id3153910				0	uk	\<link href=\"text/shared/01/01050000.xhp\" name=\"Close the current document\"\>Close the current document\</link\>				20220827 09:49:47
-helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	uk	Events				20220827 09:49:47
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	uk	Події				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	bm_id3148643				0	uk	\<bookmark_value\>controls; events\</bookmark_value\>         \<bookmark_value\>events; controls\</bookmark_value\>         \<bookmark_value\>macros; assigning to events in forms\</bookmark_value\>				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	uk	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Events\</link\>				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	uk	On the\<emph\> Events \</emph\>tab page you can link macros to events that occur in a form's control fields.				20220827 09:49:47
@@ -31957,7 +31957,7 @@ helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148880				0	uk	Mous
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3150659	25			0	uk	\<ahelp hid=\"HID_EVT_MOUSERELEASED\"\>The\<emph\> Mouse button released \</emph\>event occurs if the mouse button is released while the mouse pointer is on the control.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3156286				0	uk	Mouse outside				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3149582	29			0	uk	\<ahelp hid=\"HID_EVT_MOUSEEXITED\"\>The\<emph\> Mouse outside \</emph\>event takes place when the mouse is outside the control field.\</ahelp\>				20220827 09:49:47
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	uk	General				20220827 09:49:47
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	uk	Загальні				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3153681				0	uk	\<link href=\"text/shared/02/01170101.xhp\" name=\"General\"\>General\</link\>				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3159233	2			0	uk	This \<emph\>General \</emph\>tab enables you to define the general properties of a form control. These properties differ, depending on the control type. Not all of the following properties are available for every control.				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3155342				0	uk	If you export the current form document to HTML format, the default control values are exported, not the current control values. Default values are determined - depending on the type of control - by the properties' Default value (for example, in text fields), Default status (for check boxes and option fields), and Default selection (for list boxes).				20220827 09:49:47
@@ -32174,9 +32174,9 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3154222				0	uk	\<a
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3150740	199			0	uk	For a Reset type button, the\<emph\> Default value entry \</emph\>defines the status of the control if the reset button is activated by the user.				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B70				0	uk	Default scroll value				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B74				0	uk	\<ahelp hid=\"HID_PROP_DEFAULT_SCROLLVALUE\"\>Sets the default value for the scrollbar.\</ahelp\>				20220827 09:49:47
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	uk	Scroll value max.				20220827 09:49:47
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	uk	Макс. значення прокручування				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3148877				0	uk	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MAX\"\>Specify the maximum value of a scrollbar control.\</ahelp\>				20220827 09:49:47
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	uk	Scroll value min.				20220827 09:49:47
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	uk	Мін. значення прокручування				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E8				0	uk	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MIN\"\>Specify the minimum value of a scrollbar control.\</ahelp\>				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B51				0	uk	Small change				20220827 09:49:47
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B55				0	uk	\<ahelp hid=\".\"\>Specify the value to add or subtract when the user clicks the arrow icon on the scrollbar.\</ahelp\>				20220827 09:49:47
@@ -72455,7 +72455,6 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	uk	~Автор:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	uk	~Експорт у формат файлу:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	uk	Введіть загальну інформацію про Ваш веб-сайт				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	uk	Заголовок:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	uk	Опис:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	uk	Створено:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	uk	Електронна адреса:				20220827 09:49:47
@@ -72560,17 +72559,12 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	uk	Набір піктограм:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	uk	Набір піктограм використовується для представлення у HTML-форматі.				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	uk	Метадані HTML				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	uk	Виберіть...				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	uk	Виберіть...				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	uk	<типово>				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	uk	Публікація через FTP проксі не підтримується				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	uk	<без зображення тла>				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	uk	<без набору піктограм>				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	uk	Не вдається створити FTP-каталог '%FILENAME'.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	uk	FTP-каталог '%FILENAME' не існує. \nСтворити каталог зараз?				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	uk	Неможливо створити ZIP-файл '%FILENAME': каталог з таким ім'ям вже існує.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	uk	Неможливо створити локальний каталог '%FILENAME'. \nПеревірте доступ на запис.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	uk	Локальний каталог '%FILENAME' не існує.\nСтворити каталог зараз?				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	uk	Розмір: %NUMBERKB				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	uk	Файл не знайдено. Бажаєте вказати нове розташування файлу?				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	uk	З'єднання FTP				20220827 09:49:47
@@ -72594,19 +72588,15 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	uk	З'єднання...				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	uk	Майстер порядку денного				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	uk	Внесіть ~вручну зміни до цього шаблону порядку денного				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	uk	Назва шаблону:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	uk	Розташування та назва файлу:				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	uk	Ваші подальші дії?				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	uk	Виберіть дизайн сторінки для порядку денного				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	uk	Вкажіть заголовки, які треба включити у шаблон порядку денного				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	uk	Введіть загальну інформацію про подію				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	uk	Вкажіть пункти для списку				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	uk	Вкажіть імена, які треба включити у шаблон порядку денного				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	uk	Вкажіть назву та збережіть шаблон				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	uk	Додати форму для протоколу				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	uk	Цей майстер допоможе вам створити шаблон порядку денного. Потім шаблон можна використовувати для створення порядку денного, коли це необхідно.				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	uk	Час:				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	uk	Назва:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	uk	Розташування:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	uk	Заповнювачі використовуватимуться в порожніх полях. Ви можете замінити заповнювачі текстом пізніше.				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	uk	...				20220827 09:49:47
@@ -72615,20 +72605,8 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	uk	Елемент порядку денного				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	uk	Відповідальна особа				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	uk	Тривалість				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	uk	Засідання скликано				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	uk	Головуючий				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	uk	Секретар				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	uk	Модератор				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	uk	Учасники				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	uk	Спостерігачі				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	uk	Персонал				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	uk	Шаблон порядку денного міститиме заповнювачі для імен вибраних людей. Створюючи порядок денний із шаблону, ви можете замінити ці заповнювачі відповідними іменами.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	uk	Тип зустрічі				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	uk	Прочитайте, будь ласка				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	uk	Принесіть, будь ласка				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	uk	Примітки				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	uk	Шаблон порядку денного міститиме заповнювачі для вибраних пунктів.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	uk	Дата:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	uk	Цей майстер створює шаблон порядку денного, який дає змогу створювати кілька порядків денних з однаковим макетом і налаштуваннями.				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	uk	Дизайн сторінки:				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	uk	МійПорядокДеннийШаблон.stw				20220827 09:49:47
@@ -72639,28 +72617,50 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	uk	Час				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	uk	Розташування				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	uk	Натисніть, щоб замінити цей текст				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	uk	Дизайн сторінки				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	uk	Загальна інформація				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	uk	Заголовки для включення				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	uk	Імена				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	uk	Елементи порядку денного				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	uk	Назва та розташування				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	uk	Під час відкриття шаблону порядку денного сталася неочікувана помилка.				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	uk	Тип зустрічі				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	uk	Принесіть, будь ласка				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	uk	Прочитайте, будь ласка				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	uk	Примітки				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	uk	Зібрання скликано				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	uk	Головуючий				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	uk	Учасники				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	uk	Секретар				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	uk	Модератор				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	uk	Спостерігачі				20220827 09:49:47
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	uk	Персонал				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	uk	Вставити				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	uk	Вилучити				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	uk	Вгору				20220827 09:49:47
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 71				0	uk	Вниз				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	uk	Заголовок:				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	uk	Виберіть...				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	uk	Виберіть...				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	uk	FTP-каталог '%FILENAME' не існує. \nСтворити каталог зараз?				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	uk	Неможливо створити локальний каталог '%FILENAME'. \nПеревірте доступ на запис.				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	uk	Локальний каталог '%FILENAME' не існує.\nСтворити каталог зараз?				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	uk	Назва шаблону:				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	uk	Ваші подальші дії?				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	uk	Вкажіть назву та збережіть шаблон				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	uk	Назва:				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	uk	Засідання скликано				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	uk	Головуючий				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	uk	Секретар				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	uk	Модератор				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	uk	Учасники				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	uk	Спостерігачі				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	uk	Персонал				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	uk	Тип зустрічі				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	uk	Прочитайте, будь ласка				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	uk	Принесіть, будь ласка				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	uk	Примітки				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	uk	Дата:				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	uk	Дизайн сторінки				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	uk	Назва та розташування				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	uk	Тип зустрічі				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	uk	Принесіть, будь ласка				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	uk	Прочитайте, будь ласка				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	uk	Примітки				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	uk	Зібрання скликано				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	uk	Головуючий				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	uk	Учасники				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	uk	Секретар				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	uk	Модератор				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	uk	Спостерігачі				20220827 09:49:47
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	uk	Персонал				20220827 09:49:47
 wizards	source\importwizard\importwi.src	0	string	sHelpButton				0	uk	~Довідка				20220827 09:49:47
 wizards	source\importwizard\importwi.src	0	string	sCancelButton				0	uk	~Скасувати				20220827 09:49:47
 wizards	source\importwizard\importwi.src	0	string	sBackButton				0	uk	<< ~Назад				20220827 09:49:47
@@ -72923,3 +72923,4 @@ xmlsecurity	source\dialogs\macrosecurity.src	0	fixedtext	RID_XMLSECTP_TRUSTSOURC
 xmlsecurity	source\dialogs\macrosecurity.src	0	pushbutton	RID_XMLSECTP_TRUSTSOURCES	FL_ADD_TRUSTFILELOC			0	uk	Додати...				20220827 09:49:47
 xmlsecurity	source\dialogs\macrosecurity.src	0	pushbutton	RID_XMLSECTP_TRUSTSOURCES	FL_REMOVE_TRUSTFILELOC			0	uk	Видалити				20220827 09:49:47
 xmlsecurity	source\dialogs\macrosecurity.src	0	string	RID_XMLSECTP_READONLY_CONFIG_TIP				0	uk	Ці налаштування заблоковані адміністратором				20220827 09:49:47
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	uk	Електронна таблиця				20220827 09:49:47

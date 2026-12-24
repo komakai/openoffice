@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	he	בקרת תמונה				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	he	שדה מעוצב				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	he	פס גלילה				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	he	כפתור גלגול				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	he	סרגל ניווט				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	he	כפתור גלגול				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	he	סרגל ניווט				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	he	נתיב				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	he	בחירת טופס				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	he	נווט טפסים				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	he	מחבר: ‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	he	יצוא לצורת קובץ: ‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	he	ציון מידע כללי אודות האתר				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	he	כותרת:‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	he	כותרת:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	he	תאור:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	he	זמן יצירה:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	he	דואר-אלקטרוני:				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	he	קבוצת סמלים:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	he	קבוצת הסמלים משמשת למצגות מסוג HTML.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	he	מטאדאטה HTML‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	he	לבחור...‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	he	לבחור...‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	he	לבחור...‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	he	לבחור...‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	he	<ברירת מחדל>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	he	אין תמיכה בפירסום דרך שרת-מתווך FTP.				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	he	<אין תמונת רקע>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	he	<אין קבוצת סמלים>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	he	לא ניתן ליצור תיקיית ‏‪FTP‬‏ בשם ‏‪'%FILENAME'‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	he	תיקיית ה ‏‪FTP‬‏ ‏‪'%FILENAME'‬‏ ‏אינה קיימת.‏\nהאם ליצור אותה כעת?‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	he	תיקיית ה ‏‪FTP‬‏ ‏‪'%FILENAME'‬‏ ‏אינה קיימת.‏\nהאם ליצור אותה כעת?‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	he	אין אפשרות ליצור קובץ זיפ בשם ‏‪'%FILENAME'‬‏ כי תיקיה בעלת שם זהה כבר קיימת.‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	he	אין אפשרות ליצור תיקיה מקומית ‏‪'%FILENAME'‬‏.‏\nנא לבדוק אם הרשאות המשתמש מספיקות.‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	he	התיקיה המקומית ‏‪'%FILENAME'‬‏ אינה קיימת.‏\nהאם ליצור אותה כעת?‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	he	אין אפשרות ליצור תיקיה מקומית ‏‪'%FILENAME'‬‏.‏\nנא לבדוק אם הרשאות המשתמש מספיקות.‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	he	התיקיה המקומית ‏‪'%FILENAME'‬‏ אינה קיימת.‏\nהאם ליצור אותה כעת?‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	he	גודל: ‏‪%NUMBERKB‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	he	הקובץ לא נמצא במקום שצויין. האם לציין מקום אחר?‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	he	התחברות ‏‪FTP‏				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	he	מתחברים...‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	he	אשף סדר היום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	he	שינוים יזומים לתבנית סדר יום זו				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	he	שם התבנית:‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	he	שם התבנית:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	he	מיקום ושם הקובץ:‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	he	מה לעשות בהמשך?‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	he	מה לעשות בהמשך?‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	he	נא לבחור עיצוב דף לסדר יום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	he	נא לבחור את הכותרות להכניס לתבנית סדר היום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	he	נא להכניס את המידע הכללי עבור האירוע				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	he	נא לציין את פרטי סדר היום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	he	נא לבחור את השמות שברצונך לכלול בתבנית סדר היום				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	he	בחירת שם לתבנית ושמירה				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	he	בחירת שם לתבנית ושמירה				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	he	להכניס טופס לרישום פרוטוקול				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	he	אשף זה עוזר ביצירת תבניות לסדר יום. אחר כך, ניתן להשתמש בתבנית ליצירת סדר יום בכל עת שתדרש.‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	he	שעה:‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	he	שם:‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	he	שם:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	he	מיקום:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	he	שומרי מקום ימוקמו בשדות הריקים. ניתן להחליפם בטקסט מאוחר יותר.‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	he	...				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	he	פריט סדר היום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	he	אחראי				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	he	משך				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	he	ישיבה זומנה ע‏"י				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	he	יושב/ת ראש				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	he	רשם				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	he	מנחה				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	he	משתתפים				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	he	צופים				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	he	סגל המתקן				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	he	ישיבה זומנה ע‏"י				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	he	יושב/ת ראש				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	he	רשם				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	he	מנחה				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	he	משתתפים				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	he	צופים				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	he	סגל המתקן				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	he	תבנית סדר היום תכיל שומרי מקום לשמות של האנשים שנבחרו. בעת יצירת סדר יום מהתבנית, ניתן להחליף את שומרי המקום בשמות המתאימים.‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	he	סוג ישיבה				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	he	נא לקרוא				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	he	נא להביא				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	he	הערות				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	he	סוג ישיבה				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	he	נא לקרוא				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	he	נא להביא				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	he	הערות				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	he	תבנית סדר היום תכיל שומרי מקום עבור הפריטים שנבחרו.‏				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	he	תאריך:‏				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	he	תאריך:‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	he	אשף זה בונה תבנית למסמכי סדר יום שמאפשרת בנייה של מסמכי סדר יום בעלי הגדרות ופריסה זהות.‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	he	תכנון דף: ‏				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	he	myAgendaTemplate.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	he	שעה				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	he	מיקום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	he	לחיצה מחליפה טקסט זה				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	he	עיצוב דף				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	he	עיצוב דף				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	he	מידע כללי				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	he	כותרות לכלול				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	he	שמות				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	he	פריטי סדר היום				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	he	שם ומקום				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	he	שם ומקום				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	he	ארעה שגיאה בלתי צפוייה בעת פתיחת תבנית סדר היום				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	he	סוג ישיבה				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	he	נא להביא				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	he	נא לקרוא				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	he	הערות				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	he	ישיבה זומנה ע‏"י				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	he	יושב/ת ראש				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	he	משתתפים				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	he	רשם				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	he	מנחה				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	he	צופים				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	he	סגל המתקן				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	he	סוג ישיבה				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	he	נא להביא				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	he	נא לקרוא				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	he	הערות				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	he	ישיבה זומנה ע‏"י				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	he	יושב/ת ראש				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	he	משתתפים				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	he	רשם				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	he	מנחה				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	he	צופים				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	he	סגל המתקן				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	he	הוספה				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	he	הסרה				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	he	הזזה למעלה				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	he	מיקרוסופט אקסס				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	he	מיקרוסופט אקסס 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	he	גיליון אלקטרוני				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	he	גיליון אלקטרוני				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	he	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	he	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	he	MySQL (JDBC)				20200411 15:09:53
@@ -23234,9 +23235,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	he	סרגל טבל�
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	he	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	he	\<ahelp hid=\".\"\>סרגל \<emph\>הטבלה\</emph\> מכיל פונקציות לעבודה עם טבלאות. הוא מופיע לאחר שהעברת את סמן העכבר לטבלה.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	he	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	he	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	he	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	he	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	he	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>מזג תאים\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	he	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>מחק שורה\</link\>				20200411 15:09:53
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	he	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>מחק עמודה\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	he	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	he	Opens the Table Design. Double-click a preview to insert a new table.				20200411 15:09:53
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	he	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20200411 15:09:53
@@ -52693,7 +52694,7 @@ helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id4283883				0	he	\<lin
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3149410				0	he	\<link href=\"text/shared/01/04100000.xhp\" name=\"Special Character\"\>Special Character\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3151117				0	he	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>From File\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id3633533				0	he	\<link href=\"text/shared/01/04160300.xhp\" name=\"Formula\"\>Formula\</link\>				20200411 15:09:53
-helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	he	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Chart\</link\>				20200411 15:09:53
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	he	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>תרשים\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	hd_id7581408				0	he	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE Object\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\02\10050000.xhp	0	help	tit				0	he	Zoom In				20200411 15:09:53
 helpcontent2	source\text\scalc\02\10050000.xhp	0	help	bm_id3148491				0	he	\<bookmark_value\>page views; increasing scales\</bookmark_value\>\<bookmark_value\>increasing scales in page view\</bookmark_value\>\<bookmark_value\>scaling;enlarging the screen display\</bookmark_value\>\<bookmark_value\>zooming;enlarging page views\</bookmark_value\>				20200411 15:09:53
@@ -53964,7 +53965,7 @@ helpcontent2	source\text\scalc\guide\csv_files.xhp	0	help	par_idN107FC				0	he	C
 helpcontent2	source\text\scalc\guide\csv_files.xhp	0	help	par_id3153487				0	he	\<switchinline select=\"sys\"\>\<caseinline select=\"MAC\"\>%PRODUCTNAME - Preferences\</caseinline\>\<defaultinline\>Tools - Options\</defaultinline\>\</switchinline\> - \<link href=\"text/shared/optionen/01060100.xhp\" name=\"Spreadsheet - View\"\>%PRODUCTNAME Calc - View\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\csv_files.xhp	0	help	par_id3153008				0	he	\<link href=\"text/shared/00/00000207.xhp\" name=\"Export text files\"\>Export text files\</link\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\csv_files.xhp	0	help	par_id3155595				0	he	\<link href=\"text/shared/00/00000208.xhp\" name=\"Import text files\"\>Import text files\</link\>				20200411 15:09:53
-helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	tit				0	he	Rotating Text				20200411 15:09:53
+helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	tit				0	he	סיבוב טקסט				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	bm_id3151112				0	he	\<bookmark_value\>cells; rotating text\</bookmark_value\>\<bookmark_value\>rotating; text in cells\</bookmark_value\>\<bookmark_value\>text in cells; writing vertically\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	hd_id3151112				0	he	\<variable id=\"text_rotate\"\>\<link href=\"text/scalc/guide/text_rotate.xhp\" name=\"Rotating Text\"\>Rotating Text\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	par_id3145171				0	he	Select the cells whose text you want to rotate.				20200411 15:09:53
@@ -71966,9 +71967,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	he	אבד הקשר עם מסד הנתונים. האם לחדש את הקשר?‏				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	he	נמצאו אזהרות.‏				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	he	החיבור למסד הנתונים דיווח על אזהרות בעת משיכת הטבלאות.‏				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	he	מתבצע חיבור ל ‏‪"‏‪$name$‬‏"‬‏...‏				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	he	טעינת השאילתה ‏‪$name$‬‏ ...‏				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	he	טעינת הטבלה ‏‪$name$‬‏ ...‏				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	he	מתבצע חיבור ל ‏‪"‏‪$name$‬‏"‬‏...‏				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	he	טעינת השאילתה ‏‪$name$‬‏ ...‏				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	he	טעינת הטבלה ‏‪$name$‬‏ ...‏				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	he	לא נמצא עיצוב לטבלה.‏				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	he	לא ניתן להתחבר למקור הנתונים ‏‪"‏‪$name$‬‏"‬‏.‏				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	he	בנייה מחדש				20200411 15:09:53

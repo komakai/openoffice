@@ -4651,8 +4651,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	ug	سۈرەت كونترول(~G)				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	ug	فورماتلانغان سۆز بۆلىكى(~R)				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	ug	دومىلىما سۈرگۈچ				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ug	چىغ توپچا				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	ug	يولباشچى بالداق				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	ug	چىغ توپچا				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	ug	يولباشچى بالداق				20181231 09:50:43
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	ug	يولى				20181231 09:50:43
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	ug	جەدۋەل تاللا				20181231 09:50:43
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	ug	كۆزنەك يولباشچى				20181231 09:50:43
@@ -17021,7 +17021,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	ug	يازغۇچى(~T):				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	ug	چىقىرىدىغان ھۆججەت فورماتى(~E):				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	ug	تور بېكەتنىڭ ئادەتتىكى ئۇچۇرىنى كىرگۈزۈڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	ug	ماۋزۇ:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	ug	ماۋزۇ:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	ug	چۈشەندۈرۈش:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	ug	قۇرغان ۋاقىت:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	ug	ئېلخەت:				20181231 09:50:43
@@ -17126,17 +17126,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	ug	سىنبەلگە توپلىمى:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	ug	سىنبەلگە توپلىمى HTML فورماتىدىكى كۆرسەتمىگە ئىشلىتىلىدۇ.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	ug	HTML مېتا سانلىق مەلۇماتى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	ug	تاللا…				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	ug	تاللا…				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	ug	تاللا…				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	ug	تاللا…				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	ug	‹كۆڭۈلدىكى›				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	ug	FTP ۋاكالەتچى مۇلازىمىتىر بىلەن يوللاشنى قوللىمايدۇ.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	ug	<تەگلىك سۈرەت يوق>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	ug	<سىنبەلگە توپلىمى يوق>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	ug	FTP مۇندەرىجىسى '%FILENAME' قۇرالمىدى.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	ug	FTP مۇندەرىجە '%FILENAME' مەۋجۇد ئەمەس.\nمۇندەرىجە قۇرامسىز؟				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	ug	FTP مۇندەرىجە '%FILENAME' مەۋجۇد ئەمەس.\nمۇندەرىجە قۇرامسىز؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	ug	Zip ھۆججىتى '%FILENAME' نى قۇرالمىدى: ئوخشاش ئاتلىق مۇندەرىجە مەۋجۇد.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	ug	يەرلىك مۇندەرىجە '%FILENAME' نى قۇرالمىدى.\nيېزىش ھوقۇقىڭىزنى تەكشۈرۈڭ.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	ug	يەرلىك مۇندەرىجە '%FILENAME' مەۋجۇد ئەمەس.\nمۇندەرىجە قۇرامسىز؟				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	ug	يەرلىك مۇندەرىجە '%FILENAME' نى قۇرالمىدى.\nيېزىش ھوقۇقىڭىزنى تەكشۈرۈڭ.				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	ug	يەرلىك مۇندەرىجە '%FILENAME' مەۋجۇد ئەمەس.\nمۇندەرىجە قۇرامسىز؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	ug	چوڭلۇقى: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	ug	ھۆججەتنى تاپالمىدى. يېڭى ھۆججەت ئورنىنى بەلگىلەمسىز؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	ug	FTP ئۇلىنىش				20181231 09:50:43
@@ -17160,19 +17160,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	ug	…ئۇلىنىۋاتىدۇ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	ug	يىغىن قارالما يېتەكچىسى				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	ug	بۇ يىغىن قارالما قېلىپىنى قولدا ئۆزگەرت(~M)				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	ug	قېلىپ ئاتى:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	ug	قېلىپ ئاتى:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	ug	ئورنى ۋە ھۆججەت ئاتى:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	ug	كېيىن سىز نېمە ئىش قىلماقچى؟				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	ug	كېيىن سىز نېمە ئىش قىلماقچى؟				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	ug	يىغىن قارالمىسى ئۈچۈن بەت لايىھىسى تاللاڭ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	ug	يىغىن قارالما قېلىپى ئۆز ئىچىگە ئالىدىغان ماۋزۇنى تاللاڭ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	ug	ھادىسىنىڭ ئادەتتىكى ئۇچۇرىنى كىرگۈزۈڭ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	ug	يىغىن قارالما تۈرىنى بېكىتىڭ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	ug	يىغىن قارالما قېلىپى ئۆز ئىچىگە ئالىدىغان ئاتنى تاللاڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	ug	ئاتنى تاللاپ قېلىپنى ساقلاڭ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	ug	ئاتنى تاللاپ قېلىپنى ساقلاڭ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	ug	يىغىن خاتىرىسىنى خاتىرىلەيدىغان كۆزنەكنى ئۆز ئىچىگە ئالىدۇ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	ug	بۇ يېتەكچى يىغىن قارالما قېلىپى قۇرۇشىڭىزغا ياردەم بېرىدۇ، كېيىن ئېھتىياجىڭىزغا ئاساسەن مەزكۇر قېلىپنى ئىشلىتىپ قارالما قۇرالايسىز.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	ug	ۋاقىت:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	ug	ئاتى:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	ug	ئاتى:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	ug	ئورنى:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	ug	بوش سۆز بۆلىكىدە ئورۇن بەلگىسى ئىشلىتىلىدۇ. كېيىن تېكست بىلەن ئورۇن بەلگىسىنى ئالماشتۇرۇشقا بولىدۇ.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	ug	…				20181231 09:50:43
@@ -17181,20 +17181,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	ug	يىغىن قارالما تۈرى				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	ug	مەسئۇل				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	ug	داۋاملىشىش ۋاقتى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	ug	يىغىن چاقىرغۇچى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	ug	رەئىس				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	ug	يىغىن پۈتۈكچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	ug	يىغىن رىياسەتچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	ug	يىغىن قاتناشچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	ug	كۆزەتكۈچى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	ug	مۇلازىمەتچى خادىم				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	ug	يىغىن چاقىرغۇچى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	ug	رەئىس				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	ug	يىغىن پۈتۈكچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	ug	يىغىن رىياسەتچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	ug	يىغىن قاتناشچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	ug	كۆزەتكۈچى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	ug	مۇلازىمەتچى خادىم				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	ug	يىغىن قارالما قېلىپى تاللانغان كىشى ئاتىنىڭ ئورۇن بەلگىسىنى ئۆز ئىچىگە ئالىدۇ. قېلىپتىن پايدىلىنىپ يىغىن قارالمىسى قۇرغاندا مۇناسىپ ئات بىلەن بۇ ئورۇن بەلگىسىنى ئالماشتۇرۇشقا بولىدۇ.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	ug	يىغىن تىپى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	ug	ئوقۇڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	ug	ئېلىۋېلىڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	ug	ئىزاھ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	ug	يىغىن تىپى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	ug	ئوقۇڭ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	ug	ئېلىۋېلىڭ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	ug	ئىزاھ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	ug	يىغىن قارالما قېلىپى تاللانغان تۈرنىڭ ئورۇن بەلگىسىنى ئۆز ئىچىگە ئالىدۇ.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	ug	چېسلا:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	ug	چېسلا:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	ug	بۇ يېتەكچى يىغىن قارالما قېلىپى قۇرىدۇ. ئۇنى ئىشلىتىپ ئوخشاش جايلاشتۇرۇش ۋە تەڭشىكى بولغان بىر قانچە يىغىن قارالمىسى قۇرۇشقا بولىدۇ.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	ug	بەت لايىھە:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	ug	myAgendaTemplate.stw				20181231 09:50:43
@@ -17205,24 +17205,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	ug	ۋاقىت				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	ug	ئورنى				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	ug	چېكىلسە بۇ تېكست ئالماشتۇرۇلىدۇ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	ug	بەت لايىھە				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	ug	بەت لايىھە				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	ug	ئادەتتىكى ئۇچۇر				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	ug	ئۆز ئىچىگە ئالىدىغان ماۋزۇ				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	ug	ئاتى				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	ug	يىغىن قارالما تۈرى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	ug	ئاتى ۋە ئورنى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	ug	ئاتى ۋە ئورنى				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	ug	يىغىن قارالما قېلىپى ئاچقاندا تاسادىپىي خاتالىق كۆرۈلدى.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	ug	يىغىن تىپى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	ug	ئېلىۋېلىڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	ug	ئوقۇڭ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	ug	ئىزاھ				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	ug	يىغىن چاقىرغۇچى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	ug	رەئىس				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	ug	يىغىن قاتناشچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	ug	يىغىن پۈتۈكچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	ug	يىغىن رىياسەتچىسى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	ug	كۆزەتكۈچى				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	ug	مۇلازىمەتچى خادىم				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	ug	يىغىن تىپى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	ug	ئېلىۋېلىڭ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	ug	ئوقۇڭ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	ug	ئىزاھ				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	ug	يىغىن چاقىرغۇچى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	ug	رەئىس				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	ug	يىغىن قاتناشچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	ug	يىغىن پۈتۈكچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	ug	يىغىن رىياسەتچىسى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	ug	كۆزەتكۈچى				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	ug	مۇلازىمەتچى خادىم				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	ug	قىستۇر				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	ug	ئۆچۈر				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	ug	يۇقىرىغا				20181231 09:50:43
@@ -22347,6 +22347,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	ug	Microsoft Access				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	ug	Microsoft Access 2007				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ug	ئېلېكترونلۇق جەدۋەل				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	ug	ئېلېكترونلۇق جەدۋەل				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	ug	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	ug	Oracle JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	ug	MySQL (JDBC)				20181231 09:50:43
@@ -23442,9 +23443,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	ug	Table Bar				201
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	ug	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	ug	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	ug	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	ug	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ug	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ug	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	ug	\<link href=\"text/shared/01/05100100.xhp\" name=\"كاتەكچە بىرلەشتۈر\"\>كاتەكچە بىرلەشتۈر\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	ug	\<link href=\"text/swriter/01/05110500.xhp\" name=\"قۇر ئۆچۈر\"\>قۇر ئۆچۈر\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	ug	\<link href=\"text/swriter/01/05120500.xhp\" name=\"ستون ئۆچۈر\"\>ستون ئۆچۈر\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	ug	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	ug	Opens the Table Design. Double-click a preview to insert a new table.				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	ug	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20181231 09:50:43
@@ -71965,9 +71966,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	ug	ساندان ئۇلىنىشى ئۈزۈلدى. ساندانغا قايتا ئۇلامسىز؟				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	ug	ئاگاھلاندۇرۇشقا يولۇقتى				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	ug	جەدۋەل ئوقۇغاندا ساندان ئۇلىنىش ئاگاھلاندۇرۇشى يۈز بەردى.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	ug	"$name$" بىلەن ئۇلاۋاتىدۇ…				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	ug	$name$ سۈرۈشتۈرۈش يۈكلەۋاتىدۇ…				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	ug	$name$ جەدۋەل يۈكلەۋاتىدۇ…				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	ug	"$name$" بىلەن ئۇلاۋاتىدۇ…				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	ug	$name$ سۈرۈشتۈرۈش يۈكلەۋاتىدۇ…				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	ug	$name$ جەدۋەل يۈكلەۋاتىدۇ…				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	ug	ھېچقانداق جەدۋەل فورماتى تېپىلمىدى.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	ug	سانلىق مەلۇمات مەنبەسى "$name$" بىلەن ئۇلىنالمىدى.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	ug	قايتا قۇر				20181231 09:50:43

@@ -4520,24 +4520,24 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_RENAME_OBJ
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_SHOW_PROPERTY_BROWSER	CMD_SID_FM_SHOW_PROPERTY_BROWSER		0	am	ባህሪ~ዎች				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_OPEN_READONLY	CMD_SID_FM_OPEN_READONLY		0	am	በ ንድፍ ዘዴ መክፈቻ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_AUTOCONTROLFOCUS	CMD_SID_FM_AUTOCONTROLFOCUS		0	am	ራሱ በራሱ ትኩረት መቆጣጠሪያ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_EDIT	CMD_SID_FM_CONVERTTO_EDIT		0	am	የ ~ጽሁፍ ሳጥን				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_BUTTON	CMD_SID_FM_CONVERTTO_BUTTON		0	am	~ቁልፍ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FIXEDTEXT	CMD_SID_FM_CONVERTTO_FIXEDTEXT		0	am	የ ሜዳ ምል~ክት				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_GROUPBOX	CMD_SID_FM_CONVERTTO_GROUPBOX		0	am	የ ~ቡድን ሳጥን				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_LISTBOX	CMD_SID_FM_CONVERTTO_LISTBOX		0	am	የ ዝ~ርዝር ሳጥን				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CHECKBOX	CMD_SID_FM_CONVERTTO_CHECKBOX		0	am	~ምልክት ማድረጊያ ሳጥን				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_RADIOBUTTON	CMD_SID_FM_CONVERTTO_RADIOBUTTON		0	am	የ ~ራዲዮ ቁልፍ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_COMBOBOX	CMD_SID_FM_CONVERTTO_COMBOBOX		0	am	መቀላቀያ ሳጥ~ን				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGEBUTTON	CMD_SID_FM_CONVERTTO_IMAGEBUTTON		0	am	የ ም~ስል ቁልፍ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FILECONTROL	CMD_SID_FM_CONVERTTO_FILECONTROL		0	am	የ ~ፋይል ምርጫ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_DATE	CMD_SID_FM_CONVERTTO_DATE		0	am	የ ~ቀን ሜዳ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_TIME	CMD_SID_FM_CONVERTTO_TIME		0	am	የ ሰአ~ት ሜዳ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NUMERIC	CMD_SID_FM_CONVERTTO_NUMERIC		0	am	የ ~ቁጥር ሜዳ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CURRENCY	CMD_SID_FM_CONVERTTO_CURRENCY		0	am	የ ገ~ንዘብ ሜዳ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_PATTERN	CMD_SID_FM_CONVERTTO_PATTERN		0	am	የ ~ንድፍ ሜዳ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	am	ምስ~ል መቆጣጠሪያ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	am	የ ሜዳ አቀ~ራረብ				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	am	መሸብለያ መደርደሪያ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_EDIT	CMD_SID_FM_CONVERTTO_EDIT		0	am	የ ~ጽሁፍ ሳጥን				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_BUTTON	CMD_SID_FM_CONVERTTO_BUTTON		0	am	~ቁልፍ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FIXEDTEXT	CMD_SID_FM_CONVERTTO_FIXEDTEXT		0	am	የ ሜዳ ምል~ክት				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_GROUPBOX	CMD_SID_FM_CONVERTTO_GROUPBOX		0	am	የ ~ቡድን ሳጥን				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_LISTBOX	CMD_SID_FM_CONVERTTO_LISTBOX		0	am	የ ዝ~ርዝር ሳጥን				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CHECKBOX	CMD_SID_FM_CONVERTTO_CHECKBOX		0	am	~ምልክት ማድረጊያ ሳጥን				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_RADIOBUTTON	CMD_SID_FM_CONVERTTO_RADIOBUTTON		0	am	የ ~ራዲዮ ቁልፍ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_COMBOBOX	CMD_SID_FM_CONVERTTO_COMBOBOX		0	am	መቀላቀያ ሳጥ~ን				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGEBUTTON	CMD_SID_FM_CONVERTTO_IMAGEBUTTON		0	am	የ ም~ስል ቁልፍ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FILECONTROL	CMD_SID_FM_CONVERTTO_FILECONTROL		0	am	የ ~ፋይል ምርጫ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_DATE	CMD_SID_FM_CONVERTTO_DATE		0	am	የ ~ቀን ሜዳ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_TIME	CMD_SID_FM_CONVERTTO_TIME		0	am	የ ሰአ~ት ሜዳ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NUMERIC	CMD_SID_FM_CONVERTTO_NUMERIC		0	am	የ ~ቁጥር ሜዳ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CURRENCY	CMD_SID_FM_CONVERTTO_CURRENCY		0	am	የ ገ~ንዘብ ሜዳ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_PATTERN	CMD_SID_FM_CONVERTTO_PATTERN		0	am	የ ~ንድፍ ሜዳ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	am	ምስ~ል መቆጣጠሪያ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	am	የ ሜዳ አቀ~ራረብ				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	am	መሸብለያ መደርደሪያ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	am	ማዞሪያ ቁልፍ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	am	መቃኛ መደርደሪያ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	am	መንገድ				20200411 15:09:53
@@ -17014,7 +17014,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	am	ደራ~ሲው:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	am	ወደ ፋይል አቀራረብ ~መላኪያ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	am	ለ እርስዎ ድሕረ ገጽ ጠቅላላ መረጃ ያስገቡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	am	አርእስት:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	am	አርእስት:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	am	መግለጫ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	am	የተፈጠረው:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	am	ኢ-ሜይል:				20200411 15:09:53
@@ -17119,17 +17119,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	am	ምልክት ማሰናጃ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	am	የ ምልክት ማሰናጃውን በማቅረቢያዎች ውስጥ ተጠቅመውበታል ለ HTML format				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	am	HTML Metadata				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	am	ይምረጡ...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	am	ይምረጡ...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	am	ይምረጡ...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	am	ይምረጡ...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	am	<ነባር>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	am	በ FTP Proxy በኩል ማተም የተደገፈ አይደለም				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	am	<የ መደብ ምስል የለም>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	am	<ምልክት ማሰጃ የለም>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	am	የ FTP ዳይሬክቶሪ '%FILENAME' መፍጠር አልተቻለም				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	am	የ FTP ዳይሬክቶሪ '%FILENAME' ቀደም ሲል አልነበረም \nዳይሬክቶሪው አሁን ይፈጠር?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	am	የ FTP ዳይሬክቶሪ '%FILENAME' ቀደም ሲል አልነበረም \nዳይሬክቶሪው አሁን ይፈጠር?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	am	የ Zip ፋይል '%FILENAME' መፍጠር አልተቻለም: ዳይሬክቶሪ በዚህ ስም ቀደም ሲል ነበር				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	am	የ አካባቢ ዳይሬክቶሪ '%FILENAME' መፍጠር አልተቻለም \nእባክዎን የ መጻፍ-ፍቃድዎትን ይመርምሩ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	am	የ አካባቢ ዳይሬክቶሪ '%FILENAME' ማግኘት አልተቻለም \nዳይሬክቶሪውን አሁን ልፍጠር?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	am	የ አካባቢ ዳይሬክቶሪ '%FILENAME' መፍጠር አልተቻለም \nእባክዎን የ መጻፍ-ፍቃድዎትን ይመርምሩ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	am	የ አካባቢ ዳይሬክቶሪ '%FILENAME' ማግኘት አልተቻለም \nዳይሬክቶሪውን አሁን ልፍጠር?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	am	መጠን: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	am	ፋይሉ አልተገኘም: አዲስ የ ፋይል አካባቢ ማስገባት ይፈልጋሉ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	am	የ FTP ግንኙነት				20200411 15:09:53
@@ -17153,19 +17153,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	am	በ መገናኘት ላይ...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	am	የ አጄንዳ አዋቂ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	am	ለዚህ የ ፋክስ ቴምፕሌት በ ~እጅ መቀየሪያ ይስሩ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	am	የ ቴምፕሌት ስም:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	am	የ ቴምፕሌት ስም:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	am	የ ፋይሉ ስም እና አካባቢው:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	am	ቀጥለው ምን መስራት ይፈልጋሉ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	am	ቀጥለው ምን መስራት ይፈልጋሉ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	am	እባክዎን ለ አጄንዳው የ ገጽ ንድፍ ይምረጡ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	am	እባክዎን ለ አጄንዳው ቴምፕሌት መጨመር የሚፈልጉትን አርእስት ያስገቡ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	am	እባክዎን ስለ ሁኔታው ጠቅላላ መረጃ ያስገቡ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	am	እባክዎን የ አጄንዳ እቃዎች ይወስኑ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	am	እባክዎን ለ አጄንዳው ቴምፕሌት መጨመር የሚፈልጉትን ስም ያስገቡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	am	ለ ቴምፕሌቱ ስም ይምረጡ እና ያስቀምጡ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	am	ለ ቴምፕሌቱ ስም ይምረጡ እና ያስቀምጡ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	am	ደቂቃዎች መመዝገቢያ በ ፎርሙ ላይ መጨመሪያ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	am	አዋቂው የ አጄንዳ ቴምፕሌት ለ መፍጠር ይረዳዎታል: ቴምፕሌቱ በማንኛውም ጊዜ አጄንዳ ለ መፍጠር ያስችሎታል				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	am	ሰአት:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	am	ስም:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	am	ስም:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	am	አካባቢ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	am	ለ ባዶ ሜዳዎች ቦታ ያዢዎችን ይጠቀማል: በኋላ ቦታ ያዢዎችን በ ጽሁፍ መቀየር ይችላሉ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	am	...				20200411 15:09:53
@@ -17174,20 +17174,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	am	የ አጄንዳው እቃዎች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	am	ኅላፊ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	am	የሚፈጀው ጊዜ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	am	ስብሰባው የተጠራው በ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	am	ሊቀ መንበር				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	am	ደቂቃ ጠባቂ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	am	የ ውይይት መሪ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	am	ተሳታፊዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	am	ታዛቢዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	am	የ ድርጅቱ ሰራተኞች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	am	ስብሰባው የተጠራው በ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	am	ሊቀ መንበር				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	am	ደቂቃ ጠባቂ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	am	የ ውይይት መሪ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	am	ተሳታፊዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	am	ታዛቢዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	am	የ ድርጅቱ ሰራተኞች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	am	የ አጄንዳ ቴምፕሌት ለ ተመረጡት ሰዎች ስም የ ቦታ ያዢ ይጨምራል: አጄንዳ ከ ቴምፕሌት በሚፈጥሩበት ጊዜ እነዚህን ቦታ ያዢዎች በተገቢው ስም መቀየር ይችላሉ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	am	የ ስብሰባው አይነት				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	am	እባክዎን ያንብቡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	am	እባክዎን ይዘው ይምጡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	am	ማስታወሻዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	am	የ ስብሰባው አይነት				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	am	እባክዎን ያንብቡ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	am	እባክዎን ይዘው ይምጡ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	am	ማስታወሻዎች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	am	የ አጄንዳ ቴምፕሌት ለተመረጡ እቃዎች ቦታ ያዢ ይጨምራል				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	am	ቀን:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	am	ቀን:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	am	ይህ አዋቂ የ አጄንዳ ቴምፕሌት ይፈጥራል: በተመሳሳይ እቅድ እና ማሰናጃዎች በርካት አጄንዳዎችን ለ መፍጠር ያስችሎታል				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	am	የ ገጽ ንድፍ:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	am	የ እኔ አጄንዳ ቴምፕሌት.stw				20200411 15:09:53
@@ -17198,24 +17198,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	am	ሰአት				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	am	አካባቢ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	am	ጽሁፉን ለ መቀየር ይጫኑ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	am	የ ገጽ ንድፍ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	am	የ ገጽ ንድፍ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	am	ጠቅላላ መረጃ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	am	የሚጨመሩ ራስጌዎች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	am	ስሞች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	am	የ አጄንዳው እቃዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	am	ስም እና አካባቢ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	am	ስም እና አካባቢ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	am	የ አጄንዳ ቴምፕሌት በ መክፈት ላይ እንዳለ ያልታሰበ ስህተት ተፈጥሯል				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	am	የ ስብሰባው አይነት				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	am	እባክዎን ይዘው ይምጡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	am	እባክዎን ያንብቡ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	am	ማስታወሻዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	am	ስብሰባው የተጠራው በ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	am	ሊቀ መንበር				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	am	ተሳታፊዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	am	ደቂቃ ጠባቂ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	am	የ ውይይት መሪ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	am	ታዛቢዎች				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	am	የ ድርጅቱ ሰራተኞች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	am	የ ስብሰባው አይነት				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	am	እባክዎን ይዘው ይምጡ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	am	እባክዎን ያንብቡ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	am	ማስታወሻዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	am	ስብሰባው የተጠራው በ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	am	ሊቀ መንበር				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	am	ተሳታፊዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	am	ደቂቃ ጠባቂ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	am	የ ውይይት መሪ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	am	ታዛቢዎች				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	am	የ ድርጅቱ ሰራተኞች				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	am	ማስገቢያ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	am	ማስወገጃ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	am	ወደ ላይ ማንቀሳቀሻ				20200411 15:09:53
@@ -22343,6 +22343,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	am	Microsoft Access				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	am	Microsoft Access 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	am	ሰንጠረዥ				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	am	ሰንጠረዥ				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	am	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	am	Oracle JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	am	MySQL (JDBC)				20200411 15:09:53
@@ -44561,7 +44562,7 @@ helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN105EB				0	am
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN10605				0	am	Calculate / Calculation				20200411 15:09:53
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN10609				0	am	\<ahelp hid=\".\"\>Declares that the item is calculated.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\xformsdataadd.xhp	0	help	par_idN1076B				0	am	The \<emph\>Condition\</emph\> button opens the \<link href=\"text/shared/01/xformsdataaddcon.xhp\"\>Add Condition\</link\> dialog where you can enter the calculation.				20200411 15:09:53
-helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	am	Append libraries				20200411 15:09:53
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	am	መጻህፍት ቤት መጨመሪያ				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3158442				0	am	Append libraries				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	par_id3155271				0	am	\<ahelp hid=\"\"\>Locate the \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3152952				0	am	File name:				20200411 15:09:53
@@ -64023,7 +64024,7 @@ helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3159149				0
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3156282				0	am	Repeat the last two steps for every border edge.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3151041				0	am	Select the distance between the border lines and the page contents in the \<emph\>Spacing to contents\</emph\> area.				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\border_page.xhp	0	help	par_id3145606				0	am	Click \<emph\>OK\</emph\> to apply the changes.				20200411 15:09:53
-helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	am	Rotating Text				20200411 15:09:53
+helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	am	ጽሁፍ ማዞሪያ				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	bm_id3155911				0	am	\<bookmark_value\>text; rotating\</bookmark_value\>      \<bookmark_value\>rotating;text\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	hd_id3155911				0	am	\<variable id=\"text_rotate\"\>\<link href=\"text/swriter/guide/text_rotate.xhp\" name=\"Rotating Text\"\>Rotating Text\</link\>\</variable\>				20200411 15:09:53
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	par_id3147410				0	am	You can only rotate text that is contained in a drawing object.				20200411 15:09:53
@@ -71943,18 +71944,18 @@ dbaccess	source\ui\browser\sbabrw.src	0	string	RID_STR_TABLES_CONTAINER				0	am	
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_EDIT_DATABASE		HID_BROWSER_EDIT_DATABASE		0	am	የ ~ዳታቤዝ ፋይል ማረሚያ...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_ADMINISTRATE		HID_BROWSER_ADMINISTRATE		0	am	የተመዘገቡ ዳታቤዞች...				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_CLOSECONN		HID_BROWSER_CLOSECONN		0	am	ማቋ~ረጥ				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_TITLE_CONFIRM_DELETION				0	am	ማጥፋቱን ማረጋገጫ				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_QUERY_DELETE_TABLE				0	am	ሰንጠረዡን ማጥፋት ይፈልጋሉ '%1'?				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_TITLE_CONFIRM_DELETION			0	am	ማጥፋቱን ማረጋገጫ				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_QUERY_DELETE_TABLE			0	am	ሰንጠረዡን ማጥፋት ይፈልጋሉ '%1'?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM				0	am	ጥያቄው ቀደም ሲል ነበር: እርስዎ ይህን ማጥፋት ይፈልጋሉ?				20200411 15:09:53
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	am	ወደ ዳታ ቤዝ ግንኙነቱ ተቋርጧል: እንደገና መገናኘት ይፈልጋሉ?				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	am	ማስጠንቀቂያ ተፈጥሯል				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	am	ሰንጠረዡ በሚፈለግበት ጊዜ: የ ማስጠንቀቂያ መግለጫ ተሰጥቷል በ ዳታቤዝ ግንኙነት				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	am	በ መገናኘት ላይ ወደ "$name$" ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	am	ጥያቄውን በ መጫን ላይ $name$ ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	am	ሰንጠረዡን በ መጫን ላይ $name$ ...				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	am	የ ሰንጠረዥ አቀራረብ አልተገኘም				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	am	ወደ ዳታ ምንጩ ግንኙነት "$name$" መፍጠር አልተቻለም				20200411 15:09:53
-dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	am	እንደገና መገንቢያ				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_OPENTABLES_WARNINGS			0	am	ማስጠንቀቂያ ተፈጥሯል				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_OPENTABLES_WARNINGS_DETAILS			0	am	ሰንጠረዡ በሚፈለግበት ጊዜ: የ ማስጠንቀቂያ መግለጫ ተሰጥቷል በ ዳታቤዝ ግንኙነት				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	am	በ መገናኘት ላይ ወደ "$name$" ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	am	ጥያቄውን በ መጫን ላይ $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	am	ሰንጠረዡን በ መጫን ላይ $name$ ...				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_NO_TABLE_FORMAT_INSIDE			0	am	የ ሰንጠረዥ አቀራረብ አልተገኘም				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_COULDNOTCONNECT_DATASOURCE			0	am	ወደ ዳታ ምንጩ ግንኙነት "$name$" መፍጠር አልተቻለም				20200411 15:09:53
+dbaccess	source\ui\browser\sbabrw.src	0	menuitem	MENU_BROWSER_DEFAULTCONTEXT.RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	am	እንደገና መገንቢያ				20200411 15:09:53
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_COLCTXMENU	ID_BROWSER_COLATTRSET	HID_BROWSER_COLUMNFORMAT		0	am	የ አምድ ~አቀራረብ...				20200411 15:09:53
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_COLCTXMENU	ID_BROWSER_COLUMNINFO	HID_BROWSER_COLUMNINFO		0	am	የ አምድ መ~ግለጫ ኮፒ ማድረጊያ				20200411 15:09:53
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_ROWCTXMENU	ID_BROWSER_TABLEATTR	HID_BROWSER_TABLEFORMAT		0	am	የ ሰንጠረዥ አቀራረብ...				20200411 15:09:53

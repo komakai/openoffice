@@ -803,6 +803,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	kid	bqb8vl‖Microsoft Access				20130829 23:02:48
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	kid	hpoyzp‖Microsoft Access 2007				20130829 23:02:48
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	kid	8fmf3r‖Spreadsheet				20130829 23:02:48
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	kid	8fmf3r‖Spreadsheet				20130829 23:02:48
 connectivity	registry\org\openoffice\Office\DataAccess\dbase.xcu	0	value	.Drivers.Installed.sdbc:dbase:*	DriverTypeDisplayName			0	kid	a[jw5z‖dBASE				20130829 23:02:48
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	kid	m=50e7‖Evolution LDAP				20130829 23:02:48
 connectivity	source\drivers\evoab\evoab.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	kid	ofpqq9‖Groupwise				20130829 23:02:48
@@ -2847,12 +2848,12 @@ cui	source\tabpages\autocdlg.src	0	pushbutton	RID_OFAPAGE_AUTOCORR_QUOTE	PB_DBL_
 cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_CHANGE_START			50	kid	+ouxcl‖Start quote				20130829 23:02:48
 cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_CHANGE_END			50	kid	jh1d2v‖End quote				20130829 23:02:48
 cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	ST_STANDARD			50	kid	68j]]3‖Default				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_SGL_STD			50	kid	90[lrt‖Single quotes default				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_DBL_STD			50	kid	rli5kd‖Double quotes default				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_SGL_START			50	kid	yyr3ys‖Start quote of single quotes				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_DBL_START			50	kid	l1k3vo‖Start quote of double quotes				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_SGL_END			50	kid	ykw3f5‖End quote of single quotes				20130829 23:02:48
-cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_QUOTE	STR_PB_DBL_END			50	kid	f[ehlg‖End quote of double quotes				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_SGL_STD			50	kid	90[lrt‖Single quotes default				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_DBL_STD			50	kid	rli5kd‖Double quotes default				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_SGL_START			50	kid	yyr3ys‖Start quote of single quotes				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_DBL_START			50	kid	l1k3vo‖Start quote of double quotes				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_SGL_END			50	kid	ykw3f5‖End quote of single quotes				20130829 23:02:48
+cui	source\tabpages\autocdlg.src	0	string	RID_OFAPAGE_AUTOCORR_EXCEPT	STR_PB_DBL_END			50	kid	f[ehlg‖End quote of double quotes				20130829 23:02:48
 cui	source\tabpages\autocdlg.src	0	tabpage	RID_OFAPAGE_AUTOCORR_QUOTE		HID_OFAPAGE_AUTOCORR_QUOTE		260	kid	l+vp6+‖Localized Options				20130829 23:02:48
 cui	source\tabpages\autocdlg.src	0	checkbox	RID_OFAPAGE_AUTOCOMPLETE_OPTIONS	CB_ACTIV			116	kid	sjbunn‖Enable word ~completion				20130829 23:02:48
 cui	source\tabpages\autocdlg.src	0	checkbox	RID_OFAPAGE_AUTOCOMPLETE_OPTIONS	CB_APPEND_SPACE			110	kid	xhw5y-‖~Append space				20130829 23:02:48
@@ -3406,7 +3407,7 @@ cui	source\tabpages\textanim.src	0	pageitem	RID_SVXDLG_TEXT.1	RID_SVXPAGE_TEXTAT
 cui	source\tabpages\textanim.src	0	pageitem	RID_SVXDLG_TEXT.1	RID_SVXPAGE_TEXTANIMATION			0	kid	a=rtix‖Text Animation				20130829 23:02:48
 cui	source\tabpages\textanim.src	0	tabdialog	RID_SVXDLG_TEXT				289	kid	3m1m6-‖Text				20130829 23:02:48
 cui	source\tabpages\bbdlg.src	0	pageitem	RID_SVXDLG_BBDLG.1	RID_SVXPAGE_BORDER			0	kid	wddz]4‖Borders				20130829 23:02:48
-cui	source\tabpages\bbdlg.src	0	pageitem	RID_SVXDLG_BBDLG.1	RID_SVXPAGE_BACKGROUND			0	kid	jgd8e7‖Background				20130829 23:02:48
+cui	source\tabpages\bbdlg.src	0	pageitem	RID_SVXDLG_BBDLG_BACKGROUND.1	RID_SVXPAGE_BACKGROUND			0	kid	jgd8e7‖Background				20130829 23:02:48
 cui	source\tabpages\bbdlg.src	0	tabdialog	RID_SVXDLG_BBDLG				328	kid	n01rvb‖Border / Background				20130829 23:02:48
 cui	source\tabpages\grfpage.src	0	fixedline	RID_SVXPAGE_GRFCROP	FL_CROP			164	kid	d=m2jb‖Crop				20130829 23:02:48
 cui	source\tabpages\grfpage.src	0	fixedtext	RID_SVXPAGE_GRFCROP	FT_LEFT			28	kid	bm[d7q‖~Left				20130829 23:02:48
@@ -3682,18 +3683,18 @@ dbaccess	source\ui\browser\sbabrw.src	0	string	RID_STR_TABLES_CONTAINER				0	kid
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_EDIT_DATABASE		HID_BROWSER_EDIT_DATABASE		0	kid	z385bn‖Edit ~Database File...				20130829 23:02:48
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_ADMINISTRATE		HID_BROWSER_ADMINISTRATE		0	kid	m04o4u‖Registered databases ...				20130829 23:02:48
 dbaccess	source\ui\browser\sbabrw.src	0	#define	MID_CLOSECONN		HID_BROWSER_CLOSECONN		0	kid	uuvynd‖Disco~nnect				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_TITLE_CONFIRM_DELETION				0	kid	4t8r1=‖Confirm Deletion				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_QUERY_DELETE_TABLE				0	kid	drx2l6‖Do you want to delete the table '%1'?				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_TITLE_CONFIRM_DELETION			0	kid	4t8r1=‖Confirm Deletion				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_QUERY_DELETE_TABLE			0	kid	drx2l6‖Do you want to delete the table '%1'?				20130829 23:02:48
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM				0	kid	p-4xzi‖The query already exists. Do you want to delete it?				20130829 23:02:48
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	kid	mlwxn0‖The connection to the database has been lost. Do you want to reconnect?				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	kid	gahqhq‖Warnings encountered				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	kid	5]6c[3‖While retrieving the tables, warnings were reported by the database connection.				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	kid	i0s]]8‖Connecting to "$name$" ...				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	kid	dzwlnm‖Loading query $name$ ...				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	kid	dh3fti‖Loading table $name$ ...				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	kid	rca]+m‖No table format could be found.				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	kid	j1r+vh‖The connection to the data source "$name$" could not be established.				20130829 23:02:48
-dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	kid	8dosr0‖Rebuild				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_OPENTABLES_WARNINGS			0	kid	gahqhq‖Warnings encountered				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_OPENTABLES_WARNINGS_DETAILS			0	kid	5]6c[3‖While retrieving the tables, warnings were reported by the database connection.				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	kid	i0s]]8‖Connecting to "$name$" ...				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	kid	dzwlnm‖Loading query $name$ ...				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	kid	dh3fti‖Loading table $name$ ...				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_NO_TABLE_FORMAT_INSIDE			0	kid	rca]+m‖No table format could be found.				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_COULDNOTCONNECT_DATASOURCE			0	kid	j1r+vh‖The connection to the data source "$name$" could not be established.				20130829 23:02:48
+dbaccess	source\ui\browser\sbabrw.src	0	menuitem	MENU_BROWSER_DEFAULTCONTEXT.RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	kid	8dosr0‖Rebuild				20130829 23:02:48
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_COLCTXMENU	ID_BROWSER_COLATTRSET	HID_BROWSER_COLUMNFORMAT		0	kid	55q+jk‖Column ~Format...				20130829 23:02:48
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_COLCTXMENU	ID_BROWSER_COLUMNINFO	HID_BROWSER_COLUMNINFO		0	kid	2uio-k‖Copy Column D~escription				20130829 23:02:48
 dbaccess	source\ui\browser\sbagrid.src	0	menuitem	RID_SBA_GRID_ROWCTXMENU	ID_BROWSER_TABLEATTR	HID_BROWSER_TABLEFORMAT		0	kid	bv1cx[‖Table Format...				20130829 23:02:48
@@ -65780,7 +65781,7 @@ svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE2			60	kid
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE3			60	kid	3ct93g‖Author				20130829 23:02:48
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE4			60	kid	2yae5s‖Date				20130829 23:02:48
 svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TITLE5			60	kid	2q+c95‖Comment				20130829 23:02:48
-svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_VIEW_PAGE	STR_TREE			60	kid	x6+1di‖Changes				20130829 23:02:48
+svx	source\dialog\ctredlin.src	0	string	SID_REDLIN_FILTER_PAGE	STR_TREE			60	kid	x6+1di‖Changes				20130829 23:02:48
 svx	source\dialog\contdlg.src	0	toolboxitem	RID_SVXDLG_CONTOUR.TBX1	TBI_APPLY	HID_CONTDLG_APPLY		0	kid	0otqec‖Apply				20130829 23:02:48
 svx	source\dialog\contdlg.src	0	toolboxitem	RID_SVXDLG_CONTOUR.TBX1	TBI_WORKPLACE	HID_CONTDLG_WORKPLACE		0	kid	jb=gby‖Workspace				20130829 23:02:48
 svx	source\dialog\contdlg.src	0	toolboxitem	RID_SVXDLG_CONTOUR.TBX1	TBI_SELECT	HID_CONTDLG_SELECT		0	kid	4[[e41‖Select				20130829 23:02:48
@@ -66582,26 +66583,26 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_RENAME_OBJ
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_SHOW_PROPERTY_BROWSER	CMD_SID_FM_SHOW_PROPERTY_BROWSER		0	kid	8-vqi]‖Propert~ies				20130829 23:02:48
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_OPEN_READONLY	CMD_SID_FM_OPEN_READONLY		0	kid	n0wq[y‖Open in Design Mode				20130829 23:02:48
 svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU	SID_FM_AUTOCONTROLFOCUS	CMD_SID_FM_AUTOCONTROLFOCUS		0	kid	ik[5+s‖Automatic Control Focus				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_EDIT	CMD_SID_FM_CONVERTTO_EDIT		0	kid	2x8c0-‖~Text Box				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_BUTTON	CMD_SID_FM_CONVERTTO_BUTTON		0	kid	vphkhk‖~Button				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FIXEDTEXT	CMD_SID_FM_CONVERTTO_FIXEDTEXT		0	kid	+qk]ce‖La~bel field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_GROUPBOX	CMD_SID_FM_CONVERTTO_GROUPBOX		0	kid	qp8ler‖G~roup Box				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_LISTBOX	CMD_SID_FM_CONVERTTO_LISTBOX		0	kid	je+w6n‖L~ist Box				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CHECKBOX	CMD_SID_FM_CONVERTTO_CHECKBOX		0	kid	eb+iny‖~Check Box				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_RADIOBUTTON	CMD_SID_FM_CONVERTTO_RADIOBUTTON		0	kid	65j4-a‖~Radio Button				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_COMBOBOX	CMD_SID_FM_CONVERTTO_COMBOBOX		0	kid	pxo]ai‖Combo Bo~x				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGEBUTTON	CMD_SID_FM_CONVERTTO_IMAGEBUTTON		0	kid	0wirus‖I~mage Button				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FILECONTROL	CMD_SID_FM_CONVERTTO_FILECONTROL		0	kid	yyae[d‖~File Selection				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_DATE	CMD_SID_FM_CONVERTTO_DATE		0	kid	mkxnw1‖~Date Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_TIME	CMD_SID_FM_CONVERTTO_TIME		0	kid	po-n5h‖Tim~e Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NUMERIC	CMD_SID_FM_CONVERTTO_NUMERIC		0	kid	wf23e-‖~Numerical Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CURRENCY	CMD_SID_FM_CONVERTTO_CURRENCY		0	kid	ug18zn‖C~urrency Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_PATTERN	CMD_SID_FM_CONVERTTO_PATTERN		0	kid	in9vtp‖~Pattern Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	kid	3]jce3‖Ima~ge Control				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	kid	hf64ff‖Fo~rmatted Field				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	kid	cnwhwe‖Scroll bar				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	kid	j07t+q‖Spin Button				20130829 23:02:48
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	kid	kjfjfz‖Navigation Bar				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_EDIT	CMD_SID_FM_CONVERTTO_EDIT		0	kid	2x8c0-‖~Text Box				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_BUTTON	CMD_SID_FM_CONVERTTO_BUTTON		0	kid	vphkhk‖~Button				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FIXEDTEXT	CMD_SID_FM_CONVERTTO_FIXEDTEXT		0	kid	+qk]ce‖La~bel field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_GROUPBOX	CMD_SID_FM_CONVERTTO_GROUPBOX		0	kid	qp8ler‖G~roup Box				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_LISTBOX	CMD_SID_FM_CONVERTTO_LISTBOX		0	kid	je+w6n‖L~ist Box				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CHECKBOX	CMD_SID_FM_CONVERTTO_CHECKBOX		0	kid	eb+iny‖~Check Box				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_RADIOBUTTON	CMD_SID_FM_CONVERTTO_RADIOBUTTON		0	kid	65j4-a‖~Radio Button				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_COMBOBOX	CMD_SID_FM_CONVERTTO_COMBOBOX		0	kid	pxo]ai‖Combo Bo~x				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGEBUTTON	CMD_SID_FM_CONVERTTO_IMAGEBUTTON		0	kid	0wirus‖I~mage Button				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FILECONTROL	CMD_SID_FM_CONVERTTO_FILECONTROL		0	kid	yyae[d‖~File Selection				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_DATE	CMD_SID_FM_CONVERTTO_DATE		0	kid	mkxnw1‖~Date Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_TIME	CMD_SID_FM_CONVERTTO_TIME		0	kid	po-n5h‖Tim~e Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NUMERIC	CMD_SID_FM_CONVERTTO_NUMERIC		0	kid	wf23e-‖~Numerical Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_CURRENCY	CMD_SID_FM_CONVERTTO_CURRENCY		0	kid	ug18zn‖C~urrency Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_PATTERN	CMD_SID_FM_CONVERTTO_PATTERN		0	kid	in9vtp‖~Pattern Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	kid	3]jce3‖Ima~ge Control				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	kid	hf64ff‖Fo~rmatted Field				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	kid	cnwhwe‖Scroll bar				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	kid	j07t+q‖Spin Button				20130829 23:02:48
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	kid	kjfjfz‖Navigation Bar				20130829 23:02:48
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	kid	ejljzd‖Path				20130829 23:02:48
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	kid	u2-nen‖Select form				20130829 23:02:48
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	kid	f5836w‖Form Navigator				20130829 23:02:48
@@ -68557,28 +68558,28 @@ sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_TESTACCOUNTSETTINGS	FI
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_TESTACCOUNTSETTINGS	FI_ERROR			238	kid	x8b5j7‖Errors				20130829 23:02:48
 sw	source\ui\config\mailconfigpage.src	0	pushbutton	DLG_MM_TESTACCOUNTSETTINGS	PB_STOP			50	kid	8uwolx‖~Stop				20130829 23:02:48
 sw	source\ui\config\mailconfigpage.src	0	modaldialog	DLG_MM_TESTACCOUNTSETTINGS		HID_MM_TESTACCOUNTSETTINGS		250	kid	4ylvhh‖Test Account Settings				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_TASK				250	kid	lw1+ap‖Task				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_STATUS				250	kid	9ax[+c‖Status				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_ESTABLISH				250	kid	aypfrs‖Establish network connection				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_FINDSERVER				250	kid	y8x][2‖Find outgoing mail server				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_COMPLETED				250	kid	+e=]0g‖Successful				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_FAILED				250	kid	msd519‖Failed				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	string	ST_ERROR_SERVER				250	kid	gv-2oy‖%PRODUCTNAME could not connect to the outgoing mail server. Check your system's settings and the settings in %PRODUCTNAME. Check the server name, the port and the secure connections settings				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	checkbox	DLG_MM_SERVERAUTHENTICATION	CB_AUTHENTICATION			238	kid	yl4rv2‖The outgoing mail server (SMTP) requires au~thentication				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	radiobutton	DLG_MM_SERVERAUTHENTICATION	RB_SEP_AUTHENTICATION			232	kid	3v=c-v‖The outgoing mail server (SMTP) requires ~separate authentication				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_OUTGOINGSERVER			200	kid	nh[j8r‖Outgoing mail server:				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_USERNAME			53	kid	3wuy67‖~User name				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_OUTPASSWORD			53	kid	6h2cbs‖~Password				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_TASK			250	kid	lw1+ap‖Task				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_STATUS			250	kid	9ax[+c‖Status				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_ESTABLISH			250	kid	aypfrs‖Establish network connection				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_FINDSERVER			250	kid	y8x][2‖Find outgoing mail server				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_COMPLETED			250	kid	+e=]0g‖Successful				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_FAILED			250	kid	msd519‖Failed				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	string	DLG_MM_TESTACCOUNTSETTINGS	ST_ERROR_SERVER			250	kid	gv-2oy‖%PRODUCTNAME could not connect to the outgoing mail server. Check your system's settings and the settings in %PRODUCTNAME. Check the server name, the port and the secure connections settings				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	checkbox	CB_AUTHENTICATION				238	kid	yl4rv2‖The outgoing mail server (SMTP) requires au~thentication				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	radiobutton	RB_SEP_AUTHENTICATION				232	kid	3v=c-v‖The outgoing mail server (SMTP) requires ~separate authentication				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_OUTGOINGSERVER				200	kid	nh[j8r‖Outgoing mail server:				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_USERNAME				53	kid	3wuy67‖~User name				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_OUTPASSWORD				53	kid	6h2cbs‖~Password				20130829 23:02:48
 sw	source\ui\config\mailconfigpage.src	0	radiobutton	DLG_MM_SERVERAUTHENTICATION	RB_SMPTAFTERPOP			232	kid	91[[]x‖The outgoing mail server uses the same authentication as the ~incoming mail server. Enter the settings of the incoming mail server.				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_INCOMINGSERVER			230	kid	w3su3v‖Incoming mail server:				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_INCOMINGSERVER				230	kid	w3su3v‖Incoming mail server:				20130829 23:02:48
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_SERVER			53	kid	3ku[+q‖Server ~name				20130829 23:02:48
 sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_PORT			20	kid	loicp+‖P~ort				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_PROTOCOL			53	kid	1-ot-s‖Type				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	radiobutton	DLG_MM_SERVERAUTHENTICATION	RB_POP3			115	kid	42]ne1‖~POP 3				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	radiobutton	DLG_MM_SERVERAUTHENTICATION	RB_IMAP			115	kid	wiag8w‖~IMAP				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_INUSERNAME			53	kid	y87lt5‖Us~er name				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	fixedtext	DLG_MM_SERVERAUTHENTICATION	FT_INPASSWORD			53	kid	0]ajmk‖Pass~word				20130829 23:02:48
-sw	source\ui\config\mailconfigpage.src	0	modaldialog	DLG_MM_SERVERAUTHENTICATION		HID_MM_SERVERAUTHENTICATION		250	kid	de9[lq‖Server Authentication				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_PROTOCOL				53	kid	1-ot-s‖Type				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	radiobutton	RB_POP3				115	kid	42]ne1‖~POP 3				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	radiobutton	RB_IMAP				115	kid	wiag8w‖~IMAP				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_INUSERNAME				53	kid	y87lt5‖Us~er name				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	fixedtext	FT_INPASSWORD				53	kid	0]ajmk‖Pass~word				20130829 23:02:48
+sw	source\ui\config\mailconfigpage.src	0	modaldialog	DLG_MM_TESTACCOUNTSETTINGS	DLG_MM_SERVERAUTHENTICATION	HID_MM_SERVERAUTHENTICATION		250	kid	de9[lq‖Server Authentication				20130829 23:02:48
 sw	source\ui\config\optload.src	0	fixedline	TP_OPTLOAD_PAGE	FL_UPDATE			248	kid	s=-ev-‖Update				20130829 23:02:48
 sw	source\ui\config\optload.src	0	fixedtext	TP_OPTLOAD_PAGE	FT_LINK			115	kid	sovdsh‖Update links when loading				20130829 23:02:48
 sw	source\ui\config\optload.src	0	radiobutton	TP_OPTLOAD_PAGE	RB_ALWAYS			75	kid	957p9b‖~Always				20130829 23:02:48
@@ -72292,7 +72293,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	kid	n7x78=‖Au~thor:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	kid	pz7=3m‖~Export to file format:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	kid	1jhl22‖Enter general information for your web site				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	kid	m0dgt=‖Title:				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	kid	m0dgt=‖Title:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	kid	8=xp4n‖Description:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	kid	w173[[‖Created:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	kid	dwei8j‖E-mail:				20130829 23:02:48
@@ -72397,17 +72398,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	kid	194[g[‖Icon set:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	kid	bogb4q‖The icon set is used for presentations in HTML format.				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	kid	xsjyda‖HTML Metadata				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	kid	5tr]8u‖Choose...				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	kid	n2fma[‖Choose...				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	kid	5tr]8u‖Choose...				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	kid	n2fma[‖Choose...				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	kid	kkjfzj‖<default>				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	kid	7szi7u‖Publishing via FTP Proxy is not supported.				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	kid	oiuz4t‖<no background image>				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	kid	2f1lxx‖<no icon set>				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	kid	0hfyji‖The FTP directory '%FILENAME' could not be created.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	kid	q]96]x‖The FTP directory '%FILENAME' does not exist. \nCreate the directory now?				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	kid	q]96]x‖The FTP directory '%FILENAME' does not exist. \nCreate the directory now?				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	kid	wu]xwt‖The Zip file '%FILENAME' cannot be created: a directory of the same name already exists.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	kid	d4r4[r‖The local directory '%FILENAME' cannot be created. \nPlease check your write-access.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	kid	3+tprr‖The local directory '%FILENAME' does not exist. \nCreate the directory now?				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	kid	d4r4[r‖The local directory '%FILENAME' cannot be created. \nPlease check your write-access.				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	kid	3+tprr‖The local directory '%FILENAME' does not exist. \nCreate the directory now?				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	kid	nk[gqr‖Size: %NUMBERKB				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	kid	ppkio]‖File not found. Would you like to specify a new file location?				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	kid	f-qgim‖FTP Connection				20130829 23:02:48
@@ -72431,19 +72432,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	kid	4tz=rj‖Connecting...				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	kid	eaw8ko‖Agenda Wizard				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	kid	gds14+‖Make ~manual changes to this agenda template				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	kid	t18xhv‖Template name:				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	kid	t18xhv‖Template name:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	kid	9[d52v‖Location and file name:				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	kid	ydvxln‖What do you want to do next?				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	kid	ydvxln‖What do you want to do next?				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	kid	-0[5aj‖Please choose the page design for the agenda				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	kid	ac206i‖Please select the headings you wish to include in your agenda template				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	kid	4mx9ec‖Please enter general information for the event				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	kid	oc90lh‖Please specify items for the agenda				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	kid	lwfslq‖Please select the names you wish to include in your agenda template				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	kid	6vr[xr‖Choose a name and save the template				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	kid	6vr[xr‖Choose a name and save the template				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	kid	8uzex+‖Include form for recording minutes				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	kid	j9ji[i‖This wizard helps you to create an agenda template. The template can then be used to create an agenda whenever needed.				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	kid	3q1i5z‖Time:				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	kid	ngu=3m‖Name:				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	kid	ngu=3m‖Name:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	kid	fskdx4‖Location:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	kid	1sfsxt‖Placeholders will be used in empty fields. You can replace placeholders with text later.				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	kid	c5m2pe‖...				20130829 23:02:48
@@ -72452,20 +72453,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	kid	faugjo‖Agenda item				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	kid	h[5fkd‖Responsible				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	kid	scc6rc‖Duration				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	kid	dthhe[‖Meeting called by				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	kid	xcs-v8‖Chairperson				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	kid	zhz24e‖Minute keeper				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	kid	b0oko7‖Moderator				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	kid	2=a]32‖Attendees				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	kid	p11yh=‖Observers				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	kid	ybjhm]‖Facility personnel				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	kid	dthhe[‖Meeting called by				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	kid	xcs-v8‖Chairperson				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	kid	zhz24e‖Minute keeper				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	kid	b0oko7‖Moderator				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	kid	2=a]32‖Attendees				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	kid	p11yh=‖Observers				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	kid	ybjhm]‖Facility personnel				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	kid	c6ycdt‖The agenda template will include placeholders for the names of the selected people. When creating an agenda from the template, you can replace these placeholder with the appropriate names.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	kid	a9t7ne‖Type of meeting				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	kid	+wf5tk‖Please read				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	kid	eiy+t5‖Please bring				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	kid	vvprbw‖Notes				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	kid	a9t7ne‖Type of meeting				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	kid	+wf5tk‖Please read				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	kid	eiy+t5‖Please bring				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	kid	vvprbw‖Notes				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	kid	t9b=]r‖The agenda template will include placeholders for the selected items.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	kid	5[tul-‖Date:				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	kid	5[tul-‖Date:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	kid	l3]u5q‖This wizard creates an agenda template which enables you to create multiple agendas with the same layout and settings.				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	kid	dspt]0‖Page design:				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	kid	xdgxfk‖myAgendaTemplate.stw				20130829 23:02:48
@@ -72476,24 +72477,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	kid	h[-y7e‖Time				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	kid	43sxz5‖Location				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	kid	mjc8xy‖Click to replace this text				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	kid	ejmb]d‖Page design				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	kid	ejmb]d‖Page design				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	kid	vuyi+-‖General information				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	kid	t9]y-7‖Headings to include				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	kid	ggs]ri‖Names				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	kid	yavwef‖Agenda items				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	kid	c7puel‖Name and location				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	kid	c7puel‖Name and location				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	kid	a9110e‖An unexpected error occurred while opening the agenda template.				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	kid	+x64gf‖Type of meeting				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	kid	o3e7ss‖Please bring				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	kid	4jsi9n‖Please read				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	kid	5awck0‖Notes				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	kid	mtkkof‖Meeting called by				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	kid	ko]67z‖Chairperson				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	kid	7=5b5e‖Attendees				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	kid	owp-6c‖Minute keeper				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	kid	2x[8j9‖Moderator				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	kid	0750p6‖Observers				20130829 23:02:48
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	kid	qztgcg‖Facility personnel				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	kid	+x64gf‖Type of meeting				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	kid	o3e7ss‖Please bring				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	kid	4jsi9n‖Please read				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	kid	5awck0‖Notes				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	kid	mtkkof‖Meeting called by				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	kid	ko]67z‖Chairperson				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	kid	7=5b5e‖Attendees				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	kid	owp-6c‖Minute keeper				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	kid	2x[8j9‖Moderator				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	kid	0750p6‖Observers				20130829 23:02:48
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	kid	qztgcg‖Facility personnel				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	kid	wteyip‖Insert				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	kid	c[b3od‖Remove				20130829 23:02:48
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	kid	3qudp[‖Move up				20130829 23:02:48

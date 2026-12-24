@@ -40760,6 +40760,7 @@ helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN106F4				0	sw-TZ	
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10759				0	sw-TZ	\<link href=\"text/swriter/01/04090000.xhp\"\>Insert Field\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10768				0	sw-TZ	\<link href=\"text/shared/02/01170000.xhp\"\>Form Controls\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	sw-TZ	\<link href=\"text/shared/01/04160100.xhp\" name=\"Insert Chart\"\>Chart\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	sw-TZ	\<link href=\"text/shared/01/04160100.xhp\" name=\"Insert Chart\"\>Chart\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN1076D				0	sw-TZ	\<link href=\"text/swriter/01/04120200.xhp\"\>Insert Index\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10772				0	sw-TZ	\<link href=\"text/swriter/01/02120000.xhp\" name=\"AutoText\"\>AutoText\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10777				0	sw-TZ	Insert Note				2002-02-02 02:02:02
@@ -42920,6 +42921,7 @@ helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	sw-TZ	Picture Bar	
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	sw-TZ	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	sw-TZ	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	sw-TZ	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	sw-TZ	\<link href=\"text/swriter/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	sw-TZ	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	sw-TZ	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>The \<emph\>Table \</emph\>Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	sw-TZ	Table Bar				2002-02-02 02:02:02

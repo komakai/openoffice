@@ -4538,8 +4538,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	hi	चित्र नियंत्रण				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	hi	संरूपित क्षेत्र				20200411 15:09:53
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	hi	स्क्रॉल पट्टी				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	hi	स्पिन बटन				20200411 15:09:53
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	hi	नेविगेशन पट्टी				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	hi	स्पिन बटन				20200411 15:09:53
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	hi	नेविगेशन पट्टी				20200411 15:09:53
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	hi	पथ				20200411 15:09:53
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	hi	प्रपत्र चुनें				20200411 15:09:53
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	hi	नेविगेटर प्रपत्र				20200411 15:09:53
@@ -17031,7 +17031,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	hi	लेखक:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	hi	फ़ाइल प्रारूप में भेजें:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	hi	अपने वेबसाइट के लिए सामान्य सूचना प्रविष्ट करें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	hi	शीर्षक:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	hi	शीर्षक:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	hi	वर्णनः				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	hi	निर्मित:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	hi	ई-मेल:				20200411 15:09:53
@@ -17136,17 +17136,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	hi	प्रतीक समूह:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	hi	इस प्रस्तुती में प्रयुक्त प्रतीक समूह एचटीएमएल प्रारुप में है।				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	hi	एचटीएमएल मेटाडेटा				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	hi	चुनें...				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	hi	चुनें...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	hi	चुनें...				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	hi	चुनें...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	hi	<तयशुदा>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	hi	FTP परोक्ष के द्वारा प्रकाशन समर्थित नहीं है।				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	hi	<कोई पृष्ठभूमि चित्र नहीं>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	hi	<कोई प्रतीक समूह नहीं>				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	hi	FTP निर्देशिका '%FILENAME' नहीं बनाया जा सका।				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	hi	स्थानीय निर्देशिका '%FILENAME' मौजूद नहीं है। \nअब निर्देशिका बनाएँ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	hi	स्थानीय निर्देशिका '%FILENAME' मौजूद नहीं है। \nअब निर्देशिका बनाएँ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	hi	जिप फ़ाइल '%FILENAME' नहीं बनाया जा सकता है: समान नाम की एक निर्देशिका पहले से मौजूद है।				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	hi	स्थानीय निर्देशिका '%FILENAME' बनाई नहीं जा सकती। \nअपना लेखन-अधिकार जाँचें?				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	hi	स्थानीय निर्देशिका '%FILENAME' मौजूद नहीं है। \nअब निर्देशिका बनाएँ?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	hi	स्थानीय निर्देशिका '%FILENAME' बनाई नहीं जा सकती। \nअपना लेखन-अधिकार जाँचें?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	hi	स्थानीय निर्देशिका '%FILENAME' मौजूद नहीं है। \nअब निर्देशिका बनाएँ?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	hi	आकार: %NUMBERKB				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	hi	फ़ाइल नहीं मिली। क्या आप नया स्थान निर्दिष्ट करना चाहते हैं?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	hi	FTP संयोजन				20200411 15:09:53
@@ -17170,19 +17170,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	hi	संयोजित हो रहा है...				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	hi	कार्यक्रम सहायक				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	hi	इस एजेंडा नमूना में दस्ती परिवर्तन करें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	hi	नमूना नाम:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	hi	नमूना नाम:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	hi	स्थान और फ़ाइल नाम:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	hi	आप आगे क्या करना चाहते हैं?				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	hi	आप आगे क्या करना चाहते हैं?				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	hi	एजेंडा के लिए पृष्ठ डिजायन चुनें				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	hi	शीर्षक चुनें जिसे आप अपने एजेंडा नमूना में शामिल करने की इच्छा रखते हैं				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	hi	घटना के लिए सामान्य सूचना प्रविष्ट करें				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	hi	एजेंडा के लिए मद निर्दिष्ट करें				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	hi	नाम चुनें जिसे आप अपने एजेंडा नमूने में शामिल करने की इच्छा रखते हैं				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	hi	एक नाम चुनें और नमूना सहेजें				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	hi	एक नाम चुनें और नमूना सहेजें				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	hi	विवरण अभिलेखन करने के लिए प्रपत्र शामिल करें				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	hi	यह सहायक आपको एक एजेंडा नमूना बनाने में सहायता करता है। जब जरूरी हो इस नमूना को एक एजेंडा बनाने में प्रयोग किया जा सकता है।				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	hi	समय:				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	hi	नाम:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	hi	नाम:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	hi	स्थानः				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	hi	स्थानधारकों को रिक्त क्षेत्र में प्रयोग किया जाएगा। आप स्थानधारकों को बाद में पाठ से हटा सकते हैं।				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	hi	...				20200411 15:09:53
@@ -17191,20 +17191,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	hi	कार्यक्रम मद				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	hi	उत्तरदायी				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	hi	अवधि				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	hi	इसके द्वारा बैठक बुलायी गई				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	hi	सभाध्यक्ष				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	hi	विवरण रखने वाला				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	hi	संचालक				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	hi	उपस्थित व्यक्ति				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	hi	प्रेक्षक				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	hi	रखरखाव कार्मिक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	hi	इसके द्वारा बैठक बुलायी गई				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	hi	सभाध्यक्ष				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	hi	विवरण रखने वाला				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 27				0	hi	संचालक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	hi	उपस्थित व्यक्ति				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	hi	प्रेक्षक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	hi	रखरखाव कार्मिक				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	hi	एजेंडा नमूना चुनें लोगों के नाम के लिए स्थानधारकों को समाहित करता है। नमूना से एजेंडा बनाने के दौरान, आप इन सभी स्थानधारकों को उचित नाम से बदल सकते हैं।				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	hi	बैठक प्रकार				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	hi	कृपया पढ़ें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	hi	कृपया लायें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	hi	नोट्स				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	hi	बैठक प्रकार				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	hi	कृपया पढ़ें				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	hi	कृपया लायें				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	hi	नोट्स				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	hi	चयनित मद के लिए एजेंडा नमूना प्लेसहोल्डर को शामिल करेगा।				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	hi	तिथि:				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	hi	तिथि:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	hi	यह सहायक एक एजेंडा नमूना बनाता है जो समान रूपरेखा और विन्यास के साथ बहुत एजेंडा निर्मित करता है।				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	hi	पृष्ठ डिजायन:				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	hi	myAgendaTemplate.stw				20200411 15:09:53
@@ -17215,24 +17215,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	hi	समय				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	hi	स्थान				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	hi	इस पाठ को हटाने के लिए क्लिक करें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	hi	पृष्ठ डिजायन				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	hi	पृष्ठ डिजायन				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	hi	सामान्य सूचना				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	hi	शामिल करने के लिए शीर्षक				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	hi	नाम				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	hi	कार्यक्रम मद				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	hi	नाम व स्थान				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	hi	नाम व स्थान				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	hi	एजेंडा नमूना को खोलने के दौरान एक अप्रत्याशित त्रुटि हुई।				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	hi	बैठक प्रकार				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	hi	कृपया लाएँ				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	hi	कृपया पढ़ें				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	hi	नोट्स				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	hi	इसके द्वारा बैठक बुलायी गई				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	hi	सभाध्यक्ष				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	hi	उपस्थित व्यक्ति				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	hi	विवरण रखने वाला				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	hi	संचालक				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	hi	प्रेक्षक				20200411 15:09:53
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	hi	रखरखाव कार्मिक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	hi	बैठक प्रकार				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	hi	कृपया लाएँ				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	hi	कृपया पढ़ें				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	hi	नोट्स				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	hi	इसके द्वारा बैठक बुलायी गई				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	hi	सभाध्यक्ष				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	hi	उपस्थित व्यक्ति				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	hi	विवरण रखने वाला				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 65				0	hi	संचालक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	hi	प्रेक्षक				20200411 15:09:53
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	hi	रखरखाव कार्मिक				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	hi	घुसाएँ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	hi	हटाएँ				20200411 15:09:53
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	hi	ऊपर जाएँ				20200411 15:09:53
@@ -22360,6 +22360,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	hi	माइक्रोसॉफ़्ट एक्सेस				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	hi	माइक्रोसॉफ़्ट एक्सेस 2007				20200411 15:09:53
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	hi	स्प्रेडशीट				20200411 15:09:53
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	hi	स्प्रेडशीट				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	hi	JDBC				20200411 15:09:53
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	hi	ओरेकल JDBC				20200411 15:09:53
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	hi	माइएसक्यूएल (जेडीबीसी)				20200411 15:09:53
@@ -31097,7 +31098,7 @@ helpcontent2	source\text\shared\02\12090000.xhp	0	help	par_id3149183				0	hi	Sta
 helpcontent2	source\text\shared\02\12090000.xhp	0	help	par_id3143267				0	hi	$[officename] saves the current filter settings for the next time that you open this dialog.				20200411 15:09:53
 helpcontent2	source\text\shared\02\12090000.xhp	0	help	par_id3156410				0	hi	To remove the current filter, click \<link href=\"text/shared/02/12040000.xhp\" name=\"Remove Filter/Sorting\"\>\<emph\>Remove Filter/Sorting\</emph\>\</link\> icon.				20200411 15:09:53
 helpcontent2	source\text\shared\02\12090000.xhp	0	help	par_id3152996				0	hi	\<link href=\"text/shared/02/12030000.xhp\" name=\"AutoFilter\"\>AutoFilter\</link\>				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	hi	General				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	hi	सामान्य				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3153681				0	hi	\<link href=\"text/shared/02/01170101.xhp\" name=\"General\"\>General\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3159233	2			0	hi	This \<emph\>General \</emph\>tab enables you to define the general properties of a form control. These properties differ, depending on the control type. Not all of the following properties are available for every control.				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3155342				0	hi	If you export the current form document to HTML format, the default control values are exported, not the current control values. Default values are determined - depending on the type of control - by the properties' Default value (for example, in text fields), Default status (for check boxes and option fields), and Default selection (for list boxes).				20200411 15:09:53
@@ -31949,7 +31950,7 @@ helpcontent2	source\text\shared\02\09070300.xhp	0	help	hd_id3147242				0	hi	द�
 helpcontent2	source\text\shared\02\09070300.xhp	0	help	par_id3149811				0	hi	\<ahelp hid=\"SVX:IMAGEBUTTON:RID_SVXPAGE_HYPERLINK_DOCUMENT:BTN_BROWSE\"\>Opens the \<emph\>Target in Document\</emph\> dialog.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\09070300.xhp	0	help	hd_id3153320				0	hi	URL				20200411 15:09:53
 helpcontent2	source\text\shared\02\09070300.xhp	0	help	par_id3153880				0	hi	Specifies the URL, which results from the entries in \<emph\>Path\</emph\> and \<emph\>Destination\</emph\>.				20200411 15:09:53
-helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	hi	Events				20200411 15:09:53
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	hi	घटनाएँ				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	bm_id3148643				0	hi	\<bookmark_value\>controls; events\</bookmark_value\>         \<bookmark_value\>events; controls\</bookmark_value\>         \<bookmark_value\>macros; assigning to events in forms\</bookmark_value\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	hi	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Events\</link\>				20200411 15:09:53
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	hi	On the\<emph\> Events \</emph\>tab page you can link macros to events that occur in a form's control fields.				20200411 15:09:53
@@ -52539,7 +52540,7 @@ helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10747				0	hi	Sl
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10778				0	hi	\<ahelp hid=\".\"\>Starts the slide show from the current slide.\</ahelp\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN1074D				0	hi	Automatic preview				20200411 15:09:53
 helpcontent2	source\text\simpress\01\06040000.xhp	0	help	par_idN10785				0	hi	\<ahelp hid=\".\"\>Select to see the slide transitions automatically in the document.\</ahelp\>				20200411 15:09:53
-helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	hi	Arrange				20200411 15:09:53
+helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	hi	जमाएँ				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	hd_id3155444				0	hi	\<link href=\"text/simpress/01/05250000.xhp\" name=\"Arrange\"\>Arrange\</link\>				20200411 15:09:53
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	par_id3149259				0	hi	चयनित वस्तु को जमाने के अनुक्रम को बदलता है.				20200411 15:09:53
 helpcontent2	source\text\simpress\01\02130000.xhp	0	help	tit				0	hi	स्लाइड मिटाएँ				20200411 15:09:53

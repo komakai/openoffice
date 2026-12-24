@@ -3594,6 +3594,7 @@ helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3154587				0	
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3166447				0	mn	Модуль/Диалог				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	par_id3149922				0	mn	Та сангуудын хороонд модуль, диалогийг дараад-чирж зөөж болно.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	tit				0	mn	Макро				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130000.xhp	0	help	tit				0	mn	Макро				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3148947				0	mn	Батламжлах				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3153126				0	mn	Шинэ нууц үг				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3153628				0	mn	Нууц үг				2002-02-02 02:02:02
@@ -3601,12 +3602,14 @@ helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3153665				0	
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3154285				0	mn	Хуучин нууц үг				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3159399				0	mn	Нууц үг солих				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	tit				0	mn	Нууц үг солих				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	mn	Нууц үг солих				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3145071				0	mn	Одоогийн сангуудыг солих				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3147226				0	mn	Лавлах хэлбэрээр оруулах (Зөвхөн унших)				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3147291				0	mn	Сонголтууд				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3149119				0	mn	Файлын нэр:				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3150502				0	mn	Сангууд нэмэх				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	tit				0	mn	Сангууд нэмэх				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	mn	Сангууд нэмэх				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\02\11140000.xhp	0	help	par_id3145346				0	mn	Эх бичвэр оруулах				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\02\20000000.xhp	0	help	hd_id3154729				0	mn	Нэр талбар				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\02\20000000.xhp	0	help	hd_id3155095				0	mn	Босоо шулуун				2002-02-02 02:02:02
@@ -3949,6 +3952,7 @@ helpcontent2	source\text\schart\01\04020000.xhp	0	help	par_id3149207				0	mn	Т�
 helpcontent2	source\text\schart\01\04060000.xhp	0	help	hd_id3143221				0	mn	Хоёрдогч  У тэнхлэг				2002-02-02 02:02:02
 helpcontent2	source\text\schart\04\01020000.xhp	0	help	hd_id3154729				0	mn	Tab				2002-02-02 02:02:02
 helpcontent2	source\text\sdraw\00\00000004.xhp	0	help	tit				0	mn	Энэ команд руу орох...				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000004.xhp	0	help	tit				0	mn	Энэ команд руу орох...				2002-02-02 02:02:02
 helpcontent2	source\text\sdraw\01\04010000.xhp	0	help	tit				0	mn	Хуудас оруулах				2002-02-02 02:02:02
 helpcontent2	source\text\sdraw\04\01020000.xhp	0	help	hd_id3154205				0	mn	Tab				2002-02-02 02:02:02
 helpcontent2	source\text\shared\00\00000001.xhp	0	help	hd_id3145609				0	mn	Дараагийн				2002-02-02 02:02:02
@@ -4293,6 +4297,7 @@ helpcontent2	source\text\simpress\01\02160000.xhp	0	help	hd_id3145251	1			0	mn	�
 helpcontent2	source\text\simpress\01\02160000.xhp	0	help	tit				0	mn	Талбаруудыг засах				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04110000.xhp	0	help	tit				0	mn	Файл оруулах				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04990000.xhp	0	help	tit				0	mn	Талбарууд				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\01\04990000.xhp	0	help	tit				0	mn	Талбарууд				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04990100.xhp	0	help	tit				0	mn	Огноо (бэхлэгдсэн)				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04990200.xhp	0	help	tit				0	mn	Огноо (хувьсах)				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04990300.xhp	0	help	tit				0	mn	Хугацаа (хатуу)				2002-02-02 02:02:02

@@ -4651,8 +4651,8 @@ svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTT
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_IMAGECONTROL	CMD_SID_FM_CONVERTTO_IMAGECONTROL		0	id	Kontrol ~Gambar				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_FORMATTED	CMD_SID_FM_CONVERTTO_FORMATTED		0	id	Ruas Be~rformat				20181231 09:50:43
 svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SCROLLBAR	CMD_SID_FM_CONVERTTO_SCROLLBAR		0	id	Batang penggulung				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	id	Tombol Putar				20181231 09:50:43
-svx	source\form\fmexpl.src	0	menuitem	RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	id	Baris Navigasi				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_SPINBUTTON	CMD_SID_FM_CONVERTTO_SPINBUTTON		0	id	Tombol Putar				20181231 09:50:43
+svx	source\form\fmexpl.src	0	menuitem	RID_FMEXPLORER_POPUPMENU.RID_FMSHELL_CONVERSIONMENU	SID_FM_CONVERTTO_NAVIGATIONBAR	CMD_SID_FM_CONVERTTO_NAVIGATIONBAR		0	id	Baris Navigasi				20181231 09:50:43
 svx	source\form\fmexpl.src	0	groupbox	RID_SVXDLG_SETFORM	GB_PATH			188	id	Direktori				20181231 09:50:43
 svx	source\form\fmexpl.src	0	modaldialog	RID_SVXDLG_SETFORM				200	id	Pilih formulir				20181231 09:50:43
 svx	source\form\fmexpl.src	0	dockingwindow	RID_SVX_FMEXPLORER				200	id	Navigator formulir				20181231 09:50:43
@@ -17018,7 +17018,7 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 10		
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 11				0	id	P~enulis:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 12				0	id	~Ekspor berkas ke format:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 13				0	id	Masukkan info umum situs web Anda				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +14				0	id	Judul:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 14				0	id	Judul:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 16				0	id	Deskripsi:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 18				0	id	Dibuat:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 20				0	id	Surel:				20181231 09:50:43
@@ -17123,17 +17123,17 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 136	
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 137				0	id	Kumpulan ikon:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 138				0	id	Kumpulan ikon digunakan untuk presentasi dalam format HTML.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 139				0	id	Metadata HTML				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +140				0	id	Pilih...				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +141				0	id	Pilih...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 140				0	id	Pilih...				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 141				0	id	Pilih...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 142				0	id	<baku>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 143				0	id	Publikasi via proksi FTP tidak didukung.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 144				0	id	<nihil>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 145				0	id	<nihil>				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 146				0	id	Direktori FTP '%FILENAME' tidak dapat dibuat.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +147				0	id	Direktori FTP '%FILENAME' tidak ada. \nBuat direktorinya sekarang?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 147				0	id	Direktori FTP '%FILENAME' tidak ada. \nBuat direktorinya sekarang?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 148				0	id	Berkas ZIP '%FILENAME' tidak bisa dibuat: direktori dengan nama yang sama telah ada.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +149				0	id	Direktori lokal '%FILENAME' tidak dapat dibuat. \nMohon periksa izin tulis Anda.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START +150				0	id	Direktori lokal '%FILENAME' tidak ada. \nBuat direktorinya sekarang?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 149				0	id	Direktori lokal '%FILENAME' tidak dapat dibuat. \nMohon periksa izin tulis Anda.				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 150				0	id	Direktori lokal '%FILENAME' tidak ada. \nBuat direktorinya sekarang?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 151				0	id	Ukuran: %NUMBERKB				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_START + 152				0	id	Berkas tidak ditemukan. Anda ingin memilih lokasi baru?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 0				0	id	Hubungan FTP				20181231 09:50:43
@@ -17157,19 +17157,19 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 17				
 wizards	source\formwizard\dbwizres.src	0	string	RID_WEBWIZARDDIALOG_FTP + 18				0	id	Menghubungi...				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 1				0	id	Wahana Pandu Agenda				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2				0	id	Buat perubahan ~manual pada palet agenda ini				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +3				0	id	Nama palet:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 3				0	id	Nama palet:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4				0	id	Lokasi dan nama berkas:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +5				0	id	Apa yang ingin Anda lakukan selanjutnya?				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 5				0	id	Apa yang ingin Anda lakukan selanjutnya?				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 6				0	id	Silakan pilih desain halaman untuk agenda				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 7				0	id	Silakan pilih tajuk yang ingin disertakan dalam palet agenda				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 8				0	id	Silakan isi informasi umum untuk kegiatan				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 9				0	id	Silakan beri informasi untuk agenda				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 10				0	id	Silakan pilih nama yang ingin disertakan pada palet agenda Anda				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +11				0	id	Pilih nama dan simpan palet				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 11				0	id	Pilih nama dan simpan palet				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 12				0	id	Sertakan formulir untuk catatan waktu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 13				0	id	Wahana ini membantu Anda dalam membuat palet agenda. Palet dapat digunakan untuk membuat agenda ketika diperlukan.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 14				0	id	Waktu:				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +15				0	id	Nama:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 15				0	id	Nama:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 16				0	id	Lokasi:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 17				0	id	Pewakil digunakan pada kolom isian yang kosong. Anda dapat mengganti pewakil tersebut dengan teks yang Anda ingini nantinya.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +18				0	id	...				20181231 09:50:43
@@ -17178,20 +17178,20 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 2
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 21				0	id	Topik agenda				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 22				0	id	Penanggung jawab				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 23				0	id	Durasi				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +24				0	id	Rapat diadakan oleh				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +25				0	id	Pemimpin rapat				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +26				0	id	Penjaga waktu				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 24				0	id	Rapat diadakan oleh				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 25				0	id	Pemimpin rapat				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 26				0	id	Penjaga waktu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +27				0	id	Moderator				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +28				0	id	Peserta				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +29				0	id	Peninjau				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +30				0	id	Personel fasilitas				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 28				0	id	Peserta				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 29				0	id	Peninjau				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 30				0	id	Personel fasilitas				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 31				0	id	Palet agenda akan menyertakan pewakil untuk nama-nama orang tertentu. Jika membuat agenda berdasarkan palet, pewakil dapat diganti dengan nama-nama yang sesuai.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +32				0	id	Jenis pertemuan				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +33				0	id	Mohon dibaca				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +34				0	id	Mohon dibawa				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +35				0	id	Catatan				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 32				0	id	Jenis pertemuan				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 33				0	id	Mohon dibaca				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 34				0	id	Mohon dibawa				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 35				0	id	Catatan				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 36				0	id	Palet agenda menyertakan pewakil untuk item yang dipilih.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +38				0	id	Tanggal:				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 38				0	id	Tanggal:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 39				0	id	Wahana ini membuat palet agenda yang memungkinkan Anda membuat banyak agenda dengan tata letak dan pengaturan seragam.				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 40				0	id	Desain halaman:				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 41				0	id	PaletAgendaKu.stw				20181231 09:50:43
@@ -17202,24 +17202,24 @@ wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 4
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 46				0	id	Waktu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 47				0	id	Lokasi				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 48				0	id	Klik untuk mengganti teks ini				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +50				0	id	Desain halaman				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 50				0	id	Desain halaman				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 51				0	id	Informasi umum				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 52				0	id	Tajuk yang disertakan				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 53				0	id	Nama				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 54				0	id	Topik agenda				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +55				0	id	Nama dan lokasi				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 55				0	id	Nama dan lokasi				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 56				0	id	Terjadi kesalahan tak terduga saat membuka palet agenda.				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +57				0	id	Jenis pertemuan				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +58				0	id	Mohon dibawa				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +59				0	id	Mohon dibaca				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +60				0	id	Catatan				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +61				0	id	Rapat diadakan oleh				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +62				0	id	Pemimpin rapat				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +63				0	id	Peserta				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +64				0	id	Penjaga waktu				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 57				0	id	Jenis pertemuan				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 58				0	id	Mohon dibawa				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 59				0	id	Mohon dibaca				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 60				0	id	Catatan				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 61				0	id	Rapat diadakan oleh				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 62				0	id	Pemimpin rapat				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 63				0	id	Peserta				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 64				0	id	Penjaga waktu				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +65				0	id	Moderator				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +66				0	id	Peninjau				20181231 09:50:43
-wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START +67				0	id	Personel fasilitas				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 66				0	id	Peninjau				20181231 09:50:43
+wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 67				0	id	Personel fasilitas				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 68				0	id	Sisip				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 69				0	id	Buang				20181231 09:50:43
 wizards	source\formwizard\dbwizres.src	0	string	RID_AGENDAWIZARDDIALOG_START + 70				0	id	Naikkan				20181231 09:50:43
@@ -22344,6 +22344,7 @@ connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:PROVIDER=Microsoft.Jet.OLEDB.4.0;DATA SOURCE=*	DriverTypeDisplayName			0	id	Microsoft Access				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\ado.xcu	0	value	.Drivers.Installed.sdbc:ado:access:Provider=Microsoft.ACE.OLEDB.12.0;DATA SOURCE=*	DriverTypeDisplayName			0	id	Microsoft Access 2007				20181231 09:50:43
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	id	Lembar Kerja				20181231 09:50:43
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	id	Lembar Kerja				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:*	DriverTypeDisplayName			0	id	JDBC				20181231 09:50:43
 connectivity	source\drivers\jdbc\jdbc.xcu	0	value	.Drivers.Installed.jdbc:oracle:thin:*	DriverTypeDisplayName			0	id	Oracle JDBC				20181231 09:50:43
 connectivity	registry\org\openoffice\Office\DataAccess\mysql.xcu	0	value	.Drivers.Installed.sdbc:mysql:jdbc:*	DriverTypeDisplayName			0	id	MySQL (JDBC)				20181231 09:50:43
@@ -23439,9 +23440,9 @@ helpcontent2	source\text\shared\main0204.xhp	0	help	tit				0	id	Table Bar				201
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3145587				0	id	\<link href=\"text/shared/main0204.xhp\" name=\"Table Bar\"\>Table Bar\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id3154252				0	id	\<ahelp hid=\".\"\>The \<emph\>Table\</emph\> Bar contains functions you need when working with tables. It appears when you move the cursor into a table.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id319945759				0	id	\<link href=\"text/shared/01/05210100.xhp\" name=\"Area Style / Filling\"\>Area Style / Filling\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	id	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Merge Cells\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	id	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Delete Row\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	id	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Delete Column\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	id	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Gabung Sel\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	id	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Hapus Baris\</link\>				20181231 09:50:43
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	id	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Hapus Kolom\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3134447820				0	id	\<link href=\"text/simpress/01/taskpanel.xhp\" name=\"Table Design\"\>Table Design\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	par_id16200812240344				0	id	Opens the Table Design. Double-click a preview to insert a new table.				20181231 09:50:43
 helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id947820				0	id	\<link href=\"text/simpress/01/05090000m.xhp\" name=\"Table Properties\"\>Table Properties\</link\>				20181231 09:50:43
@@ -30822,9 +30823,9 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3154222				0	id	\<a
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3150740	199			0	id	For a Reset type button, the\<emph\> Default value entry \</emph\>defines the status of the control if the reset button is activated by the user.				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B70				0	id	Default scroll value				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B74				0	id	\<ahelp hid=\"HID_PROP_DEFAULT_SCROLLVALUE\"\>Sets the default value for the scrollbar.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	id	Scroll value max.				20181231 09:50:43
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	id	Nilai gulungan maks.				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3148877				0	id	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MAX\"\>Specify the maximum value of a scrollbar control.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	id	Scroll value min.				20181231 09:50:43
+helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	id	Nilai gulungan min.				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E8				0	id	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MIN\"\>Specify the minimum value of a scrollbar control.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B51				0	id	Small change				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B55				0	id	\<ahelp hid=\".\"\>Specify the value to add or subtract when the user clicks the arrow icon on the scrollbar.\</ahelp\>				20181231 09:50:43
@@ -32093,7 +32094,7 @@ helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0514200804261097			
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0514200804261043				0	id	\<ahelp hid=\".\"\>Drag any of the eight cropping handles to crop the picture.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id0522200809440491				0	id	\<image id=\"img_id0522200809434429\" src=\"res/commandimagelist/sc_crop.png\" width=\"0.1665in\" height=\"0.1665in\"\>\<alt id=\"alt_id0522200809434429\"\>icon\</alt\>\</image\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\24100000.xhp	0	help	par_id3154927				0	id	Crop				20181231 09:50:43
-helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	id	Events				20181231 09:50:43
+helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	id	Peristiwa				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	bm_id3148643				0	id	\<bookmark_value\>controls; events\</bookmark_value\>         \<bookmark_value\>events; controls\</bookmark_value\>         \<bookmark_value\>macros; assigning to events in forms\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	id	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Events\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	id	On the\<emph\> Events \</emph\>tab page you can link macros to events that occur in a form's control fields.				20181231 09:50:43
@@ -42148,7 +42149,7 @@ helpcontent2	source\text\shared\01\05190000.xhp	0	help	par_id3152924				0	id	\<a
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	tit				0	id	Show Columns				20181231 09:50:43
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	hd_id3152876				0	id	\<link href=\"text/shared/01/05340600.xhp\" name=\"Show Columns\"\>Show Columns\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05340600.xhp	0	help	par_id3147212	2			0	id	\<ahelp hid=\".\"\>Displays hidden columns. Choose the column that you want to display from the list, or click \<emph\>All \</emph\>to display all of the hidden columns.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	id	Append libraries				20181231 09:50:43
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	id	Lampirkan pustaka				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3158442				0	id	Append libraries				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	par_id3155271				0	id	\<ahelp hid=\"\"\>Locate the \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic library that you want to add to the current list, and then click Open.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130500.xhp	0	help	hd_id3152952				0	id	Nama Berkas				20181231 09:50:43
@@ -43786,7 +43787,7 @@ helpcontent2	source\text\shared\01\01010304.xhp	0	help	hd_id3158430				0	id	Mobi
 helpcontent2	source\text\shared\01\01010304.xhp	0	help	par_id3156329				0	id	\<ahelp hid=\"SW:EDIT:TP_BUSINESS_DATA:ED_MOBILE\"\>Enter your mobile telephone number.\</ahelp\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010304.xhp	0	help	hd_id3154306				0	id	Homepage				20181231 09:50:43
 helpcontent2	source\text\shared\01\01010304.xhp	0	help	par_id3148563				0	id	\<ahelp hid=\"SW:EDIT:TP_BUSINESS_DATA:ED_WWW\"\>Enter the address of your company's internet homepage.\</ahelp\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\05250000.xhp	0	help	tit				0	id	Arrange				20181231 09:50:43
+helpcontent2	source\text\shared\01\05250000.xhp	0	help	tit				0	id	Susun  				20181231 09:50:43
 helpcontent2	source\text\shared\01\05250000.xhp	0	help	bm_id3152427				0	id	\<bookmark_value\>objects; arranging within stacks\</bookmark_value\>\<bookmark_value\>arranging; objects\</bookmark_value\>\<bookmark_value\>borders; arranging\</bookmark_value\>\<bookmark_value\>pictures; arranging within stacks\</bookmark_value\>\<bookmark_value\>draw objects; arranging within stacks\</bookmark_value\>\<bookmark_value\>controls; arranging within stacks\</bookmark_value\>\<bookmark_value\>OLE objects; arranging within stacks\</bookmark_value\>\<bookmark_value\>charts; arranging within stacks\</bookmark_value\>\<bookmark_value\>layer arrangement\</bookmark_value\>\<bookmark_value\>levels; depth stagger\</bookmark_value\>\<bookmark_value\>depth stagger\</bookmark_value\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05250000.xhp	0	help	hd_id3152427				0	id	\<link href=\"text/shared/01/05250000.xhp\" name=\"Arranging Objects\"\>Arrange\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05250000.xhp	0	help	par_id3154230				0	id	\<ahelp hid=\".uno:ObjectPosition\"\>Changes the stacking order of the selected object(s).\</ahelp\>				20181231 09:50:43
@@ -44881,7 +44882,7 @@ helpcontent2	source\text\shared\01\05290300.xhp	0	help	par_id3146856				0	id	\<v
 helpcontent2	source\text\shared\01\05290300.xhp	0	help	par_id3157991	3			0	id	To select an individual object in a group,  hold down \<switchinline select=\"sys\"\> \<caseinline select=\"MAC\"\>Command\</caseinline\> \<defaultinline\>Ctrl\</defaultinline\> \</switchinline\>, and then click the object.				20181231 09:50:43
 helpcontent2	source\text\shared\01\05290300.xhp	0	help	par_id3153049				0	id	\<link href=\"text/shared/01/05290000.xhp\" name=\"Groups\"\>Groups\</link\>				20181231 09:50:43
 helpcontent2	source\text\shared\01\05290300.xhp	0	help	par_id3148548				0	id	\<link href=\"text/shared/01/05290400.xhp\" name=\"Exit Group\"\>Exit Group\</link\>				20181231 09:50:43
-helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	id	Change Password				20181231 09:50:43
+helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	id	Ganti Sandi				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	hd_id3153514				0	id	Change Password				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	par_id3154545				0	id	\<ahelp hid=\"HID_PASSWORD\"\>Protects the selected library with a password.\</ahelp\> You can enter a new password, or change the current password.				20181231 09:50:43
 helpcontent2	source\text\shared\01\06130100.xhp	0	help	hd_id3145759				0	id	Old password				20181231 09:50:43
@@ -71962,9 +71963,9 @@ dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_BRW_DELETE_QUERY_CONFIRM	
 dbaccess	source\ui\browser\sbabrw.src	0	querybox	QUERY_CONNECTION_LOST				0	id	Koneksi pada basis data terputus. Anda ingin terhubung kembali?				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS				0	id	Ditemukan peringatan				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_OPENTABLES_WARNINGS_DETAILS				0	id	Ketika menerima tabel, terdapat peringatan dari koneksi basis data.				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_CONNECTING_DATASOURCE				0	id	Menghubungi "$name$" ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_QUERY				0	id	Memuat kuiri $name$ ...				20181231 09:50:43
-dbaccess	source\ui\browser\sbabrw.src	0	string	STR_LOADING_TABLE				0	id	Memuat tabel $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_CONNECTING_DATASOURCE			0	id	Menghubungi "$name$" ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_QUERY			0	id	Memuat kuiri $name$ ...				20181231 09:50:43
+dbaccess	source\ui\browser\sbabrw.src	0	string	MENU_BROWSER_DEFAULTCONTEXT	STR_LOADING_TABLE			0	id	Memuat tabel $name$ ...				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_NO_TABLE_FORMAT_INSIDE				0	id	Tak ada format tabel yang ditemukan.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	string	STR_COULDNOTCONNECT_DATASOURCE				0	id	Koneksi ke sumber data "$name$" tidak bisa dilakukan.				20181231 09:50:43
 dbaccess	source\ui\browser\sbabrw.src	0	menuitem	RID_MENU_REFRESH_DATA	ID_BROWSER_REFRESH_REBUILD			0	id	Bangun Ulang				20181231 09:50:43

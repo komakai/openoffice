@@ -3208,6 +3208,9 @@ helpcontent2	source\text\swriter\00\00000406.xhp	0	help	par_id3159188	38			0	oc	
 helpcontent2	source\text\swriter\00\00000406.xhp	0	help	par_idN10806				0	oc	\<image id=\"img_id3083452\" src=\"res/commandimagelist/sc_mergedialog.png\" width=\"0.222inch\" height=\"0.222inch\"\>\<alt id=\"alt_id3083452\"\>Icòna\</alt\>\</image\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000406.xhp	0	help	par_idN10823				0	oc	Mailing				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000401.xhp	0	help	tit				0	oc	Menut Fichièr				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000401.xhp	0	help	tit				0	oc	Menut Fichièr				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000401.xhp	0	help	tit				0	oc	Menut Fichièr				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000401.xhp	0	help	tit				0	oc	Menut Fichièr				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000401.xhp	0	help	hd_id3149499				0	oc	Menut Fichièr				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000401.xhp	0	help	par_id3154487				0	oc	\<variable id=\"exportdoc\"\>Causissètz \<emph\>Fichièr - Exportar\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000401.xhp	0	help	par_id3151242				0	oc	\<variable id=\"sendenstarimpress\"\>Causissètz \<emph\>Fichièr - Mandar - Plan cap a la presentacion\</emph\>\</variable\>				2002-02-02 02:02:02
@@ -8440,6 +8443,13 @@ helpcontent2	source\text\scalc\02\06060000.xhp	0	help	par_id3153970				0	oc	Anul
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	tit				0	oc	Inserir				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_id3146120				0	oc	Inserir				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
+helpcontent2	source\text\shared\00\00000406.xhp	0	help	tit				0	oc	Menut Espleches				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	hd_id3147264				0	oc	Menut Espleches				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3150541				0	oc	\<variable id=\"exdektv\"\>Causissètz \<emph\>Espleches - Audit\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000406.xhp	0	help	par_id3153194				0	oc	Causissètz \<emph\>Espleches - Audit - Reperar los antecedents\</emph\>				2002-02-02 02:02:02
@@ -8575,6 +8585,9 @@ helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3145214				0	oc	\<va
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3153558				0	oc	\<variable id=\"einaueb\"\>Causissètz \<emph\>Insercion - Noms - Aplicar\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000404.xhp	0	help	par_id3153483				0	oc	\<variable id=\"einabesch\"\>Causissètz \<emph\>Insercion - Noms - Etiquetas\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	tit				0	oc	Menut Format				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000405.xhp	0	help	tit				0	oc	Menut Format				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\00\00000405.xhp	0	help	tit				0	oc	Menut Format				2002-02-02 02:02:02
+helpcontent2	source\text\simpress\00\00000405.xhp	0	help	tit				0	oc	Menut Format				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	hd_id3150769				0	oc	Menut Format				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3154685				0	oc	\<variable id=\"fozelle\"\>Causissètz \<emph\>Format - Cellulas\</emph\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\scalc\00\00000405.xhp	0	help	par_id3153194	3			0	oc	\<variable id=\"fozelstz\"\>Causissètz l'onglet \<emph\>Format - Cellulas - Proteccion\</emph\> \</variable\>				2002-02-02 02:02:02
@@ -9995,6 +10008,7 @@ helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	par_id2655720				0	
 helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	par_id3682058				0	oc	L'utilizaire de la bóstia de dialòg veirà las cadenas dins la lenga de l'interfàcia d'utilizaire de la version de %PRODUCTNAME, s'avètz provesit de cadenas dins aquesta lenga. 				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	par_id3050325				0	oc	Se l'utilizaire possedís una version anciana de %PRODUCTNAME que coneis pas las ressorsas de cadenas localizablas per las bóstias de dialòg Basic, l'utilizare veirà las cadenas dins la lenga per defaut.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	tit				0	oc	Apondon de bibliotècas				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	oc	Apondon de bibliotècas				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	bm_id3150502				0	oc	\<bookmark_value\>Bibliotècas;apondon\</bookmark_value\>\<bookmark_value\>Insercion;bibliotècas Basic\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3150502				0	oc	Apondon de bibliotècas				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	par_id3154840				0	oc	\<ahelp hid=\".\"\>Localizatz la bibliotèca \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic d'apondre a la lista activa, puèi clicatz sus Dobrir.\</ahelp\>				2002-02-02 02:02:02
@@ -10005,7 +10019,7 @@ helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3147226				0	
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	par_id3155892				0	oc	\<ahelp hid=\"BASCTL_CHECKBOX_RID_DLG_LIBS_RID_CB_REF\"\>Apond la bibliotèca seleccionada coma fichièr en lectura sola. La bibliotèca es recargada a cada còp qu'aviatz \<item type=\"productname\"\>%PRODUCTNAME\</item\>.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3145071				0	oc	Remplaçar las bibliotècas qu'existisson				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	par_id3149812				0	oc	\<ahelp hid=\"BASCTL_CHECKBOX_RID_DLG_LIBS_RID_CB_REPL\"\>Remplaça una bibliotèca del meteis nom per la bibliotèca activa.\</ahelp\>				2002-02-02 02:02:02
-helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	tit				0	oc	Macro				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	tit				0	oc	Macrò				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	bm_id3145786				0	oc	\<bookmark_value\>Macros;EDI Basic\</bookmark_value\>\<bookmark_value\>EDI Basic;macros\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3145786				0	oc	Macro				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	par_id3152886	2			0	oc	\<variable id=\"makro\"\>\<ahelp hid=\".\"\>Dobrís la bóstia de dialòg \<emph\>Macro\</emph\> que permet de crear, de modificar, d'organizar e d'executar las macros de $[officename] Basic.\</ahelp\>\</variable\>				2002-02-02 02:02:02
@@ -25342,6 +25356,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*304 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*500 + 0				0	oc	Existís pas de $1$.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*550 + 0				0	oc	Impossible d'afichar lo contengut complet de la taula. Aplicatz un filtre.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	oc	Classador				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	oc	Classador				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:local	DriverTypeDisplayName			0	oc	Evolution Local				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	oc	Evolution LDAP				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	oc	Groupwise				2002-02-02 02:02:02

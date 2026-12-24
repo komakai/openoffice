@@ -1684,8 +1684,11 @@ helpcontent2	source\text\swriter\main0204.xhp	0	help	tit				0	nn	Verktøylinja \
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3145587				0	nn	\<link href=\"text/swriter/main0204.xhp\" name=\"Table Bar\"\>Verktøylinja \<emph\>Tabell\</emph\>\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	par_id3154252	2			0	nn	\<ahelp hid=\"HID_TABLE_TOOLBOX\"\>\<emph\>Tabellinja\</emph\> inneheld funksjonar for arbeid med tabellar. Linja blir vist når du flyttar skrivemerket til ein tabell.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147592				0	nn	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Slå saman celler\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147592				0	nn	\<link href=\"text/shared/01/05100100.xhp\" name=\"Merge Cells\"\>Slå saman celler\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147820				0	nn	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Slett rad\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147820				0	nn	\<link href=\"text/swriter/01/05110500.xhp\" name=\"Delete Row\"\>Slett rad\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0204.xhp	0	help	hd_id3147231				0	nn	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Slett kolonne\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\shared\main0204.xhp	0	help	hd_id3147231				0	nn	\<link href=\"text/swriter/01/05120500.xhp\" name=\"Delete Column\"\>Slett kolonne\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	tit				0	nn	Biletlinja				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	hd_id3154263				0	nn	\<link href=\"text/swriter/main0203.xhp\" name=\"Picture Bar\"\>Biletlinja\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\main0203.xhp	0	help	par_id3147756				0	nn	\<ahelp hid=\"HID_GRAFIK_TOOLBOX\"\>\<emph\>Biletlinja\</emph\> inneheld funksjonar for formatering og plassering av bilete.\</ahelp\>				2002-02-02 02:02:02
@@ -3314,6 +3317,7 @@ helpcontent2	source\text\swriter\01\04120100.xhp	0	help	par_id3154777				0	nn	\<
 helpcontent2	source\text\swriter\01\04120100.xhp	0	help	par_id3150161				0	nn	\<ahelp hid=\"HID_INSERT_IDX_MRK_NEW\"\>Opnar eit dialogvindauge der du kan \<emph\>laga eit nytt, brukardefinert register\</emph\>.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\04120100.xhp	0	help	par_id3153507				0	nn	\<ahelp hid=\"SW:EDIT:DLG_NEW_USER_IDX:ED_NAME\"\>Skriv inn eit namn for det nye brukardefinerte registeret. Det nye registeret blir lagt til lista over tilgjengelege register og innhaldslister.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\01120000.xhp	0	help	tit				0	nn	Førehandsvis sida				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\01\01120000.xhp	0	help	tit				0	nn	Førehandsvis sida				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\01120000.xhp	0	help	hd_id2013916				0	nn	\<link href=\"text/swriter/01/01120000.xhp\"\>Førehandsvis sida\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\01120000.xhp	0	help	par_id1471907				0	nn	\<ahelp hid=\".uno:PrintPreview\"\>Førehandsviser sida eller avsluttar førehandsvisinga.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\01\01120000.xhp	0	help	par_id8697470				0	nn	Bruk ikona på verktøylinja \<emph\>Førehandsvis sida\</emph\> for å bla gjennom sidene i dokumentet eller skriva det ut.				2002-02-02 02:02:02
@@ -4256,6 +4260,7 @@ helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN107ED				0	nn	Iko
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id3155174				0	nn	\<link href=\"text/shared/01/04140000.xhp\" name=\"From File\"\>Frå fil\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN106F4				0	nn	\<link href=\"text/shared/01/04160300.xhp\" name=\"Insert Formula\"\>Formel\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN10769				0	nn	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Diagram\</link\>				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\02\18010000.xhp	0	help	par_idN10769				0	nn	\<link href=\"text/schart/01/wiz_chart_type.xhp\" name=\"Insert Chart\"\>Diagram\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id1586962				0	nn	\<link href=\"text/shared/01/04150100.xhp\" name=\"OLE Object\"\>OLE-objekt\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	hd_id666524				0	nn	\<link href=\"text/shared/01/04150200.xhp\" name=\"Plug-in\"\>Programtillegg\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\02\18010000.xhp	0	help	par_idN1076D				0	nn	\<link href=\"text/swriter/01/04120200.xhp\"\>Set inn register\</link\>				2002-02-02 02:02:02
@@ -4637,6 +4642,7 @@ helpcontent2	source\text\swriter\00\00000405.xhp	0	help	par_id3145157				0	nn	Ob
 helpcontent2	source\text\swriter\00\00000405.xhp	0	help	par_id3147367				0	nn	Rammeeigenskapar				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\00\00000405.xhp	0	help	par_id3150140				0	nn	Under \<emph\>Format → Side → Tekstrutenett\</emph\> dersom asiatisk språkstøtte er slått på				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	tit				0	nn	Dela og slå saman celler				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\guide\table_cellmerge.xhp	0	help	tit				0	nn	Dela og slå saman celler				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	hd_id6618243				0	nn	\<variable id=\"table_cellmerge\"\>\<link href=\"text/swriter/guide/table_cellmerge.xhp\" name=\"Merging and Splitting Cells\"\>Dela og slå saman celler\</link\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	par_id1211890				0	nn	Du kan merkja fleire tilstøytande celler og slå dei saman til éi enkelt celle. Omvendt kan du ta éi stor celle og dela henne inn i fleire mindre celler.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\table_cellmerge.xhp	0	help	par_id5708792				0	nn	Merk dei tilstøytande cellene.				2002-02-02 02:02:02
@@ -4686,6 +4692,7 @@ helpcontent2	source\text\swriter\guide\reset_format.xhp	0	help	tit				0	nn	Nulls
 helpcontent2	source\text\swriter\guide\reset_format.xhp	0	help	hd_id3149963				0	nn	\<variable id=\"reset_format\"\>\<link href=\"text/swriter/guide/reset_format.xhp\" name=\"Resetting Font Attributes\"\>Nullstilla skrifteigenskapar\</link\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\reset_format.xhp	0	help	par_id3154091				0	nn	Du kan snøgt avslutte manuell formatering ved å trykkja på høgrepil-tasten. Dersom du til dømes har har trykt \<emph\>Ctrl + B\</emph\> for å bruke halvfeit skrift i teksten du skriv, kan du trykkja på høgrepila for å gå tilbake til standardteiknformatet i avsnittet.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	tit				0	nn	Rotera tekst				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\guide\text_rotate.xhp	0	help	tit				0	nn	Rotera tekst				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	hd_id3155911				0	nn	\<variable id=\"text_rotate\"\>\<link href=\"text/swriter/guide/text_rotate.xhp\" name=\"Rotating Text\"\>Rotera tekst\</link\>\</variable\>				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	par_id3147410				0	nn	Du kan berre rotera tekst som er ein del av eit teikneobjekt.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\text_rotate.xhp	0	help	par_id3149590				0	nn	Dra i dokumentet for å teikna tekstobjektet, og skriv deretter inn teksten.				2002-02-02 02:02:02
@@ -4701,6 +4708,9 @@ helpcontent2	source\text\swriter\guide\textdoc_inframe.xhp	0	help	par_id3153404	
 helpcontent2	source\text\swriter\guide\textdoc_inframe.xhp	0	help	par_id3149619				0	nn	Dersom du ønskjer det, kan du velja formateringsinnstillingar for bolken.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\textdoc_inframe.xhp	0	help	par_id3149862				0	nn	Vel \<emph\>Set inn\</emph\>.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	tit				0	nn	Velja bakgrunnsfargar eller bakgrunnsbilete				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\guide\background.xhp	0	help	tit				0	nn	Velja bakgrunnsfargar eller bakgrunnsbilete				2002-02-02 02:02:02
+helpcontent2	source\text\shared\guide\background.xhp	0	help	tit				0	nn	Velja bakgrunnsfargar eller bakgrunnsbilete				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\guide\background.xhp	0	help	tit				0	nn	Velja bakgrunnsfargar eller bakgrunnsbilete				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id7355265				0	nn	Du kan velja ein bakgrunnsfarge eller bruka bilete som bakgrunn på ulike objekt i $[officename] Writer.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3150669				0	nn	Merk teikna.				2002-02-02 02:02:02
 helpcontent2	source\text\swriter\guide\background.xhp	0	help	par_id3155390				0	nn	Vel \<emph\>Format → Teikn\</emph\>.				2002-02-02 02:02:02
@@ -10848,6 +10858,7 @@ helpcontent2	source\text\shared\02\12070300.xhp	0	help	par_id3154289				0	nn	Der
 helpcontent2	source\text\shared\02\12070300.xhp	0	help	hd_id3155392				0	nn	Tekst				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\12070300.xhp	0	help	par_id3143267				0	nn	I \<emph\>Tekst\</emph\>-området kan du bruka piltastane til å velja kva for databasetabellkolonne du vil setja feltinnhaldet inn i.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	tit				0	nn	Hendingar				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170103.xhp	0	help	tit				0	nn	Hendingar				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	hd_id3148643				0	nn	\<link href=\"text/shared/02/01170103.xhp\" name=\"Events\"\>Hendingar\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3152350	2			0	nn	På fana \<emph\>Hendingar\</emph\> kan du knyta makroar til hendingar som skjer med kontrollelementa i eit skjema.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170103.xhp	0	help	par_id3155419				0	nn	Når hendinga skjer, vert den tilknytte makroen kalla. Trykk på \<emph\>…\</emph\> for å tilordna ein makro til ei hending. \<switchinline select=\"appl\"\>\<caseinline select=\"WRITER\"\>Dialogvindauget \<link href=\"text/swriter/01/05060700.xhp\" name=\"Assign Macro\"\>Tilordna makro\</link\>\</caseinline\>\<defaultinline\>Eit dialogvindauge\</defaultinline\>\</switchinline\> vert opna.				2002-02-02 02:02:02
@@ -11461,6 +11472,7 @@ helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3150445				0	nn	\<a
 helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3155552				0	nn	\<image src=\"res/commandimagelist/sc_pageup.png\" id=\"img_id3145090\"\>\<alt id=\"alt_id3145090\"\>Ikon\</alt\>\</image\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\10010000.xhp	0	help	par_id3147577				0	nn	Førre side				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	tit				0	nn	Generelt				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	tit				0	nn	Generelt				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3153681				0	nn	\<link href=\"text/shared/02/01170101.xhp\" name=\"General\"\>Generelt\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3159233	2			0	nn	På fana \<emph\>Generelt\</emph\> finn du generelle eigenskapar for eit kontrollelement i skjemaet. Kvar type kontrollelement har sine eigenskapar.				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3149734				0	nn	På				2002-02-02 02:02:02
@@ -11614,8 +11626,10 @@ helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3154222				0	nn	\<a
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B70				0	nn	Standard rulleverdi				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B74				0	nn	\<ahelp hid=\"HID_PROP_DEFAULT_SCROLLVALUE\"\>Vel standardverdi for rullefeltet.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	hd_id3155440				0	nn	Høgste rulleverdi				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	hd_id3155440				0	nn	Høgste rulleverdi				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_id3148877				0	nn	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MAX\"\>Vel høgste verdien til eit kontrollelement for rullefelt.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E4				0	nn	Minste rulleverdi				2002-02-02 02:02:02
+helpcontent2	source\text\sbasic\shared\01170101.xhp	0	help	par_idN111E4				0	nn	Minste rulleverdi				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN111E8				0	nn	\<ahelp hid=\"HID_PROP_SCROLLVALUE_MIN\"\>Vel lægste verdien til eit kontrollelement for rullefelt.\</ahelp\> 				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B51				0	nn	Lita endring				2002-02-02 02:02:02
 helpcontent2	source\text\shared\02\01170101.xhp	0	help	par_idN11B55				0	nn	\<ahelp hid=\".\"\>Skriv inn kva verdi som skal leggjast til eller trekkjast frå når brukaren trykkjer på pilknappen på rullefeltet.\</ahelp\>				2002-02-02 02:02:02
@@ -13621,6 +13635,7 @@ helpcontent2	source\text\simpress\01\05140000.xhp	0	help	par_id3159488				0	nn	L
 helpcontent2	source\text\simpress\01\05140000.xhp	0	help	hd_id3156448				0	nn	Endra namn på lag				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05140000.xhp	0	help	par_id3163801				0	nn	\<ahelp hid=\".uno:RenameLayer\"\>Endra namn på laget.\</ahelp\> Du kan berre endra namn på lag som du sjølv har oppretta.				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05100000.xhp	0	help	tit				0	nn	Stilhandsamar				2002-02-02 02:02:02
+helpcontent2	source\text\scalc\01\05100000.xhp	0	help	tit				0	nn	Stilhandsamar				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05100000.xhp	0	help	bm_id3156024				0	nn	\<bookmark_value\>Stilhandsamar; grafikkdokument\</bookmark_value\>\<bookmark_value\>fyllformatmodus; stilar\</bookmark_value\>				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05100000.xhp	0	help	hd_id3156024				0	nn	\<link href=\"text/simpress/01/05100000.xhp\" name=\"Styles and Formatting\"\>Stilhandsamar\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05100000.xhp	0	help	par_id3150398				0	nn	Viser tilgjengelege stilar i eit \<link href=\"text/shared/00/00000005.xhp#andocken\" name=\"floating window\"\>flytande vindauge\</link\>.				2002-02-02 02:02:02
@@ -14147,6 +14162,7 @@ helpcontent2	source\text\simpress\01\04020000.xhp	0	help	par_id3154762				0	nn	\
 helpcontent2	source\text\simpress\01\04020000.xhp	0	help	hd_id3146965				0	nn	Låst				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04020000.xhp	0	help	par_id3149876				0	nn	\<ahelp hid=\"SD:CHECKBOX:DLG_INSERT_LAYER:CBX_LOCKED\"\>Hindra element i laget frå å verta endra.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	tit				0	nn	Still opp				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\05250000.xhp	0	help	tit				0	nn	Still opp				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	hd_id3155444				0	nn	\<link href=\"text/simpress/01/05250000.xhp\" name=\"Arranger\"\>Still opp\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\05250000.xhp	0	help	par_id3149259				0	nn	Endrar oppstillingsrekkjefølgja for eit valt objekt.				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\02130000.xhp	0	help	tit				0	nn	Slett lysbilete				2002-02-02 02:02:02
@@ -14427,6 +14443,7 @@ helpcontent2	source\text\simpress\01\06070000.xhp	0	help	par_idN10AE6				0	nn	Du
 helpcontent2	source\text\simpress\01\06070000.xhp	0	help	par_idN10AE9				0	nn	Rediger				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\06070000.xhp	0	help	par_idN10AED				0	nn	Opnar objektet i redigeringsmodus.				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\06030000.xhp	0	help	tit				0	nn	Orddeling				2002-02-02 02:02:02
+helpcontent2	source\text\swriter\01\06030000.xhp	0	help	tit				0	nn	Orddeling				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\06030000.xhp	0	help	hd_id3154011				0	nn	\<link href=\"text/simpress/01/06030000.xhp\" name=\"Hyphenation\"\>Orddeling\</link\>				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\06030000.xhp	0	help	par_id3153728				0	nn	\<ahelp hid=\".uno:Hyphenation\" visibility=\"visible\"\>Slå på eller av orddeling for tekstobjekta.\</ahelp\> Du kan slå orddeling på eller av for kvart enkelt avsnitt.				2002-02-02 02:02:02
 helpcontent2	source\text\simpress\01\04040000m.xhp	0	help	tit				0	nn	Kolonnar				2002-02-02 02:02:02
@@ -17109,6 +17126,7 @@ helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3153976				0	
 helpcontent2	source\text\sbasic\guide\sample_code.xhp	0	help	par_id3155383				0	nn	oListbox.removeitems(0,1)				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\guide\translation.xhp	0	help	par_id3808404				0	nn	Vel eit språk. 				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	tit				0	nn	Legg til bibliotek				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130500.xhp	0	help	tit				0	nn	Legg til bibliotek				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3150502				0	nn	Legg til bibliotek				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	par_id3154840				0	nn	\<ahelp hid=\".\"\>Finn det \<item type=\"productname\"\>%PRODUCTNAME\</item\> Basic-biblioteket du vil leggja til den nåverande lista og trykk på «Opna».\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130500.xhp	0	help	hd_id3149119				0	nn	Filnamn:				2002-02-02 02:02:02
@@ -17149,6 +17167,7 @@ helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3154259				0	
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	hd_id3151183				0	nn	Legg til				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130000.xhp	0	help	par_id3155126				0	nn	\<ahelp hid=\"BASCTL_PUSHBUTTON_RID_TP_LIBS_RID_PB_APPEND\"\>Lokaliser det $[officename] basic biblioteket som du vil legga til den nåverande lista og så trykk opne.\</ahelp\>				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	tit				0	nn	Endre passord				2002-02-02 02:02:02
+helpcontent2	source\text\shared\01\06130100.xhp	0	help	tit				0	nn	Endre passord				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3159399				0	nn	Endre passord				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	par_id3150276				0	nn	\<ahelp hid=\"HID_PASSWORD\"\>Beskyttar det valde biblioteket med eit passord.\</ahelp\> Du kan skriva inn eit nytt passord eller endra det nåverande passordet.				2002-02-02 02:02:02
 helpcontent2	source\text\sbasic\shared\01\06130100.xhp	0	help	hd_id3154285				0	nn	Gammalt passord				2002-02-02 02:02:02
@@ -31533,6 +31552,7 @@ connectivity	source\resource\conn_error_message.src	0	string	256 + 2*304 + 0				
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*500 + 0				0	nn	Har inga $1$.				2002-02-02 02:02:02
 connectivity	source\resource\conn_error_message.src	0	string	256 + 2*550 + 0				0	nn	Klarer ikkje visa heile tabellinnhaldet. Du bør ta i bruk eit filter.				2002-02-02 02:02:02
 connectivity	source\drivers\calc\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	nn	Rekneark				2002-02-02 02:02:02
+connectivity	registry\org\openoffice\Office\DataAccess\calc.xcu	0	value	.Drivers.Installed.sdbc:calc:*	DriverTypeDisplayName			0	nn	Rekneark				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:local	DriverTypeDisplayName			0	nn	Evolution lokalt				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:ldap	DriverTypeDisplayName			0	nn	Evolution-LDAP				2002-02-02 02:02:02
 connectivity	registry\org\openoffice\Office\DataAccess\evoab2.xcu	0	value	.Drivers.Installed.sdbc:address:evolution:groupwise	DriverTypeDisplayName			0	nn	Groupwise				2002-02-02 02:02:02
